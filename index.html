@@ -2099,7 +2099,9 @@ if(window.claude?.hot?.ready)window.claude.hot.ready(boot);else boot(window.clau
       if($('pwaKeyDel'))$('pwaKeyDel').addEventListener('click',function(){localStorage.removeItem(K);location.reload()});
     }};
   if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(function(){});
-  if('serviceWorker' in navigator&&location.protocol!=='file:'){navigator.serviceWorker.register('sw.js').catch(function(){});
+  if('serviceWorker' in navigator&&location.protocol!=='file:'){var hadSW=!!navigator.serviceWorker.controller,reloaded=false;
+    navigator.serviceWorker.addEventListener('controllerchange',function(){if(hadSW&&!reloaded&&!document.querySelector('#player.on')){reloaded=true;location.reload()}});
+    navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(function(reg){reg.update();document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')reg.update().catch(function(){})})}).catch(function(){});
     // quietly save the chosen voice's recordings and the bells for offline use
     setTimeout(function(){var A=window.DAYBREAK_AUDIO;if(!A)return;var st={};try{st=JSON.parse(localStorage.getItem('daybreak')||'{}').settings||{}}catch(e){}
       var v=st.rvoice&&A.voices[st.rvoice]?st.rvoice:Object.keys(A.voices)[0];var urls=A.bells.map(function(b){return 'bells/'+b+'.m4a'});

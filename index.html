@@ -137,8 +137,11 @@ nav button.on{color:var(--sun)}
 .week .wk{border:0}
 .prof{flex:none;width:44px;height:44px;border-radius:50%;border:2px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);color:#fff;font:600 18px Outfit,sans-serif;margin-left:auto}
 .top{align-items:center}
-#onb,#talk{position:fixed;inset:0;z-index:25;background:var(--bg);display:none;flex-direction:column}
-#onb.on,#talk.on{display:flex}
+#onb,#talk,#mci{position:fixed;inset:0;z-index:25;background:var(--bg);display:none;flex-direction:column}
+#onb.on,#talk.on,#mci.on{display:flex}
+.thought{background:var(--sea);color:#fff;border-radius:26px;padding:22px;margin:4px 0 8px}.thought q{font:500 21px/1.35 Outfit,sans-serif;quotes:none}.thought small{display:block;color:#b9d6e0;margin-top:10px}
+.mit{display:flex;align-items:center;gap:12px}.mit .t{font:600 18px Outfit,sans-serif}.mit .t.done{text-decoration:line-through;color:var(--mute)}
+.mtl .sched{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid color-mix(in srgb,var(--line) 70%,transparent)}.mtl .sched:first-child{border-top:0}.mtl .time{font:600 16px Outfit,sans-serif;min-width:74px}.mtl .sched.dn .hn{color:var(--mute);text-decoration:line-through}.mtl .sched.nx .time{color:var(--sun)}
 .onbtop{background:var(--sea);color:#fff;display:flex;align-items:center;gap:10px;padding:calc(var(--safeT) + 14px) 16px 14px}
 .onbtop b{font:600 19px Outfit,sans-serif}
 .avatar{flex:none;width:42px;height:42px;border-radius:50%;background:var(--sun);display:grid;place-items:center;font-size:22px}
@@ -314,6 +317,16 @@ section[data-v].on{animation:fadeIn .28s var(--ease)}
 .cell{border-radius:10px;transition:background-color .2s,transform .18s var(--ease)}
 .bub{box-shadow:var(--sh2)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#toast{background:var(--sea);color:var(--sun);border-radius:999px;padding:4px 6px 4px 14px;gap:6px;font-size:13px;font-weight:600;line-height:1.2;min-height:34px;box-shadow:0 8px 20px -8px rgba(15,59,76,.45);white-space:nowrap;max-width:calc(100% - 48px)}
+#toast.on{animation:toastIn .28s var(--ease)}
+@keyframes toastIn{from{opacity:0;transform:translate(-50%,8px)}to{opacity:1;transform:translateX(-50%)}}
+#toastT{overflow:hidden;text-overflow:ellipsis;min-width:0}
+#toast button{color:#fff;font-size:13px;font-weight:600;min-height:26px;padding:0 10px;border-radius:999px;background:rgba(255,255,255,.12)}
+#toast button:active:not([disabled]){transform:none}
+.donebar{display:flex;align-items:center;gap:8px;width:100%;border:0;background:none;padding:12px 0 2px;color:var(--mute);font-size:14px;font-weight:600;border-top:1px solid color-mix(in srgb,var(--line) 70%,transparent)}
+.donebar:first-child{border-top:0;padding-top:2px}.donebar span{margin-left:auto;color:var(--sun)}
+.alldone{color:var(--mute);font-size:15px;padding:4px 0 6px}
+
 .gear{flex:none;width:44px;height:44px;border-radius:50%;border:2px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);color:#fff;font-size:20px;display:grid;place-items:center;margin-left:8px}.gear+.ring{margin-left:4px}
 html,body,button,a,input,select,textarea,label,[role=button]{touch-action:manipulation}
 #pwaKey{width:100%;font-size:16px;border:1.5px solid var(--line);border-radius:12px;padding:11px 12px;background:var(--bg)}
@@ -525,6 +538,10 @@ html,body,button,a,input,select,textarea,label,[role=button]{touch-action:manipu
 <div id="onb" role="dialog" aria-label="Set up Daybreak">
   <div class="wz-top"><button class="btn sm ghost" id="onbBack" aria-label="Back">‹ Back</button><div class="wz-prog"><i id="onbBar"></i></div><button class="btn sm ghost" id="onbSkip">Skip</button><button class="btn sm ghost" id="onbX" aria-label="Close">✕</button></div>
   <div id="onbPage" class="wz-page"></div>
+</div>
+<div id="mci" role="dialog" aria-label="Morning check-in">
+  <div class="wz-top"><button class="btn sm ghost" id="mciBack" aria-label="Back">‹ Back</button><div class="wz-prog"><i id="mciBar"></i></div><button class="btn sm ghost" id="mciX" aria-label="Later">Later</button></div>
+  <div id="mciPage" class="wz-page"></div>
 </div>
 <div id="talk" role="dialog" aria-label="Talk with Daybreak">
   <div class="onbtop"><span class="avatar">☀️</span><div class="sp"><b>Daybreak</b><div class="hs" style="color:#b9d6e0">Your daily companion</div></div><button class="btn sm" id="talkVoice" style="background:rgba(255,255,255,.14);color:#fff">🔈 Voice off</button><button class="btn sm" id="talkClear" style="background:rgba(255,255,255,.14);color:#fff">New</button><button class="btn sm" id="talkX" style="background:rgba(255,255,255,.14);color:#fff">Close</button></div>
@@ -860,6 +877,11 @@ function face(l,size){
   const m=MOODS[l-1];const mouth=['M14 33c3-4 9-4 12 0','M14 32c3-2 9-2 12 0','M14 30h12','M14 28c3 3 9 3 12 0','M13 27c3 5 11 5 14 0'][l-1];
   return `<svg viewBox="0 0 40 40" width="${size||40}" height="${size||40}"><circle cx="20" cy="20" r="19" fill="${m.c}"/><circle cx="14" cy="17" r="2.2" fill="#1b2730"/><circle cx="26" cy="17" r="2.2" fill="#1b2730"/><path d="${mouth}" stroke="#1b2730" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>`;
 }
+const showDone={};
+function rowsHideDone(list,key){const todo=list.filter(h=>!doneOn(h,today())),dn=list.filter(h=>doneOn(h,today()));let h=todo.map(habitRow).join('');
+  if(!todo.length&&dn.length)h+=`<div class="alldone">All done here ✨</div>`;
+  if(dn.length)h+=`<button class="donebar" data-showdone="${esc(key)}">✓ ${dn.length} done<span>${showDone[key]?'Hide':'Show'}</span></button>`+(showDone[key]?dn.map(habitRow).join(''):'');
+  return h}
 function habitRow(h){
   const k=today(),c=cnt(h,k),t=h.target||1,d=c>=t,st=streak(h);
   return `<div class="habit" style="--c:${esc(h.color)}"><span class="emo" aria-hidden="true">${esc(emojiOf(h))}</span>
@@ -890,12 +912,12 @@ function renderToday(){
     for(const p of ['morning','afternoon','evening','any']){
       const list=due.filter(h=>(h.part||'any')===p).sort((a,b)=>(tierOf(a)==='core'?0:1)-(tierOf(b)==='core'?0:1));if(!list.length)continue;
       const dn=list.filter(h=>doneOn(h,today())).length;
-      html+=`<div class="part ${p===cur?'now':''}"><span class="pe">${PARTE[p]}</span><div class="sp"><b>${PARTS[p]}${p===cur?' · now':''}</b><br><small>${PARTH[p]}</small></div><small>${dn}/${list.length} done</small></div><div class="card ${p===cur?'nowc':''}">${list.map(habitRow).join('')}</div>`;
+      html+=`<div class="part ${p===cur?'now':''}"><span class="pe">${PARTE[p]}</span><div class="sp"><b>${PARTS[p]}${p===cur?' · now':''}</b><br><small>${PARTH[p]}</small></div><small>${dn}/${list.length} done</small></div><div class="card ${p===cur?'nowc':''}">${rowsHideDone(list,'t-'+p)}</div>`;
     }
   }
   const yk=dk(addDays(now,-1)),yh=S.health[yk]||{};
   if((hs.length||badSorted().length)&&!yh.reviewed)html=`<div class="banner" style="background:var(--sea);color:#fff"><span style="font-size:30px">🗓️</span><div class="sp"><b>Revisit yesterday</b><div style="color:#b9d6e0">Memorable moment, habits, sleep and weight. Takes a minute.</div></div><button class="btn pri" data-rev="${yk}">Start</button></div>`+html;
-  $('todayHabits').innerHTML=html;
+  $('todayHabits').innerHTML=todayTop()+html;
   // meditation
   const sched=[...(S.settings.schedule||[])].sort((a,b)=>a.time.localeCompare(b.time));
   const doneSids=new Set(Object.values(S.sessions).filter(x=>x.day===today()).map(x=>x.sched));
@@ -905,7 +927,7 @@ function renderToday(){
   $('due').innerHTML=dueNow?`<div class="banner"><div class="sp"><b>Time to meditate</b><div>${esc(fmtTime(dueNow.time))} · ${esc(sessById(dueNow.sid)?.name||'')}</div></div><button class="btn" style="background:#fff;color:var(--sunink)" data-play="${esc(dueNow.sid)}" data-sched="${esc(dueNow.id)}">Start</button></div>`:'';
   const sug=next?sessById(next.sid):SESS.find(s=>s.part===(now.getHours()<12?'morning':now.getHours()<18?'afternoon':'evening'))||SESS[0];
   const mins=Object.values(S.sessions).filter(x=>x.day===today()).reduce((a,x)=>a+(x.mins||0),0);
-  $('todayMed').innerHTML=`<div class="card row"><div class="sp"><div class="hs">${next?'Next at '+esc(fmtTime(next.time)):'Suggested for now'}</div><div class="hn" style="font:600 19px Outfit,sans-serif">${esc(sug.name)}</div><div class="hs">${sug.mins} min · ${esc(sug.desc)}${mins?' · '+mins+' mindful min today':''}</div></div><button class="btn pri" data-play="${sug.id}" ${next?`data-sched="${esc(next.id)}"`:''}>Play</button></div>`;
+  $('todayMed').innerHTML=medTimesCard()+(sched.length?'':`<div class="card row"><div class="sp"><div class="hs">${next?'Next at '+esc(fmtTime(next.time)):'Suggested for now'}</div><div class="hn" style="font:600 19px Outfit,sans-serif">${esc(sug.name)}</div><div class="hs">${sug.mins} min · ${esc(sug.desc)}${mins?' · '+mins+' mindful min today':''}</div></div><button class="btn pri" data-play="${sug.id}" ${next?`data-sched="${esc(next.id)}"`:''}>Play</button></div>`);
 }
 function minsBetween(a,b){const [h1,m1]=a.split(':').map(Number),[h2,m2]=b.split(':').map(Number);return h2*60+m2-(h1*60+m1)}
 function fmtTime(t){const [h,m]=t.split(':').map(Number);const d=new Date();d.setHours(h,m,0,0);return d.toLocaleTimeString(undefined,{hour:'numeric',minute:'2-digit'})}
@@ -1193,7 +1215,7 @@ function stepper(f,v,step,unit,min=0){return `<div class="row" style="gap:8px"><
 function routineList(part,key){
   const now=new Date(),hs=habitsSorted().filter(h=>(h.part||'any')===part&&isDue(h,now)),dn=hs.filter(h=>doneOn(h,today())).length,have=new Set(habitsSorted().map(h=>h.name.toLowerCase()));
   return `<div class="card"><div class="row"><div class="sp"><div class="hs">${dn} of ${hs.length} done</div></div><span class="rate" style="--c:var(--sun)">${hs.length?Math.round(dn/hs.length*100):0}%</span></div><div class="mile"><i style="width:${hs.length?dn/hs.length*100:0}%;background:var(--sun)"></i></div>
-   ${hs.length?hs.map(habitRow).join(''):`<div class="hs" style="margin-top:8px">No ${part} habits yet. Add some below.</div>`}</div>
+   ${hs.length?rowsHideDone(hs,'r-'+part):`<div class="hs" style="margin-top:8px">No ${part} habits yet. Add some below.</div>`}</div>
    <div class="lbl">Add to this routine</div><div class="libgrid">${ROUT[key].map((it,i)=>{const on=have.has(it[0].toLowerCase());return `<button class="libitem ${on?'added':''}" data-rlib="${key}:${i}" style="--c:${COLORS[i%COLORS.length]}" ${on?'disabled':''}><span class="emo">${it[1]}</span><div><b>${esc(it[0])}</b><span>${on?'In your routine':'Tap to add'}</span></div></button>`}).join('')}</div>`;
 }
 function renderRoutines(){
@@ -1367,13 +1389,13 @@ const firstName=()=>(S.settings.profile?.name||'').split(' ')[0];
 function bmi(p){if(!p?.height||!p?.weight)return null;const m=p.height/100;return p.weight/(m*m)}
 function bmiTxt(b){return b<18.5?'below the usual range':b<25?'in the healthy range':b<30?'a little above the healthy range':'above the healthy range'}
 const GENDERS=[['Male','👨'],['Female','👩'],['Non-binary','🧑'],['Prefer not to say','🙂']];
-const PAGES=['welcome','name','gender','age','height','weight','goals','done'];
-function startOnb(edit){const p={...(S.settings.profile||{})};onb={i:edit?1:0,edit:!!edit,p:{age:p.age||25,height:p.height||170,weight:p.weight||70,...p},hu:'cm',wu:'kg',goals:new Set(p.goals||[]),pick:null};$('onb').classList.add('on');document.body.style.overflow='hidden';drawOnb()}
+const PAGES=['welcome','name','gender','age','height','weight','goals','daystart','done'];
+function startOnb(edit,page){const p={...(S.settings.profile||{})};onb={i:page?Math.max(0,PAGES.indexOf(page)):edit?1:0,only:page||null,edit:!!edit,p:{age:p.age||25,height:p.height||170,weight:p.weight||70,dayStart:'07:00',...p},hu:'cm',wu:'kg',goals:new Set(p.goals||[]),pick:null};$('onb').classList.add('on');document.body.style.overflow='hidden';drawOnb()}
 const ftin=cm=>{const t=cm/2.54;let f=Math.floor(t/12),i=Math.round(t-f*12);if(i===12){f++;i=0}return f+"′ "+i+"″"};
 function drawOnb(){
   const pg=PAGES[onb.i],p=onb.p,n=(p.name||'').split(' ')[0];
   $('onbBar').style.width=(onb.i/(PAGES.length-1)*100)+'%';
-  $('onbBack').style.visibility=onb.i>(onb.edit?1:0)&&pg!=='done'?'visible':'hidden';
+  $('onbBack').style.visibility=!onb.only&&onb.i>(onb.edit?1:0)&&pg!=='done'?'visible':'hidden';
   $('onbSkip').style.visibility=['gender','age','height','weight','goals'].includes(pg)?'visible':'hidden';
   let h='';
   if(pg==='welcome')h=`<div class="wz-hero"><div class="sunorb"></div></div><h1>Welcome to Daybreak</h1><p>Habits, meditation, mood and journaling in one calm place. Let's set things up. It takes about a minute.</p><div class="wz-foot"><button class="btn pri wide" data-wz="next">Get started</button></div>`;
@@ -1383,6 +1405,7 @@ function drawOnb(){
   else if(pg==='height')h=`<h1>What's your height?</h1><p>We'll use it to work out your BMI.</p><div class="seg wz-unit">${['cm','ft'].map(u=>`<button class="${onb.hu===u?'on':''}" data-hu="${u}">${u==='cm'?'Centimetres':'Feet & inches'}</button>`).join('')}</div><div class="wz-num"><button class="btn" data-wh="-1" aria-label="Shorter">−</button><b id="wzHV">${onb.hu==='cm'?Math.round(p.height)+' cm':ftin(p.height)}</b><button class="btn" data-wh="1" aria-label="Taller">+</button></div><input type="range" id="wzH" min="120" max="220" value="${Math.round(p.height)}" aria-label="Height"><div class="wz-foot"><button class="btn pri wide" data-wz="next">Continue</button></div>`;
   else if(pg==='weight'){const v=onb.wu==='kg'?p.weight:p.weight/.4536;h=`<h1>And your current weight?</h1><p>This becomes your starting point, so you can see your progress.</p><div class="seg wz-unit">${['kg','lb'].map(u=>`<button class="${onb.wu===u?'on':''}" data-wu="${u}">${u==='kg'?'Kilograms':'Pounds'}</button>`).join('')}</div><div class="wz-num"><button class="btn" data-ww="-1" aria-label="Less">−</button><b id="wzWV">${v.toFixed(1)} ${onb.wu}</b><button class="btn" data-ww="1" aria-label="More">+</button></div><input type="range" id="wzW" min="${onb.wu==='kg'?35:77}" max="${onb.wu==='kg'?200:440}" step="0.1" value="${v.toFixed(1)}" aria-label="Weight"><div class="wz-foot"><button class="btn pri wide" data-wz="next">Continue</button></div>`}
   else if(pg==='goals')h=`<h1>What would you like help with?</h1><p>Pick as many as you like.</p><div class="wz-grid">${GOALS.map(([k,t])=>{const [e,...r]=t.split(' ');return `<button class="wz-opt ${onb.goals.has(k)?'on':''}" data-wgo="${k}"><span>${e}</span>${esc(r.join(' '))}</button>`}).join('')}</div><div class="wz-foot"><button class="btn pri wide" data-wz="goals">Continue</button></div>`;
+  else if(pg==='daystart')h=`<h1>When does your day start?</h1><p>At this time each morning, Daybreak opens a one-minute check-in: how you slept, how long, and the one task that matters most today.</p><div class="wz-num"><button class="btn" data-wdt="-15" aria-label="Earlier">−</button><b style="font-size:44px;white-space:nowrap">${esc(fmtTime(p.dayStart||'07:00'))}</b><button class="btn" data-wdt="15" aria-label="Later">+</button></div><div class="chips" style="justify-content:center;margin-top:14px">${['05:30','06:00','06:30','07:00','07:30','08:00','09:00'].map(t=>`<button class="chip ${p.dayStart===t?'on':''}" data-wds="${t}">${esc(fmtTime(t))}</button>`).join('')}</div><div class="wz-foot"><button class="btn pri wide" data-wz="${onb.only?'finish':'next'}">${onb.only?'Save':'Continue'}</button></div>`;
   else if(pg==='done'){
     const b=bmi(p),sugg=[];const seen=new Set();for(const g of onb.goals)for(const it of GOALHAB[g]||[])if(!seen.has(it[0])){seen.add(it[0]);sugg.push(it)}
     if(onb.pick===null)onb.pick=new Set(sugg.map(x=>x[0]));
@@ -1400,6 +1423,8 @@ function drawOnb(){
 function onbNext(){onb.i=Math.min(PAGES.length-1,onb.i+1);drawOnb()}
 $('onbPage').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!onb)return;const d=b.dataset,p=onb.p;
   if(d.wz==='next')onbNext();
+  else if(d.wds){p.dayStart=d.wds;drawOnb()}
+  else if(d.wdt){const [hh,mm]=(p.dayStart||'07:00').split(':').map(Number);let m=(hh*60+mm+(+d.wdt)+1440)%1440;p.dayStart=String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');drawOnb()}
   else if(d.wz==='name'){const v=$('wzName').value.trim();if(!v){$('wzName').focus();return}p.name=v;onbNext()}
   else if(d.wg){p.gender=d.wg;drawOnb();setTimeout(onbNext,250)}
   else if(d.wa){p.age=Math.max(13,Math.min(100,p.age+(+d.wa)));drawOnb()}
@@ -1423,6 +1448,56 @@ function finishOnb(){
 function closeOnb(){$('onb').classList.remove('on');document.body.style.overflow='';const ed=onb?.edit;onb=null;render();toast(ed?'Profile saved':'Welcome'+(firstName()?', '+firstName():'')+' ✨')}
 $('profBtn').addEventListener('click',()=>startOnb(true));
 $('onbX').addEventListener('click',()=>{if(onb&&!S.settings.profile){setSt({profile:{name:onb.p.name||'',skipped:true,created:Date.now()}})}closeOnb()});
+
+/* ---------- morning check-in (asks at the start of your day) ---------- */
+const THOUGHTS=[['Each morning, remind yourself: today you will meet difficult people. You can choose not to be harmed by them.','after Marcus Aurelius'],['We suffer more in imagination than in reality.','after Seneca'],['Some things are up to us and some are not. Spend today on the first kind.','after Epictetus'],['Begin at once to live, and count each separate day as a separate life.','after Seneca'],['You have power over your mind, not outside events. Realise this and you will find strength.','after Marcus Aurelius'],['No one is free who is not master of himself.','after Epictetus'],['Waste no more time arguing what a good person should be. Be one.','after Marcus Aurelius'],['It is not that we have a short time to live, but that we waste a lot of it.','after Seneca'],['First say to yourself what you would be, and then do what you have to do.','after Epictetus'],['The happiness of your life depends upon the quality of your thoughts.','after Marcus Aurelius']];
+const SLEEPQ=[['😫','Awful'],['😕','Poor'],['😐','Okay'],['🙂','Good'],['😴','Great']];
+const MCI=['hello','quality','hours','mit','done'];
+let mci=null;
+const dayStart=()=>S.settings.profile?.dayStart||null;
+const nowHM=()=>{const n=new Date();return String(n.getHours()).padStart(2,'0')+':'+String(n.getMinutes()).padStart(2,'0')};
+const checkedIn=()=>!!(S.health[today()]||{}).checkin;
+function mciDue(){const ds=dayStart();if(!ds||checkedIn())return false;const hm=nowHM();return hm>=ds}
+function openMci(){const y=S.health[dk(addDays(new Date(),-1))]||{},t=S.health[today()]||{};mci={i:0,q:y.sleepQ||null,h:y.sleep??7.5,mit:t.mit||''};$('mci').classList.add('on');document.body.style.overflow='hidden';drawMci()}
+function closeMci(){$('mci').classList.remove('on');document.body.style.overflow='';mci=null;render()}
+function drawMci(){
+  const pg=MCI[mci.i],n=firstName();$('mciBar').style.width=(mci.i/(MCI.length-1)*100)+'%';$('mciBack').style.visibility=mci.i>0&&pg!=='done'?'visible':'hidden';$('mciX').style.visibility=pg==='done'?'hidden':'visible';
+  const th=THOUGHTS[dayNum()%THOUGHTS.length];let h='';
+  if(pg==='hello')h=`<h1>Good morning${n?', '+esc(n):''} ☀️</h1><p>A minute to set up your day.</p><div class="thought"><q>${esc(th[0])}</q><small>${esc(th[1])}</small></div><div class="wz-foot"><button class="btn pri wide" data-mc="next">Begin</button></div>`;
+  else if(pg==='quality')h=`<h1>How did you sleep?</h1><p>Last night, overall.</p><div class="wz-opts">${SLEEPQ.map(([e,t],i)=>`<button class="wz-opt ${mci.q===i+1?'on':''}" data-mq="${i+1}"><span>${e}</span>${t}</button>`).join('')}</div>`;
+  else if(pg==='hours')h=`<h1>How many hours did you sleep?</h1><p>Roughly is fine.</p><div class="wz-num"><button class="btn" data-mh="-0.5" aria-label="Less">−</button><b id="mciHV">${mci.h} h</b><button class="btn" data-mh="0.5" aria-label="More">+</button></div><input type="range" id="mciH" min="0" max="14" step="0.5" value="${mci.h}" aria-label="Hours slept"><div class="wz-foot"><button class="btn pri wide" data-mc="next">Continue</button></div>`;
+  else if(pg==='mit')h=`<h1>What's the most important task today?</h1><p>The one thing that would make today a win if you got it done.</p><input type="text" id="mciMit" class="wz-big" maxlength="120" placeholder="e.g. Finish chapter 3" value="${esc(mci.mit)}"><div class="wz-foot"><button class="btn pri wide" data-mc="save">Continue</button></div>`;
+  else{const sch=[...(S.settings.schedule||[])].sort((a,b)=>a.time.localeCompare(b.time));
+    h=`<h1>You're ready${n?', '+esc(n):''}.</h1><p>Here's your day.</p>${mci.mit?`<div class="card mit"><span style="font-size:28px">🎯</span><div class="sp"><div class="hs">Most important</div><div class="t">${esc(mci.mit)}</div></div></div>`:''}<div class="card"><div class="hs">Sleep</div><b>${SLEEPQ[(mci.q||3)-1][0]} ${SLEEPQ[(mci.q||3)-1][1]} · ${mci.h} h</b></div>${sch.length?`<div class="card mtl"><div class="hs" style="margin-bottom:4px">Meditation times</div>${sch.map(x=>`<div class="sched"><span class="time">${esc(fmtTime(x.time))}</span><div class="sp hn">${esc(sessById(x.sid)?.name||'')}</div></div>`).join('')}</div>`:''}<div class="wz-foot"><button class="btn pri wide" data-mc="close">Start my day</button></div>`}
+  $('mciPage').innerHTML=h;$('mciPage').scrollTop=0;
+  const r=$('mciH');if(r)r.addEventListener('input',()=>{mci.h=+r.value;$('mciHV').textContent=mci.h+' h'});
+  const mi=$('mciMit');if(mi)mi.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();$('mciPage').querySelector('[data-mc="save"]').click()}});
+}
+function saveMci(){const yk=dk(addDays(new Date(),-1));put('health',{...H(yk),sleep:mci.h,sleepQ:mci.q||null});put('health',{...H(today()),mit:mci.mit,checkin:Date.now()})}
+$('mciPage').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!mci)return;const d=b.dataset;
+  if(d.mc==='next'){mci.i++;drawMci()}
+  else if(d.mq){mci.q=+d.mq;drawMci();setTimeout(()=>{if(mci){mci.i++;drawMci()}},250)}
+  else if(d.mh){mci.h=Math.max(0,Math.min(14,mci.h+(+d.mh)));drawMci()}
+  else if(d.mc==='save'){mci.mit=$('mciMit').value.trim();saveMci();mci.i++;drawMci()}
+  else if(d.mc==='close')closeMci();
+});
+$('mciBack').addEventListener('click',()=>{if(mci&&mci.i>0){mci.i--;drawMci()}});
+$('mciX').addEventListener('click',()=>{try{localStorage.setItem('daybreak-mci-later',today())}catch(e){}closeMci();toast('Your check-in is waiting on Today')});
+function busy(){return document.querySelector('#onb.on,#talk.on,#mci.on,#player.on,dialog[open]')}
+function mciTick(){if(!mciDue()||busy())return;let later='';try{later=localStorage.getItem('daybreak-mci-later')||''}catch(e){}if(later===today())return;openMci()}
+setInterval(mciTick,30000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)setTimeout(mciTick,600)});setTimeout(mciTick,1500);
+function todayTop(){
+  let h='';const ds=dayStart(),t=S.health[today()]||{};
+  if(!ds&&S.settings.profile)h+=`<div class="banner" style="background:var(--sky);color:var(--ink)"><span style="font-size:28px">⏰</span><div class="sp"><b>When does your day start?</b><div class="hs">Set it and Daybreak will ask about your sleep and today's main task each morning.</div></div><button class="btn pri" data-dstart="1">Set</button></div>`;
+  else if(ds&&!checkedIn()&&nowHM()>=ds)h+=`<div class="banner" style="background:var(--sea);color:#fff"><span style="font-size:28px">🌅</span><div class="sp"><b>Morning check-in</b><div style="color:#b9d6e0">Sleep and your most important task. One minute.</div></div><button class="btn pri" data-mci="1">Start</button></div>`;
+  if(t.mit)h+=`<div class="card mit"><button class="chk ${t.mitDone?'done':''}" style="--c:var(--sun)" data-mitd="1" aria-label="Most important task done"></button><div class="sp"><div class="hs">🎯 Most important today</div><div class="t ${t.mitDone?'done':''}">${esc(t.mit)}</div></div><button class="btn sm ghost" data-mci="1">Edit</button></div>`;
+  return h;
+}
+function medTimesCard(){
+  const sched=[...(S.settings.schedule||[])].sort((a,b)=>a.time.localeCompare(b.time));if(!sched.length)return `<div class="card row"><span class="emo" style="--c:#7f8fd6">🧘</span><div class="sp"><div class="hn">Meditation times</div><div class="hs">Pick times of day to meditate and they'll show here.</div></div><button class="btn sm" data-t2="meditate">Add</button></div>`;
+  const done=new Set(Object.values(S.sessions).filter(x=>x.day===today()).map(x=>x.sched)),hm=nowHM();const nx=sched.find(x=>!done.has(x.id)&&x.time>=hm)||sched.find(x=>!done.has(x.id));
+  return `<div class="card mtl">${sched.map(x=>{const dn=done.has(x.id),s=sessById(x.sid);return `<div class="sched ${dn?'dn':''} ${x===nx?'nx':''}"><span class="time">${esc(fmtTime(x.time))}</span><div class="sp"><div class="hn">${esc(s?.name||'')}</div><div class="hs">${s?.mins||''} min${x===nx?' · up next':''}</div></div>${dn?'<span class="hs">✓ Done</span>':`<button class="btn sm ${x===nx?'pri':''}" data-play="${esc(x.sid)}" data-sched="${esc(x.id)}">Play</button>`}</div>`}).join('')}</div>`;
+}
 
 /* ---------- talk with Daybreak (Claude) ---------- */
 let sampler=null,talkLog=[],talkBusy=false;
@@ -1512,6 +1587,10 @@ document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)r
   if(t.closest('nav'))return;
   if(routineClick(d))return;
   if(d.tap)tap(d.tap);
+  else if(d.showdone){showDone[d.showdone]=!showDone[d.showdone];render()}
+  else if(d.mci)openMci();
+  else if(d.dstart)startOnb(true,'daystart');
+  else if(d.mitd){const t=H(today());put('health',{...t,mitDone:!t.mitDone});if(!t.mitDone)toast('🎯 Most important task done. Nice work!')}
   else if(d.untap)untap(d.untap);
   else if(d.edit)openHabit(d.edit);
   else if(d.new)openHabit();

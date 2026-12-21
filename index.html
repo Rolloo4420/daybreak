@@ -274,6 +274,46 @@ nav button{font-size:10.5px;letter-spacing:-.01em}nav button svg{width:24px;heig
 .wt thead th{font-size:12px;color:var(--mute);font-weight:600}.wt thead th small{display:block;font-size:11px;font-weight:500}.wt thead th.tod{color:var(--sunink)}
 .wt tr.wn th{text-align:left;font-size:14px;padding:10px 4px 2px}.wt tr.wn th b{font-weight:600}.wt tr.wn th small{float:right;color:var(--mute);font-weight:500;font-size:12px;margin-top:2px}
 .wt .cell{width:100%;max-width:44px;aspect-ratio:1;height:auto}.wt .cell.tcell{outline:2px solid var(--sun);outline-offset:1px}
+
+/* ===== soft look (Dec 21): rounder, gentler shadows, calmer contrast ===== */
+:root{--bg:light-dark(#f3f7f8,#0a1a20);--ink:light-dark(#20404c,#e3edf0);--mute:light-dark(#6a8591,#94abb4);--line:light-dark(#e3ecef,#1c3842);--sky:light-dark(#e6f1f4,#173843);
+--sh:light-dark(0 8px 24px -10px rgba(15,59,76,.16),0 8px 24px -10px rgba(0,0,0,.5));--sh2:light-dark(0 2px 8px -2px rgba(15,59,76,.10),0 2px 8px -2px rgba(0,0,0,.4));--ease:cubic-bezier(.22,.8,.3,1)}
+body{-webkit-font-smoothing:antialiased;letter-spacing:.005em}
+h1,h2,h3{font-weight:600;letter-spacing:-.01em}
+header{background:linear-gradient(160deg,var(--sea2) 0%,var(--sea) 70%);border-radius:0 0 32px 32px;box-shadow:var(--sh)}
+.top small{color:#c6dfe7}
+.card{border-radius:26px;padding:20px;box-shadow:var(--sh);margin-bottom:16px}
+.banner,.talkcard,.mtw,.prompt{border-radius:26px}
+.banner{box-shadow:var(--sh)}
+.btn{border-radius:999px;transition:transform .18s var(--ease),filter .18s,background-color .25s}
+.btn.sm{border-radius:999px}
+.btn.pri{background:linear-gradient(180deg,#ff906a,var(--sun));box-shadow:0 6px 16px -8px rgba(255,127,80,.7)}
+.fab{background:linear-gradient(180deg,#ff906a,var(--sun));box-shadow:0 8px 20px -8px rgba(255,127,80,.75)}
+button:active:not([disabled]){transform:scale(.96)}
+.chip{border-width:1px;transition:background-color .2s,color .2s,transform .18s var(--ease)}
+.habit{border-top-color:color-mix(in srgb,var(--line) 70%,transparent);padding:14px 0}
+.chk{border-width:2.5px;transition:background-color .25s var(--ease),transform .2s var(--ease),box-shadow .25s}
+.chk.done{box-shadow:0 6px 14px -6px var(--c)}
+.emo{border-radius:16px}
+.badge{border-radius:999px}
+nav{border-top:0;border-radius:26px 26px 0 0;box-shadow:0 -6px 24px -12px rgba(15,59,76,.22)}
+nav button{transition:color .2s}
+nav button.on svg{transform:translateY(-1px)}
+.seg button{transition:background-color .2s,color .2s}
+input[type=text],input[type=number],input[type=time],input[type=password],select,textarea{border-radius:16px;border-width:1px;transition:border-color .2s,box-shadow .2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--sun);box-shadow:0 0 0 4px color-mix(in srgb,var(--sun) 18%,transparent)}
+:focus-visible{outline-width:2px;outline-offset:3px;border-radius:12px}
+dialog{border-radius:30px 30px 0 0;box-shadow:0 -10px 40px -10px rgba(0,0,0,.25)}
+@media(min-width:620px){dialog{border-radius:30px}}
+dialog::backdrop{background:rgba(10,30,38,.38)}
+dialog[open]{animation:sheetUp .32s var(--ease)}
+@keyframes sheetUp{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}
+section[data-v].on{animation:fadeIn .28s var(--ease)}
+@keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.mt td{border-top-color:color-mix(in srgb,var(--line) 70%,transparent)}
+.cell{border-radius:10px;transition:background-color .2s,transform .18s var(--ease)}
+.bub{box-shadow:var(--sh2)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 .gear{flex:none;width:44px;height:44px;border-radius:50%;border:2px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);color:#fff;font-size:20px;display:grid;place-items:center;margin-left:8px}.gear+.ring{margin-left:4px}
 html,body,button,a,input,select,textarea,label,[role=button]{touch-action:manipulation}
 #pwaKey{width:100%;font-size:16px;border:1.5px solid var(--line);border-radius:12px;padding:11px 12px;background:var(--bg)}

@@ -317,6 +317,23 @@ section[data-v].on{animation:fadeIn .28s var(--ease)}
 .cell{border-radius:10px;transition:background-color .2s,transform .18s var(--ease)}
 .bub{box-shadow:var(--sh2)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* even, centred circles (Dec 21) */
+.hrow{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.hero .hrow h2,.hero .hrow p{max-width:none}.hero .hrow p{margin-bottom:0}
+.morb{flex:none;width:112px;height:112px;position:relative}
+.morb i{position:absolute;inset:0;margin:auto;animation:blob 14s ease-in-out infinite alternate}
+.morb i:nth-child(1){width:100%;height:100%;background:#165066;border-radius:47% 53% 55% 45%/52% 45% 55% 48%}
+.morb i:nth-child(2){width:72%;height:72%;background:#1d6580;border-radius:53% 47% 46% 54%/47% 55% 45% 53%;animation-duration:11s;animation-delay:-4s}
+.morb i:nth-child(3){width:42%;height:42%;background:#ff7f50;border-radius:50% 46% 54% 50%/46% 52% 48% 54%;animation-duration:9s;animation-delay:-2s}
+@keyframes blob{0%{border-radius:47% 53% 55% 45%/52% 45% 55% 48%}33%{border-radius:55% 45% 48% 52%/45% 55% 47% 53%}66%{border-radius:45% 55% 52% 48%/55% 48% 52% 45%}100%{border-radius:52% 48% 45% 55%/48% 53% 47% 52%}}
+.stage{min-height:0;padding:12px 0}
+.orb{width:min(64vw,280px,36vh);background:radial-gradient(circle,rgba(255,127,80,.20) 0,rgba(255,127,80,.08) 45%,rgba(255,127,80,0) 70%)}
+.orb::before{box-shadow:none;animation:blob 12s ease-in-out infinite alternate}
+.sched .time,.mtl .time{font:inherit;font-weight:600;font-size:16px;min-width:76px}
+.orb::after{inset:8%;border:1.5px solid rgba(255,255,255,.28);box-shadow:0 0 0 18px rgba(255,255,255,.04);animation:blob 16s ease-in-out infinite alternate-reverse}
+.orb span{z-index:1}
+.sched .btn.ghost[data-unsched]{font-size:0;width:38px;padding:0;min-height:38px}.sched .btn.ghost[data-unsched]::before{content:'✕';font-size:15px}
+
 #toast{background:var(--sea);color:var(--sun);border-radius:999px;padding:4px 6px 4px 14px;gap:6px;font-size:13px;font-weight:600;line-height:1.2;min-height:34px;box-shadow:0 8px 20px -8px rgba(15,59,76,.45);white-space:nowrap;max-width:calc(100% - 48px)}
 #toast.on{animation:toastIn .28s var(--ease)}
 @keyframes toastIn{from{opacity:0;transform:translate(-50%,8px)}to{opacity:1;transform:translateX(-50%)}}
@@ -389,9 +406,9 @@ html,body,button,a,input,select,textarea,label,[role=button]{touch-action:manipu
 
   <section data-v="meditate">
     <div class="hero">
-      <svg class="bg" viewBox="0 0 200 200"><circle cx="100" cy="100" r="90" fill="#165066"/><circle cx="100" cy="100" r="64" fill="#1d6580"/><circle cx="100" cy="100" r="38" fill="#ff7f50"/></svg>
-      <h2>Breathe, settle, begin</h2>
-      <p id="medStat">Guided sessions play right here, with voice, breathing and sound.</p>
+      <div class="hrow"><div class="sp"><h2>Breathe, settle, begin</h2>
+      <p id="medStat">Guided sessions play right here, with voice, breathing and sound.</p></div>
+      <div class="morb" aria-hidden="true"><i></i><i></i><i></i></div></div>
       <button class="btn pri" id="quickStart">Start a 3-minute reset</button>
     </div>
     <div class="lbl">Sessions</div>
@@ -1649,7 +1666,12 @@ const NATURE=[['none','Off','🔇'],['rain','Rain','🌧️'],['ocean','Ocean','
 const VOICES=[['airy','Airy'],['buttery','Buttery'],['rounded','Rounded'],['glassy','Glassy']];
 let ac=null,tts=null,master=null,rev=null,lay={music:null,nature:null};
 (async()=>{try{tts=await window.claude?.use?.('tts')}catch(e){}})();
-function ctx(){if(!ac){const A=window.AudioContext||window.webkitAudioContext;if(!A)return null;ac=new A();master=ac.createGain();master.connect(ac.destination);
+/* play through the silent switch on iPhone: ask for 'playback' audio, and keep a silent media element running (older iOS) */
+const SILENT='data:audio/wav;base64,UklGRvQHAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YdAHAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgA==';let keepEl=null,keepT=null;
+function playbackMode(){clearTimeout(keepT);try{if(navigator.audioSession&&navigator.audioSession.type!=='playback')navigator.audioSession.type='playback'}catch(e){}
+  try{if(!keepEl){keepEl=new Audio(SILENT);keepEl.loop=true;keepEl.setAttribute('playsinline','');keepEl.preload='auto'}if(keepEl.paused)keepEl.play().catch(()=>{})}catch(e){}}
+function releasePlayback(after){clearTimeout(keepT);keepT=setTimeout(()=>{if(typeof P!=='undefined'&&P&&P.running)return;if(typeof preview!=='undefined'&&preview)return;try{keepEl&&keepEl.pause()}catch(e){}},after||20000)}
+function ctx(){playbackMode();if(!ac){const A=window.AudioContext||window.webkitAudioContext;if(!A)return null;ac=new A();master=ac.createGain();master.connect(ac.destination);
   rev=ac.createConvolver();const len=ac.sampleRate*4,ir=ac.createBuffer(2,len,ac.sampleRate);for(let c=0;c<2;c++){const d=ir.getChannelData(c);for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,3)}rev.buffer=ir;const rg=ac.createGain();rg.gain.value=.6;rev.connect(rg).connect(master)}
   if(ac.state==='suspended')ac.resume();return ac}
 let noiseBuf=null;
@@ -1699,7 +1721,7 @@ function startSound(){setLayer('music',S.settings.music);setLayer('nature',S.set
 function stopSound(f){killLayer(lay.music,f);killLayer(lay.nature,f);lay.music=lay.nature=null}
 let preview=false;
 function say(text){
-  if(!S.settings.voice)return;
+  if(!S.settings.voice)return;playbackMode();
   const rate=S.settings.rate||.88;
   if(tts){tts.speak(text,{rate,voice:S.settings.voiceName||'airy',language:'en'}).catch(()=>{});return}
   try{const u=new SpeechSynthesisUtterance(text);u.rate=rate*.95;u.pitch=.95;const vs=speechSynthesis.getVoices().filter(v=>/^en/.test(v.lang));u.voice=vs.find(v=>/Samantha|Serena|Karen|Moira|Tessa|Daniel|Google UK English Female/.test(v.name))||vs[0]||null;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}
@@ -1775,7 +1797,7 @@ function finish(complete){const P0=P;
     else if(mins>=1)toast(mins+' mindful minute'+(mins>1?'s':'')+' saved');
   }
   if(complete){const ml=lay.music,nl=lay.nature;lay.music=lay.nature=null;setTimeout(()=>{killLayer(ml,P0?.s.id==='sounds'?12:4);killLayer(nl,P0?.s.id==='sounds'?12:4)},1500)}else stopSound(.12);
-  P=null;$('player').classList.remove('on');document.body.style.overflow='';
+  P=null;$('player').classList.remove('on');document.body.style.overflow='';releasePlayback(P0&&complete?25000:3000);
 }
 $('playBtn').addEventListener('click',play);
 $('endBtn').addEventListener('click',()=>finish(false));

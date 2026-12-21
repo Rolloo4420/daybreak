@@ -317,6 +317,21 @@ section[data-v].on{animation:fadeIn .28s var(--ease)}
 .cell{border-radius:10px;transition:background-color .2s,transform .18s var(--ease)}
 .bub{box-shadow:var(--sh2)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#custDlg{background:var(--bg)}#custDlg .sheet{gap:0;padding-top:12px}
+.chead{display:flex;align-items:center;gap:12px;position:sticky;top:-12px;background:var(--bg);padding:8px 0 6px;z-index:2}.chead h3{font-size:26px}
+.ghd{font-size:12.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--mute);margin:20px 14px 7px}
+.grp{background:var(--card);border-radius:18px;overflow:hidden;box-shadow:var(--sh2)}
+.gi{display:flex;align-items:center;gap:12px;min-height:52px;padding:11px 16px;border-top:1px solid color-mix(in srgb,var(--line) 75%,transparent);width:100%;background:none;border-left:0;border-right:0;border-bottom:0;text-align:left;font:inherit;color:inherit}
+.grp>.gi:first-child{border-top:0}
+.gi.col{flex-direction:column;align-items:stretch;gap:9px}
+.gi .chips{gap:7px}.gi .chip{min-height:34px;padding:6px 13px;font-size:14px}
+.gi .seg{margin:0}.gi input[type=range]{width:100%;accent-color:var(--sun);margin:0}
+.gs{font-size:13px;color:var(--mute);margin-top:2px}
+.gft{font-size:12.5px;color:var(--mute);margin:7px 16px 0;line-height:1.45}
+.gbtn{color:var(--sun);font-weight:600;justify-content:space-between}
+.gi .btn{min-height:38px}
+
+.benefit{margin-top:10px;padding:10px 12px;border-radius:14px;background:color-mix(in srgb,#2e9e83 10%,var(--card));font-size:14px;line-height:1.4}
 .clbl{font:700 13px Nunito,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--sun);margin-top:8px}
 .cseg{margin:-6px 0 2px}
 .set{display:flex;align-items:center;gap:12px}.set.col{flex-direction:column;align-items:stretch;gap:4px}.set input[type=range]{width:100%;accent-color:var(--sun)}
@@ -525,8 +540,9 @@ html,body,button,a,input,select,textarea,label,[role=button]{touch-action:manipu
   <div class="f" style="display:grid;gap:6px;font-size:14px;font-weight:600;color:var(--mute)">Emoji<div class="emogrid" id="bEmos"></div></div>
   <div class="row" style="gap:10px;align-items:end">
     <label class="f" style="flex:1">Clean since<input type="date" id="bStart"></label>
-    <label class="f" style="flex:1">Money saved per day<input type="number" id="bCost" min="0" step="0.5" placeholder="0"></label>
   </div>
+  <label class="f">What do you get back?<select id="bKind"><option value="none">Just the streak</option><option value="money">Money</option><option value="time">Time</option><option value="count">Fewer of something (cigarettes, drinks…)</option></select></label>
+  <div class="row" id="bPerRow" style="gap:10px;align-items:end"><label class="f" style="flex:1"><span id="bPerLab">Per day</span><input type="number" id="bPer" min="0" step="0.5" placeholder="0"></label><label class="f" style="flex:1" id="bUnitL">What<input type="text" id="bUnit" maxlength="24" placeholder="cigarettes"></label></div>
   <label class="f">Why I'm quitting<input type="text" id="bWhy" maxlength="140" placeholder="More energy and better sleep"></label>
   <div class="acts"><button type="button" class="btn ghost" id="bDel">Delete</button><span class="sp"></span><button type="button" class="btn" id="bCancel">Cancel</button><button class="btn pri">Save</button></div>
 </form></dialog>
@@ -637,6 +653,7 @@ html,body,button,a,input,select,textarea,label,[role=button]{touch-action:manipu
   window.claude={use:async function(n){return n==='sample'&&key()?sampler:null}};
 })();
 
+window.DAYBREAK_AUDIO={"voices":{"af_heart":["0855599b","08928a78","09077306","09288583","0cb9ac40","0db4f38c","12a3ee61","15d574b5","16b5fd76","17a58704","182619ed","19bc644f","1b248e6a","1b74b5d5","1c22d73e","1cab7b0a","1d07365a","1d13823d","1d203d0d","1efb99d7","1faf7b9f","2089ecab","20aff02a","22e4dcde","25fafce9","28266a52","2cc8f187","2ebad656","30329293","30ee7f40","34239a1f","37885933","3b4b4407","3cd05efa","3e78b431","3f0469ea","3f2d2a30","40c2f1cf","4634e214","46433806","47c350cd","49e0eb7f","49e720f7","4b868425","4f83604c","4fabd39e","5002eecf","51921d27","51c8375f","51f6f4c8","52d027c1","534f7da5","54b4bde2","553183bd","58dd19d3","59610f00","5b8a7f3b","5d3cf2c7","5daacf62","5e49f99f","5fb607a1","63f119b9","641cb0a1","6523e54c","661e64ae","68e0e71e","6a11bdd0","6bc64dd6","6c2b3aca","6c6763b0","6d192582","6da2fc78","6e497849","70b12214","71808eb6","71a85e21","7509c42b","76e55359","7852c588","787782f8","7af0f758","7ccdc735","7f186813","8499b78b","84cdcb4b","8595d1d3","859ebdc7","8622db7b","87111895","88d80a75","8bba4161","8d3eba5b","8e21a56a","90495233","9093ec52","91e2238f","93085adc","93c9ba4e","93e9dcfb","94967284","96a36abb","96b048da","9c0b820f","9ca7276c","9ccdac8c","9ce3e318","9d7e0e10","a5629551","a90429f1","a92d61a6","aa1f5453","aacd8956","ac9be3c4","acde65c9","ad8e6fe7","aef6514a","b0cac105","b2a9bad8","b350f0d2","b47de7f4","b57e74cd","b610820a","b61219ac","b6cf06fa","b77922e3","b83a510f","b893cafe","badd7e7d","bc2f3e82","bc6eb9b6","c1773798","c235c37d","c3ab20fc","c55e16b4","c6b506c5","c7272eca","c9709f0f","cb89339a","ccd416d6","cdc0230a","cf459a8f","cfbf972e","d0f3cd05","d19a082e","d25dd097","d387acac","d416247a","d4a60b13","d96b972e","dbb2598a","dd51f596","deda0723","df999142","df9d9baf","e0c6e0e0","e1019f13","e18ed7b9","e1a60ae9","e1bf99b9","e2f1eeea","e4198bb3","e4ab1679","e65d194b","e8740076","e9d70051","ec75ebe4","f1ae5b56","f2400ae7","f256e8ca","f37e318c","f43d0932","f49b9455","f8f2ef36","f97d7c70","fbff52a9","fc2431cc","fc31c65a","fc60ceaa"],"af_nicole":["0855599b","08928a78","09077306","09288583","0cb9ac40","0db4f38c","12a3ee61","15d574b5","16b5fd76","17a58704","182619ed","19bc644f","1b248e6a","1b74b5d5","1c22d73e","1cab7b0a","1d07365a","1d13823d","1d203d0d","1efb99d7","1faf7b9f","2089ecab","20aff02a","22e4dcde","25fafce9","28266a52","2cc8f187","2ebad656","30329293","30ee7f40","34239a1f","37885933","3b4b4407","3cd05efa","3e78b431","3f0469ea","3f2d2a30","40c2f1cf","4634e214","46433806","47c350cd","49e0eb7f","49e720f7","4b868425","4f83604c","4fabd39e","5002eecf","51921d27","51c8375f","51f6f4c8","52d027c1","534f7da5","54b4bde2","553183bd","58dd19d3","59610f00","5b8a7f3b","5d3cf2c7","5daacf62","5e49f99f","5fb607a1","63f119b9","641cb0a1","6523e54c","661e64ae","68e0e71e","6a11bdd0","6bc64dd6","6c2b3aca","6c6763b0","6d192582","6da2fc78","6e497849","70b12214","71808eb6","71a85e21","7509c42b","76e55359","7852c588","787782f8","7af0f758","7ccdc735","7f186813","8499b78b","84cdcb4b","8595d1d3","859ebdc7","8622db7b","87111895","88d80a75","8bba4161","8d3eba5b","8e21a56a","90495233","9093ec52","91e2238f","93085adc","93c9ba4e","93e9dcfb","94967284","96a36abb","96b048da","9c0b820f","9ca7276c","9ccdac8c","9ce3e318","9d7e0e10","a5629551","a90429f1","a92d61a6","aa1f5453","aacd8956","ac9be3c4","acde65c9","ad8e6fe7","aef6514a","b0cac105","b2a9bad8","b350f0d2","b47de7f4","b57e74cd","b610820a","b61219ac","b6cf06fa","b77922e3","b83a510f","b893cafe","badd7e7d","bc2f3e82","bc6eb9b6","c1773798","c235c37d","c3ab20fc","c55e16b4","c6b506c5","c7272eca","c9709f0f","cb89339a","ccd416d6","cdc0230a","cf459a8f","cfbf972e","d0f3cd05","d19a082e","d25dd097","d387acac","d416247a","d4a60b13","d96b972e","dbb2598a","dd51f596","deda0723","df999142","df9d9baf","e0c6e0e0","e1019f13","e18ed7b9","e1a60ae9","e1bf99b9","e2f1eeea","e4198bb3","e4ab1679","e65d194b","e8740076","e9d70051","ec75ebe4","f1ae5b56","f2400ae7","f256e8ca","f37e318c","f43d0932","f49b9455","f8f2ef36","f97d7c70","fbff52a9","fc2431cc","fc31c65a","fc60ceaa"]},"bells":["bowl","gong","temple","tingsha"]};
 </script>
 <script>
 {
@@ -1180,7 +1197,27 @@ drawJ();
 
 /* ---------- bad habits ---------- */
 const BADEMO=['🚬','💨','🍺','🍷','📱','📺','🎮','🍟','🍔','🍬','🍩','🥤','☕','💅','⏳','🛍️','💸','🤬','😤','🛌','🌙','🎰','🧂','🚫'];
-const BADLIB=[['Smoking','🚬'],['Vaping','💨'],['Alcohol','🍺'],['Doomscrolling','📱'],['Junk food','🍟'],['Sugar','🍬'],['Too much caffeine','☕'],['Nail biting','💅'],['Procrastinating','⏳'],['Impulse buying','🛍️'],['Late-night snacking','🌙'],['Hitting snooze','🛌']];
+// [name, emoji, what you get back, unit for counted things, typical amount per day, benefit key]
+const BADLIB=[['Smoking','🚬','count','cigarettes',10,'smoke'],['Vaping','💨','money','',0,'vape'],['Alcohol','🍺','count','drinks',2,'alcohol'],['Doomscrolling','📱','time','',60,'scroll'],['Junk food','🍟','count','junk meals',1,'food'],['Sugar','🍬','count','sweet treats',2,'sugar'],['Too much caffeine','☕','count','extra coffees',2,'caffeine'],['Nail biting','💅','none','',0,'nails'],['Procrastinating','⏳','none','',0,'procrast'],['Impulse buying','🛍️','money','',0,'buy'],['Late-night snacking','🌙','count','snacks',1,'night'],['Hitting snooze','🛌','time','',15,'snooze']];
+const BENEFITS={
+ smoke:[[1,'After 1 day, carbon monoxide has left your blood and oxygen levels are back to normal.'],[3,'By day 3, breathing feels easier and energy starts to rise.'],[14,'Between 2 and 12 weeks, circulation improves, so walking and exercise get easier.'],[90,'From 3 to 9 months, coughing and wheezing ease as your lungs recover.'],[365,'After a year, your risk of a heart attack is about half that of a smoker.']],
+ vape:[[3,'Nicotine is mostly out of your system after about 3 days. Cravings peak, then fade.'],[14,'After 2 weeks, many people notice better taste, smell and breathing.'],[30,'After a month, cravings are usually much weaker and less frequent.']],
+ alcohol:[[3,'Deeper, more restful sleep usually returns within a few days.'],[14,'After 2 weeks, many people feel more energy and better mood.'],[30,'After a month, skin, focus and energy are often noticeably better.']],
+ scroll:[[3,'Your attention span starts to recover after a few days off endless feeds.'],[14,'After 2 weeks, many people sleep and focus better.']],
+ food:[[7,'After a week, your taste buds start to enjoy fresher food more.'],[30,'After a month, energy is steadier through the day.']],
+ sugar:[[3,'Cravings are strongest in the first few days. They get easier from here.'],[14,'After 2 weeks, energy is steadier, with fewer crashes.'],[30,'After a month, sweet things taste sweeter, so you need less.']],
+ caffeine:[[3,'Headaches from cutting back usually ease within a few days.'],[10,'After about 10 days, sleep is often deeper and energy more even.']],
+ nails:[[7,'After a week, the skin around your nails starts to heal.'],[30,'After a month, nails are visibly longer and stronger.']],
+ procrast:[[7,'A week of starting small makes starting feel normal.'],[30,'After a month, the habit of beginning is part of who you are.']],
+ buy:[[7,'A week without impulse buys makes wants and needs easier to tell apart.'],[30,'After a month, the savings start to feel real.']],
+ night:[[7,'After a week, many people wake up hungrier for breakfast and less bloated.'],[30,'After a month, sleep is often deeper.']],
+ snooze:[[7,'After a week, waking up gets easier as your body learns the time.'],[30,'After a month, mornings feel calmer and less rushed.']],
+ any:[[7,'One week. The hardest days are behind you.'],[30,'A month. This is becoming the new normal.'],[90,'Three months. A real change.']]};
+function gainLine(b){const n=cleanTotal(b),k=b.kind||(b.cost?'money':'none'),per=+b.per||+b.cost||0;if(!per||k==='none')return '';
+  if(k==='money'){const v=n*per;return `💰 ${v.toLocaleString(undefined,{maximumFractionDigits:per%1?2:0})} saved`}
+  if(k==='time'){const m=n*per,h=Math.floor(m/60);return `⏱️ ${h?h+' h':''}${m%60?(h?' ':'')+m%60+' min':''} back`}
+  if(k==='count'){const v=Math.round(n*per);return `✋ ${v.toLocaleString()} ${esc(b.unit||'times')} avoided`}return ''}
+function benefitLine(b){const list=BENEFITS[b.ben]||BENEFITS.any,dc=daysClean(b);const got=[...list].reverse().find(x=>dc>=x[0]),nxt=list.find(x=>dc<x[0]);return got?got[1]:nxt?`Day ${nxt[0]}: ${nxt[1].replace(/^(After|By|Between|From)[^,]*,\s*/,'')}`:''}
 const MILES=[1,3,7,14,30,60,90,180,365];
 const daysBetween=(a,b)=>Math.round((new Date(b+'T12:00')-new Date(a+'T12:00'))/864e5);
 const badSorted=()=>Object.values(S.bad).sort((a,b)=>(a.created||0)-(b.created||0));
@@ -1190,10 +1227,10 @@ function cleanTotal(b){let n=0;for(let d=new Date((b.start||today())+'T12:00');d
 function bestClean(b){let best=0,run=0;for(let d=new Date((b.start||today())+'T12:00'),i=0;i<4000&&dk(d)<=today();d=addDays(d,1),i++){if((b.slips||{})[dk(d)]){run=0}else if(dk(d)<today()){run++;best=Math.max(best,run)}}return Math.max(best,daysClean(b))}
 function badCard(b){
   const dc=daysClean(b),nx=MILES.find(m=>m>dc)||dc+1,pv=[...MILES].reverse().find(m=>m<=dc)||0;
-  const ur=(b.urges||{})[today()]||0,saved=b.cost?cleanTotal(b)*b.cost:0;
+  const ur=(b.urges||{})[today()]||0;
   return `<div class="card bad"><div class="row"><span class="emo" style="--c:#e2557a">${esc(b.emoji||'🚫')}</span><div class="sp"><div class="hn">${esc(b.name)}</div><div class="hs">${b.why?esc(b.why):'Clean since '+esc(new Date((lastSlip(b)||b.start)+'T12:00').toLocaleDateString(undefined,{month:'short',day:'numeric'}))}</div></div><button class="btn sm ghost" data-bedit="${esc(b.id)}">Edit</button></div>
-   <div class="row" style="margin-top:12px;align-items:flex-end"><div class="sp"><span class="clean">${dc}</span> <span class="hs">day${dc===1?'':'s'} clean</span></div><div class="hs" style="text-align:right">Best ${bestClean(b)} days${saved?`<br>Saved ${saved.toFixed(saved%1?2:0)}`:''}</div></div>
-   <div class="mile"><i style="width:${Math.min(100,(dc-pv)/(nx-pv)*100)}%"></i></div><div class="hs">${nx-dc} day${nx-dc===1?'':'s'} to your ${nx}-day milestone 🏅</div>
+   <div class="row" style="margin-top:12px;align-items:flex-end"><div class="sp"><span class="clean">${dc}</span> <span class="hs">day${dc===1?'':'s'} clean</span></div><div class="hs" style="text-align:right">Best ${bestClean(b)} days${gainLine(b)?`<br><b style="color:var(--ink)">${gainLine(b)}</b>`:''}</div></div>
+   <div class="mile"><i style="width:${Math.min(100,(dc-pv)/(nx-pv)*100)}%"></i></div><div class="hs">${nx-dc} day${nx-dc===1?'':'s'} to your ${nx}-day milestone 🏅</div>${benefitLine(b)?`<div class="benefit">🌱 ${esc(benefitLine(b))}</div>`:''}
    <div class="row" style="margin-top:12px;gap:8px;flex-wrap:wrap"><button class="btn sm" data-urge="${esc(b.id)}">💪 Resisted an urge${ur?' · '+ur+' today':''}</button><span class="sp"></span><button class="btn sm ghost" data-slip="${esc(b.id)}">I slipped</button></div></div>`;
 }
 function renderBad(){
@@ -1202,16 +1239,18 @@ function renderBad(){
   html+=`<div class="card"><button class="btn pri" data-bnew="1" style="width:100%">Add a habit to quit</button></div><div class="lbl">Common habits to quit</div><div class="libgrid">${BADLIB.map((x,i)=>{const on=have.has(x[0].toLowerCase());return `<button class="libitem ${on?'added':''}" data-blib="${i}" style="--c:#e2557a" ${on?'disabled':''}><span class="emo">${x[1]}</span><div><b>${esc(x[0])}</b><span>${on?'Tracking':'Tap to start'}</span></div></button>`}).join('')}</div>`;
   $('habitList').innerHTML=html;
 }
-let bEditing=null,bEmo='';
+let bEditing=null,bEmo='';const bForm={ben:'any'};
+function syncBKind(){const k=$('bKind').value;$('bPerRow').style.display=k==='none'?'none':'';$('bUnitL').style.display=k==='count'?'':'none';$('bPerLab').textContent=k==='money'?'Usually spent per day':k==='time'?'Minutes lost per day':'How many per day'}
+$('bKind').addEventListener('change',syncBKind);
 function drawB(){$('bEmoPrev').textContent=bEmo||'🚫';$('bEmos').innerHTML=BADEMO.map(x=>`<button type="button" class="${x===bEmo?'on':''}" data-bemo="${x}">${x}</button>`).join('')}
 function openBad(id,preset){bEditing=id?S.bad[id]:null;const b=bEditing||{name:preset?.[0]||'',emoji:preset?.[1]||'🚫',start:today()};
-  $('bdTitle').textContent=bEditing?'Edit habit to quit':'Break a bad habit';$('bName').value=b.name;bEmo=b.emoji;$('bStart').value=b.start||today();$('bCost').value=b.cost||'';$('bWhy').value=b.why||'';
+  $('bdTitle').textContent=bEditing?'Edit habit to quit':'Break a bad habit';$('bName').value=b.name;bEmo=b.emoji;$('bStart').value=b.start||today();$('bKind').value=b.kind||(b.cost?'money':(preset?.[2]||'none'));$('bPer').value=b.per||b.cost||(preset?.[4]||'');$('bUnit').value=b.unit||preset?.[3]||'';bForm.ben=b.ben||preset?.[5]||'any';syncBKind();$('bWhy').value=b.why||'';
   $('bDel').style.visibility=bEditing?'visible':'hidden';drawB();$('badDlg').showModal()}
 $('bEmos').addEventListener('click',e=>{const t=e.target.closest('[data-bemo]');if(t){bEmo=t.dataset.bemo;drawB()}});
 $('bCancel').addEventListener('click',()=>$('badDlg').close());
 $('bDel').addEventListener('click',()=>{const b=bEditing;if(!b)return;del('bad',b.id);$('badDlg').close();toast('Removed',()=>put('bad',b))});
 $('badForm').addEventListener('submit',e=>{e.preventDefault();const n=$('bName').value.trim();if(!n)return;
-  put('bad',{...(bEditing||{id:uid(),created:Date.now(),slips:{},urges:{}}),name:n,emoji:bEmo||'🚫',start:$('bStart').value||today(),cost:+$('bCost').value||0,why:$('bWhy').value.trim()});$('badDlg').close();toast(bEditing?'Saved':'Day one starts now. You can do this.')});
+  put('bad',{...(bEditing||{id:uid(),created:Date.now(),slips:{},urges:{}}),name:n,emoji:bEmo||'🚫',start:$('bStart').value||today(),kind:$('bKind').value,per:+$('bPer').value||0,unit:$('bUnit').value.trim(),ben:bForm.ben,cost:0,why:$('bWhy').value.trim()});$('badDlg').close();toast(bEditing?'Saved':'Day one starts now. You can do this.')});
 function bump(id,field,by){const b=S.bad[id];if(!b)return;const m={...(b[field]||{})};m[today()]=Math.max(0,(m[today()]||0)+by);if(!m[today()])delete m[today()];put('bad',{...b,[field]:m})}
 
 /* ---------- charts ---------- */
@@ -1714,7 +1753,8 @@ let hapEl=null;
 function hapticOnce(){try{if(navigator.vibrate){navigator.vibrate(18);return}if(!hapEl){hapEl=document.createElement('label');hapEl.setAttribute('aria-hidden','true');hapEl.style.cssText='position:fixed;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none';const i=document.createElement('input');i.type='checkbox';i.setAttribute('switch','');i.tabIndex=-1;hapEl.appendChild(i);document.body.appendChild(hapEl)}hapEl.click()}catch(e){}}
 function softTone(at){const c=ctx();if(!c)return;const o=c.createOscillator(),g=c.createGain(),t=c.currentTime+at;o.type='sine';o.frequency.value=740;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.05*(S.settings.vvol??1),t+.015);g.gain.exponentialRampToValueAtTime(.0001,t+.14);o.connect(g);g.connect(master||c.destination);o.start(t);o.stop(t+.16)}
 function breathCue(n){const st=S.settings;for(let k=0;k<n;k++){if(st.vib!==false)setTimeout(hapticOnce,k*170);if(st.tones)softTone(k*.17)}}
-function bell(){if(S.settings.bell===false)return;const c=ctx();if(!c)return;const t=c.currentTime;
+function bell(force){if(S.settings.bell===false&&!force)return;const c=ctx();if(!c)return;if(AUD.bells.length){const k=S.settings.bellType||'bowl';playClip(`bells/${k}.m4a`,.9).catch(()=>bellSynth(c));return}bellSynth(c)}
+function bellSynth(c){const t=c.currentTime;
   [[528,.3],[1056,.1],[1430,.05],[2120,.03]].forEach(([f,v])=>{const o=c.createOscillator(),g=c.createGain();o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.01);g.gain.exponentialRampToValueAtTime(.0001,t+7);o.connect(g);g.connect(master);g.connect(rev);o.start(t);o.stop(t+7.1)})}
 const PENTA=[0,2,4,7,9];
 const midi=n=>440*Math.pow(2,(n-69)/12);
@@ -1758,14 +1798,14 @@ function startSound(){setLayer('music',S.settings.music);setLayer('nature',S.set
 function stopSound(f){killLayer(lay.music,f);killLayer(lay.nature,f);lay.music=lay.nature=null}
 let preview=false;
 function say(text){
-  if(!S.settings.voice)return;playbackMode();
+  if(S.settings.voice===false)return;playbackMode();if(sayRecorded(text))return;
   const rate=S.settings.rate||.88;
   if(tts){tts.speak(text,{rate,voice:S.settings.voiceName||'airy',language:'en'}).catch(()=>{});return}
   try{const u=new SpeechSynthesisUtterance(text);u.rate=rate*.95;u.pitch=.95;u.volume=S.settings.vvol??1;const vs=phoneVoices();u.voice=vs.find(v=>v.voiceURI===S.settings.sysVoice)||vs.find(v=>/Samantha|Serena|Karen|Moira|Tessa|Daniel|Google UK English Female/.test(v.name))||vs[0]||null;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}
 }
 function phoneVoices(){let vs=[];try{vs=speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang))}catch(e){}const seen=new Set(),out=[];vs.sort((a,b)=>(/premium|enhanced/i.test(b.name)?1:0)-(/premium|enhanced/i.test(a.name)?1:0));for(const v of vs){const k=v.name.replace(/\s*\(.*\)/,'');if(seen.has(k)||/Bad News|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Albert|Fred|Junior|Ralph|Kathy|Bahh|Grandma|Grandpa|Eddy|Flo|Reed|Rocko|Sandy|Shelley/.test(v.name))continue;seen.add(k);out.push(v)}return out.slice(0,10)}
 try{speechSynthesis.addEventListener('voiceschanged',()=>{if($('custDlg')?.open)drawCust()})}catch(e){}
-function hush(){try{tts&&tts.stop()}catch(e){}try{speechSynthesis.cancel()}catch(e){}}
+function hush(){stopClip();try{tts&&tts.stop()}catch(e){}try{speechSynthesis.cancel()}catch(e){}}
 
 /* sound mixer panel */
 function drawMix(){
@@ -1773,7 +1813,7 @@ function drawMix(){
   $('mixMatch').innerHTML=`<button type="button" class="chip ${st.matchSession!==false?'on':''}" data-match="1">✨ Use each session's recommended sounds</button>`;
   $('mixMusic').innerHTML=MUSIC.map(([k,n,e])=>`<button type="button" class="chip ${st.music===k?'on':''}" data-mm="${k}">${e} ${n}</button>`).join('');
   $('mixNature').innerHTML=NATURE.map(([k,n,e])=>`<button type="button" class="chip ${st.nature===k?'on':''}" data-mn="${k}">${e} ${n}</button>`).join('');
-  $('mixVoice').innerHTML=[['off','Off'],...VOICES].map(([k,n])=>`<button type="button" class="chip ${(k==='off'?!st.voice:st.voice&&(st.voiceName||'airy')===k)?'on':''}" data-mv="${k}">${n}</button>`).join('');
+  $('mixVoice').innerHTML=RVOICES.length?[['off','Off'],...RVOICES,['phone','iPhone voice']].map(([k,n])=>`<button type="button" class="chip ${(k==='off'?st.voice===false:st.voice!==false&&(curVoice()||'phone')===k)?'on':''}" data-mv="${k}">${n}</button>`).join(''):[['off','Off'],...VOICES].map(([k,n])=>`<button type="button" class="chip ${(k==='off'?!st.voice:st.voice&&(st.voiceName||'airy')===k)?'on':''}" data-mv="${k}">${n}</button>`).join('');
   $('mVol').value=Math.round((st.mvol??.6)*100);$('nVol').value=Math.round((st.nvol??.6)*100);$('vRate').value=Math.round((st.rate||.88)*100);
   $('thetaNote').style.display=st.music==='theta'?'':'none';
 }
@@ -1782,6 +1822,7 @@ $('mixPanel').addEventListener('click',e=>{const b=e.target.closest('button');if
   if(d.match){setSt({matchSession:true,...(P?{music:P.s.music||'pads',nature:P.s.nature||'none'}:{})});if(P?.running||preview)startSound()}
   else if(d.mm){setSt({music:d.mm,matchSession:false});if(P?.running||preview)setLayer('music',d.mm)}
   else if(d.mn){setSt({nature:d.mn,matchSession:false});if(P?.running||preview)setLayer('nature',d.mn)}
+  else if(d.mv&&(RVOICES.some(v=>v[0]===d.mv)||d.mv==='phone')){setSt({voice:true,rvoice:d.mv});say('Hello. Take a slow breath in, and let it go.')}
   else if(d.mv){if(d.mv==='off'){setSt({voice:false});hush()}else{setSt({voice:true,voiceName:d.mv});const was=P;say('Hello. Take a slow breath in, and let it go.')}}
   else if(b.id==='mixPrev'){if(preview){preview=false;if(!P?.running)stopSound(.5)}else{preview=true;if(!P?.running)startSound()}b.textContent=preview?'Stop preview':'Preview sounds'}
   else if(b.id==='mixClose'){closeMix()}
@@ -1791,33 +1832,51 @@ function applyLook(){const st=S.settings,r=document.documentElement;
   if(st.theme==='light'||st.theme==='dark')r.dataset.theme=st.theme;else delete r.dataset.theme;
   r.classList.toggle('cb',!!st.cb);r.classList.toggle('hc',!!st.hc);r.classList.toggle('rm',!!st.rm);
   document.body.style.zoom=({s:.92,m:1,l:1.1,xl:1.2})[st.text||'m']}
-function drawCust(){const st=S.settings,seg=(key,opts,cur)=>`<div class="seg cseg">${opts.map(([v,n])=>`<button type="button" class="${cur===v?'on':''}" data-cs="${key}" data-cv="${v}">${n}</button>`).join('')}</div>`,
-  sw=(key,on,lab,sub)=>`<label class="set"><div class="sp"><div>${lab}</div>${sub?`<div class="hs">${sub}</div>`:''}</div><input type="checkbox" class="tg" data-ct="${key}" ${on?'checked':''}></label>`,
-  rng=(key,v,lab)=>`<label class="set col"><div>${lab}</div><input type="range" min="0" max="100" value="${Math.round(v*100)}" data-cr="${key}"></label>`;
-  const pv=tts?null:phoneVoices();
-  $('custBody').innerHTML=`<div class="row"><h3 class="sp">Customise</h3><button type="button" class="btn sm" id="custDone">Done</button></div>
-  <div class="clbl">Appearance</div>
-  <div class="hs">Theme</div>${seg('theme',[['auto','Auto'],['light','Light'],['dark','Dark']],st.theme||'auto')}
-  <div class="hs">Text size</div>${seg('text',[['s','Small'],['m','Normal'],['l','Large'],['xl','Larger']],st.text||'m')}
-  ${sw('cb',st.cb,'Colour-blind friendly colours','Uses a palette that stays clear with red-green and other colour blindness')}
-  ${sw('hc',st.hc,'Higher contrast text','Darker text and clearer lines')}
-  ${sw('rm',st.rm,'Less motion','Turns off fades, slides and shape changes')}
-  <div class="clbl">Meditation voice</div>
-  ${sw('voice',st.voice!==false,'Spoken guidance')}
-  <div class="hs">Voice</div><div class="chips">${pv?(pv.length?pv.map(v=>`<button type="button" class="chip ${st.sysVoice===v.voiceURI?'on':''}" data-cvoice="${esc(v.voiceURI)}">${esc(v.name.replace(/\s*\(.*\)/,''))}</button>`).join(''):'<span class="hs">Your phone\'s default voice</span>'):VOICES.map(([k,n])=>`<button type="button" class="chip ${(st.voiceName||'airy')===k?'on':''}" data-ctts="${k}">${n}</button>`).join('')}</div>
-  ${pv?'<div class="hs">More natural voices: iPhone Settings → Accessibility → Spoken Content → Voices → English, download an "Enhanced" voice.</div>':''}
-  ${rng('vvol',st.vvol??1,'Voice volume')}
-  <label class="set col"><div>Voice pace (slower to the left)</div><input type="range" min="70" max="110" value="${Math.round((st.rate||.88)*100)}" data-crate="1"></label>
-  <div class="hs">How often the voice guides you</div>${seg('guide',[['less','Less'],['normal','Normal'],['more','More']],st.guide||'normal')}
-  <button type="button" class="btn sm" data-ctest="voice">▶︎ Test voice</button>
-  <div class="clbl">Breath cues</div>
-  <div class="hs">On each breath: inhale 1, hold 2, exhale 3 short pulses.</div>
-  ${sw('vib',st.vib!==false,'Vibration','On iPhone this uses a Safari trick that works on iOS 18. Apple may limit it, so turn on soft tones too if you feel nothing.')}
-  ${sw('tones',!!st.tones,'Soft tones','Tiny quiet clicks you can hear')}
-  <button type="button" class="btn sm" data-ctest="breath">▶︎ Test breath cues</button>
-  <div class="clbl">Sounds</div>
-  ${rng('mvol',st.mvol??.6,'Music volume')}${rng('nvol',st.nvol??.6,'Nature volume')}
-  ${sw('bell',st.bell!==false,'Bell at start and end')}`}
+const AUD=window.DAYBREAK_AUDIO||{voices:{},bells:[]};
+const RVOICES=[['af_nicole','Nicole'],['af_heart','Heart'],['bf_emma','Emma'],['bm_george','George']].filter(v=>AUD.voices[v[0]]);
+const BELLS=[['bowl','Singing bowl'],['temple','Temple bell'],['tingsha','Tingsha'],['gong','Soft gong']];
+const vhash=t=>{let x=0x811c9dc5;for(const ch of t){x^=ch.codePointAt(0);x=Math.imul(x,0x01000193)>>>0}return x.toString(16).padStart(8,'0')};
+const bufs=new Map();
+function loadBuf(url){if(bufs.has(url))return bufs.get(url);const c=ctx();const pr=fetch(url).then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).then(a=>new Promise((res,rej)=>c.decodeAudioData(a,res,rej)));pr.catch(()=>bufs.delete(url));bufs.set(url,pr);return pr}
+let clip=null;
+function stopClip(){try{clip&&clip.stop()}catch(e){}clip=null}
+function playClip(url,vol){const c=ctx();if(!c)return Promise.reject();return loadBuf(url).then(b=>{const src=c.createBufferSource(),g=c.createGain();src.buffer=b;g.gain.value=vol;src.connect(g);g.connect(c.destination);src.start();return src})}
+function curVoice(){const v=S.settings.rvoice;if(v==='phone')return null;if(v&&AUD.voices[v])return v;return RVOICES[0]?.[0]||null}
+function sayRecorded(text){const v=curVoice();if(!v)return false;const h=vhash(text);if(!AUD.voices[v].includes(h))return false;stopClip();try{speechSynthesis.cancel()}catch(e){}
+  playClip(`voices/${v}/${h}.m4a`,(S.settings.vvol??1)*1.1).then(src=>{clip=src}).catch(()=>{});return true}
+function drawCust(){const st=S.settings,
+  seg=(key,opts,cur)=>`<div class="seg cseg">${opts.map(([v,n])=>`<button type="button" class="${cur===v?'on':''}" data-cs="${key}" data-cv="${v}">${n}</button>`).join('')}</div>`,
+  sw=(key,on,lab,sub)=>`<label class="gi"><div class="sp"><div>${lab}</div>${sub?`<div class="gs">${sub}</div>`:''}</div><input type="checkbox" class="tg" data-ct="${key}" ${on?'checked':''}></label>`,
+  rng=(key,v,lab,attr)=>`<div class="gi col"><div class="row"><span class="sp">${lab}</span></div><input type="range" ${attr||`min="0" max="100" value="${Math.round(v*100)}" data-cr="${key}"`}></div>`,
+  item=(lab,ctl)=>`<div class="gi col"><div>${lab}</div>${ctl}</div>`,
+  grp=(title,body,foot)=>`<div class="ghd">${title}</div><div class="grp">${body}</div>${foot?`<div class="gft">${foot}</div>`:''}`;
+  const cv=curVoice(),pv=tts?null:phoneVoices();
+  const voiceChips=`<div class="chips">${RVOICES.map(([k,n])=>`<button type="button" class="chip ${cv===k?'on':''}" data-rv="${k}">${n}</button>`).join('')}${tts?VOICES.map(([k,n])=>`<button type="button" class="chip ${!RVOICES.length&&(st.voiceName||'airy')===k?'on':''}" data-ctts="${k}">${n}</button>`).join(''):`<button type="button" class="chip ${!cv?'on':''}" data-rv="phone">iPhone voice</button>`}</div>`;
+  const phoneList=!cv&&pv&&pv.length?item('iPhone voice',`<div class="chips">${pv.map(v=>`<button type="button" class="chip ${st.sysVoice===v.voiceURI?'on':''}" data-cvoice="${esc(v.voiceURI)}">${esc(v.name.replace(/\s*\(.*\)/,''))}</button>`).join('')}</div>`):'';
+  const bellOn=st.bellType||'bowl';
+  let h=`<div class="chead"><h3 class="sp">Settings</h3><button type="button" class="btn sm pri" id="custDone">Done</button></div>`;
+  h+=grp('Meditation voice',
+    sw('voice',st.voice!==false,'Spoken guidance')+
+    item('Voice',voiceChips)+phoneList+
+    item('How often it guides you',seg('guide',[['less','Less'],['normal','Normal'],['more','More']],st.guide||'normal'))+
+    rng('vvol',st.vvol??1,'Voice volume')+
+    (!cv?rng('',0,'Voice pace',`min="70" max="110" value="${Math.round((st.rate||.88)*100)}" data-crate="1"`):'')+
+    `<button type="button" class="gi gbtn" data-ctest="voice">Play a sample<span>▶︎</span></button>`,
+    cv?'Natural voices are recorded and work offline.':'Tip: for a nicer iPhone voice, download an Enhanced voice in iPhone Settings → Accessibility → Spoken Content → Voices.');
+  h+=grp('Bell',
+    item('Sound',`<div class="chips">${BELLS.map(([k,n])=>`<button type="button" class="chip ${bellOn===k?'on':''}" data-bell="${k}">${n}</button>`).join('')}</div>`)+
+    sw('bell',st.bell!==false,'Bell at start and end'),'Tap a bell to hear it.');
+  h+=grp('Sounds',rng('mvol',st.mvol??.6,'Music volume')+rng('nvol',st.nvol??.6,'Nature volume'));
+  h+=grp('Breath cues',
+    sw('vib',st.vib!==false,'Vibration')+sw('tones',!!st.tones,'Soft tones')+
+    `<button type="button" class="gi gbtn" data-ctest="breath">Test: in · hold · out<span>▶︎</span></button>`,
+    'Inhale 1, hold 2, exhale 3 short pulses. iPhone vibration from a web app is limited by Apple; if you feel nothing, use soft tones.');
+  h+=grp('Appearance',
+    item('Theme',seg('theme',[['auto','Auto'],['light','Light'],['dark','Dark']],st.theme||'auto'))+
+    item('Text size',seg('text',[['s','Small'],['m','Normal'],['l','Large'],['xl','Larger']],st.text||'m'))+
+    sw('cb',st.cb,'Colour-blind friendly colours')+sw('hc',st.hc,'Higher contrast')+sw('rm',st.rm,'Less motion'));
+  if(window.custExtra)h+=window.custExtra.html();
+  $('custBody').innerHTML=h;if(window.custExtra)window.custExtra.bind()}
 function openCust(){drawCust();$('custDlg').showModal()}
 window.openCust=openCust;
 $('custBody').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
@@ -1825,6 +1884,8 @@ $('custBody').addEventListener('click',e=>{const b=e.target.closest('button');if
   if(d.cs){setSt({[d.cs]:d.cv});applyLook()}
   else if(d.cvoice){setSt({sysVoice:d.cvoice,voice:true});say('Hello. Take a slow breath in, and let it go.')}
   else if(d.ctts){setSt({voiceName:d.ctts,voice:true});say('Hello. Take a slow breath in, and let it go.')}
+  else if(d.rv){setSt({rvoice:d.rv,voice:true});say('Hello. Take a slow breath in, and let it go.')}
+  else if(d.bell){setSt({bellType:d.bell});bell(true)}
   else if(d.ctest==='voice'){say('Breathe in slowly... and let it go.')}
   else if(d.ctest==='breath'){ctx();breathCue(1);setTimeout(()=>breathCue(2),1200);setTimeout(()=>breathCue(3),2600);toast('In · Hold · Out');return}
   drawCust()});
@@ -1910,53 +1971,47 @@ const boot=d=>{if(d&&d.tab)go(d.tab)};
 if(window.claude?.hot?.ready)window.claude.hot.ready(boot);else boot(window.claude?.hot?.data);
 }
 </script>
-<dialog id="pwaDlg"><div class="sheet">
-  <h3>Settings</h3>
-  <button type="button" class="btn pri" id="pwaCust" style="width:100%">🎨 Customise look, voice, vibration and sounds</button>
-  <p class="hs">Everything you log stays on this iPhone. Nothing is sent anywhere. If you delete the Home Screen app or clear Safari data, it's gone, so save a backup now and then.</p>
-  <div class="row" style="gap:8px;flex-wrap:wrap"><button type="button" class="btn pri" id="pwaExport">⬇︎ Save a backup</button><label class="btn" style="cursor:pointer">⬆︎ Restore a backup<input type="file" id="pwaImport" accept="application/json,.json" hidden></label></div>
-  <hr style="border:0;border-top:1px solid #e6edf0;width:100%">
-  <div><b>Companion AI (optional)</b>
-  <p class="hs" style="margin:6px 0 10px">"Talk with Daybreak" and "Made for you" meditations need Claude. They turn on only if you paste your own Claude API key from console.anthropic.com. Anthropic charges for that, so you can leave this empty. Everything else in Daybreak works without it.</p>
-  <form id="pwaKeyForm" class="row" style="gap:8px"><input type="password" id="pwaKey" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="sk-ant-…" style="flex:1"><button class="btn pri">Save</button></form>
-  <button type="button" class="btn ghost" id="pwaKeyDel" style="margin-top:8px;color:#e2557a">Remove key</button></div>
-  <p class="hs" id="pwaMsg" style="min-height:1em"></p>
-  <div class="acts"><span class="sp"></span><button type="button" class="btn" id="pwaClose">Done</button></div>
-</div></dialog>
 <script>
-/* Daybreak standalone: settings sheet (backup, restore, optional AI key) */
+/* Daybreak standalone: one Settings page (backup, restore, optional AI key live inside Customise) */
 (function(){
-  var $=function(i){return document.getElementById(i)},K='daybreak-ai-key';
-  var gear=document.createElement('button');gear.className='gear';gear.id='pwaGear';gear.setAttribute('aria-label','Settings and backup');gear.textContent='⚙︎';
+  var $=function(i){return document.getElementById(i)},K='daybreak-ai-key',msg='';
+  var gear=document.createElement('button');gear.className='gear';gear.id='pwaGear';gear.setAttribute('aria-label','Settings');gear.textContent='⚙︎';
   var pb=$('profBtn');if(pb)pb.insertAdjacentElement('afterend',gear);
-  function sync(){var has=false;try{has=!!localStorage.getItem(K)}catch(e){}$('pwaKey').placeholder=has?'Key saved · paste a new one to replace':'sk-ant-…';$('pwaKeyDel').hidden=!has}
-  gear.addEventListener('click',function(){sync();$('pwaMsg').textContent='';$('pwaDlg').showModal()});
-  $('pwaCust').addEventListener('click',function(){$('pwaDlg').close();if(window.openCust)window.openCust()});
-  $('pwaClose').addEventListener('click',function(){$('pwaDlg').close()});
-  $('pwaExport').addEventListener('click',async function(){
-    var out={app:'daybreak',saved:new Date().toISOString(),data:{}};
-    for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(/^daybreak/.test(k)&&k!==K)out.data[k]=localStorage.getItem(k)}
-    var name='daybreak-backup-'+new Date().toISOString().slice(0,10)+'.json';
-    var blob=new Blob([JSON.stringify(out)],{type:'application/json'});
-    try{var f=new File([blob],name,{type:'application/json'});
-      if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:'Daybreak backup'});$('pwaMsg').textContent='Backup ready. Save it to Files.';return}}catch(e){if(e&&e.name==='AbortError')return}
-    var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove();
-    $('pwaMsg').textContent='Backup saved to Downloads.';
-  });
-  $('pwaImport').addEventListener('change',function(e){
-    var f=e.target.files&&e.target.files[0];if(!f)return;var r=new FileReader();
-    r.onload=function(){try{var j=JSON.parse(r.result);if(j.app!=='daybreak'||!j.data||!j.data.daybreak)throw 0;
-      if(!confirm('Replace what is on this phone with this backup?'))return;
-      Object.keys(localStorage).filter(function(k){return /^daybreak/.test(k)&&k!==K}).forEach(function(k){localStorage.removeItem(k)});
-      Object.keys(j.data).forEach(function(k){if(/^daybreak/.test(k)&&k!==K)localStorage.setItem(k,j.data[k])});location.reload()}
-      catch(x){$('pwaMsg').textContent="That file isn't a Daybreak backup."}};
-    r.readAsText(f);e.target.value='';
-  });
-  $('pwaKeyForm').addEventListener('submit',function(e){e.preventDefault();var v=$('pwaKey').value.trim();if(!/^sk-ant-/.test(v)){$('pwaMsg').textContent='That doesn\'t look like a Claude API key (it starts with sk-ant-).';return}
-    localStorage.setItem(K,v);location.reload()});
-  $('pwaKeyDel').addEventListener('click',function(){localStorage.removeItem(K);location.reload()});
+  gear.addEventListener('click',function(){msg='';if(window.openCust)window.openCust()});
+  function hasKey(){try{return !!localStorage.getItem(K)}catch(e){return false}}
+  window.custExtra={
+    html:function(){return '<div class="ghd">Your data</div><div class="grp">'+
+      '<button type="button" class="gi gbtn" id="pwaExport">Save a backup<span>⬇︎</span></button>'+
+      '<label class="gi gbtn" style="cursor:pointer">Restore a backup<span>⬆︎</span><input type="file" id="pwaImport" accept="application/json,.json" hidden></label></div>'+
+      '<div class="gft">Everything stays on this iPhone. Save a backup now and then, in case you delete the app or clear Safari.'+(msg?'<br><b style="color:var(--sun)">'+msg+'</b>':'')+'</div>'+
+      '<div class="ghd">Companion AI (optional)</div><div class="grp"><form class="gi" id="pwaKeyForm"><input type="password" id="pwaKey" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="'+(hasKey()?'Key saved · paste to replace':'Claude API key (sk-ant-…)')+'" style="flex:1"><button class="btn sm pri">Save</button></form>'+
+      (hasKey()?'<button type="button" class="gi gbtn" id="pwaKeyDel" style="color:#e2557a">Remove key</button>':'')+'</div>'+
+      '<div class="gft">Talk with Daybreak and Made for you need your own key from console.anthropic.com. Anthropic charges for it, so you can leave this empty.</div><div style="height:24px"></div>'},
+    bind:function(){
+      $('pwaExport').addEventListener('click',async function(){
+        var out={app:'daybreak',saved:new Date().toISOString(),data:{}};
+        for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(/^daybreak/.test(k)&&k!==K)out.data[k]=localStorage.getItem(k)}
+        var name='daybreak-backup-'+new Date().toISOString().slice(0,10)+'.json',blob=new Blob([JSON.stringify(out)],{type:'application/json'});
+        try{var f=new File([blob],name,{type:'application/json'});if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:'Daybreak backup'});return}}catch(e){if(e&&e.name==='AbortError')return}
+        var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove();msg='Backup saved to Downloads.';window.openCust&&window.openCust();
+      });
+      $('pwaImport').addEventListener('change',function(e){var f=e.target.files&&e.target.files[0];if(!f)return;var r=new FileReader();
+        r.onload=function(){try{var j=JSON.parse(r.result);if(j.app!=='daybreak'||!j.data||!j.data.daybreak)throw 0;
+          if(!confirm('Replace what is on this phone with this backup?'))return;
+          Object.keys(localStorage).filter(function(k){return /^daybreak/.test(k)&&k!==K}).forEach(function(k){localStorage.removeItem(k)});
+          Object.keys(j.data).forEach(function(k){if(/^daybreak/.test(k)&&k!==K)localStorage.setItem(k,j.data[k])});location.reload()}
+          catch(x){msg="That file isn't a Daybreak backup.";window.openCust&&window.openCust()}};r.readAsText(f);e.target.value=''});
+      $('pwaKeyForm').addEventListener('submit',function(e){e.preventDefault();var v=$('pwaKey').value.trim();if(!/^sk-ant-/.test(v)){msg='That doesn\'t look like a Claude API key.';window.openCust();return}localStorage.setItem(K,v);location.reload()});
+      if($('pwaKeyDel'))$('pwaKeyDel').addEventListener('click',function(){localStorage.removeItem(K);location.reload()});
+    }};
   if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(function(){});
-  if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('sw.js').catch(function(){});
+  if('serviceWorker' in navigator&&location.protocol!=='file:'){navigator.serviceWorker.register('sw.js').catch(function(){});
+    // quietly save the chosen voice's recordings and the bells for offline use
+    setTimeout(function(){var A=window.DAYBREAK_AUDIO;if(!A)return;var st={};try{st=JSON.parse(localStorage.getItem('daybreak')||'{}').settings||{}}catch(e){}
+      var v=st.rvoice&&A.voices[st.rvoice]?st.rvoice:Object.keys(A.voices)[0];var urls=A.bells.map(function(b){return 'bells/'+b+'.m4a'});
+      if(v&&st.rvoice!=='phone')urls=urls.concat(A.voices[v].map(function(h){return 'voices/'+v+'/'+h+'.m4a'}));
+      var i=0;(function next(){if(i>=urls.length)return;var u=urls[i++];caches.match(u).then(function(hit){return hit||fetch(u)}).catch(function(){}).then(function(){setTimeout(next,60)})})();
+    },8000)}
 })();
 </script>
 </body>

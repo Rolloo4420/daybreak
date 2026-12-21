@@ -78,7 +78,7 @@ nav button.on{color:var(--sun)}
 .bars{display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:8px}
 .bars div{flex:1;border-radius:6px 6px 3px 3px;background:var(--sky);position:relative}
 .bars div[data-l]{background:var(--mc)}
-.axis{display:flex;gap:4px;font-size:11px;color:var(--mute);margin-top:4px}.axis span{flex:1;text-align:center}
+.axis{display:flex;gap:4px;font-size:11px;color:var(--mute);margin-top:4px}.axis span{flex:1;min-width:0;text-align:center;white-space:nowrap}.medbars{gap:2px}.medbars div{border-radius:4px 4px 2px 2px}.axis span{flex:1;text-align:center}
 .entry{display:flex;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
 .entry:first-child{border-top:0}
 .dot{flex:none;width:40px;height:40px}
@@ -468,6 +468,7 @@ html,body,button,a,input,select,textarea,label,[role=button]{touch-action:manipu
     <div class="seg" id="cView"></div>
     <div id="cGood"></div>
     <div id="cBad"></div>
+    <div id="cMed" style="display:none"></div>
     <div id="cMood">
     <div class="stats" id="moodStats"></div>
     <div class="card" style="margin-top:14px"><div class="row"><h3>Last 14 days</h3></div><div class="bars" id="bars"></div><div class="axis" id="axis"></div></div>
@@ -1311,9 +1312,9 @@ function bump(id,field,by){const b=S.bad[id];if(!b)return;const m={...(b[field]|
 let cv='good';
 function last(n){return [...Array(n)].map((_,i)=>addDays(new Date(),i-n+1))}
 function renderCharts(){
-  $('cView').innerHTML=[['good','✅ Good habits'],['bad','🚫 Bad habits'],['mood','😊 Mood']].map(([k,n])=>`<button class="${cv===k?'on':''}" data-cv="${k}">${n}</button>`).join('');
+  $('cView').innerHTML=[['good','Habits'],['bad','Bad habits'],['med','Meditation'],['mood','Mood']].map(([k,n])=>`<button class="${cv===k?'on':''}" data-cv="${k}">${n}</button>`).join('');
   $('addMood').style.visibility=cv==='mood'?'':'hidden';
-  $('cGood').style.display=cv==='good'?'':'none';$('cBad').style.display=cv==='bad'?'':'none';$('cMood').style.display=cv==='mood'?'':'none';
+  $('cGood').style.display=cv==='good'?'':'none';$('cBad').style.display=cv==='bad'?'':'none';$('cMood').style.display=cv==='mood'?'':'none';$('cMed').style.display=cv==='med'?'':'none';if(cv==='med')renderMedChart();
   const days=last(30),hs=habitsSorted();
   // good
   if(!hs.length)$('cGood').innerHTML='<div class="card empty"><b>No good habits yet</b>Add some on the Habits tab and your charts will fill in here.</div>';
@@ -1338,6 +1339,27 @@ function renderCharts(){
       <div class="hs" style="margin-top:10px">Urges resisted per day</div><div class="mini" style="--c:#2e9e83;height:36px">${days.map(d=>{const u=(b.urges||{})[dk(d)]||0;return `<i class="${u?'':'z'}" style="height:${u?Math.min(100,u*20):4}%"></i>`}).join('')}</div>
       <div class="legend"><span style="--k:#2e9e83">Clean day</span><span style="--k:#e2557a">Slip</span></div></div>`).join('');
   }
+}
+let medOff=0;
+function renderMedChart(){
+  const now=new Date(),m0=new Date(now.getFullYear(),now.getMonth()+medOff,1),y=m0.getFullYear(),m=m0.getMonth(),nd=new Date(y,m+1,0).getDate();
+  const ss=Object.values(S.sessions||{}),byDay={};let n=0;
+  const pre=`${y}-${String(m+1).padStart(2,'0')}-`;
+  for(const x of ss){if(!x.day)continue;byDay[x.day]=(byDay[x.day]||0)+(+x.mins||0);if(x.day.startsWith(pre))n++}
+  const vals=[...Array(nd)].map((_,i)=>byDay[pre+String(i+1).padStart(2,'0')]||0),tot=vals.reduce((a,b)=>a+b,0),mx=Math.max(10,...vals),days=vals.filter(v=>v).length;
+  const mk=(yy,mm)=>`${yy}-${String(mm+1).padStart(2,'0')}-`;
+  const months=[...Array(6)].map((_,i)=>{const d=new Date(y,m-5+i,1);const k=mk(d.getFullYear(),d.getMonth());return [d,Object.entries(byDay).reduce((a,[dd,v])=>a+(dd.startsWith(k)?v:0),0)]}),mm=Math.max(10,...months.map(x=>x[1]));
+  const prev=months[4][1],diff=tot-prev,isNow=medOff===0,td=now.getDate();
+  const name=m0.toLocaleDateString(undefined,{month:'long',year:'numeric'});
+  const fmtM=v=>v>=60?`${Math.floor(v/60)}h ${v%60?v%60+'m':''}`.trim():v+'m';
+  $('cMed').innerHTML=`<div class="stats"><div><small>Minutes</small><span class="big">${tot}</span><small>${tot>=60?fmtM(tot):'this month'}</small></div><div><small>Sessions</small><span class="big">${n}</span><small>this month</small></div><div><small>Days</small><span class="big">${days}</span><small>meditated</small></div></div>
+  <div class="card" style="margin-top:14px"><div class="row"><button class="btn sm" data-medm="-1" aria-label="Previous month">‹</button><h3 class="sp" style="margin:0;text-align:center">${esc(name)}</h3><button class="btn sm" data-medm="1" aria-label="Next month" ${isNow?'disabled':''}>›</button></div>
+   <div class="hs" style="text-align:center;margin-top:4px">${prev||tot?(diff>=0?'▲ ':'▼ ')+Math.abs(diff)+' min vs last month':'Minutes meditated each day'}</div>
+   <div class="bars medbars">${vals.map((v,i)=>`<div style="height:${v?Math.max(6,v/mx*100):3}%;${v?'background:#4f9fc4':''}${isNow&&i+1>td?';opacity:.35':''}" title="${i+1}: ${v} min"></div>`).join('')}</div>
+   <div class="axis">${vals.map((v,i)=>`<span>${(i+1)%5&&i?'':i+1}</span>`).join('')}</div></div>
+  <div class="card" style="margin-top:14px"><h3>Last 6 months</h3><div class="bars" style="height:90px">${months.map(([d,v],i)=>`<div style="height:${v?Math.max(6,v/mm*100):3}%;${v?'background:#4f9fc4;opacity:'+(i===5?1:.55):''}" title="${v} min"></div>`).join('')}</div>
+   <div class="axis">${months.map(([d,v])=>`<span style="flex:1;text-align:center">${d.toLocaleDateString(undefined,{month:'short'})}<br><b>${fmtM(v)}</b></span>`).join('')}</div></div>
+  ${ss.length?'':'<div class="note" style="text-align:center;margin-top:10px">Finish a meditation and your minutes will show here.</div>'}`;
 }
 /* ---------- routines ---------- */
 let rv='morning',hDay=today(),focus=null;
@@ -1772,6 +1794,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)r
   else if(d.rev)openReview(d.rev);
   else if(d.mg){const k=ym(new Date()),M=S.months[k]||{goals:[]},g=[0,1,2].map(i=>({t:'',done:false,...(M.goals?.[i]||{})}));g[+d.mg].done=!g[+d.mg].done;saveMonth({goals:g})}
   else if(d.cv){cv=d.cv;renderCharts()}
+  else if(d.medm){medOff=Math.min(0,medOff+ +d.medm);renderMedChart()}
   else if(d.bnew)openBad();
   else if(d.blib)openBad(null,BADLIB[+d.blib]);
   else if(d.bedit)openBad(d.bedit);

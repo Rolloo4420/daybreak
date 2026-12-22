@@ -110,5 +110,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.28
+},
+"eebc1918": {
+"text": "Te doy la bienvenida al segundo día para aprender a meditar. Hoy se trata de la respiración.",
+"heard": "Te doy la bienvenida al segundo día para aprender a meditar.  Hoy se trata de la respiración.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.51
+},
+"92030265": {
+"text": "Un consejo. Empieza por alguien a quien sea fácil querer. El calor se extenderá desde ahí.",
+"heard": "Un consejo, empieza por alguien a quien sea fácil querer, el calor se extenderá desde ahí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.03
+},
+"f8f2ef36": {
+"text": "Si la mente se va a tu lista de tareas, no pasa nada. Date cuenta, y vuelve a la cuenta.",
+"heard": "Si la mente se va a tu lista de tareas, no pasa nada.  Date cuenta y vuelve a la cuenta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.73
+},
+"d95527fd": {
+"text": "Las ruedas siguen con su canción tranquila. Tatán, tatán. Ahora más lento. Más suave.",
+"heard": "Las ruedas siguen con su canción tranquila, tatán, tatán, ahora más lento, más suave.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.39
+},
+"2984d5c9": {
+"text": "Deja que tu cuerpo se acomode. Coloca la almohada. Sube la manta. Tómate tu tiempo.",
+"heard": "Deja que tu cuerpo se acomode, coloca la almohada, sube la manta, tómate tu tiempo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.95
+},
+"9093ec52": {
+"text": "Haz tres respiraciones lentas, cada espiración un poco más larga que la anterior.",
+"heard": "Haz tres respiraciones lentas, cada expiración un poco más larga que la anterior.",
+"wrong": 0.015,
+"seed": 1,
+"sec": 5.12
+},
+"e0a05cf1": {
+"text": "La hamaca se mece un poco con cada brisa. De un lado a otro. De un lado a otro.",
+"heard": "La hamaca se mece un poco con cada brisa, de un lado a otro, de un lado a otro.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.51
 }
 }

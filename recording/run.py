@@ -67,9 +67,10 @@ def main():
     for f in os.listdir(out):
         if f.endswith('.json'):
             done.update(json.load(open(f'{out}/{f}', encoding='utf8')))
+    # long lines first, dealt out like cards, so every shard gets a similar amount of speech;
+    # dealt before leaving out finished lines, so parts that start later never overlap
+    lines = sorted(lines, key=lambda l: (-len(l[1]), l[0]))[shard::shards]
     lines = [(k, t) for k, t in lines if done.get(k, {}).get('text') != t]
-    # long lines first, dealt out like cards, so every shard gets a similar amount of speech
-    lines = sorted(lines, key=lambda l: -len(l[1]))[shard::shards]
     from voxcpm import VoxCPM
     from faster_whisper import WhisperModel
     m = VoxCPM(os.environ['VOX'], zipenhancer_model_path=None, enable_denoiser=False, optimize=False, device='cpu')

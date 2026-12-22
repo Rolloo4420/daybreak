@@ -61,5 +61,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.89
+},
+"0fd78330": {
+"text": "Luego pone el hervidor en el pequeño fogón. Pronto se oye un silbido suave, y el olor del té llena la habitación.",
+"heard": "Luego pone el hervidor en el pequeño fogón, pronto se oye un silbido suave y el olor del té llena la habitación.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.26
+},
+"ec75ebe4": {
+"text": "Empieza por lo alto de la cabeza. Baja la atención despacio. La frente. La mandíbula. El cuello. Los hombros.",
+"heard": "Empieza por lo alto de la cabeza, baja la tensión despacio, la frente, la mandíbula, el cuello, los hombros.",
+"wrong": 0.024,
+"seed": 1,
+"sec": 8.18
+},
+"ff9daaca": {
+"text": "El viento es suave esta noche. Trae el olor de la sal, y del tomillo silvestre que crece entre las rocas.",
+"heard": "El viento es suave esta noche, trae el olor de la sal y del tomillo silvestre que crece entre las rocas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.38
+},
+"c55e16b4": {
+"text": "Pasan luciérnagas, se encienden y se apagan, se encienden y se apagan, tan lentas como tu respiración.",
+"heard": "Pasan luciérnagas, se encienden y se apagan, se encienden y se apagan, tan lentas como tu respiración.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.63
+},
+"6bc64dd6": {
+"text": "El cuerpo siempre está en el momento presente. Cuando sientas que te dispersas, puedes volver a él.",
+"heard": "El cuerpo siempre está en el momento presente.  Cuando sientas que te dispersas, puedes volver a él.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.23
+},
+"f256e8ca": {
+"text": "Pon una mano sobre el corazón, y di en silencio, sienta lo que sienta, puedo tratarme con cariño.",
+"heard": "Pon una mano sobre el corazón y di en silencio, sienta lo que sienta, puedo tratarme con cariño.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.25
+},
+"f4ccf36a": {
+"text": "Inspira hondo una vez... y suelta el aire despacio. Deja que los hombros se hundan en la cama.",
+"heard": "Inspira hondo una vez y suelta el aire despacio, deja que los hombros se hundan en la cama.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.89
 }
 }

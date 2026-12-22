@@ -128,7 +128,7 @@ nav button.on{color:var(--sun)}
 .pctl .btn.pri{background:var(--sun);color:var(--sunink);min-width:120px}
 .pctl select{background:rgba(255,255,255,.14);border:0;border-radius:14px;min-height:46px;padding:0 12px;color:#fff;font-size:16px}
 .pctl select option{color:#000}
-#mixPanel{position:absolute;left:0;right:0;bottom:0;max-height:86%;overflow-y:auto;background:#0b2a36;border-radius:24px 24px 0 0;padding:20px 20px calc(20px + var(--safeB));text-align:left;display:none;box-shadow:0 -10px 40px rgba(0,0,0,.4)}
+#mixPanel{z-index:5;position:absolute;left:0;right:0;bottom:0;max-height:86%;overflow-y:auto;background:#0b2a36;border-radius:24px 24px 0 0;padding:20px 20px calc(20px + var(--safeB));text-align:left;display:none;box-shadow:0 -10px 40px rgba(0,0,0,.4)}
 #mixPanel.on{display:block}
 #mixPanel h3{font-size:22px}
 #mixPanel .mh{display:block;font-weight:600;font-size:14px;color:#b9d6e0;margin:16px 0 8px}
@@ -663,8 +663,8 @@ html,body,button,a,input,select,textarea,label,[role=button]{touch-action:manipu
   window.claude={use:async function(n){return n==='sample'&&key()?sampler:null}};
 })();
 
-window.DAYBREAK_BUILD="22 Dec, 01:21";
-window.DAYBREAK_AUDIO={"voices":{"af_nicole":["01c055a3","03ee5496","04e2af6c","065d37e9","06c667dd","07ec466d","0806d80a","0855599b","08928a78","09077306","09288583","094dc47a","09e860be","0b6695b7","0cb9ac40","0db4f38c","0e54647c","0f638150","0fd78330","10ad4b96","11c8fb8f","12a3ee61","1590b97b","15d574b5","16b5fd76","171a7179","17a58704","182619ed","19bc644f","1b248e6a","1b74b5d5","1b97f764","1c0a6787","1c22d73e","1c6eda78","1c9247bd","1cab7b0a","1d07365a","1d13823d","1d203d0d","1efb99d7","1f959279","1faf7b9f","1fff8165","2089ecab","20aff02a","223748c5","22e4dcde","23a95dfa","25fafce9","26c1e66c","2756b771","28266a52","2cc8f187","2d7df944","2d87a40d","2df295d8","2e895a91","2ebad656","2fd5c05a","30329293","3084c642","30ee7f40","31bf3657","32ae1981","34239a1f","347a204f","37350a59","37885933","38d632d9","3b4b4407","3cd05efa","3d0e367e","3e209b89","3e78b431","3f0469ea","3f2d2a30","40c2f1cf","444798ee","44af76ea","44d97b9e","4634e214","46433806","47c350cd","47f35c5d","49d4be7a","49e0eb7f","49e720f7","4a72d9bb","4a9fb922","4ac01f1b","4b868425","4dedb4c0","4e8f8c61","4f83604c","4fabd39e","5002eecf","51921d27","51aa51bf","51c8375f","51f6f4c8","52b7501b","52d027c1","534f7da5","5420fda5","5482d578","54b4bde2","553183bd","57e2d99a","58dd19d3","59610f00","5996ba7c","5b487105","5b8a7f3b","5c75eea9","5d3cf2c7","5daacf62","5df885fb","5e49f99f","5fb607a1","5fe768ff","627e3f6e","638c2719","63f119b9","641cb0a1","6523e54c","655bc318","661e64ae","67b21cad","68e0e71e","69cc4840","6a11bdd0","6bc64dd6","6c2b3aca","6c6763b0","6c9992ce","6cbc93c3","6d192582","6da2fc78","6e497849","70b12214","71808eb6","71a85e21","728de3c7","72ab1ddf","7509c42b","75a827d1","76937295","76c2d14d","76e55359","7852c588","787782f8","7af0f758","7ccdc735","7eafbe5a","7f186813","8019b687","817562b0","83ad728c","841a4fad","8499b78b","84cdcb4b","84ebff23","8595d1d3","859ebdc7","8622db7b","87111895","88122f13","889b66ec","88d80a75","8bba4161","8c945661","8d3eba5b","8e21a56a","8e6ec346","8e76fcb9","90495233","9093ec52","90cfb329","90e64074","91001cd5","9167bd14","91e2238f","92e230fa","93085adc","93c9ba4e","93e9dcfb","94967284","94d4a140","950e4376","961a86b4","96a36abb","96b048da","976fb97a","978b4ec9","980bf18e","9b1291a4","9b5453d3","9c0b820f","9c8e1959","9ca7276c","9ccdac8c","9ce3e318","9d7e0e10","9dab0a21","9e174311","a1cc61f4","a3c8a2b6","a4a48522","a5629551","a63df3cf","a7dcce15","a90429f1","a92d61a6","aa1f5453","aa933249","aacd8956","ac9be3c4","acde65c9","ad4f2386","ad6f3e8b","ad8e6fe7","ae383897","aec92fa5","aef6514a","af09c404","af0fa371","b0cac105","b106f9a7","b2a9bad8","b350f0d2","b3cb0841","b47de7f4","b57e74cd","b610820a","b61219ac","b6cf06fa","b7722895","b77922e3","b83a510f","b893cafe","badd7e7d","bc1876ab","bc2f3e82","bc4a47da","bc6eb9b6","bda75da2","bdf94144","be8caa79","c0b96dae","c1773798","c1fe43c9","c235c37d","c239d2cf","c3ab20fc","c41e317b","c55e16b4","c5ab1f8d","c6b506c5","c7272eca","c8c398f0","c9709f0f","cb89339a","cc28ab71","ccb305f6","ccd416d6","cdb46679","cdc0230a","cf459a8f","cfbf972e","d0f3cd05","d17e8dd1","d19a082e","d1a67efe","d1bb035b","d1dc840a","d22db4f8","d25dd097","d345e20a","d387acac","d416247a","d4a60b13","d654421e","d95527fd","d96b972e","da05bd50","da749a55","daac0e65","dbb2598a","dd51f596","deda0723","df2647f2","df61744b","df999142","df9d9baf","e0a05cf1","e0c6e0e0","e1019f13","e14dbcbd","e18ed7b9","e1a60ae9","e1bf99b9","e1c9ba1b","e2f1eeea","e4198bb3","e41ef9c8","e4ab1679","e60701f2","e653435a","e65d194b","e6b1b5ba","e8740076","e9d70051","eab4db77","ec5dff51","ec75ebe4","ee371f64","f03f7fc5","f1ae5b56","f2400ae7","f256e8ca","f37e318c","f43d0932","f49b9455","f4ccf36a","f6cfdbfc","f88ae41d","f8be851c","f8f2ef36","f97d7c70","fae4f1e3","fbff52a9","fc2431cc","fc31c65a","fc60ceaa","fca00a01","fd827945","fe088ef3","ff9daaca","ffd0c801"]},"bells":["bowl","gong","temple","tingsha"]};
+window.DAYBREAK_BUILD="22 Dec, 02:53";
+window.DAYBREAK_AUDIO={"voices":{"af_nicole":["01c055a3","03ee5496","04e2af6c","065d37e9","06c667dd","07ec466d","0806d80a","0855599b","08928a78","09077306","09288583","094dc47a","09e860be","0b6695b7","0cb9ac40","0db4f38c","0e54647c","0f638150","0fd78330","10ad4b96","11c8fb8f","12a3ee61","1590b97b","15d574b5","16b5fd76","171a7179","17a58704","182619ed","19bc644f","1b248e6a","1b74b5d5","1b97f764","1c0a6787","1c22d73e","1c6eda78","1c9247bd","1cab7b0a","1d07365a","1d13823d","1d203d0d","1efb99d7","1f959279","1faf7b9f","1fff8165","2089ecab","20aff02a","223748c5","22e4dcde","23a95dfa","25fafce9","26c1e66c","2756b771","28266a52","2cc8f187","2d7df944","2d87a40d","2df295d8","2e895a91","2ebad656","2fd5c05a","30329293","3084c642","30ee7f40","31bf3657","32ae1981","34239a1f","347a204f","37350a59","37885933","38d632d9","3b4b4407","3cd05efa","3d0e367e","3e209b89","3e78b431","3f0469ea","3f2d2a30","40c2f1cf","444798ee","44af76ea","44d97b9e","4634e214","46433806","47c350cd","47f35c5d","49d4be7a","49e0eb7f","49e720f7","4a72d9bb","4a9fb922","4ac01f1b","4b868425","4dedb4c0","4e8f8c61","4f83604c","4fabd39e","5002eecf","51921d27","51aa51bf","51c8375f","51f6f4c8","52b7501b","52d027c1","534f7da5","5420fda5","5482d578","54b4bde2","553183bd","57e2d99a","58dd19d3","59610f00","5996ba7c","5b487105","5b8a7f3b","5c75eea9","5d3cf2c7","5daacf62","5df885fb","5e49f99f","5fb607a1","5fe768ff","627e3f6e","638c2719","63f119b9","641cb0a1","6523e54c","655bc318","661e64ae","67b21cad","68e0e71e","69cc4840","6a11bdd0","6bc64dd6","6c2b3aca","6c6763b0","6c9992ce","6cbc93c3","6d192582","6da2fc78","6e497849","70b12214","71808eb6","71a85e21","728de3c7","72ab1ddf","7509c42b","75a827d1","76937295","76c2d14d","76e55359","7852c588","787782f8","7af0f758","7ccdc735","7eafbe5a","7f186813","8019b687","817562b0","83ad728c","841a4fad","8499b78b","84cdcb4b","84ebff23","8595d1d3","859ebdc7","8622db7b","87111895","88122f13","889b66ec","88d80a75","8bba4161","8c945661","8d3eba5b","8e21a56a","8e6ec346","8e76fcb9","90495233","9093ec52","90cfb329","90e64074","91001cd5","9167bd14","91e2238f","92e230fa","93085adc","93c9ba4e","93e9dcfb","94967284","94d4a140","950e4376","961a86b4","96a36abb","96b048da","976fb97a","978b4ec9","980bf18e","9b1291a4","9b5453d3","9c0b820f","9c8e1959","9ca7276c","9ccdac8c","9ce3e318","9d7e0e10","9dab0a21","9e174311","a1cc61f4","a3c8a2b6","a4a48522","a5629551","a63df3cf","a7dcce15","a90429f1","a92d61a6","aa1f5453","aa933249","aacd8956","ac9be3c4","acde65c9","ad4f2386","ad6f3e8b","ad8e6fe7","ae383897","aec92fa5","aef6514a","af09c404","af0fa371","b0cac105","b106f9a7","b2a9bad8","b350f0d2","b3cb0841","b47de7f4","b57e74cd","b610820a","b61219ac","b6cf06fa","b7722895","b77922e3","b83a510f","b893cafe","badd7e7d","bc1876ab","bc2f3e82","bc4a47da","bc6eb9b6","bda75da2","bdf94144","be8caa79","c0b96dae","c1773798","c1fe43c9","c235c37d","c239d2cf","c3ab20fc","c41e317b","c55e16b4","c5ab1f8d","c6b506c5","c7272eca","c8c398f0","c9709f0f","cb89339a","cc28ab71","ccb305f6","ccd416d6","cdb46679","cdc0230a","cf459a8f","cfbf972e","d0f3cd05","d17e8dd1","d19a082e","d1a67efe","d1bb035b","d1dc840a","d22db4f8","d25dd097","d345e20a","d387acac","d416247a","d4a60b13","d654421e","d95527fd","d96b972e","da05bd50","da749a55","daac0e65","dbb2598a","dd51f596","deda0723","df2647f2","df61744b","df999142","df9d9baf","e0a05cf1","e0c6e0e0","e1019f13","e14dbcbd","e18ed7b9","e1a60ae9","e1bf99b9","e1c9ba1b","e2f1eeea","e4198bb3","e41ef9c8","e4ab1679","e60701f2","e653435a","e65d194b","e6b1b5ba","e8740076","e9d70051","eab4db77","ec5dff51","ec75ebe4","ee371f64","f03f7fc5","f1ae5b56","f2400ae7","f256e8ca","f37e318c","f43d0932","f49b9455","f4ccf36a","f6cfdbfc","f88ae41d","f8be851c","f8f2ef36","f97d7c70","fae4f1e3","fbff52a9","fc2431cc","fc31c65a","fc60ceaa","fca00a01","fd827945","fe088ef3","ff9daaca","ffd0c801"]},"bells":["bowl","gong","temple","tingsha"],"beds":["birds","bowls","brown","choir","crickets","fire","flute","guitar","piano","rain-light","rain-window","river","strings","waves"],"lines":["anx-a-0","anx-a-1","anx-a-10","anx-a-11","anx-a-12","anx-a-13","anx-a-14","anx-a-15","anx-a-16","anx-a-17","anx-a-18","anx-a-19","anx-a-2","anx-a-20","anx-a-21","anx-a-22","anx-a-23","anx-a-24","anx-a-25","anx-a-26","anx-a-27","anx-a-28","anx-a-29","anx-a-3","anx-a-30","anx-a-31","anx-a-4","anx-a-5","anx-a-6","anx-a-7","anx-a-8","anx-a-9","conf-a-0","conf-a-1","conf-a-10","conf-a-11","conf-a-12","conf-a-13","conf-a-14","conf-a-15","conf-a-16","conf-a-17","conf-a-18","conf-a-19","conf-a-2","conf-a-3","conf-a-4","conf-a-5","conf-a-6","conf-a-7","conf-a-8","conf-a-9","foc-a-0","foc-a-1","foc-a-10","foc-a-11","foc-a-12","foc-a-13","foc-a-14","foc-a-15","foc-a-16","foc-a-17","foc-a-2","foc-a-3","foc-a-4","foc-a-5","foc-a-6","foc-a-7","foc-a-8","foc-a-9","hard-a-0","hard-a-1","hard-a-10","hard-a-11","hard-a-12","hard-a-13","hard-a-14","hard-a-15","hard-a-16","hard-a-17","hard-a-18","hard-a-19","hard-a-2","hard-a-20","hard-a-3","hard-a-4","hard-a-5","hard-a-6","hard-a-7","hard-a-8","hard-a-9","love-a-0","love-a-1","love-a-10","love-a-11","love-a-12","love-a-13","love-a-14","love-a-15","love-a-16","love-a-17","love-a-18","love-a-19","love-a-2","love-a-20","love-a-21","love-a-22","love-a-3","love-a-4","love-a-5","love-a-6","love-a-7","love-a-8","love-a-9","morn-b-0","morn-b-1","morn-b-10","morn-b-11","morn-b-12","morn-b-13","morn-b-14","morn-b-15","morn-b-2","morn-b-3","morn-b-4","morn-b-5","morn-b-6","morn-b-7","morn-b-8","morn-b-9","reset-a-0","reset-a-1","reset-a-10","reset-a-11","reset-a-12","reset-a-13","reset-a-14","reset-a-15","reset-a-16","reset-a-17","reset-a-18","reset-a-2","reset-a-3","reset-a-4","reset-a-5","reset-a-6","reset-a-7","reset-a-8","reset-a-9","sleep-a-0","sleep-a-1","sleep-a-10","sleep-a-11","sleep-a-12","sleep-a-13","sleep-a-14","sleep-a-15","sleep-a-16","sleep-a-17","sleep-a-18","sleep-a-19","sleep-a-2","sleep-a-20","sleep-a-21","sleep-a-22","sleep-a-23","sleep-a-24","sleep-a-25","sleep-a-26","sleep-a-3","sleep-a-4","sleep-a-5","sleep-a-6","sleep-a-7","sleep-a-8","sleep-a-9"]};
 </script>
 <script>
 {
@@ -706,7 +706,7 @@ const PROMPTS={
 const JTYPES=[['daily','Daily page'],['reflect','Reflection'],['gratitude','Gratitude'],['free','Free write']];
 
 /* sessions: breath = [in, hold, out, hold] seconds; cues = [second, text]. Original scripts based on well-studied techniques. */
-const CATS=[['all','All'],['sleep','😴 Sleep'],['anxiety','🌊 Stress & anxiety'],['focus','🎯 Focus'],['morning','🌅 Morning'],['love','💛 Self-love'],['quick','⚡ Quick']];
+const CATS=[['all','All'],['sleep','😴 Sleep'],['anxiety','🌊 Stress & anxiety'],['focus','🎯 Focus'],['morning','🌅 Morning'],['love','💛 Self-love'],['confidence','🌱 Confidence'],['hard','🫂 Hard days'],['quick','⚡ Quick']];
 const SESS=[
  {id:'wake',cat:'morning',name:'Wake up gently',part:'morning',mins:5,a:'#f9c9a7',b:'#ff7f50',breath:[4,1,5,0],desc:'Ease into the day',music:'piano',nature:'forest',cues:[
   [0,'Good morning. Find a comfortable seat, with your back upright and your shoulders soft. Let your eyes close, or rest your gaze gently on the floor.'],
@@ -927,6 +927,194 @@ const STORIES=[
   [25, "Let yourself sink. Deeper. Softer."],
   [26, "Sleep well."]]}
 ];
+/* recorded sessions (Dec 22): one clip per line in assets/lines/<id>-<n>.mp3, exact timing in seconds. Source: meditation-audio/ */
+const RECS=[
+ {id:'sleep-a',exact:true,cat:'sleep',name:"Let the day go",part:'evening',mins:7,sec:406,a:'#b5c4d6',b:'#0f3b4c',breath:null,desc:"A slow body scan that hands the day back, piece by piece",music:'piano',nature:'rain',cues:[
+  [3.0, "Hello. You made it to the end of the day."],
+  [10.07, "Maybe today was good. Maybe it was long, and a little too much. Either way, it's finished now, and nothing more is being asked of you."],
+  [28.51, "So let yourself get comfortable. Move the pillow. Pull the blanket up. Take all the time you need."],
+  [45.58, "When you're ready, let your eyes close."],
+  [53.02, "We'll start with three easy breaths. In through your nose..."],
+  [61.5, "And a long, slow breath out."],
+  [70.34, "Again, breathing in..."],
+  [75.08, "And letting it go."],
+  [82.63, "One more. Breathe in..."],
+  [88.44, "And let the whole day leave with this breath."],
+  [99.78, "Good. You can stop doing anything with the breath now. It knows what to do."],
+  [113.67, "Bring your attention down to your feet. They carried you everywhere you went today. Let them be heavy. Let them be done."],
+  [133.33, "Feel that heaviness move into your calves, and your knees. There's nothing to hold up any more."],
+  [149.72, "Your thighs. Your hips. Notice how the bed is holding you, completely. You can give it all of your weight."],
+  [169.58, "Soften your belly. Let it rise, and let it fall, without any help from you."],
+  [185.42, "Now your hands. Let the fingers uncurl. Whatever they were holding today, they can put it down."],
+  [203.52, "Your arms are heavy. Your shoulders slide away from your ears. Just a little more. And a little more."],
+  [222.89, "Let your jaw loosen. Let your tongue rest. Smooth out the space between your eyebrows."],
+  [239.77, "If a thought about tomorrow turns up, that's all right. Minds do that at night. You can tell it, kindly, not now. I'll see you in the morning."],
+  [264.64, "And come back to the weight of your body, resting in the dark."],
+  [280.44, "Think of one small thing from today that was nice. It can be tiny. A warm drink. A song. Someone's voice."],
+  [302.94, "Let that be the last thing you carry. Everything else can stay outside the door."],
+  [319.98, "Breathing in, you are here. Breathing out, you are resting."],
+  [335.15, "You don't have to try to fall asleep. Resting like this is already enough. Sleep will find you when it's ready."],
+  [358.02, "Heavier. Quieter. Warmer."],
+  [373.89, "You did enough today. You are enough tonight."],
+  [390.22, "Goodnight."]]},
+ {id:'anx-a',exact:true,cat:'anxiety',name:"The long sigh",part:'any',mins:6,sec:333,a:'#d6ecf3',b:'#2e7d99',breath:null,desc:"Breath-led calm for when your body is racing",music:'strings',nature:'ocean',cues:[
+  [3.0, "Hi. I'm glad you pressed play."],
+  [8.46, "If your heart is beating fast, or your chest feels tight, I want you to know that nothing is wrong with you. Your body thinks it's protecting you. We're just going to let it know that it can stand down."],
+  [32.48, "Sit or lie down, whichever feels easier. Let your feet be heavy on the floor."],
+  [46.03, "The breath we'll use has two parts coming in, and one long part going out. I'll guide you through every one."],
+  [60.33, "Breathe in through your nose."],
+  [64.47, "A little more, right to the top."],
+  [68.6, "And a long, slow sigh out through your mouth."],
+  [80.03, "Lovely. Again. In through your nose."],
+  [86.54, "One more small sip of air."],
+  [89.89, "And let it all go, slowly."],
+  [100.43, "In through the nose."],
+  [104.11, "Top it up."],
+  [106.45, "And out. Long, like you're fogging up a window."],
+  [119.06, "You're doing really well. Breathe in."],
+  [124.68, "A little more."],
+  [126.87, "And sigh it out."],
+  [136.31, "Let your shoulders fall with this one. In."],
+  [142.45, "And a little more."],
+  [144.74, "And all the way out."],
+  [154.62, "Keep that rhythm going by yourself for a few rounds. Two breaths in, one long breath out. There's no need to rush."],
+  [194.8, "If you feel a bit light headed, just breathe normally for a moment."],
+  [207.41, "A few more together. In."],
+  [212.44, "Sip."],
+  [214.3, "And out, long and slow."],
+  [224.66, "In."],
+  [227.46, "Sip."],
+  [229.32, "And let it go."],
+  [239.71, "Now let the breath go back to its own pace. You don't have to control anything."],
+  [254.94, "Notice your hands. Notice your jaw. Is anything a tiny bit softer than it was a few minutes ago? It doesn't have to be a big change."],
+  [278.64, "You did that. Not me. You used your own breath to calm your own body, and you can do it anywhere. In a meeting. On a bus. In the middle of the night."],
+  [301.54, "Whatever was worrying you may still be there. But you're meeting it with a steadier body now."],
+  [316.58, "Take one last easy breath. Thank yourself for stopping. And when you feel ready, open your eyes."]]},
+ {id:'reset-a',exact:true,cat:'quick',name:"Three minute reset",part:'any',mins:3,sec:204,a:'#ffe1b3',b:'#f2b544',breath:null,desc:"A fast stop for a day that's running you",music:'strings',nature:'none',cues:[
+  [3.0, "Okay. Stop, just for a moment. The list can wait three minutes."],
+  [12.87, "Put down whatever's in your hands. Press both feet into the floor."],
+  [24.45, "Roll your shoulders up to your ears. Squeeze."],
+  [32.58, "And drop them."],
+  [37.89, "Breathe in for four. Two. Three. Four."],
+  [44.75, "And out for six. Two. Three. Four. Five. Six."],
+  [55.13, "In. Two. Three. Four."],
+  [60.76, "And out, slower. Three. Four. Five. Six."],
+  [70.0, "Once more, in."],
+  [75.61, "And all the way out."],
+  [84.48, "Look around, and find one thing you hadn't noticed today. A colour. A shadow. The way the light is falling."],
+  [105.95, "Listen for the furthest sound you can hear."],
+  [117.25, "And now the closest one. Maybe it's your own breath."],
+  [130.29, "You're right here. Not in the next meeting, not in the last message. Here."],
+  [145.98, "Feeling overwhelmed doesn't mean you're failing. It means you've been carrying a lot, for a while, without putting it down."],
+  [164.94, "So let's have one breath with nothing in it. Breathe in."],
+  [174.91, "And out."],
+  [184.04, "You don't have to do everything next. You only have to do one thing next."],
+  [195.72, "Go gently. You've got this."]]},
+ {id:'morn-b',exact:true,cat:'morning',name:"See today going well",part:'morning',mins:4,sec:258,a:'#f9c9a7',b:'#ff7f50',breath:null,desc:"Picture the day, meet the obstacle, make a plan",music:'piano',nature:'forest',cues:[
+  [3.0, "Good morning, and welcome."],
+  [8.26, "Let's give today a direction, before it picks one for you."],
+  [17.69, "Sit comfortably, and let your eyes close. Three slow breaths, in your own time."],
+  [40.55, "Now ask yourself, what's one thing I'd really like to happen today? Something that matters to you, and that you can actually do."],
+  [64.56, "Got it? Let's make it real. Imagine it's this evening, and that thing is done."],
+  [79.42, "Where are you? What does it feel like in your body? Maybe there's some relief. Maybe a quiet kind of pride. Let yourself enjoy it, as though it has already happened."],
+  [108.82, "Now, honestly, and kindly. What inside you might get in the way? Perhaps you'll feel tired. Perhaps you'll reach for your phone. Perhaps you'll tell yourself you'll do it later."],
+  [138.27, "There's nothing bad about that. Knowing it now is what makes the difference."],
+  [150.21, "So let's make a tiny plan. If that moment comes, then I will. And you finish the sentence."],
+  [168.64, "For example. If I pick up my phone, then I will put it down, and work for five minutes."],
+  [187.3, "Say yours to yourself, once, slowly."],
+  [200.38, "And one more time, as though you believe it."],
+  [213.43, "Good. Take a breath in, and feel yourself getting taller."],
+  [224.79, "And breathe out anything that's left of the night."],
+  [236.41, "You know where you're going. You know what might trip you up. And you know what you'll do when it does."],
+  [250.57, "Open your eyes. Let's begin."]]},
+ {id:'foc-a',exact:true,cat:'focus',name:"One place to rest",part:'afternoon',mins:6,sec:371,a:'#cfe6ee',b:'#165066',breath:null,desc:"Classic attention practice, kindly taught",music:'bowls',nature:'stream',cues:[
+  [3.0, "Welcome back to yourself."],
+  [8.09, "A scattered mind isn't a broken mind. It's just had too many places to be. For the next few minutes, we'll give it only one."],
+  [25.7, "Sit so that you're awake, but not stiff. Rest your hands. Let your eyes close, or look softly down."],
+  [44.22, "Find the place where you feel your breath most clearly. It might be your nose, your chest or your belly. There's no right answer. Pick one, and stay with it."],
+  [70.69, "You don't need to breathe in a special way. Just feel this breath."],
+  [84.93, "And this one."],
+  [95.23, "We'll count, to give the mind something to hold. Breathing out, one."],
+  [108.2, "The next breath out, two."],
+  [116.38, "Carry on up to ten, and then start again at one."],
+  [151.66, "Where is your mind now? If it's wandered away, wonderful. You noticed. That moment of noticing is the exercise."],
+  [170.9, "Put the thought down, and start again, at one."],
+  [207.91, "Every time you come back, you're practising the very thing you need when you work. Not perfect focus. Returning."],
+  [227.97, "Again. One."],
+  [265.17, "If you're bored, notice what bored feels like. If you're restless, notice that too. And then the next breath."],
+  [304.02, "Now let go of the counting. Just sit, wide awake, with nothing to do."],
+  [331.84, "In a moment, you'll go back to your day. Choose what gets your attention first. One thing, not five."],
+  [349.86, "And when your mind drifts, as it will, you already know the way back."],
+  [361.81, "Take a deeper breath, and open your eyes."]]},
+ {id:'love-a',exact:true,cat:'love',name:"Like a good friend",part:'any',mins:5,sec:321,a:'#ffd3c2',b:'#e2557a',breath:null,desc:"Turning a harsh inner voice into a kind one",music:'piano',nature:'fire',cues:[
+  [3.0, "Hello, you. Come and sit down for a bit."],
+  [11.21, "Take a slow breath in."],
+  [17.19, "And a softer one out."],
+  [25.34, "Think of a moment lately when you were hard on yourself. Not the worst one. Just an ordinary moment when that critical voice got loud."],
+  [49.93, "What did it say? Listen for the words, and for the tone."],
+  [64.62, "Now imagine that your closest friend came to you with exactly the same problem. They're sitting right in front of you, and they're upset."],
+  [85.58, "What would you say to them? How would your face look? How would your voice sound?"],
+  [103.58, "My guess is that it's very different."],
+  [111.13, "So put a hand on your chest, or hold your own hand. Feel that it's warm."],
+  [125.86, "And try saying these, quietly, to yourself. This is a hard moment."],
+  [141.42, "Everybody struggles sometimes. I'm not the only one."],
+  [155.11, "May I be kind to myself right now."],
+  [168.05, "If that feels awkward, you're not doing it wrong. Most of us have had years of practice at the other voice, and hardly any at this one."],
+  [190.95, "Again. This is hard."],
+  [200.78, "I'm not alone in it."],
+  [209.61, "And I can be on my own side."],
+  [222.27, "Now tell yourself the thing you'd have told your friend. Use your own words."],
+  [243.35, "Let it land. You don't have to believe all of it today. Just let it be said."],
+  [260.73, "Being kind to yourself won't make you lazy. It's what makes it safe to try again."],
+  [276.96, "Breathe in some of that warmth."],
+  [284.51, "And breathe out."],
+  [292.93, "The next time that harsh voice speaks up, put your hand here again, and ask, what would I say to a friend?"],
+  [310.53, "When you're ready, open your eyes. I'm really glad you're here."]]},
+ {id:'conf-a',exact:true,cat:'confidence',name:"Steady ground",part:'any',mins:4,sec:266,a:'#dcefe4',b:'#2e9e83',breath:null,desc:"For the minutes before something that scares you",music:'strings',nature:'stream',cues:[
+  [3.0, "Hi. So there's something coming up, and part of you isn't sure you can do it."],
+  [15.17, "Let's get you steady first."],
+  [20.56, "Stand, or sit up tall. Feel both feet, the heels and the toes. Press down slightly, and feel the ground press back."],
+  [41.38, "Breathe in, and let your chest be wide."],
+  [49.09, "And a slow breath out."],
+  [58.09, "Again, breathe in."],
+  [63.81, "And out."],
+  [71.94, "Your heart might be going fast. That's not a sign that you can't do this. It's energy. It's your body getting ready to show up for something you care about."],
+  [95.54, "Now we'll try talking to yourself in a new way. Not with I. Use your own name, as a good coach would."],
+  [111.69, "Say your name in your mind, and then say, you've prepared for this."],
+  [126.51, "Your name again. You've done hard things before."],
+  [139.22, "Think of one of them. A time when you were scared, and you did it anyway. Remember where you were."],
+  [159.65, "Remember how it felt just afterwards. Let that feeling fill up your chest, right now."],
+  [178.36, "That was you. The same person who's sitting here."],
+  [190.22, "Now say your name, and then, you don't have to be perfect. You only have to be here."],
+  [207.5, "Breathe in, steady."],
+  [213.2, "Breathe out, ready."],
+  [221.84, "Doubt may come along with you. That's fine. It can sit in the back. It just doesn't get to drive."],
+  [239.51, "One last time. Feet on the ground. Shoulders wide. Your name, and then, go on. You've got this."],
+  [258.59, "Open your eyes. Off you go."]]},
+ {id:'hard-a',exact:true,cat:'hard',name:"Room for what hurts",part:'any',mins:6,sec:339,a:'#dfe3f2',b:'#7f8fd6',breath:null,desc:"Company for sadness, loss and heavy days",music:'strings',nature:'window',cues:[
+  [3.0, "Hello. I'm so glad you came here, instead of carrying this by yourself."],
+  [14.99, "You don't need to feel better by the end of this. There's nothing you have to do well. We'll just make a bit of room."],
+  [30.81, "Wrap yourself in something soft, if you have it near. Let your body be held."],
+  [46.45, "Take a breath in, as deep as feels all right today."],
+  [56.08, "And let it out with a sound, if you want to."],
+  [67.33, "Something hurts. Let's not argue with that. You can say, this hurts."],
+  [83.26, "Where do you feel it? In your chest, or your throat, or behind your eyes?"],
+  [99.67, "Put a hand there. As if you were saying, I know. I know."],
+  [115.72, "If tears come, let them. If nothing comes, that's all right as well. Grief doesn't follow any rules."],
+  [136.26, "You might notice that you're being told to be over it by now. By other people, or by yourself. You can put that down. There isn't a date by which you have to be all right."],
+  [163.32, "Often, the reason it hurts so much is that something mattered so much. Both of those can be true at once. The hurt, and the love."],
+  [187.31, "Breathe in, and make a little space around the ache."],
+  [197.06, "Breathe out, and let your shoulders be heavy."],
+  [209.57, "Think of someone who would sit with you now, without trying to fix anything. They may be here, or far away, or gone. Imagine them next to you."],
+  [235.98, "Let yourself lean, just a little."],
+  [251.01, "You don't have to get through all the days. Only this one. And really, only this breath."],
+  [268.5, "In."],
+  [273.3, "And out."],
+  [282.43, "Before you go, choose one gentle thing for today. A shower. Some food. A message to a friend that only says, today is hard."],
+  [306.48, "And if this gets too heavy to carry, please let someone help you hold it. You deserve that."],
+  [322.02, "Stay here as long as you like. I'll leave you with the rain."]]}
+];
+SESS.unshift(...RECS);
 SESS.push(...PROG,...STORIES);
 CATS.splice(1,0,['fav','❤️ Favourites'],['mfy','✨ Made for you'],['program','🎓 Learn to meditate'],['stories','🌙 Sleep stories']);
 const sessById=id=>SESS.find(s=>s.id===id)||S.mfy?.[id]||(id==='sounds'?soundsSess(30):null);
@@ -1133,7 +1321,7 @@ function renderMed(){
    const G=[];
    if(favs.length)G.push(['fav','❤️','Favourites','#e2557a',allS.filter(x=>favs.includes(x.id))]);
    const mf=Object.values(S.mfy||{});if(mf.length)G.push(['mfy','✨','Made for you','#ff7f50',mf]);
-   [['morning','🌅','Morning','#ff7f50'],['focus','🎯','Focus','#4f9fc4'],['anxiety','🌊','Stress & anxiety','#2e9e83'],['sleep','😴','Sleep','#7f8fd6'],['stories','🌙','Sleep stories','#5b6b8c'],['love','💛','Self-love','#f2b544'],['quick','⚡','Quick reset','#e2557a'],['program','🎓','Learn to meditate','#165066']].forEach(([k,e,n,c])=>{const a=allS.filter(x=>x.cat===k);if(a.length)G.push([k,e,n,c,a])});
+   [['morning','🌅','Morning','#ff7f50'],['focus','🎯','Focus','#4f9fc4'],['anxiety','🌊','Stress & anxiety','#2e9e83'],['sleep','😴','Sleep','#7f8fd6'],['stories','🌙','Sleep stories','#5b6b8c'],['love','💛','Self-love','#f2b544'],['confidence','🌱','Confidence','#2e9e83'],['hard','🫂','Hard days','#7f8fd6'],['quick','⚡','Quick reset','#e2557a'],['program','🎓','Learn to meditate','#165066']].forEach(([k,e,n,c])=>{const a=allS.filter(x=>x.cat===k);if(a.length)G.push([k,e,n,c,a])});
    const open=renderMed.open||(renderMed.open=new Set());
    lib.innerHTML=(sampler?`<div class="card" style="background:var(--sea);color:#fff;margin-bottom:10px"><div class="row"><span class="emo" style="--c:#ff7f50">✨</span><div class="sp"><div class="hn">Made for you</div><div style="color:#b9d6e0;font-size:14px">Get a meditation written just for you.</div></div><button class="btn pri sm" data-mfynew="1">Create</button></div></div>`:'')+
     G.map(([k,e,n,c,a])=>{const o=open.has(k);const sub=k==='program'?`7 days · ${pd} of 7 done`:k==='stories'?`${a.length} stories · ${rng(a)}`:`${a.length} session${a.length>1?'s':''} · ${rng(a)}`;
@@ -1857,8 +2045,11 @@ document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)r
 });
 
 /* ---------- audio: generated music + nature layers ---------- */
-const MUSIC=[['none','Off','🔇'],['pads','Warm pads','🌅'],['piano','Soft piano','🎹'],['bowls','Singing bowls','🔔'],['drone','Deep drone','🌌'],['theta','Theta waves','🎧']];
-const NATURE=[['none','Off','🔇'],['rain','Rain','🌧️'],['ocean','Ocean','🌊'],['forest','Forest birds','🌳'],['stream','Stream','🏞️'],['fire','Fireplace','🔥'],['night','Night crickets','🦗']];
+const BEDS=window.DAYBREAK_AUDIO?.beds||[];
+const BEDF={piano:'piano',bowls:'bowls',strings:'strings',choir:'choir',guitar:'guitar',flute:'flute',rain:'rain-light',window:'rain-window',ocean:'waves',stream:'river',forest:'birds',night:'crickets',fire:'fire',brown:'brown'};
+const hasBed=k=>!!BEDF[k]&&BEDS.includes(BEDF[k]);
+const MUSIC=[['none','Off','🔇'],['piano','Slow piano','🎹'],['strings','Warm strings','🎻'],['choir','Distant choir','🕊️'],['guitar','Quiet guitar','🎸'],['flute','Bamboo flute','🎋'],['bowls','Singing bowls','🔔'],['pads','Warm pads','🌅'],['drone','Deep drone','🌌'],['theta','Theta waves','🎧']].filter(m=>!['strings','choir','guitar','flute'].includes(m[0])||hasBed(m[0]));
+const NATURE=[['none','Off','🔇'],['rain','Soft rain','🌧️'],['window','Rain on a window','🪟'],['ocean','Ocean waves','🌊'],['stream','River','🏞️'],['forest','Morning birds','🌳'],['night','Crickets','🦗'],['fire','Fireplace','🔥'],['brown','Brown noise','🟤']].filter(m=>!['window','brown'].includes(m[0])||hasBed(m[0]));
 const VOICES=[['airy','Airy'],['buttery','Buttery'],['rounded','Rounded'],['glassy','Glassy']];
 let ac=null,tts=null,master=null,rev=null,lay={music:null,nature:null};
 (async()=>{try{tts=await window.claude?.use?.('tts')}catch(e){}})();
@@ -1883,6 +2074,11 @@ function bellSynth(c){const t=c.currentTime;
 const PENTA=[0,2,4,7,9];
 const midi=n=>440*Math.pow(2,(n-69)/12);
 function makeLayer(kind,type){
+  if(hasBed(kind)){const c=ctx();if(!c)return null;const out=c.createGain();out.gain.value=0;out.connect(master);const L={out,nodes:[],timers:[],kind,bed:true};
+    loadBuf(`beds/${BEDF[kind]}.mp3`).then(b=>{if(L.dead)return;const s=c.createBufferSource(),g=c.createGain(),t=c.currentTime;s.buffer=b;s.loop=true;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(1,t+2);s.connect(g).connect(out);s.start();L.nodes.push(s)})
+      .catch(()=>{if(L.dead||lay[type]!==L)return;const G=synthLayer(kind,type);if(G){lay[type]=G;G.out.gain.linearRampToValueAtTime(lvl(type),c.currentTime+3)}});return L}
+  return synthLayer(kind,type)}
+function synthLayer(kind,type){
   const c=ctx();if(!c||kind==='none')return null;
   const out=c.createGain();out.gain.value=0;out.connect(master);
   const L={out,nodes:[],timers:[],kind};
@@ -1913,16 +2109,16 @@ function makeLayer(kind,type){
   }
   return L;
 }
-function killLayer(L,fade){if(!L)return;const c=ac;const t=c.currentTime;L.timers.forEach(clearTimeout);L.timers=[];try{L.out.gain.cancelScheduledValues(t);L.out.gain.setValueAtTime(L.out.gain.value,t);L.out.gain.linearRampToValueAtTime(0,t+(fade||.8))}catch(e){}setTimeout(()=>{L.nodes.forEach(n=>{try{n.stop()}catch(e){}});try{L.out.disconnect()}catch(e){}},(fade||.8)*1000+60)}
+function killLayer(L,fade){if(!L)return;L.dead=true;const c=ac;const t=c.currentTime;L.timers.forEach(clearTimeout);L.timers=[];try{L.out.gain.cancelScheduledValues(t);L.out.gain.setValueAtTime(L.out.gain.value,t);L.out.gain.linearRampToValueAtTime(0,t+(fade||.8))}catch(e){}setTimeout(()=>{L.nodes.forEach(n=>{try{n.stop()}catch(e){}});try{L.out.disconnect()}catch(e){}},(fade||.8)*1000+60)}
 const MV={pads:1,piano:1,bowls:1,drone:.9,theta:.8},NV={rain:.55,ocean:.9,forest:.8,stream:.6,fire:.7,night:.8};
-function lvl(type){const st=S.settings;return type==='music'?(st.mvol??.6)*(MV[st.music]||1):(st.nvol??.6)*(NV[st.nature]||1)}
+function lvl(type){const st=S.settings;return type==='music'?(st.mvol??.6)*(lay.music?.bed?1.1:MV[st.music]||1):(st.nvol??.6)*(lay.nature?.bed?1.1:NV[st.nature]||1)}
 function setLayer(type,kind){const c=ctx();if(!c)return;killLayer(lay[type]);lay[type]=makeLayer(kind,type);if(lay[type]){lay[type].out.gain.linearRampToValueAtTime(lvl(type),c.currentTime+3)}}
 function applyVol(type){const L=lay[type];if(L&&ac)L.out.gain.setTargetAtTime(lvl(type),ac.currentTime,.1)}
 function startSound(){setLayer('music',S.settings.music);setLayer('nature',S.settings.nature)}
 function stopSound(f){killLayer(lay.music,f);killLayer(lay.nature,f);lay.music=lay.nature=null}
 let preview=false;
-function say(text){
-  if(S.settings.voice===false)return;playbackMode();if(sayRecorded(text))return;
+function say(text,id){
+  if(S.settings.voice===false)return;playbackMode();if(sayRecorded(text,id))return;
   sayPhone(text)}
 function sayPhone(text){
   const rate=S.settings.rate||.88;vUntil=Date.now()+vEst(text)/rate*.9;
@@ -1968,9 +2164,9 @@ let clip=null,vUntil=0;const vBusy=()=>Date.now()<vUntil;const vEst=t=>(t.split(
 function stopClip(){try{clip&&clip.stop()}catch(e){}clip=null}
 function playClip(url,vol){const c=ctx();if(!c)return Promise.reject();return loadBuf(url).then(b=>{const src=c.createBufferSource(),g=c.createGain();src.buffer=b;g.gain.value=vol;src.connect(g);g.connect(c.destination);src.start();return src})}
 function curVoice(){const v=S.settings.rvoice;if(v==='phone')return null;if(v&&AUD.voices[v])return v;return RVOICES[0]?.[0]||null}
-function sayRecorded(text){const v=curVoice();if(!v)return false;const h=vhash(text);if(!AUD.voices[v].includes(h))return false;stopClip();try{speechSynthesis.cancel()}catch(e){}
+function sayRecorded(text,id){const v=curVoice();if(!v)return false;const h=vhash(text),ln=id&&(AUD.lines||[]).includes(id);if(!ln&&!AUD.voices[v].includes(h))return false;stopClip();try{speechSynthesis.cancel()}catch(e){}
   const my=Symbol();sayRecorded.cur=my;vUntil=Date.now()+vEst(text);
-  playClip(`voices/${v}/${h}.m4a`,(S.settings.vvol??1)*1.1).then(src=>{if(sayRecorded.cur!==my){try{src.stop()}catch(e){}return}clip=src;vUntil=Date.now()+src.buffer.duration*1000;src.onended=()=>{if(clip===src){clip=null;vUntil=Math.min(vUntil,Date.now())}}}).catch(()=>{if(sayRecorded.cur===my)sayPhone(text)});return true}
+  playClip(ln?`lines/${id}.mp3`:`voices/${v}/${h}.m4a`,(S.settings.vvol??1)*(ln?1.4:1.1)).then(src=>{if(sayRecorded.cur!==my){try{src.stop()}catch(e){}return}clip=src;vUntil=Date.now()+src.buffer.duration*1000;src.onended=()=>{if(clip===src){clip=null;vUntil=Math.min(vUntil,Date.now())}}}).catch(()=>{if(sayRecorded.cur===my)sayPhone(text)});return true}
 function drawCust(){const st=S.settings,
   seg=(key,opts,cur)=>`<div class="seg cseg">${opts.map(([v,n])=>`<button type="button" class="${cur===v?'on':''}" data-cs="${key}" data-cv="${v}">${n}</button>`).join('')}</div>`,
   sw=(key,on,lab,sub)=>`<label class="gi"><div class="sp"><div>${lab}</div>${sub?`<div class="gs">${sub}</div>`:''}</div><input type="checkbox" class="tg" data-ct="${key}" ${on?'checked':''}></label>`,
@@ -2038,7 +2234,7 @@ const GUIDE={
  breath:['Keep following the pace of the circle. In... and out.','If your mind has wandered, that is fine. Come back to the next breath.','Let your shoulders soften as you breathe out.','Breathe in gently through the nose... and let the out-breath be long and slow.','Stay with the rhythm. Nothing else to do right now.','Notice the cool air on the in-breath, and the warm air on the out-breath.','Let the breath do the work. Just follow it.','Soften your jaw, and keep breathing with the circle.'],
  sleep:['Let your body grow heavier with each breath.','Nothing to fix, nothing to solve. Just rest.','Let the bed hold your full weight.','If thoughts come, let them drift past like clouds.','Your breath is slow and easy now.','Let your eyes rest, and your face soften.','Sinking a little deeper with every out-breath.','You can let go of the day now.'],
  calm:['Notice where your attention is right now, and gently bring it back to the breath.','Let your shoulders drop, and your hands rest.','There is nowhere else you need to be.','Feel the gentle rise and fall of your breath.','If you notice a thought, name it softly, thinking, and return.','Notice the places where your body touches the ground.','Let each out-breath be a little longer than the in-breath.','Be kind to yourself as you practise. Every return is the practice.','Take a moment to notice how you feel, without changing anything.','Rest here, breathing naturally.']};
-function guideCues(s){const base=(s.cues||[]).slice().sort((a,b)=>a[0]-b[0]);return base;const lvl=S.settings.guide||'normal';
+function guideCues(s){if(s.exact)return s.cues;const base=(s.cues||[]).slice().sort((a,b)=>a[0]-b[0]);return base;const lvl=S.settings.guide||'normal';
   if(['timer','sounds'].includes(s.id)||s.novoice||lvl==='less'||!base.length)return base;
   const step=lvl==='more'?35:55,maxGap=lvl==='more'?45:75,T=s.mins*60;
   const pool=s.breath?GUIDE.breath:(/sleep|stories/.test(s.cat||'')||/sleep|rest|night/i.test(s.name||''))?GUIDE.sleep:GUIDE.calm;
@@ -2050,9 +2246,9 @@ const poolKey=s=>s.flow||s.cat==='stories'?'sleep':POOLS[s.cat]?s.cat:/sleep|res
 const vOn=()=>P&&!P.s.novoice&&S.settings.voice!==false&&!['timer','sounds'].includes(P.s.id);
 function nextFill(){const k=poolKey(P.s),a=POOLS[k],b=k==='calm'?[]:POOLS.calm.slice(0,6);const all=a.concat(b);const t=all[P.fi%all.length];P.fi++;return t}
 function fillGap(){const lv=S.settings.guide||'normal';let g=P.s.gap||(lv==='more'?3:lv==='less'?20:6);if(poolKey(P.s)==='sleep')g+=3;return g*1000}
-function warmSession(s){const v=curVoice();if(!v)return;const L=(s.cues||[]).map(c=>c[1]).concat(POOLS[poolKey(s)]||[],POOLS.calm,PH.in,PH.hold,PH.out);let i=0;(function n(){if(i>=L.length||!P)return;const h=vhash(L[i++]);if(AUD.voices[v].includes(h))loadBuf(`voices/${v}/${h}.m4a`).catch(()=>{}).finally(()=>setTimeout(n,30));else n()})()}
+function warmSession(s){const v=curVoice();if(!v)return;if(s.exact){let i=0;(function n(){if(P?.s!==s||i>=s.cues.length)return;const id=s.id+'-'+i++;if((AUD.lines||[]).includes(id))loadBuf(`lines/${id}.mp3`).catch(()=>{}).finally(()=>setTimeout(n,30));else n()})();return}const L=(s.cues||[]).map(c=>c[1]).concat(POOLS[poolKey(s)]||[],POOLS.calm,PH.in,PH.hold,PH.out);let i=0;(function n(){if(i>=L.length||!P)return;const h=vhash(L[i++]);if(AUD.voices[v].includes(h))loadBuf(`voices/${v}/${h}.m4a`).catch(()=>{}).finally(()=>setTimeout(n,30));else n()})()}
 function openPlayer(s,schedId){
-  P={s,schedId,el:0,total:s.mins*60,running:false,next:0,phaseI:0,cyc:0,fi:(s.name||'').length*7,cues:guideCues(s)};
+  P={s,schedId,el:0,total:s.sec||s.mins*60,running:false,next:0,phaseI:0,cyc:0,fi:(s.name||'').length*7,cues:guideCues(s)};
   if(s.id!=='sounds'&&(S.settings.matchSession!==false||S.settings.music===undefined)){S.settings={...S.settings,music:s.music||'pads',nature:s.nature||'none'}}
   $('pName').textContent=s.name;$('pSub').textContent=s.mins+' min · '+s.desc;$('cue').textContent=s.cues[0][1];
   $('clock').textContent=fmt(P.total);$('pbar').style.width='0';$('playBtn').textContent='Begin';$('phase').textContent=s.breath?'Ready':'Rest';
@@ -2072,11 +2268,18 @@ function breathe(){
     else if((k<W||lv!=='less')&&sec>=2){if(i===0)P.filled=0;const w=PH[i===0?'in':i===2?'out':'hold'];say(w[(P.cyc+i)%w.length])}}
   P.phaseI=(i+1)%4;bt=setTimeout(breathe,sec*1000);
 }
+/* recorded sessions run on a real clock, so pauses between lines are exactly as recorded */
+let xt=null;
+function xstart(){clearInterval(xt);if(P.el>0&&P.next>0){P.next--;P.el=Math.max(0,P.cues[P.next][0]-1)}P.x0=Date.now()-P.el*1000;xt=setInterval(xtick,100)}
+function xtick(){if(!P||!P.running||!P.s.exact){clearInterval(xt);return}
+  P.el=(Date.now()-P.x0)/1000;const C=P.cues;let i=-1;while(P.next<C.length&&C[P.next][0]<=P.el+.05)i=P.next++;
+  if(i>=0){$('cue').textContent=C[i][1];say(C[i][1],P.s.id+'-'+i)}}
 function tick(){
   if(!P||!P.running)return;
-  P.el+=1;const s=P.s;
+  if(!P.s.exact)P.el+=1;const s=P.s;
   const C=P.cues,now=Date.now(),quiet=now-vUntil;
-  if(P.next<C.length&&(s.flow?P.el>=4&&quiet>=3500:C[P.next][0]<=P.el&&(quiet>=800||P.el-C[P.next][0]>20))){$('cue').textContent=C[P.next][1];if(!vOn())P.next++;else{say(C[P.next][1]);P.next++}}
+  if(s.exact){}
+  else if(P.next<C.length&&(s.flow?P.el>=4&&quiet>=3500:C[P.next][0]<=P.el&&(quiet>=800||P.el-C[P.next][0]>20))){$('cue').textContent=C[P.next][1];if(!vOn())P.next++;else{say(C[P.next][1]);P.next++}}
   else if(vOn()&&!s.breath&&P.el>=10&&quiet>=fillGap()&&P.total-P.el>22&&(s.flow?P.next>=C.length:P.next>=C.length||C[P.next][0]-P.el>16)){const t=nextFill();$('cue').textContent=t;say(t)}
   if(s.interval&&P.el%(s.interval*60)===0&&P.el<P.total)bell();
   $('clock').textContent=fmt(Math.max(0,P.total-P.el));$('pbar').style.width=(P.el/P.total*100)+'%';
@@ -2088,7 +2291,8 @@ function play(){
   const first=P.el===0;P.running=true;preview=false;$('playBtn').textContent='Pause';
   ctx();startSound();
   try{ac&&ac.state!=='running'&&ac.resume()}catch(e){}
-  if(first){bell();P.next=1;if(vOn())setTimeout(()=>{if(P&&P.running)say(P.s.cues[0][1])},1500)}
+  if(P.s.exact){if(first)bell();xstart()}
+  else if(first){bell();P.next=1;if(vOn())setTimeout(()=>{if(P&&P.running)say(P.s.cues[0][1])},1500)}
   timer=setInterval(tick,1000);breathe();
 }
 function finish(complete){const P0=P;

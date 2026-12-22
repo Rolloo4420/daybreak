@@ -221,7 +221,7 @@ nav button.on{color:var(--sun)}
 .cell{width:32px;height:32px;border-radius:8px;border:1.5px solid var(--line);background:none;font-weight:700;color:var(--mute);padding:0}
 .cell.on{background:var(--c);border-color:var(--c);color:#fff}
 .cell.core.on{background:var(--ink);border-color:var(--ink);color:var(--card)}
-.cell.bad.on{background:#e2557a;border-color:#e2557a}
+.cell.bad{border-left:1.5px solid var(--line)}.cell.bad.on{background:#e2557a;border-color:#e2557a}
 .mt td.num{font-size:12px;color:var(--mute);min-width:44px}
 .mt .mm{text-align:left;min-width:180px;padding-right:12px}
 .mmb{border:0;background:none;text-align:left;padding:6px 0;font-size:13px;width:100%;min-height:32px}
@@ -699,7 +699,7 @@ html,body,button,a,input,select,textarea,label,[role=button]{touch-action:manipu
   window.claude={use:async function(n){return n==='sample'&&key()?sampler:null}};
 })();
 
-window.DAYBREAK_BUILD="22 Dec, 12:52";
+window.DAYBREAK_BUILD="22 Dec, 12:55";
 window.DAYBREAK_AUDIO={"voices":{"af_nicole":["0188fdb1","01b35838","01c055a3","02f28f51","03ee5496","04e2af6c","065d37e9","0660deee","06c667dd","06fb0faa","07ec466d","07f1fd6f","0806d80a","0855599b","08928a78","09077306","091862d6","09288583","094dc47a","09a6ca8a","09e860be","0b6695b7","0cb9ac40","0db4f38c","0e54647c","0f638150","0fd78330","1045b2fa","10ad4b96","11a1a377","11c8fb8f","1258d1f7","12a3ee61","13fadf57","144c179b","1590b97b","15d574b5","16b5fd76","171a7179","17a372b9","17a58704","17c73cc7","182619ed","189b9c53","18ba83f4","18bd14cd","19bc644f","19d1fbf7","1ac14f19","1b248e6a","1b74b5d5","1b97f764","1c0a6787","1c22d73e","1c6eda78","1c9247bd","1cab7b0a","1d07365a","1d13823d","1d203d0d","1efb99d7","1f444403","1f959279","1faf7b9f","1fff8165","2089ecab","20aff02a","20f913af","211a3689","223748c5","226ed4bf","22908d92","22e4dcde","2378c028","23a95dfa","23b91f45","25fafce9","26326a92","264059d0","26c1e66c","2756b771","2825dac9","28266a52","2a2634e5","2cc8f187","2d2e9e43","2d7df944","2d87a40d","2da1d3be","2dba7d49","2df295d8","2e895a91","2eac42e7","2ebad656","2ebbece7","2fd5c05a","30329293","3084c642","30ee7f40","313d3bea","31bf3657","32313eb3","32ae1981","33a22de9","34239a1f","347a204f","3577e93e","37191923","37350a59","37403bde","37885933","38d632d9","396a11f7","3b42befa","3b4b4407","3b98704f","3cafe831","3cd05efa","3d0e367e","3dc68071","3e209b89","3e78b431","3f0469ea","3f2d2a30","40c2f1cf","444798ee","44af76ea","44d97b9e","44f811f9","4570ffa0","4634e214","46433806","46acef21","47c350cd","47f35c5d","48e07422","48e40ab5","4973f3bc","49d4be7a","49e0eb7f","49e720f7","4a72d9bb","4a9fb922","4ac01f1b","4b2fc62d","4b868425","4d37b2cc","4d437080","4dedb4c0","4e8f8c61","4f83604c","4fabd39e","5002eecf","503ce43a","50a1dcd1","50d767d7","50fec85b","51921d27","51aa51bf","51b3838b","51c8375f","51f6f4c8","52ac44a9","52b7501b","52d027c1","534f7da5","5420fda5","5482d578","54b4bde2","553183bd","57548d34","57e2d99a","57e97605","58ab426b","58dd19d3","59610f00","597b211c","5996ba7c","59c8bd6d","5a0d924e","5af52666","5af877ac","5b487105","5b6abc6a","5b8a7f3b","5c75eea9","5d3cf2c7","5daacf62","5df885fb","5e49f99f","5ef6aec4","5fb607a1","5fe768ff","60172f32","6041a9cf","627e3f6e","638c2719","63f119b9","641cb0a1","6523e54c","655bc318","661e64ae","67b21cad","67edca39","67f28713","68237788","68e0e71e","6919bbc4","69cc4840","6a11bdd0","6ac831f1","6bc64dd6","6c2b3aca","6c6763b0","6c9992ce","6cbc93c3","6cc94d80","6d192582","6d3cc15f","6da2fc78","6e3bc6c8","6e497849","702427c3","70b12214","71808eb6","71a85e21","726f8a2c","728de3c7","72ab1ddf","74d7bf1f","7509c42b","75a827d1","76937295","76c2d14d","76c6aeb4","76e55359","76f203c8","7702481a","7852c588","787782f8","7925f2f2","7af0f758","7bda20ba","7ccdc735","7d61ec8c","7eafbe5a","7f186813","7f44f65b","8019b687","805242c2","8112f558","8158de8b","817562b0","82c5f79e","8354d6c4","83ad728c","841a4fad","8499b78b","84c43118","84cdcb4b","84ebff23","8562f989","8588e991","8595d1d3","859ebdc7","8622db7b","87111895","87689ef6","88122f13","889b66ec","88d016f3","88d80a75","89dffc60","8bba4161","8c945661","8d3eba5b","8d7898d2","8e21a56a","8e6ec346","8e76fcb9","8f2bd9d7","90495233","9093ec52","90cfb329","90e64074","90ebf691","91001cd5","9167bd14","9196e70d","91e2238f","92030265","92e230fa","93085adc","93c9ba4e","93e9dcfb","946a1fc0","94967284","94d4a140","950e4376","95291924","961a86b4","96a36abb","96b048da","976fb97a","978b4ec9","97f826fb","980bf18e","989500b1","98f387c1","9a22a112","9b0921eb","9b1291a4","9b5453d3","9bada132","9c0b820f","9c8e1959","9ca7276c","9ccdac8c","9ce3e318","9d7e0e10","9dab0a21","9e174311","a0ab4cab","a1cc61f4","a320f6b9","a3c8a2b6","a3e309cd","a462aa21","a4a48522","a521c1ff","a5629551","a63df3cf","a696aa94","a7dcce15","a86120a9","a90429f1","a905492e","a92d61a6","a9bf26e6","aa1f5453","aa933249","aacd8956","ac9be3c4","acde65c9","ad4f2386","ad6f3e8b","ad8e6fe7","addb9e9e","ae350e3e","ae383897","aec92fa5","aed6410c","aef6514a","af09c404","af0fa371","af8b1688","b0a45902","b0cac105","b106f9a7","b2049776","b2a9bad8","b350f0d2","b3cb0841","b47de7f4","b54b6988","b5772e16","b57e74cd","b610820a","b61219ac","b6899ba2","b6cf06fa","b75b0504","b7722895","b77922e3","b7ce01cc","b83a510f","b83f6a30","b890f26a","b893cafe","b99910fc","b9dcbc72","ba447a39","badd7e7d","bb3d632d","bc0d7217","bc1876ab","bc2f3e82","bc4a47da","bc6eb9b6","bda75da2","bdd0f168","bdf94144","be7595a2","be8caa79","bf50e922","bfb37133","bfd30a96","c0b96dae","c1773798","c17b8640","c1fe43c9","c235c37d","c239d2cf","c26ca5d2","c36be123","c39b8c5e","c3ab20fc","c3cf21db","c3ef35e4","c41795c4","c41e317b","c4bfd730","c4c4fa62","c55e16b4","c5ab1f8d","c6b506c5","c7272eca","c8c398f0","c9709f0f","c991d2c6","cb89339a","cc28ab71","ccb305f6","ccd416d6","cd591af4","cd913f44","cd9fbd3b","cdb46679","cdc0230a","ce4c02ac","cef916cf","cf459a8f","cfbf972e","d04cc73a","d0f3cd05","d17e8dd1","d19a082e","d1a67efe","d1bb035b","d1dc840a","d22db4f8","d25dd097","d30fceaa","d345e20a","d3796e53","d387acac","d3d874a0","d416247a","d4a60b13","d4b3ccd3","d4faafd5","d654421e","d6c41528","d80807d9","d95527fd","d96b972e","da05bd50","da749a55","daac0e65","dacce87b","dbb2598a","dc386dec","dd51f596","dea8d6ec","deda0723","df2647f2","df61744b","df999142","df9d9baf","e0a05cf1","e0c6e0e0","e1019f13","e14dbcbd","e18ed7b9","e1a60ae9","e1aaba12","e1bf99b9","e1c9ba1b","e263610d","e29186a2","e2f1eeea","e4198bb3","e41ef9c8","e4ab1679","e58d2d05","e60701f2","e653435a","e65d194b","e6b1b5ba","e71efd4b","e7f2afba","e8740076","e9976029","e9d70051","e9d8bf27","eab4db77","eb1e06de","eb8124ad","ec5dff51","ec75ebe4","ee150cfa","ee371f64","eebc1918","eebc1df6","eecf395f","efbfed03","efd168d9","f03f7fc5","f0523a7d","f1ae5b56","f2400ae7","f256e8ca","f37e318c","f3a2259f","f43d0932","f49b9455","f4ccf36a","f6cfdbfc","f753cfa2","f81cdee5","f88ae41d","f8be851c","f8f2ef36","f90dfbcc","f9229560","f97d7c70","f9c67233","fae4f1e3","fbff52a9","fc2431cc","fc31c65a","fc5b328e","fc60ceaa","fca00a01","fd45856e","fd827945","fe088ef3","fe5d0636","fecc6858","ff9daaca","ffaaf924","ffd0c801"]},"bells":["bowl","gong","temple","tingsha"],"beds":["birds","bowls","brown","chimes","choir","crickets","drone","droplets","fan","fire","flute","guitar","harp","jungle","musicbox","pads","piano","pink","purr","rain-leaves","rain-light","rain-tent","rain-window","river","strings","theta","thunder","train","underwater","village","waves","wind"],"lines":["anx-a-1","anx-a-10","anx-a-11","anx-a-12","anx-a-13","anx-a-14","anx-a-15","anx-a-16","anx-a-17","anx-a-18","anx-a-19","anx-a-2","anx-a-20","anx-a-21","anx-a-22","anx-a-23","anx-a-24","anx-a-25","anx-a-26","anx-a-27","anx-a-28","anx-a-29","anx-a-3","anx-a-30","anx-a-31","anx-a-4","anx-a-5","anx-a-6","anx-a-7","anx-a-8","anx-a-9","conf-a-1","conf-a-10","conf-a-11","conf-a-12","conf-a-13","conf-a-14","conf-a-15","conf-a-16","conf-a-17","conf-a-18","conf-a-19","conf-a-2","conf-a-3","conf-a-4","conf-a-5","conf-a-6","conf-a-7","conf-a-8","conf-a-9","foc-a-1","foc-a-10","foc-a-11","foc-a-12","foc-a-13","foc-a-14","foc-a-15","foc-a-16","foc-a-17","foc-a-2","foc-a-3","foc-a-4","foc-a-5","foc-a-6","foc-a-7","foc-a-8","foc-a-9","hard-a-1","hard-a-10","hard-a-11","hard-a-12","hard-a-13","hard-a-14","hard-a-15","hard-a-16","hard-a-17","hard-a-18","hard-a-19","hard-a-2","hard-a-20","hard-a-3","hard-a-4","hard-a-5","hard-a-6","hard-a-7","hard-a-8","hard-a-9","love-a-1","love-a-10","love-a-11","love-a-12","love-a-13","love-a-14","love-a-15","love-a-16","love-a-17","love-a-18","love-a-19","love-a-2","love-a-20","love-a-21","love-a-22","love-a-3","love-a-4","love-a-5","love-a-6","love-a-7","love-a-8","love-a-9","morn-b-1","morn-b-10","morn-b-11","morn-b-12","morn-b-13","morn-b-14","morn-b-15","morn-b-2","morn-b-3","morn-b-4","morn-b-5","morn-b-6","morn-b-7","morn-b-8","morn-b-9","reset-a-0","reset-a-1","reset-a-10","reset-a-11","reset-a-12","reset-a-13","reset-a-14","reset-a-15","reset-a-16","reset-a-17","reset-a-18","reset-a-2","reset-a-3","reset-a-4","reset-a-5","reset-a-6","reset-a-7","reset-a-8","reset-a-9","sleep-a-1","sleep-a-10","sleep-a-11","sleep-a-12","sleep-a-13","sleep-a-14","sleep-a-15","sleep-a-16","sleep-a-17","sleep-a-18","sleep-a-19","sleep-a-2","sleep-a-20","sleep-a-21","sleep-a-22","sleep-a-23","sleep-a-24","sleep-a-25","sleep-a-26","sleep-a-3","sleep-a-4","sleep-a-5","sleep-a-6","sleep-a-7","sleep-a-8","sleep-a-9"]};
 window.DAYBREAK_GOOGLE_ID="284486397305-ev2e1p5duj8m4ooj4cja2p57rnlt9f90.apps.googleusercontent.com";
 /* Daybreak standalone: optional Google sign-in with a private backup in the person's own Google Drive.
@@ -1283,7 +1283,9 @@ function putSettings(){persistLocal();if(base)dbWrite(base+'/settings',S.setting
 })();
 
 /* ---------- habit logic ---------- */
-const isDue=(h,d)=>!(h.paused&&dk(d)>=dk(new Date(h.pausedAt||0)))&&(h.days||[0,1,2,3,4,5,6]).includes(d.getDay());
+const isDue=(h,d)=>(h.days||[0,1,2,3,4,5,6]).includes(d.getDay())&&!(h.paused&&dk(d)>=dk(new Date(h.pausedAt||0)))&&!(h.pauses||[]).some(p=>dk(d)>=p.from&&dk(d)<p.to);
+/* due, and the habit already existed (or was filled in afterwards) */
+const wasDue=(h,d)=>isDue(h,d)&&((h.created||0)<=new Date(dk(d)+'T23:59').getTime()||doneOn(h,dk(d)));
 const cnt=(h,k)=>(h.log&&h.log[k])||0;
 const doneOn=(h,k)=>cnt(h,k)>=(h.target||1);
 const _stk=new WeakMap(),_bst=new WeakMap();
@@ -1300,10 +1302,10 @@ function streak0(h){
 }
 function best0(h){
   let b=0,run=0;const ks=Object.keys(h.log||{}).sort();if(!ks.length)return 0;
-  let d=new Date(ks[0]+'T12:00');const end=new Date();
+  let d=new Date(ks[0]+'T12:00');const rt=realToday(),end=new Date(rt+'T12:00');
   for(let i=0;i<2000&&d<=end;i++,d=addDays(d,-(-1))){
     if(!isDue(h,d))continue;
-    if(doneOn(h,dk(d))){run++;b=Math.max(b,run)}else if(dk(d)!==today())run=0;
+    if(doneOn(h,dk(d))){run++;b=Math.max(b,run)}else if(dk(d)!==rt)run=0;
   }
   return b;
 }
@@ -1384,14 +1386,14 @@ function minsBetween(a,b){const [h1,m1]=a.split(':').map(Number),[h2,m2]=b.split
 function fmtTime(t){const [h,m]=t.split(':').map(Number);const d=new Date();d.setHours(h,m,0,0);return d.toLocaleTimeString(undefined,{hour:'numeric',minute:'2-digit'})}
 let hv=(()=>{try{return localStorage.getItem('daybreak-hv')||'week'}catch(e){return 'week'}})(),hk='good',wOff=0;
 function habitCard(h){
-  const st=streak(h),b=best(h),total=Object.values(h.log||{}).length;
+  const st=streak(h),b=best(h),total=Object.keys(h.log||{}).filter(k=>doneOn(h,k)).length;
   const days=[...Array(7)].map((_,i)=>addDays(new Date(),i-6));
   return `<div class="card hcard" style="--c:${esc(col(h.color))}">
      <div class="row"><span class="emo" aria-hidden="true">${esc(emojiOf(h))}</span>
      <div class="sp"><div class="hn">${esc(h.name)}${tierOf(h)==='core'?'<span class="badge core">Non-negotiable</span>':''}${h.custom?'<span class="badge">Custom</span>':''}${h.paused?'<span class="badge">⏸ Paused</span>':''}</div><div class="hs">${PARTE[h.part||'any']} ${PARTS[h.part||'any']} · ${(h.days||[]).length===7?'Every day':(h.days||[]).map(x=>['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][x]).join(', ')}${(h.target||1)>1?' · '+h.target+'× a day':''}</div></div>
      ${(h.target||1)>1&&cnt(h,today())>0?`<button class="minus" data-untap="${esc(h.id)}" aria-label="Take one off ${esc(h.name)}">−</button>`:''}<button class="chk ${doneOn(h,today())?'done':''}" data-tap="${esc(h.id)}" aria-label="Mark ${esc(h.name)}"><span>${(h.target||1)>1?cnt(h,today())+'/'+h.target:''}</span></button></div>
      <div class="week">${days.map(d=>`<button class="wk ${doneOn(h,dk(d))?'d':''} ${isDue(h,d)?'':'x'}" data-td="${esc(h.id)}|${dk(d)}" aria-label="${esc(h.name)} ${dk(d)}">${DAYN[d.getDay()]}</button>`).join('')}</div>
-     <div class="row hs" style="margin-top:10px;gap:16px;flex-wrap:wrap"><span><b class="streak">🔥 ${st}</b> streak</span><span><b style="color:var(--ink)">${b}</b> best</span><span><b style="color:var(--ink)">${total}</b> days done</span><span class="sp"></span><button class="btn sm ghost" data-up="${esc(h.id)}" aria-label="Move up">↑</button><button class="btn sm ghost" data-dn="${esc(h.id)}" aria-label="Move down">↓</button><button class="btn sm ghost" data-edit="${esc(h.id)}">Edit</button></div>
+     <div class="row hs" style="margin-top:10px;gap:16px;flex-wrap:wrap"><span><b class="streak">🔥 ${st}</b> streak</span><span><b style="color:var(--ink)">${b}</b> best</span><span><b style="color:var(--ink)">${total}</b> day${total===1?'':'s'} done</span><span class="sp"></span><button class="btn sm ghost" data-up="${esc(h.id)}" aria-label="Move up">↑</button><button class="btn sm ghost" data-dn="${esc(h.id)}" aria-label="Move down">↓</button><button class="btn sm ghost" data-edit="${esc(h.id)}">Edit</button></div>
      ${h.notes?`<div class="hs" style="margin-top:6px">📝 ${esc(h.notes)}</div>`:''}
     </div>`;
 }
@@ -1460,7 +1462,7 @@ function renderMed(){
   $('medStat').textContent=all.length?`${tm} mindful minutes over ${all.length} session${all.length>1?'s':''}${ms?` · ${ms}-day streak`:''}`:'Guided sessions play right here, with voice, breathing and sound.';
 }
 function renderMood(){
-  const ms=Object.values(S.moods).sort((a,b)=>b.ts-a.ts);
+  const ms=Object.values(S.moods).sort((a,b)=>b.day.localeCompare(a.day)||b.ts-a.ts);
   const avg=a=>a.length?(a.reduce((s,x)=>s+x.level,0)/a.length):0;
   const wk=ms.filter(m=>m.day>=dk(addDays(new Date(),-6))),pw=ms.filter(m=>m.day<dk(addDays(new Date(),-6))&&m.day>=dk(addDays(new Date(),-13)));
   const fc={};wk.forEach(m=>(m.feelings||[]).forEach(f=>fc[f]=(fc[f]||0)+1));const topF=Object.entries(fc).sort((a,b)=>b[1]-a[1])[0];
@@ -1479,14 +1481,15 @@ function renderMood(){
   if(bestH&&bestH.diff>0.2)ins=`On days you complete <b>${esc(bestH.h.name)}</b>, your mood averages <b>${bestH.diff.toFixed(1)} points higher</b>.`;
   else if(mOn.length>=3&&mOff.length>=2){const d=avg(mOn.map(l=>({level:l})))-avg(mOff.map(l=>({level:l})));if(d>0.2)ins=`On days you meditate, your mood averages <b>${d.toFixed(1)} points higher</b>.`}
   $('insight').innerHTML=`<h3 style="margin-bottom:6px">Patterns</h3><div class="hs" style="font-size:16px">${ins||'Log your mood for a few days alongside your habits and meditation, and patterns between them will show up here.'}</div>`;
-  $('moodList').innerHTML=ms.length?ms.slice(0,30).map(m=>`<div class="entry"><div class="dot">${face(m.level)}</div><div class="sp"><div class="hn">${MOODS[m.level-1].n} <span class="hs">· ${new Date(m.ts).toLocaleString(undefined,{weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}</span></div>${(m.feelings||[]).length||(m.factors||[]).length?`<div class="hs">${esc([...(m.feelings||[]),...(m.factors||[])].join(' · '))}</div>`:''}${m.note?`<div style="margin-top:4px">${esc(m.note)}</div>`:''}</div><button class="btn sm ghost" data-delmood="${esc(m.id)}" aria-label="Delete check-in">Delete</button></div>`).join(''):'<div class="empty"><b>No check-ins yet</b>Tap a face on Today, or the + above.</div>';
+  $('moodList').innerHTML=ms.length?ms.slice(0,30).map(m=>`<div class="entry"><div class="dot">${face(m.level)}</div><div class="sp"><div class="hn">${MOODS[m.level-1].n} <span class="hs">· ${dk(new Date(m.ts))===m.day?new Date(m.ts).toLocaleString(undefined,{weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}):new Date(m.day+'T12:00').toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'})}</span></div>${(m.feelings||[]).length||(m.factors||[]).length?`<div class="hs">${esc([...(m.feelings||[]),...(m.factors||[])].join(' · '))}</div>`:''}${m.note?`<div style="margin-top:4px">${esc(m.note)}</div>`:''}</div><button class="btn sm ghost" data-delmood="${esc(m.id)}" aria-label="Delete check-in">Delete</button></div>`).join(''):'<div class="empty"><b>No check-ins yet</b>Tap a face on Today, or the + above.</div>';
 }
 const RENDER={today:()=>{renderToday();renderTodayBad();renderTodayJ()},habits:()=>renderHabits(),meditate:()=>renderMed(),journal:()=>renderJournal(),charts:()=>{renderMood();renderCharts()},routines:()=>renderRoutines()};
 const dirty=new Set();
 document.getElementById('dPrev').addEventListener('click',()=>setView(dk(addDays(vNow(),-1))));document.getElementById('dNext').addEventListener('click',()=>setView(dk(addDays(vNow(),1))));
 function setView(k){if(!k||k>=realToday())k=null;viewDay=k;hDay=today();render();scrollTo(0,0)}
 document.addEventListener('change',e=>{if(e.target.id==='dPick'||e.target.id==='dPick2')setView(e.target.value)});
-function render(){renderHeader();renderTalkCard();for(const k in RENDER)dirty.add(k);renderTab(typeof tab==='string'?tab:'today')}
+let lastDay=realToday();
+function render(){if(lastDay!==realToday()){if(hDay===lastDay)hDay=today();lastDay=realToday()}renderHeader();renderTalkCard();for(const k in RENDER)dirty.add(k);renderTab(typeof tab==='string'?tab:'today')}
 function renderTab(t){if(!dirty.has(t)||!RENDER[t])return;dirty.delete(t);RENDER[t]()}
 function renderTodayBad(){const bs=badSorted();$('todayBad').innerHTML=bs.length?`<div class="part"><span class="pe">🚫</span><div class="sp"><b>Staying clean</b><br><small>Habits you're cutting off</small></div></div><div class="card">${bs.map(b=>`<div class="habit"><span class="emo" style="--c:#e2557a">${esc(b.emoji||'🚫')}</span><div class="sp"><div class="hn">${esc(b.name)}</div><div class="hs"><b style="color:#e2557a">${daysClean(b)}</b> days clean</div></div><button class="btn sm" data-urge="${esc(b.id)}">💪 Urge beaten</button></div>`).join('')}</div>`:''}
 function renderTodayJ(){const n=Object.values(S.journal).filter(j=>j.day===today()).length;const lb=$('todayJ').previousElementSibling;if(lb)lb.style.display=n?'none':'';if(n){$('todayJ').innerHTML='';return}$('todayJ').innerHTML=`<div class="card row"><span class="emo" style="--c:#4f9fc4">✍️</span><div class="sp"><div class="hn">${n?'You wrote today':'Today\'s prompt'}</div><div class="hs">${n?n+' entr'+(n>1?'ies':'y')+' so far':esc(PROMPTS.reflect[dayNum()%PROMPTS.reflect.length])}</div></div><button class="btn sm" data-t2="journal">${n?'Open':'Write'}</button></div>`}
@@ -1521,25 +1524,25 @@ $('hEmos').addEventListener('click',e=>{const b=e.target.closest('[data-emo]');i
 $('hName').addEventListener('input',()=>{if(!hEmoSet){hEmo='';const g=guessEmoji($('hName').value);$('hEmoPrev').textContent=g;$('hEmos').querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.emo===g))}});
 $('hColors').addEventListener('click',e=>{const b=e.target.closest('[data-col]');if(b){hColor=b.dataset.col;drawPickers()}});
 $('habitForm').addEventListener('submit',e=>{e.preventDefault();const name=$('hName').value.trim();if(!name)return;
-  const h={...(editing||{id:uid(),created:Date.now(),log:{},custom:true}),name,emoji:hEmo||guessEmoji(name),target:Math.max(1,Math.min(50,+$('hTarget').value||1)),part:$('hPart').value,tier:$('hTier').value,notes:$('hNotes').value.trim(),paused:$('hPaused').checked,pausedAt:$('hPaused').checked?(editing?.paused?editing.pausedAt:Date.now()):null,days:hDays,color:hColor};
+  const h={...(editing||{id:uid(),created:Date.now(),log:{},custom:true}),name,emoji:hEmo||guessEmoji(name),target:Math.max(1,Math.min(50,+$('hTarget').value||1)),part:$('hPart').value,tier:$('hTier').value,notes:$('hNotes').value.trim(),pauses:editing?.paused&&!$('hPaused').checked?[...(editing.pauses||[]),{from:dk(new Date(editing.pausedAt||Date.now())),to:realToday()}]:editing?.pauses||[],paused:$('hPaused').checked,pausedAt:$('hPaused').checked?(editing?.paused?editing.pausedAt:Date.now()):null,days:hDays,color:hColor};
   put('habits',h);$('habitDlg').close();toast(editing?'Habit updated':'Habit added')});
 $('hCancel').addEventListener('click',()=>$('habitDlg').close());
 $('hDel').addEventListener('click',()=>{if(!editing)return;const h=editing;del('habits',h.id);$('habitDlg').close();toast('Habit deleted',()=>put('habits',h))});
 $('addHabit').addEventListener('click',()=>hk==='bad'?openBad():openHabit());
 
 /* ---------- mood ---------- */
-let mLevel=3,mFeel=[],mFact=[];
+let mLevel=3,mFeel=[],mFact=[],mEdit=null;
 function drawMood(){
   $('mFaces').innerHTML=MOODS.map(m=>`<button type="button" class="face ${m.l===mLevel?'on':''}" data-ml="${m.l}">${face(m.l,40)}${m.n}</button>`).join('');
   $('mFeel').innerHTML=FEEL.map(f=>`<button type="button" class="chip ${mFeel.includes(f)?'on':''}" data-f="${f}">${f}</button>`).join('');
   $('mFact').innerHTML=FACT.map(f=>`<button type="button" class="chip ${mFact.includes(f)?'on':''}" data-x="${f}">${f}</button>`).join('');
 }
-function openMood(l){mLevel=l||3;mFeel=[];mFact=[];$('mNote').value='';drawMood();$('moodDlg').showModal()}
+function openMood(l,edit){mEdit=edit||null;mLevel=l||3;mFeel=[...(edit?.feelings||[])];mFact=[...(edit?.factors||[])];$('mNote').value=edit?.note||'';drawMood();$('moodDlg').showModal()}
 $('moodForm').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;
   if(t.dataset.ml){mLevel=+t.dataset.ml;drawMood()}
   else if(t.dataset.f){const f=t.dataset.f;mFeel=mFeel.includes(f)?mFeel.filter(x=>x!==f):[...mFeel,f];drawMood()}
   else if(t.dataset.x){const f=t.dataset.x;mFact=mFact.includes(f)?mFact.filter(x=>x!==f):[...mFact,f];drawMood()}});
-$('moodForm').addEventListener('submit',e=>{e.preventDefault();put('moods',{id:uid(),ts:Date.now(),day:today(),level:mLevel,feelings:mFeel,factors:mFact,note:$('mNote').value.trim()});$('moodDlg').close();toast('Check-in saved')});
+$('moodForm').addEventListener('submit',e=>{e.preventDefault();put('moods',{...(mEdit||{id:uid(),ts:Date.now(),day:today()}),level:mLevel,feelings:mFeel,factors:mFact,note:$('mNote').value.trim()});$('moodDlg').close();toast('Check-in saved')});
 $('mCancel').addEventListener('click',()=>$('moodDlg').close());
 $('addMood').addEventListener('click',()=>openMood());
 
@@ -1564,8 +1567,8 @@ function drawJ(){
   $('jCancelEdit').style.display=jEditing?'':'none';
 }
 function renderJournal(){
-  const ae=document.activeElement;if(!(ae&&ae.closest&&ae.closest('#jMonth')))$('jMonth').innerHTML=monthCard();
-  const all=Object.values(S.journal).sort((a,b)=>b.ts-a.ts);
+  const ae=document.activeElement;if(!(ae&&/INPUT/.test(ae.tagName)&&ae.closest('#jMonth')))$('jMonth').innerHTML=monthCard();
+  const all=Object.values(S.journal).sort((a,b)=>b.day.localeCompare(a.day)||b.ts-a.ts);
   {const td=today(),past=td<realToday(),lab=new Date(td+'T12:00').toLocaleDateString(undefined,{weekday:'long',month:'short',day:'numeric'});
    $('jNav').innerHTML=`<button class="btn sm" data-vday="${dk(addDays(new Date(td+'T12:00'),-1))}" aria-label="Previous day">‹</button><div class="sp">${past?esc(lab):'Today'}</div><button class="btn sm" data-vday="${dk(addDays(new Date(td+'T12:00'),1))}" ${past?'':'disabled'} aria-label="Next day">›</button>`;
    if(!jEditing)$('jKind').textContent=past?'Writing for '+lab:"Today's prompt";
@@ -1580,16 +1583,16 @@ function renderJournal(){
   let html='',cur='';
   for(const j of list){
     if(j.day!==cur){if(cur)html+='</div>';cur=j.day;html+=`<div class="lbl">${esc(new Date(j.day+'T12:00').toLocaleDateString(undefined,{weekday:'long',month:'long',day:'numeric'}))}</div><div class="card">`}
-    html+=`<div class="jentry">${j.prompt&&!/free|daily/.test(j.type)?`<div class="jp">${esc(j.prompt)}</div>`:''}${j.text?`<p>${esc(j.text)}</p>`:''}${(j.grateful||[]).length?`<div class="hs" style="margin-top:6px"><b>Grateful for</b>${j.grateful.map(g=>'<br>🙏 '+esc(g)).join('')}</div>`:''}<div class="row hs" style="margin-top:6px"><span>${esc(new Date(j.ts).toLocaleTimeString(undefined,{hour:'numeric',minute:'2-digit'}))}${j.type==='gratitude'?' · 🙏 Gratitude':''}</span><span class="sp"></span><button class="btn sm ghost" data-jedit="${esc(j.id)}">Edit</button><button class="btn sm ghost" data-jdel="${esc(j.id)}">Delete</button></div></div>`;
+    html+=`<div class="jentry">${j.prompt&&!/free|daily/.test(j.type)?`<div class="jp">${esc(j.prompt)}</div>`:''}${j.text?`<p>${esc(j.text)}</p>`:''}${(j.grateful||[]).length?`<div class="hs" style="margin-top:6px"><b>Grateful for</b>${j.grateful.map(g=>'<br>🙏 '+esc(g)).join('')}</div>`:''}<div class="row hs" style="margin-top:6px"><span>${esc(dk(new Date(j.ts))===j.day?new Date(j.ts).toLocaleTimeString(undefined,{hour:'numeric',minute:'2-digit'}):'Added '+new Date(j.ts).toLocaleDateString(undefined,{month:'short',day:'numeric'}))}${j.type==='gratitude'?' · 🙏 Gratitude':''}</span><span class="sp"></span><button class="btn sm ghost" data-jedit="${esc(j.id)}">Edit</button><button class="btn sm ghost" data-jdel="${esc(j.id)}">Delete</button></div></div>`;
   }
   $('jList').innerHTML=html+'</div>';
 }
-function editJ(id){const j=S.journal[id];if(!j)return;jEditing=j;jType=j.type||'free';$('jText').value=j.text;[0,1,2].forEach(i=>$('jG'+i).value=(j.grateful||[])[i]||'');drawJ();$('jPrompt').textContent=j.prompt||curPrompt();go('journal');$('jText').focus()}
-function clearJ(){jEditing=null;$('jText').value='';try{localStorage.removeItem('daybreak-jdraft')}catch(e){}drawJ()}
+function editJ(id){const j=S.journal[id];if(!j)return;if(!jEditing)jStash={type:jType,text:$('jText').value,g:[0,1,2].map(i=>$('jG'+i).value)};jEditing=j;jType=j.type||'free';$('jText').value=j.text;[0,1,2].forEach(i=>$('jG'+i).value=(j.grateful||[])[i]||'');drawJ();$('jPrompt').textContent=j.prompt||curPrompt();go('journal');$('jText').focus()}
+let jStash=null;/* what was being written before an old entry was opened for editing */
+function clearJ(){const st=jEditing&&jStash;jEditing=jStash=null;if(st)jType=st.type;$('jText').value=st?st.text:'';[0,1,2].forEach(i=>$('jG'+i).value=st?st.g[i]:'');if(!st)try{localStorage.removeItem('daybreak-jdraft')}catch(e){}drawJ()}
 $('jSave').addEventListener('click',()=>{const t=$('jText').value.trim();const gr=jType==='daily'?[0,1,2].map(i=>$('jG'+i).value.trim()).filter(Boolean):[];if(!t&&!gr.length){$('jText').focus();return}
   if(jEditing)put('journal',{...jEditing,text:t,grateful:gr,type:jType,edited:Date.now()});
   else put('journal',{id:uid(),ts:Date.now(),day:today(),type:jType,prompt:curPrompt(),text:t,grateful:gr});
-  [0,1,2].forEach(i=>$('jG'+i).value='');
   toast(jEditing?'Entry updated':'Entry saved');clearJ()});
 $('jCancelEdit').addEventListener('click',clearJ);
 $('jShuffle').addEventListener('click',()=>{jPromptI++;$('jPrompt').textContent=curPrompt()});
@@ -1624,7 +1627,7 @@ function benefitLine(b){const list=BENEFITS[b.ben]||BENEFITS.any,dc=daysClean(b)
 const MILES=[1,3,7,14,30,60,90,180,365];
 const daysBetween=(a,b)=>Math.round((new Date(b+'T12:00')-new Date(a+'T12:00'))/864e5);
 const badSorted=()=>Object.values(S.bad).sort((a,b)=>(a.created||0)-(b.created||0));
-function lastSlip(b){const k=Object.keys(b.slips||{}).filter(x=>b.slips[x]>0).sort();return k[k.length-1]||null}
+function lastSlip(b){const k=Object.keys(b.slips||{}).filter(x=>b.slips[x]>0&&x<=today()).sort();return k[k.length-1]||null}
 function daysClean(b){const l=lastSlip(b);return l?daysBetween(l,today()):Math.max(0,daysBetween(b.start||today(),today()))}
 function cleanTotal(b){let n=0;for(let d=new Date((b.start||today())+'T12:00');dk(d)<today();d=addDays(d,1)){if(!(b.slips||{})[dk(d)])n++;if(n>4000)break}return n}
 function bestClean(b){let best=0,run=0;for(let d=new Date((b.start||today())+'T12:00'),i=0;i<4000&&dk(d)<=today();d=addDays(d,1),i++){if((b.slips||{})[dk(d)]){run=0}else if(dk(d)<today()){run++;best=Math.max(best,run)}}return Math.max(best,daysClean(b))}
@@ -1672,7 +1675,7 @@ function renderCharts(){
     const bestSt=Math.max(0,...hs.map(streak));
     $('cGood').innerHTML=`<div class="stats"><div><small>Perfect days</small><span class="big">${perfectDays(30)}</span><small>last 30 days</small></div><div><small>30-day average</small><span class="big">${Math.round(avg*100)}%</span><small>of due habits</small></div><div><small>Top streak</small><span class="big">${bestSt}</span><small>days</small></div></div>
     <div class="card" style="margin-top:14px"><h3>Daily completion, last 30 days</h3><div class="bars">${vals.map((v,i)=>`<div style="height:${v===null?4:Math.max(4,v*100)}%;${v!==null?'background:var(--sun)':''}" title="${dk(days[i])}: ${v===null?'none due':Math.round(v*100)+'%'}"></div>`).join('')}</div><div class="axis">${days.map((d,i)=>`<span>${i%5?'':d.getDate()}</span>`).join('')}</div></div>
-    <div class="lbl">Each habit, last 30 days</div>`+hs.map(h=>{const due=days.filter(d=>isDue(h,d));const rate=due.length?due.filter(d=>doneOn(h,dk(d))).length/due.length:0;
+    <div class="lbl">Each habit, last 30 days</div>`+hs.map(h=>{const due=days.filter(d=>wasDue(h,d));const rate=due.length?due.filter(d=>doneOn(h,dk(d))).length/due.length:0;
       return `<div class="card" style="--c:${esc(col(h.color))}"><div class="row"><span class="emo">${esc(emojiOf(h))}</span><div class="sp"><div class="hn">${esc(h.name)}</div><div class="hs">🔥 ${streak(h)} streak · best ${best(h)}</div></div><span class="rate">${Math.round(rate*100)}%</span></div>
       <div class="mini">${days.map(d=>{const f=Math.min(1,cnt(h,dk(d))/(h.target||1));return `<i class="${f?'':'z'}" style="height:${f?f*100:4}%;${isDue(h,d)?'':'opacity:.35'}"></i>`}).join('')}</div></div>`}).join('');
   }
@@ -1723,14 +1726,15 @@ const CHAL=[{id:'under2',e:'⏱️',n:'Under 2 hours a day',d:'Keep total screen
 const DETIPS=['Turn on grayscale to make your phone less tempting.','Move social apps off your home screen.','Turn off every notification that is not from a person.','Charge your phone outside the bedroom.','Replace the first scroll of the day with a glass of water and a stretch.'];
 const G=()=>({stepGoal:8000,sleepGoal:8,screenGoal:2,sugarGoal:0,bedtime:'23:00',...(S.settings.goals||{})});
 const H=k=>S.health[k]||{id:k,day:k};
+const nightOf=k=>dk(addDays(new Date(k+'T12:00'),-1));/* 'last night' is kept under the evening it began */
 function setH(k,f,v){put('health',{...H(k),[f]:v})}
 const wk=()=>last(7);
 const short=d=>['Su','Mo','Tu','We','Th','Fr','Sa'][d.getDay()];
-function chart(vals,goal,color,fmt,lower){
+function chart(vals,goal,color,fmt,lower,labels){
   const mx=Math.max(goal||0,...vals.map(v=>v||0))*1.1||1;
-  return `<div class="bars" style="height:110px;position:relative">${goal?`<span style="position:absolute;left:0;right:0;bottom:${goal/mx*100}%;border-top:2px dashed var(--mute);opacity:.5"></span>`:''}${vals.map(v=>`<div style="height:${v?Math.max(4,v/mx*100):3}%;${v?`background:${lower&&goal!=null&&v>goal?'#e2557a':color}`:''}" title="${v==null?'':fmt(v)}"></div>`).join('')}</div><div class="axis">${wk().map(d=>`<span>${short(d)}</span>`).join('')}</div>`;
+  return `<div class="bars" style="height:110px;position:relative">${goal?`<span style="position:absolute;left:0;right:0;bottom:${goal/mx*100}%;border-top:2px dashed var(--mute);opacity:.5"></span>`:''}${vals.map(v=>`<div style="height:${v?Math.max(4,v/mx*100):3}%;${v?`background:${lower&&goal!=null&&v>goal?'#e2557a':color}`:''}" title="${v==null?'':fmt(v)}"></div>`).join('')}</div><div class="axis">${(labels||wk().map(short)).map(l=>`<span>${l}</span>`).join('')}</div>`;
 }
-function stepper(f,v,step,unit,min=0){return `<div class="row" style="gap:8px"><button class="btn sm" data-hs="${f}" data-st="${-step}" aria-label="Less">−</button><span style="font:700 26px Nunito,sans-serif;min-width:70px;text-align:center">${v??0}<small class="hs"> ${unit}</small></span><button class="btn sm" data-hs="${f}" data-st="${step}" aria-label="More">+</button></div>`}
+function stepper(f,v,step,unit,min=0){return `<div class="row" style="gap:8px"><button class="btn sm" data-hs="${f}" data-st="${-step}" aria-label="Less">−</button><span style="font:700 26px Nunito,sans-serif;min-width:70px;text-align:center">${v??'–'}<small class="hs"> ${unit}</small></span><button class="btn sm" data-hs="${f}" data-st="${step}" aria-label="More">+</button></div>`}
 function routineList(part,key){
   const now=vNow(),hs=habitsSorted().filter(h=>(h.part||'any')===part&&isDue(h,now)),dn=hs.filter(h=>doneOn(h,today())).length,have=new Set(habitsSorted().map(h=>h.name.toLowerCase()));
   return `<div class="card"><div class="row"><div class="sp"><div class="hs">${dn} of ${hs.length} done</div></div><span class="rate" style="--c:var(--sun)">${hs.length?Math.round(dn/hs.length*100):0}%</span></div><div class="mile"><i style="width:${hs.length?dn/hs.length*100:0}%;background:var(--sun)"></i></div>
@@ -1759,12 +1763,12 @@ function renderRoutines(){
     h=`<div class="lbl" style="margin-top:4px">My skills</div>`+sk.map(s=>{const m=wmin(s),p=s.goal?Math.min(100,m/s.goal*100):0;return `<div class="card" style="--c:${esc(s.color||'#4f9fc4')}"><div class="row"><span class="emo">${esc(s.emoji)}</span><div class="sp"><div class="hn">${esc(s.name)}</div><div class="hs">${m} of ${s.goal||0} min this week</div></div><button class="btn sm" data-sadd="${esc(s.id)}">+15 min</button><button class="btn sm ghost" data-sedit="${esc(s.id)}">Edit</button></div><div class="mile"><i style="width:${p}%;background:var(--c)"></i></div></div>`}).join('')+
      `<div class="card"><button class="btn pri" data-snew="1" style="width:100%">Add a skill</button></div><div class="lbl">Ideas</div><div class="chips">${SKILLLIB.filter(x=>!sk.some(s=>s.name.toLowerCase()===x[0].toLowerCase())).map(x=>`<button class="chip" data-slib="${esc(x[0])}">${x[1]} ${esc(x[0])}</button>`).join('')}</div>`+fsw+(fOn?pr:'')+stats;
   }else if(rv==='health'){
-    const x=H(hDay),days=wk(),isT=hDay===today();
+    const x=H(hDay),nt=H(nightOf(hDay)),days=wk(),isT=hDay===today();
     const sugarFree=(()=>{let n=0;for(let d=new Date(),i=0;i<400;i++,d=addDays(d,-1)){const v=S.health[dk(d)];if(v&&v.sugar===0)n++;else if(i>0||v)break}return n})();
     h=`<div class="card"><div class="row"><button class="btn sm" data-hd="-1" aria-label="Previous day">‹</button><div class="sp" style="text-align:center;font-weight:600">${isT?'Today':esc(new Date(hDay+'T12:00').toLocaleDateString(undefined,{weekday:'long',month:'short',day:'numeric'}))}</div><button class="btn sm" data-hd="1" ${isT?'disabled':''} aria-label="Next day">›</button></div></div>
-     <div class="card"><div class="row"><span class="emo" style="--c:#7f8fd6">😴</span><div class="sp"><div class="hn">Sleep</div><div class="hs">Goal ${g.sleepGoal} h</div></div>${stepper('sleep',x.sleep,0.5,'h')}</div>
-      <div class="row" style="margin-top:10px;gap:6px"><span class="hs sp">Quality</span>${[1,2,3,4,5].map(q=>`<button class="chip ${x.quality===q?'on':''}" data-hq="${q}" style="min-width:44px">${['😫','😕','😐','🙂','😴'][q-1]}</button>`).join('')}</div>${chart(days.map(d=>S.health[dk(d)]?.sleep||0),g.sleepGoal,'#7f8fd6',v=>v+' h')}</div>
-     <div class="card"><div class="row"><span class="emo" style="--c:#7f8fd6">📊</span><div class="sp"><div class="hn">Sleep score</div><div class="hs">From your watch or sleep app, 0 to 100</div></div><input type="number" id="scoreIn" min="0" max="100" value="${x.score??''}" placeholder="–" style="width:90px;text-align:right"></div></div>
+     <div class="card"><div class="row"><span class="emo" style="--c:#7f8fd6">😴</span><div class="sp"><div class="hn">Sleep</div><div class="hs">${isT?'Last night':'The night before'} · goal ${g.sleepGoal} h</div></div>${stepper('sleep',nt.sleep,0.5,'h')}</div>
+      <div class="row" style="margin-top:10px;gap:6px"><span class="hs sp">Quality</span>${[1,2,3,4,5].map(q=>`<button class="chip ${nt.sleepQ===q?'on':''}" data-hq="${q}" style="min-width:44px">${['😫','😕','😐','🙂','😴'][q-1]}</button>`).join('')}</div>${chart(days.map(d=>S.health[nightOf(dk(d))]?.sleep||0),g.sleepGoal,'#7f8fd6',v=>v+' h')}</div>
+     <div class="card"><div class="row"><span class="emo" style="--c:#7f8fd6">📊</span><div class="sp"><div class="hn">Sleep score</div><div class="hs">From your watch or sleep app, 0 to 100</div></div><input type="number" id="scoreIn" min="0" max="100" value="${nt.score??''}" placeholder="–" style="width:90px;text-align:right"></div></div>
      ${weightCard()}
      <div class="card"><div class="row"><span class="emo" style="--c:#2e9e83">👟</span><div class="sp"><div class="hn">Steps</div><div class="hs">Goal ${g.stepGoal.toLocaleString()}</div></div><input type="number" id="stepIn" min="0" max="100000" step="100" value="${x.steps??''}" placeholder="0" style="width:120px;text-align:right"></div><div class="row" style="gap:8px;margin-top:10px"><button class="btn sm pri" data-hsteps="1">📲 Paste from Apple Health</button><button class="btn sm ghost" data-hstepshow="1">How?</button></div>${S.settings.stepsHelp?`<div class="hs stepshelp">Free, using Apple's <b>Shortcuts</b> app. Set it up once:<br>1. Open Shortcuts, tap <b>+</b>, then <b>Add Action</b>.<br>2. Add <b>Find Health Samples</b>. Set Type to <b>Steps</b> and Start Date to <b>is today</b>.<br>3. Add <b>Calculate Statistics</b> and choose <b>Sum</b>.<br>4. Add <b>Round Number</b>.<br>5. Add <b>Copy to Clipboard</b>.<br>6. Name it <b>Daybreak steps</b> and tap Done. Allow Health access the first time it runs.<br>Each day: run the shortcut, open Daybreak, and tap <b>Paste from Apple Health</b>. Tip: in Shortcuts, under Automation, you can run it every evening by itself.</div>`:''}${chart(days.map(d=>S.health[dk(d)]?.steps||0),g.stepGoal,'#2e9e83',v=>v.toLocaleString())}</div>
      <div class="card"><div class="row"><span class="emo" style="--c:#e2557a">🍬</span><div class="sp"><div class="hn">Sugar</div><div class="hs">${sugarFree?`🔥 ${sugarFree} sugar-free day${sugarFree>1?'s':''} in a row`:'Sweet treats and sugary drinks'}</div></div>${stepper('sugar',x.sugar,1,'')}</div>${chart(days.map(d=>S.health[dk(d)]?.sugar||0),null,'#f2b544',v=>v+' servings')}</div>
@@ -1777,7 +1781,7 @@ function renderRoutines(){
        <div class="week" style="grid-template-columns:repeat(7,minmax(0,1fr))">${[...Array(c.len)].map((_,i)=>{const k=dk(addDays(new Date(c.start+'T12:00'),i));return `<i class="${c.done?.[k]?'d':''} ${k>today()?'x':''}" style="--c:#2e9e83">${i+1}</i>`}).join('')}</div>
        ${c.done?.[today()]?'<div class="hs" style="margin-top:10px">✅ Done for today</div>':dayN<=c.len&&today()>=c.start?`<button class="btn pri" data-cdo="${esc(c.id)}" style="margin-top:10px;width:100%">I did it today</button>`:''}</div>`}).join(''):'<div class="card empty"><b>Pick a challenge</b>Small daily wins add up to a calmer mind.</div>')+
      `<div class="lbl">Start a challenge</div><div class="libgrid">${CHAL.map(c=>{const on=act.some(a=>a.cid===c.id);return `<button class="libitem ${on?'added':''}" data-cstart="${c.id}" style="--c:#4f9fc4" ${on?'disabled':''}><span class="emo">${c.e}</span><div><b>${esc(c.n)}</b><span>${on?'In progress':c.len+' days · '+esc(c.d)}</span></div></button>`}).join('')}</div>
-     ${old.length?`<div class="lbl">Completed</div><div class="chips">${old.map(c=>`<span class="chip">🏅 ${esc(CHAL.find(z=>z.id===c.cid)?.n||'')} · ${Object.keys(c.done||{}).length}/${c.len}</span>`).join('')}</div>`:''}
+     ${old.length?`<div class="lbl">Past challenges</div><div class="chips">${old.map(c=>`<span class="chip">${Object.keys(c.done||{}).length>=c.len?'🏅 ':''}${esc(CHAL.find(z=>z.id===c.cid)?.n||'')} · ${Object.keys(c.done||{}).length}/${c.len}</span>`).join('')}</div>`:''}
      <div class="lbl">Tips</div><div class="card">${DETIPS.map(t=>`<div class="hs" style="padding:6px 0;font-size:15px">💡 ${t}</div>`).join('')}</div>`;
   }
   $('rBody').innerHTML=h;
@@ -1792,27 +1796,27 @@ $('skCancel').addEventListener('click',()=>$('skillDlg').close());
 $('skDel').addEventListener('click',()=>{const s=sEditing;if(!s)return;del('study',s.id);$('skillDlg').close();toast('Skill removed',()=>put('study',s))});
 $('skillForm').addEventListener('submit',e=>{e.preventDefault();const n=$('skName').value.trim();if(!n)return;put('study',{...(sEditing||{id:uid(),created:Date.now(),log:{},color:COLORS[Object.keys(S.study).length%COLORS.length]}),name:n,emoji:sEmo,goal:Math.max(0,+$('skGoal').value||0)});$('skillDlg').close();toast(sEditing?'Saved':'Skill added')});
 let fT=null;
-function fTick(){if(!focus||focus.paused)return;focus.el++;const c=$('fClock');if(c)c.textContent=fmt(Math.max(0,focus.total-focus.el));if(focus.el>=focus.total){bell();stopFocus(true)}}
+function fTick(){if(!focus||focus.paused)return;focus.el=Math.min(focus.total,(Date.now()-focus.t0)/1000);const c=$('fClock');if(c)c.textContent=fmt(Math.max(0,focus.total-focus.el));if(focus.el>=focus.total){bell();stopFocus(true)}}
 function stopFocus(done){clearInterval(fT);if(!focus)return;const m=Math.round(focus.el/60);if(m>=1){addMin(focus.sid,m);toast((done?'Focus complete! ':'')+m+' min saved to '+(S.study[focus.sid]?.name||''))}focus=null;renderRoutines()}
 $('rBody').addEventListener('change',e=>{
   if(e.target.id==='focusTg'){setSt({focusOn:e.target.checked});renderRoutines();return}
   if(e.target.id==='stepIn')setH(hDay,'steps',Math.max(0,+e.target.value||0));
-  if(e.target.id==='scoreIn')setH(hDay,'score',e.target.value===''?null:Math.max(0,Math.min(100,+e.target.value)));
+  if(e.target.id==='scoreIn')setH(nightOf(hDay),'score',e.target.value===''?null:Math.max(0,Math.min(100,+e.target.value)));
   if(e.target.id==='weightIn')setH(hDay,'weight',e.target.value===''?null:Math.round(+e.target.value*10)/10);
   if(e.target.id==='bedIn'&&e.target.value){S.settings={...S.settings,goals:{...G(),bedtime:e.target.value}};putSettings()}
 });
 function routineClick(d){
   if(d.rv){rv=d.rv;renderRoutines();return true}
   if(d.rlib){const [k,i]=d.rlib.split(':');addLib(ROUT[k][+i]);return true}
-  if(d.hs){const f=d.hs,k=f==='screen'?today():hDay,v=Math.max(0,((H(k)[f])||0)+(+d.st));setH(k,f,Math.round(v*10)/10);return true}
-  if(d.hq){setH(hDay,'quality',+d.hq);return true}
+  if(d.hs){const f=d.hs,k=f==='screen'?today():f==='sleep'?nightOf(hDay):hDay,v=Math.max(0,((H(k)[f])||0)+(+d.st));setH(k,f,Math.round(v*10)/10);return true}
+  if(d.hq){setH(nightOf(hDay),'sleepQ',+d.hq);return true}
   if(d.hd){const n=addDays(new Date(hDay+'T12:00'),+d.hd);if(dk(n)<=today()){hDay=dk(n);renderRoutines()}return true}
   if(d.snew){openSkill();return true}
   if(d.slib){openSkill(null,SKILLLIB.find(x=>x[0]===d.slib));return true}
   if(d.sedit){openSkill(d.sedit);return true}
   if(d.sadd){addMin(d.sadd,15);toast('15 minutes added');return true}
-  if(d.fstart){focus={sid:$('fSkill').value,total:+$('fMins').value*60,el:0,paused:false};ctx();bell();clearInterval(fT);fT=setInterval(fTick,1000);renderRoutines();return true}
-  if(d.fpause){focus.paused=!focus.paused;renderRoutines();return true}
+  if(d.fstart){focus={sid:$('fSkill').value,total:+$('fMins').value*60,el:0,t0:Date.now(),paused:false};ctx();bell();clearInterval(fT);fT=setInterval(fTick,1000);renderRoutines();return true}
+  if(d.fpause){focus.paused=!focus.paused;if(!focus.paused)focus.t0=Date.now()-focus.el*1000;renderRoutines();return true}
   if(d.fstop){stopFocus(false);return true}
   if(d.cstart){put('detox',{id:uid(),cid:d.cstart,start:today(),len:CHAL.find(c=>c.id===d.cstart).len,done:{}});toast('Challenge started. You\'ve got this 📵');return true}
   if(d.cdo){const c=S.detox[d.cdo];put('detox',{...c,done:{...(c.done||{}),[today()]:1}});toast('Nice! Another screen-light day ✅');return true}
@@ -1832,7 +1836,7 @@ function weekView(){
   const fmt=d=>d.toLocaleDateString(undefined,{month:'short',day:'numeric'});
   const title=wOff===0?'This week':wOff===-1?'Last week':fmt(f)+' – '+fmt(l);
   let due=0,done=0;
-  const rows=hs.map(x=>{let dd=0,dn=0;const cells=days.map(d=>{const k=dk(d),fut=k>today(),isd=isDue(x,d),ok=doneOn(x,k);if(isd&&!fut){dd++;if(ok)dn++}const c=cnt(x,k),t=x.target||1;
+  const rows=hs.map(x=>{let dd=0,dn=0;const cells=days.map(d=>{const k=dk(d),fut=k>today(),isd=isDue(x,d),ok=doneOn(x,k);if(!fut&&wasDue(x,d)){dd++;if(ok)dn++}const c=cnt(x,k),t=x.target||1;
       return `<td><div class="cell ${ok?'on':''} ${tierOf(x)} ${fut?'fut':''}" style="--c:${esc(col(x.color))}" aria-label="${esc(x.name)} ${k}">${ok?'✓':t>1&&c?c:isd?'':'·'}</div></td>`}).join('');
     due+=dd;done+=dn;
     return `<tr class="wn"><th colspan="7"><span>${esc(emojiOf(x))}</span> <b>${esc(x.name)}</b><small>${dd?dn+' of '+dd+' done':''}</small></th></tr><tr>${cells}</tr>`}).join('');
@@ -1925,10 +1929,11 @@ function bmi(p){if(!p?.height||!p?.weight)return null;const m=p.height/100;retur
 function bmiTxt(b){return b<18.5?'below the usual range':b<25?'in the healthy range':b<30?'a little above the healthy range':'above the healthy range'}
 const GENDERS=[['Male','👨'],['Female','👩'],['Non-binary','🧑'],['Prefer not to say','🙂']];
 const PAGES=['welcome','name','gender','age','height','weight','goals','daystart','done'];
-function startOnb(edit,page){const p={...(S.settings.profile||{})};onb={i:page?Math.max(0,PAGES.indexOf(page)):edit?1:0,only:page||null,edit:!!edit,p:{age:p.age||25,height:p.height||170,weight:p.weight||70,dayStart:'07:00',...p},hu:'cm',wu:'kg',goals:new Set(p.goals||[]),pick:null};$('onb').classList.add('on');document.body.style.overflow='hidden';drawOnb()}
+function startOnb(edit,page){const p={...(S.settings.profile||{})};onb={i:page?Math.max(0,PAGES.indexOf(page)):edit?1:0,only:page||null,edit:!!edit,p,hu:'cm',wu:'kg',goals:new Set(p.goals||[]),pick:null};$('onb').classList.add('on');document.body.style.overflow='hidden';drawOnb()}
 const ftin=cm=>{const t=cm/2.54;let f=Math.floor(t/12),i=Math.round(t-f*12);if(i===12){f++;i=0}return f+"′ "+i+"″"};
 function drawOnb(){
   const pg=PAGES[onb.i],p=onb.p,n=(p.name||'').split(' ')[0];
+  {const df={age:25,height:170,weight:70,daystart:'07:00'}[pg],k=pg==='daystart'?'dayStart':pg;if(df&&!p[k])p[k]=df}
   $('onbBar').style.width=(onb.i/(PAGES.length-1)*100)+'%';
   $('onbBack').style.visibility=!onb.only&&onb.i>(onb.edit?1:0)&&pg!=='done'?'visible':'hidden';
   $('onbSkip').style.visibility=!onb.only&&['gender','age','height','weight','goals'].includes(pg)?'visible':'hidden';
@@ -2055,9 +2060,9 @@ const MCI=['hello','quality','hours','mit','done'];
 let mci=null;
 const dayStart=()=>S.settings.profile?.dayStart||null;
 const nowHM=()=>{const n=new Date();return String(n.getHours()).padStart(2,'0')+':'+String(n.getMinutes()).padStart(2,'0')};
-const checkedIn=()=>!!(S.health[today()]||{}).checkin;
+const checkedIn=()=>!!(S.health[realToday()]||{}).checkin;
 function mciDue(){const ds=dayStart();if(!ds||checkedIn())return false;const hm=nowHM();return hm>=ds}
-function openMci(){const y=S.health[dk(addDays(new Date(),-1))]||{},t=S.health[today()]||{};mci={i:0,q:y.sleepQ||null,h:y.sleep??7.5,mit:t.mit||''};$('mci').classList.add('on');document.body.style.overflow='hidden';drawMci()}
+function openMci(){const y=S.health[dk(addDays(new Date(),-1))]||{},t=S.health[realToday()]||{};mci={i:0,q:y.sleepQ||null,h:y.sleep??7.5,mit:t.mit||''};$('mci').classList.add('on');document.body.style.overflow='hidden';drawMci()}
 function closeMci(){$('mci').classList.remove('on');document.body.style.overflow='';mci=null;render()}
 function drawMci(){
   const pg=MCI[mci.i],n=firstName();$('mciBar').style.width=(mci.i/(MCI.length-1)*100)+'%';$('mciBack').style.visibility=mci.i>0&&pg!=='done'?'visible':'hidden';$('mciX').style.visibility=pg==='done'?'hidden':'visible';
@@ -2072,7 +2077,7 @@ function drawMci(){
   const r=$('mciH');if(r)r.addEventListener('input',()=>{mci.h=+r.value;$('mciHV').textContent=mci.h+' h'});
   const mi=$('mciMit');if(mi)mi.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();$('mciPage').querySelector('[data-mc="save"]').click()}});
 }
-function saveMci(){const yk=dk(addDays(new Date(),-1));put('health',{...H(yk),sleep:mci.h,sleepQ:mci.q||null});put('health',{...H(today()),mit:mci.mit,checkin:Date.now()})}
+function saveMci(){const yk=dk(addDays(new Date(),-1));put('health',{...H(yk),sleep:mci.h,sleepQ:mci.q||null});put('health',{...H(realToday()),mit:mci.mit,checkin:Date.now()})}
 $('mciPage').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!mci)return;const d=b.dataset;
   if(d.mc==='next'){mci.i++;drawMci()}
   else if(d.mq){mci.q=+d.mq;drawMci();setTimeout(()=>{if(mci){mci.i++;drawMci()}},250)}
@@ -2081,9 +2086,11 @@ $('mciPage').addEventListener('click',e=>{const b=e.target.closest('button');if(
   else if(d.mc==='close')closeMci();
 });
 $('mciBack').addEventListener('click',()=>{if(mci&&mci.i>0){mci.i--;drawMci()}});
-$('mciX').addEventListener('click',()=>{try{localStorage.setItem('daybreak-mci-later',today())}catch(e){}closeMci();toast('Your check-in is waiting on Today')});
+$('mciX').addEventListener('click',()=>{try{localStorage.setItem('daybreak-mci-later',realToday())}catch(e){}closeMci();toast('Your check-in is waiting on Today')});
 function busy(){return document.querySelector('#onb.on,#talk.on,#mci.on,#player.on,dialog[open]')}
-function mciTick(){if(!mciDue()||busy())return;let later='';try{later=localStorage.getItem('daybreak-mci-later')||''}catch(e){}if(later===today())return;openMci()}
+const typing=()=>{const a=document.activeElement;return !!a&&/INPUT|SELECT|TEXTAREA/.test(a.tagName)};
+window.daybreakBusy=()=>!!(busy()||typing()||focus);/* an app update waits for this */
+function mciTick(){if(viewDay||!mciDue()||busy()||typing())return;let later='';try{later=localStorage.getItem('daybreak-mci-later')||''}catch(e){}if(later===realToday())return;openMci()}
 setInterval(mciTick,30000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)setTimeout(mciTick,600)});setTimeout(mciTick,1500);
 function lastWeigh(){let best=null;for(const k in S.health){const w=S.health[k].weight;if(w&&(!best||k>best.k))best={k,w}}const p=S.settings.profile||{};if(!best&&p.weight)best={k:dk(new Date(p.updated||p.created||Date.now())),w:p.weight};return best}
 function weightCard(){const p=S.settings.profile||{},lw=lastWeigh(),wk=(p.goals||[]).includes('weight'),every=wk?7:30;
@@ -2093,14 +2100,14 @@ function weightCard(){const p=S.settings.profile||{},lw=lastWeigh(),wk=(p.goals|
   const pts=Object.keys(S.health).filter(k=>S.health[k].weight).sort().slice(-12);
   return `<div class="card"><div class="row"><span class="emo" style="--c:#c98a4b">⚖️</span><div class="sp"><div class="hn">Weight${lw?` · ${lw.w} kg`:''}</div><div class="hs">${lw?'Updated '+when:'Not set yet'}${due?` · ${wk?'time for your weekly weigh-in':'update once a month'}`:''}</div></div><button class="btn sm ${due?'pri':''}" data-showdone="w">${showDone.w?'Cancel':'Update'}</button></div>
    ${showDone.w?`<form class="row" id="wForm" style="margin-top:10px;gap:8px"><input type="number" id="wNew" min="20" max="300" step="0.1" value="${lw?lw.w:''}" placeholder="kg" style="flex:1"><button class="btn pri">Save</button></form>`:''}
-   ${pts.length>1?chart(pts.map(k=>S.health[k].weight),null,'#c98a4b',v=>v+' kg'):''}
+   ${pts.length>1?chart(pts.map(k=>S.health[k].weight),null,'#c98a4b',v=>v+' kg',false,pts.map((k,i)=>(pts.length-1-i)%Math.ceil(pts.length/5)?'':new Date(k+'T12:00').toLocaleDateString(undefined,{month:'short',day:'numeric'}))):''}
    <div class="hs" style="margin-top:8px">Weigh in ${wk?'once a week':'about once a month'}, same time of day, same scale.${p.height?` Height ${Math.round(p.height)} cm.`:''}${hDue?' <button class="linkb" data-hgt="1">Re-measure height</button> (once a year after 50).':''}</div></div>`}
 document.addEventListener('submit',e=>{if(e.target.id!=='wForm')return;e.preventDefault();const v=Math.round(+$('wNew').value*10)/10;if(!(v>=20&&v<=300))return;put('health',{...H(today()),weight:v});const p=S.settings.profile;if(p)setSt({profile:{...p,weight:v}});showDone.w=false;render();toast('⚖️ Weight updated · '+v+' kg')});
 function todayTop(){
   let h='';const ds=dayStart(),t=S.health[today()]||{};
   if(!ds&&S.settings.profile)h+=`<div class="banner" style="background:var(--sky);color:var(--ink)"><span style="font-size:28px">⏰</span><div class="sp"><b>When does your day start?</b><div class="hs">Set it and Daybreak will ask about your sleep and today's main task each morning.</div></div><button class="btn pri" data-dstart="1">Set</button></div>`;
-  else if(ds&&!checkedIn()&&nowHM()>=ds)h+=`<div class="banner" style="background:var(--sea);color:#fff"><span style="font-size:28px">🌅</span><div class="sp"><b>Morning check-in</b><div style="color:#b9d6e0">Sleep and your most important task. One minute.</div></div><button class="btn pri" data-mci="1">Start</button></div>`;
-  if(t.mit)h+=`<div class="card mit"><button class="chk ${t.mitDone?'done':''}" style="--c:var(--sun)" data-mitd="1" aria-label="Most important task done"></button><div class="sp"><div class="hs">🎯 Most important today</div><div class="t ${t.mitDone?'done':''}">${esc(t.mit)}</div></div><button class="btn sm ghost" data-mci="1">Edit</button></div>`;
+  else if(!viewDay&&ds&&!checkedIn()&&nowHM()>=ds)h+=`<div class="banner" style="background:var(--sea);color:#fff"><span style="font-size:28px">🌅</span><div class="sp"><b>Morning check-in</b><div style="color:#b9d6e0">Sleep and your most important task. One minute.</div></div><button class="btn pri" data-mci="1">Start</button></div>`;
+  if(t.mit)h+=`<div class="card mit"><button class="chk ${t.mitDone?'done':''}" style="--c:var(--sun)" data-mitd="1" aria-label="Most important task done"></button><div class="sp"><div class="hs">🎯 Most important today</div><div class="t ${t.mitDone?'done':''}">${esc(t.mit)}</div></div>${viewDay?'':'<button class="btn sm ghost" data-mci="1">Edit</button>'}</div>`;
   return h;
 }
 function medTimesCard(){
@@ -2191,7 +2198,7 @@ Rules: first cue at 0, last cue at about ${secs-25} seconds, cues spaced 20 to 7
   mfyBusy=false;$('mfyGo').disabled=false;$('mfyGo').textContent='Create meditation';
 });
 /* habits: reorder, perfect days */
-function moveHabit(id,dir){const hs=habitsSorted();const i=hs.findIndex(h=>h.id===id),j=i+dir;if(i<0||j<0||j>=hs.length)return;[hs[i],hs[j]]=[hs[j],hs[i]];hs.forEach((h,k)=>{if(h.order!==k)put('habits',{...h,order:k})})}
+function moveHabit(id,dir){const hs=habitsSorted();const i=hs.findIndex(h=>h.id===id);if(i<0)return;const pt=h=>h.part||'any';let j=i+dir;while(hs[j]&&pt(hs[j])!==pt(hs[i]))j+=dir;if(!hs[j])return;[hs[i],hs[j]]=[hs[j],hs[i]];hs.forEach((h,k)=>{if(h.order!==k){const n={...h,order:k};S.habits[h.id]=n;if(base)dbWrite(base+'/lists/habits/'+h.id,n)}});persistLocal();render()}
 function perfectDays(n){let c=0;for(const d of last(n)){const due=habitsSorted().filter(h=>isDue(h,d)&&(h.created||0)<=new Date(dk(d)+'T23:59').getTime());if(due.length&&due.every(h=>doneOn(h,dk(d))))c++}return c}
 /* ---------- global clicks ---------- */
 document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;const d=t.dataset;
@@ -2236,8 +2243,8 @@ document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)r
   else if(d.bedit)openBad(d.bedit);
   else if(d.urge){bump(d.urge,'urges',1);toast('Nice work. That urge passed 💪')}
   else if(d.slip){const id=d.slip;bump(id,'slips',1);toast('Logged. Tomorrow is a fresh start.',()=>bump(id,'slips',-1))}
-  else if(d.jdel){const j=S.journal[d.jdel];del('journal',j.id);toast('Entry deleted',()=>put('journal',j))}
-  else if(d.qm)openMood(+d.qm);
+  else if(d.jdel){const j=S.journal[d.jdel];if(jEditing?.id===j.id)clearJ();del('journal',j.id);toast('Entry deleted',()=>put('journal',j))}
+  else if(d.qm)openMood(+d.qm,Object.values(S.moods).filter(m=>m.day===today()).sort((a,b)=>b.ts-a.ts)[0]);
   else if(d.play){const s=sessById(d.play);if(s)openPlayer(s,d.sched)}
   else if(d.unsched){const old=S.settings.schedule;S.settings={...S.settings,schedule:old.filter(x=>x.id!==d.unsched)};putSettings();toast('Time removed',()=>{S.settings={...S.settings,schedule:old};putSettings()})}
   else if(d.delmood){const m=S.moods[d.delmood];del('moods',m.id);toast('Check-in deleted',()=>put('moods',m))}
@@ -2577,7 +2584,8 @@ document.addEventListener('touchmove',e=>{
 
 /* ---------- boot ---------- */
 render();
-setInterval(()=>{const ae=document.activeElement;if(document.querySelector('dialog[open]')||(ae&&/INPUT|SELECT|TEXTAREA/.test(ae.tagName)))return;render()},30000);
+const refresh=()=>{if(!document.querySelector('dialog[open]')&&!typing())render()};
+setInterval(refresh,30000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
 window.claude?.hot?.snapshot?.(()=>({tab}));
 const boot=d=>{if(d&&d.tab)go(d.tab)};
 if(window.claude?.hot?.ready)window.claude.hot.ready(boot);else boot(window.claude?.hot?.data);
@@ -2620,7 +2628,7 @@ if(window.claude?.hot?.ready)window.claude.hot.ready(boot);else boot(window.clau
     }};
   if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(function(){});
   if('serviceWorker' in navigator&&location.protocol!=='file:'){var hadSW=!!navigator.serviceWorker.controller,reloaded=false;
-    navigator.serviceWorker.addEventListener('controllerchange',function(){if(hadSW&&!reloaded&&!document.querySelector('#player.on')){reloaded=true;location.reload()}});
+    navigator.serviceWorker.addEventListener('controllerchange',function(){if(!hadSW||reloaded)return;reloaded=true;(function go(){if(window.daybreakBusy&&window.daybreakBusy())setTimeout(go,10000);else location.reload()})()});
     navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(function(reg){reg.update().catch(function(){});document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')reg.update().catch(function(){})})}).catch(function(){});
     // quietly save the chosen voice's recordings and the bells for offline use
     setTimeout(function(){var A=window.DAYBREAK_AUDIO;if(!A)return;var st={};try{st=JSON.parse(localStorage.getItem('daybreak')||'{}').settings||{}}catch(e){}

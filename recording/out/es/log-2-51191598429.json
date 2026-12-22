@@ -19,5 +19,33 @@
 "wrong": 0.008,
 "seed": 1,
 "sec": 9.53
+},
+"20aff02a": {
+"text": "Ahora piensa en algo de ti que agradeces. Una fortaleza que tienes. Un hábito que estás construyendo. El hecho de haberte dado este rato.",
+"heard": "Ahora piensa en algo de ti que agradeces, una fortaleza que tienes, un hábito que estás  construyendo, el hecho de haberte dado este rato.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.48
+},
+"6e497849": {
+"text": "Ahora elige una intención para el día. Quizá la paciencia. Quizá la concentración. Quizá la amabilidad. Dila por dentro, en voz baja.",
+"heard": "Ahora elige una intención para el día, quizá la paciencia, quizá la concentración, quizá la amabilidad.  Dila por dentro en voz baja.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.97
+},
+"0f638150": {
+"text": "Y tú también puedes descansar. Deja que la cama te sostenga, como la isla sostiene el faro. Con firmeza. En silencio. A salvo.",
+"heard": "Y tú también puedes descansar, deja que la cama te sostenga, como la isla sostiene el faro, con firmeza, en silencio, a salvo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.61
+},
+"f142df11": {
+"text": "Recuerda un momento reciente en que te trataste con dureza. No el peor. Uno corriente, en el que apareció esa voz crítica.",
+"heard": "Recuerda un momento reciente en que te trataste con dureza, no el peor, uno corriente en el que apareció esa voz crítica.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.91
 }
 }

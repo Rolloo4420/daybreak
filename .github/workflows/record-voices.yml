@@ -6,7 +6,6 @@ on:
     paths: [recording/job.json]
 permissions:
   contents: read
-concurrency: record-voices
 jobs:
   plan:
     runs-on: ubuntu-latest
@@ -45,15 +44,9 @@ jobs:
         run: |
           export VOX="$RUNNER_TEMP/vox" TQDM_DISABLE=1
           grep -q avx512_bf16 /proc/cpuinfo || export FLOAT32=1
+          (while sleep 600; do bash recording/save.sh partial; done) & saver=$!
           python recording/run.py $(python3 -c "import json,os;p=json.loads(os.environ['PART']);print(p['job'],p['shard'],p['shards'])")
+          kill $saver
       - name: Save
         if: always()
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add recording/out && git commit -q -m "Recorded voices (${{ matrix.part.job }} ${{ matrix.part.shard }})" || exit 0
-          for i in $(seq 12); do
-            git pull -q --rebase origin claude/project-thread-pmstm3 && git push -q origin HEAD:claude/project-thread-pmstm3 && exit 0
-            sleep $((RANDOM % 20 + 5))
-          done
-          exit 1
+        run: bash recording/save.sh "${{ matrix.part.job }} ${{ matrix.part.shard }}"

@@ -1,7 +1,7 @@
 /* Daybreak offline cache. Bump V when the app changes. */
-const V='daybreak-17a7274c66';
+const V='daybreak-72fbfd16b7';
 /* recordings keep their own cache so an app update does not download them all again; bump M if a recording changes */
-const M='daybreak-media-1',MEDIA=/\/(voices|bells|beds|lines)\//;
+const M='daybreak-media-1',MEDIA=/\/(voices|bells|beds|lines|fonts)\//;
 const CORE=['./','index.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V&&k!==M).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});

@@ -236,5 +236,145 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.43
+},
+"7b5bc851": {
+"text": "Y cuando quieras, deja que se cierren los ojos.",
+"heard": "Y cuando quieras, deja que se cierren los ojos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.08
+},
+"fae4f1e3": {
+"text": "Una cosa cada vez. Concentrarse es solo eso.",
+"heard": "Una cosa cada vez, concentrarse es solo eso.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.5
+},
+"3f0469ea": {
+"text": "Quédate con la respiración unos momentos.",
+"heard": "Quédate con la respiración unos momentos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.67
+},
+"d6f76f30": {
+"text": "Y un suspiro largo y suave, por la boca.",
+"heard": "Y un suspiro largo y suave por la boca.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.76
+},
+"7ccdc735": {
+"text": "Una respiración lenta más. Muy bien.",
+"heard": "Una respiración lenta más.  Muy bien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.02
+},
+"5b487105": {
+"text": "Tengo firmeza, y tengo claridad.",
+"heard": "Tengo firmeza y tengo claridad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.71
+},
+"40b41d0a": {
+"text": "Otra vez. Esto es difícil.",
+"heard": "¡Otra vez! Esto es difícil.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.4
+},
+"42554842": {
+"text": "Un sorbito más de aire.",
+"heard": "Un sorbito más de aire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.78
+},
+"d5211dd1": {
+"text": "La siguiente vez, dos.",
+"heard": "La siguiente vez, dos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.98
+},
+"7f181e2d": {
+"text": "Buenas noches, Nadia.",
+"heard": "Buenas noches, Nadia.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.94
+},
+"f686519b": {
+"text": "Buenas noches, Osama.",
+"heard": "Buenas noches, Osama.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.09
+},
+"7a286751": {
+"text": "Buenas noches, John.",
+"heard": "Buenas noches, John.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.66
+},
+"1f959279": {
+"text": "Mantén con suavidad",
+"heard": "Mantén con suavidad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.67
+},
+"8e21a56a": {
+"text": "Que duermas bien.",
+"heard": "¡Que duermas bien!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.6
+},
+"eb1e06de": {
+"text": "Hola, Michael.",
+"heard": "¡Hola, Michael!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.44
+},
+"37191923": {
+"text": "Hola, Maria.",
+"heard": "Hola María.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.28
+},
+"bc0d7217": {
+"text": "Hola, Peter.",
+"heard": "¡Hola, Peter!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.4
+},
+"46acef21": {
+"text": "Hola, Hana.",
+"heard": "Hola, Jana.",
+"wrong": 0.125,
+"seed": 1,
+"sec": 1.28
+},
+"cd913f44": {
+"text": "Hola, Sara.",
+"heard": "¡Hola, Sara!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.28
+},
+"1c9247bd": {
+"text": "Inspira",
+"heard": "¡Inspirar!",
+"wrong": 0.143,
+"seed": 1,
+"sec": 0.94
 }
 }

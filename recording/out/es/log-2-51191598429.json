@@ -1,0 +1,23 @@
+{
+"87bb5620": {
+"text": "Si el corazón te va deprisa, o sientes presión en el pecho, quiero que sepas que no hay nada malo en ti. Tu cuerpo cree que te está protegiendo. Solo vamos a decirle que puede calmarse.",
+"heard": "Si el corazón te va deprisa o sientes presión en el pecho, quiero que sepas que no hay nada malo en ti.  Tu cuerpo cree que te está protegiendo, solo vamos a decirle que puede calmarse.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.56
+},
+"7dedacaa": {
+"text": "Piensa en alguien que se sentaría a tu lado ahora, sin intentar arreglar nada. Puede estar cerca, o lejos, o ya no estar. Imagina a esa persona junto a ti.",
+"heard": "Piensa en alguien que se sentaría a tu lado ahora, sin intentar arreglar nada.  Puede estar cerca, o lejos, o ya no estar.  Imagina a esa persona junto a ti.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.61
+},
+"3f2d2a30": {
+"text": "Inspiraremos en cuatro, mantendremos en siete, y soltaremos despacio en ocho. Las espiraciones largas le dicen a tu cuerpo que puede relajarse.",
+"heard": "Inspiraremos en 4, mantendremos en 7 y soltaremos despacio en 8.  Las expiraciones largas le dicen a tu cuerpo que puede relajarse.",
+"wrong": 0.008,
+"seed": 1,
+"sec": 9.53
+}
+}

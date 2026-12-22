@@ -96,5 +96,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.25
+},
+"f619eceb": {
+"text": "Una última vez. Los pies en el suelo. Los hombros abiertos. Tu nombre, y luego, vamos. Tú puedes.",
+"heard": "Una última vez, los pies en el suelo, los hombros abiertos, tu nombre y luego, vamos, tú puedes...",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.09
+},
+"28266a52": {
+"text": "Relájate, y deja que los sonidos te lleven. Se apagarán poco a poco cuando termine el tiempo.",
+"heard": "Relájate y deja que los sonidos te lleven, se apagarán poco a poco cuando termine el tiempo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.99
+},
+"07f1fd6f": {
+"text": "Tus pensamientos pueden correr por delante, pero tu cuerpo siempre está aquí. Vamos con él.",
+"heard": "Tus pensamientos pueden correr por delante, pero tu cuerpo siempre está aquí. ¡Vamos con él!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.75
+},
+"b610820a": {
+"text": "Piensa en algo que te apetezca hoy, aunque sea pequeño. Siente ahora un poco de ese calor.",
+"heard": "Piensa en algo que te apetezca hoy, aunque sea pequeño, siente ahora un poco de ese calor.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.77
+},
+"b0cac105": {
+"text": "Abre los ojos con suavidad. Deja que esa sensación de tener suficiente te acompañe hoy.",
+"heard": "Abre los ojos con suavidad, deja que esa sensación de tener suficiente te acompañe hoy.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.77
+},
+"1c984c71": {
+"text": "Sabes a dónde vas. Sabes qué podría hacerte tropezar. Y sabes qué harás cuando pase.",
+"heard": "Sabes a dónde vas, sabes qué podría hacerte tropezar y sabes qué harás cuando pase.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.33
 }
 }

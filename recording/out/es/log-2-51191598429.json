@@ -47,5 +47,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.91
+},
+"aacd8956": {
+"text": "Imagina una luz suave y cálida en tus pies. Cada vez que sueltas el aire, sube un poco más, y relaja todo lo que toca.",
+"heard": "Imagina una luz suave y cálida en tus pies. Cada vez que sueltas el aire, sube un poco más y relaja todo lo que toca.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.81
+},
+"aec92fa5": {
+"text": "La mayoría de los adultos respira entre doce y veinte veces por minuto. Ahora mismo, tú respiras mucho más despacio.",
+"heard": "La mayoría de los adultos respira entre 12 y 20 veces por minuto.  Ahora mismo, tú respiras mucho más despacio.",
+"wrong": 0.106,
+"seed": 1,
+"sec": 7.7
 }
 }

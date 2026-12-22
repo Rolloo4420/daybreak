@@ -1,0 +1,30 @@
+{
+"5df885fb": {
+"text": "Abre la pesada puerta de madera. Dentro hay silencio, y hace fresco. Los viejos muros de piedra llevan aquí más de cien años. Han visto muchas tormentas, y muchas noches tranquilas como esta.",
+"heard": "Abre la pesada puerta de madera, dentro hay silencio y hace fresco.  Los viejos muros de piedra llevan aquí más de 100 años.  Han visto muchas tormentas y muchas noches tranquilas como esta.",
+"wrong": 0.026,
+"seed": 1,
+"sec": 12.12
+},
+"1c0a6787": {
+"text": "La isla es pequeña. Unas pocas ovejas pastan en la colina. Un sendero estrecho de conchas trituradas lleva desde una casita de piedra hasta la puerta del faro.",
+"heard": "La isla es pequeña, unas pocas ovejas pastan en la colina,  un sendero estrecho de conchas trituradas lleva desde una casita de piedra hasta la puerta del faro.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.82
+},
+"fe6b10e4": {
+"text": "Esto lo has hecho tú. No yo. Has calmado tu propio cuerpo, y puedes hacerlo en cualquier sitio. En una reunión. En un autobús. En mitad de la noche.",
+"heard": "Esto lo has hecho tú, no yo.  Has calmado tu propio cuerpo y puedes hacerlo en cualquier sitio,  en una reunión, en un autobús, en mitad de la noche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.65
+},
+"841a4fad": {
+"text": "Es de noche en una pequeña y vieja estación. Las farolas brillan a lo largo del andén, y cae una lluvia fina que hace relucir las piedras.",
+"heard": "Es de noche en una pequeña y vieja estación, las farolas brillan a lo largo del andén y cae una lluvia fina que hace relucir las piedras.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.49
+}
+}

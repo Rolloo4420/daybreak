@@ -19,6 +19,8 @@ jobs:
   record:
     needs: plan
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     timeout-minutes: 355
     strategy:
       fail-fast: false
@@ -26,6 +28,7 @@ jobs:
         part: ${{ fromJson(needs.plan.outputs.matrix) }}
     steps:
       - uses: actions/checkout@v4
+        with: { ref: claude/project-thread-pmstm3 }
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - name: Install
@@ -43,23 +46,14 @@ jobs:
           export VOX="$RUNNER_TEMP/vox" TQDM_DISABLE=1
           grep -q avx512_bf16 /proc/cpuinfo || export FLOAT32=1
           python recording/run.py $(python3 -c "import json,os;p=json.loads(os.environ['PART']);print(p['job'],p['shard'],p['shards'])")
-      - uses: actions/upload-artifact@v4
+      - name: Save
         if: always()
-        with:
-          name: out-${{ matrix.part.job }}-${{ matrix.part.shard }}
-          path: recording/out
-  save:
-    needs: record
-    if: always() && needs.plan.result != 'failure'
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/checkout@v4
-        with: { ref: claude/project-thread-pmstm3 }
-      - uses: actions/download-artifact@v4
-        with: { pattern: out-*, path: recording/out, merge-multiple: true }
-      - run: |
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add recording/out && git commit -q -m "Recorded voices" && git pull -q --rebase && git push -q || echo nothing new
+          git add recording/out && git commit -q -m "Recorded voices (${{ matrix.part.job }} ${{ matrix.part.shard }})" || exit 0
+          for i in $(seq 12); do
+            git pull -q --rebase origin claude/project-thread-pmstm3 && git push -q origin HEAD:claude/project-thread-pmstm3 && exit 0
+            sleep $((RANDOM % 20 + 5))
+          done
+          exit 1

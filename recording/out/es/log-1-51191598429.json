@@ -19,5 +19,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.9
+},
+"9ca7276c": {
+"text": "Pulgar de la mano derecha... índice... corazón... anular... meñique... palma de la mano... muñeca... antebrazo... codo... brazo... hombro.",
+"heard": "Pulgar de la mano derecha, índice, corazón, anular, meñique, palma de la mano, muñeca, antebrazo, codo, brazo, hombro.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.41
+},
+"2da1d3be": {
+"text": "Busca una postura cómoda, con la espalda recta y los hombros sueltos. Deja que se cierren los ojos, o descansa la mirada en el suelo.",
+"heard": "Busca una postura cómoda, con la espalda recta y los hombros sueltos.  Deja que se cierren los ojos o descansa la mirada en el suelo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.91
+},
+"553183bd": {
+"text": "Haz tres respiraciones lentas. Cada vez que sueltes el aire, deja que la cara se ablande. La frente. La mandíbula. Los hombros.",
+"heard": "Haz tres respiraciones lentas, cada vez que sueltes el aire, deja que la cara se ablande,  la frente, la mandíbula, los hombros.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.16
+},
+"cdc0230a": {
+"text": "Pie izquierdo... los dedos... la planta... el talón... el tobillo... la pantorrilla... la rodilla... el muslo... la cadera.",
+"heard": "Pie izquierdo, los dedos, la planta, el talón, el tobillo, la pantorrilla, la rodilla, el muslo, la cadera.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.21
+},
+"a63df3cf": {
+"text": "Acomódate, y deja que el cuerpo pese. Esta noche, déjame contarte la historia de un tren lento que cruza las montañas.",
+"heard": "Acomódate y deja que el cuerpo pese.  Esta noche déjame contarte la historia de un tren lento que cruza las montañas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.75
+},
+"a58541bf": {
+"text": "Sentir que todo te supera no es un fracaso. Significa que has cargado con mucho, durante mucho tiempo, sin soltarlo.",
+"heard": "Sentir que todo te supera no es un fracaso, significa que has cargado con mucho, durante mucho tiempo, sin soltarlo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.89
 }
 }

@@ -138,5 +138,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.33
+},
+"5d3cf2c7": {
+"text": "Respira más hondo. Abre los ojos cuando quieras, y nota lo clara que está tu mente.",
+"heard": "Respira más hondo, abre los ojos cuando quieras y nota lo clara que está tu mente.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.51
+},
+"9dab0a21": {
+"text": "Fuera, el cielo se ha vuelto azul oscuro. El último rosa se ha perdido en el mar.",
+"heard": "Fuera el cielo se ha vuelto azul oscuro, el último rosa se ha perdido en el mar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.14
+},
+"5af877ac": {
+"text": "Ha llegado la noche, y el mundo se va quedando en silencio. Tú también puedes.",
+"heard": "Ha llegado la noche y el mundo se va quedando en silencio.  Tú también puedes...",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.48
+},
+"bdf94144": {
+"text": "Una pausa corta como esta puede hacer más ligera la próxima hora de trabajo.",
+"heard": "Una pausa corta como esta puede hacer más ligera la próxima hora de trabajo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.57
+},
+"9ccdac8c": {
+"text": "Pon una mano en el pecho, y otra en el vientre. Siente cómo suben y bajan.",
+"heard": "Pon una mano en el pecho y otra en el vientre.  Siente cómo suben y bajan.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.87
+},
+"04e2af6c": {
+"text": "Una brisa suave cruza el jardín, con olor a jazmín y a tierra caliente.",
+"heard": "Una brisa suave cruza el jardín con olor a jazmín y a tierra caliente.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.64
+},
+"f3287568": {
+"text": "Vale. Para, solo un momento. Todo lo demás puede esperar tres minutos.",
+"heard": "Vale, para solo un momento, todo lo demás puede esperar tres minutos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.6
+},
+"3e209b89": {
+"text": "Trátate con cariño mientras practicas. Cada regreso es la práctica.",
+"heard": "Trátate con cariño mientras practicas. Cada regreso es la práctica.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.48
 }
 }

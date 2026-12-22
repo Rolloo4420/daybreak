@@ -1,5 +1,5 @@
 /* Daybreak offline cache. Bump V when the app changes. */
-const V='daybreak-1cfd0f4a78';
+const V='daybreak-ec94db4031';
 /* recordings keep their own cache so an app update does not download them all again; bump M if a recording changes */
 const M='daybreak-media-1',MEDIA=/\/(voices|bells|beds|lines|fonts)\//;
 const CORE=['./','index.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
@@ -12,6 +12,9 @@ self.addEventListener('fetch',e=>{
   if(/(^|\.)googleapis\.com$/.test(u.hostname)&&u.hostname!=='fonts.googleapis.com')return; // Google sign-in and backup: never cached
   if(r.mode==='navigate'&&!/\/(index\.html)?$/.test(u.pathname))return; // other pages, such as privacy.html, must not replace the saved app
   if(r.mode==='navigate'){ // fresh when online, cached when offline
-    e.respondWith(fetch(r.url,{cache:'no-cache',credentials:'same-origin'}).then(res=>{const cp=res.clone();caches.open(V).then(c=>c.put('index.html',cp));return res}).catch(()=>caches.match('index.html')));return}
+    const net=fetch(r.url,{cache:'no-cache',credentials:'same-origin'}).then(res=>{if(res.ok){const cp=res.clone();caches.open(V).then(c=>c.put('index.html',cp))}return res});
+    // a slow connection must not hold the app on an empty screen: after 2.5 seconds the saved copy opens
+    const slow=new Promise(ok=>setTimeout(()=>caches.match('index.html').then(ok),2500)).then(x=>x||net);
+    e.respondWith(Promise.race([net,slow]).catch(()=>caches.match('index.html')));return}
   e.respondWith(caches.match(r).then(hit=>hit||fetch(r).then(res=>{if(res.status===200||res.type==='opaque'){const cp=res.clone();caches.open(MEDIA.test(u.pathname)?M:V).then(c=>c.put(r,cp)).catch(()=>{})}return res})));
 });

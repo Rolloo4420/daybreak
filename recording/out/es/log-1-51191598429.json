@@ -166,5 +166,89 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.03
+},
+"76c6aeb4": {
+"text": "Te doy la bienvenida a esta meditación guiada para despertar con suavidad.",
+"heard": "Te doy la bienvenida a esta meditación guiada para despertar con suavidad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.55
+},
+"cfbf972e": {
+"text": "Tú eres quien nota los pensamientos. Descansa en esa atención tranquila.",
+"heard": "Tú eres quien nota los pensamientos, descansa en esa atención tranquila.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.54
+},
+"d19a082e": {
+"text": "Ahora mismo no hay ningún peligro. Vamos a ir más despacio, sin prisa.",
+"heard": "Ahora mismo no hay ningún peligro, vamos a ir más despacio, sin prisa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.75
+},
+"08928a78": {
+"text": "Túmbate y busca una postura cómoda. Ahora no tienes que hacer nada.",
+"heard": "Túmbate y busca una postura cómoda, ahora no tienes que hacer nada.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.17
+},
+"0806d80a": {
+"text": "Imagina a alguien que te sonríe. Deja que esa sonrisa te llegue.",
+"heard": "Imagina a alguien que te sonríe, deja que esa sonrisa te llegue.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.29
+},
+"34239a1f": {
+"text": "Cuando quieras, abre los ojos. Llévate esta calma a tu mañana.",
+"heard": "Cuando quieras, abre los ojos, llévate esta calma a tu mañana.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.16
+},
+"d345e20a": {
+"text": "Deja que el día empiece desde la calma, no desde la prisa.",
+"heard": "Deja que el día empiece desde la calma, no desde la prisa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.75
+},
+"4d437080": {
+"text": "Levántate despacio, y llévate un poco de esta quietud.",
+"heard": "Levántate despacio y llévate un poco de esta quietud.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.58
+},
+"aa1f5453": {
+"text": "Vas por la mitad. Deja que los hombros se ablanden.",
+"heard": "Vas por la mitad, deja que los hombros se ablanden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.36
+},
+"7f44f65b": {
+"text": "Dite esto. Tengo calma, y puedo con lo que viene.",
+"heard": "Dite esto, tengo calma y puedo con lo que viene.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.88
+},
+"f753cfa2": {
+"text": "Dite esto. Tengo suficiente, y doy las gracias.",
+"heard": "Dite esto, tengo suficiente y doy las gracias.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.9
+},
+"2089ecab": {
+"text": "Descansa aquí, en el silencio, un poco más.",
+"heard": "Descansa aquí, en el silencio, un poco más.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.7
 }
 }

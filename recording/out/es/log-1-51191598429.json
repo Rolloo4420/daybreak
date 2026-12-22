@@ -110,5 +110,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.89
+},
+"f0523a7d": {
+"text": "Tú eres el cielo, y esto es solo el tiempo que pasa. Vamos a esperar aquí mientras se mueve.",
+"heard": "Tú eres el cielo y esto es sólo el tiempo que pasa.  Vamos a esperar aquí mientras se mueve.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.82
+},
+"af8b1688": {
+"text": "Te doy la bienvenida al quinto día para aprender a meditar. Hoy se trata de las emociones.",
+"heard": "Te doy la bienvenida al quinto día para aprender a meditar.  Hoy se trata de las emociones.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.48
+},
+"74870046": {
+"text": "Ahora suelta la cuenta. Solo quédate en silencio, con claridad y calma, sin hacer nada.",
+"heard": "Ahora suelta la cuenta, solo quédate en silencio, con claridad y calma, sin hacer nada.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.6
+},
+"091862d6": {
+"text": "Tu asiento está caliente, las luces son suaves, y queda un camino largo y tranquilo.",
+"heard": "Tu asiento está caliente, las luces son suaves y queda un camino largo y tranquilo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.5
+},
+"51aa51bf": {
+"text": "Caminas despacio. Aquí no hay prisa. Cada paso es suave. Cada respiración es lenta.",
+"heard": "Caminas despacio, aquí no hay prisa, cada paso es suave, cada respiración es lenta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.72
+},
+"91aa5438": {
+"text": "Tratarte con cariño no te hará flojear. Es lo que te permite volver a intentarlo.",
+"heard": "Tratarte con cariño no te hará flojear, es lo que te permite volver a intentarlo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.02
+},
+"f1f27178": {
+"text": "¿Lo tienes? Vamos a hacerlo real. Imagina que es de noche, y que ya está hecho.",
+"heard": "Lo tienes, vamos a hacerlo real.  Imagina que es de noche y que ya está hecho.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.34
+},
+"978b4ec9": {
+"text": "Miras cómo una luciérnaga sube hacia las ramas... se enciende... y se apaga.",
+"heard": "Miras como una luciérnaga sube hacia las ramas, se enciende y se apaga.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.03
 }
 }

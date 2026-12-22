@@ -26,5 +26,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.49
+},
+"06b15acb": {
+"text": "Quizá alguien te esté diciendo que ya deberías haberlo superado. Otras personas, o tú. Déjalo a un lado. No hay fecha para estar bien.",
+"heard": "Quizá alguien te esté diciendo que ya deberías haberlo superado.  Otras personas, o tú, déjalo a un lado, no hay fecha para estar bien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.7
+},
+"5482d578": {
+"text": "La mente se irá. Los estudios sugieren que divaga casi la mitad del tiempo que pasamos despiertos. Darse cuenta es la práctica.",
+"heard": "La mente se irá. Los estudios sugieren que divaga casi la mitad del tiempo que pasamos despiertos.  Darse cuenta es la práctica.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.84
+},
+"0855599b": {
+"text": "Pide un deseo sencillo para ti, en pocas palabras. Algo como, tengo calma. Tengo descanso. Repítelo tres veces en silencio.",
+"heard": "Pide un deseo sencillo para ti, en pocas palabras, algo como tengo calma, tengo descanso, repítelo tres veces en silencio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.59
+},
+"9dad0c82": {
+"text": "La próxima vez que hable la voz dura, ponte la mano aquí otra vez, y pregunta, ¿qué le diría a alguien a quien quiero?",
+"heard": "La próxima vez que hable la voz dura, ponte la mano aquí otra vez y pregunta, ¿qué le diría a alguien a quien quiero?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.78
+},
+"7925f2f2": {
+"text": "Un consejo. Deja que las palabras pasen, como luces al otro lado de la ventana. No hace falta que recuerdes ninguna.",
+"heard": "Un consejo, deja que las palabras pasen como luces al otro lado de la ventana.  No hace falta que recuerdes ninguna.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.22
 }
 }

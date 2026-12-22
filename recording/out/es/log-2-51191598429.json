@@ -61,5 +61,40 @@
 "wrong": 0.106,
 "seed": 1,
 "sec": 7.7
+},
+"edee24d8": {
+"text": "Siéntate con la espalda despierta, pero sin rigidez. Deja descansar las manos. Cierra los ojos, o baja la mirada.",
+"heard": "Siéntate con la espalda despierta, pero sin rigidez, deja descansar las manos, cierra los ojos o baja la mirada.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.41
+},
+"1d203d0d": {
+"text": "Cuando la mente va deprisa, los sentidos pueden traerte de vuelta. En esta práctica, deja los ojos abiertos.",
+"heard": "Cuando la mente va deprisa, los sentidos pueden traerte de vuelta.  En esta práctica, deja los ojos abiertos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.8
+},
+"5c75eea9": {
+"text": "Todo avanza, con suavidad, sin ningún esfuerzo por tu parte. Lo único que tienes que hacer es descansar.",
+"heard": "Todo avanza, con suavidad, sin ningún esfuerzo por tu parte.  Lo único que tienes que hacer es descansar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.12
+},
+"f3a2259f": {
+"text": "Un consejo. No hace falta que te concentres. Si te pierdes una parte, vuelve a seguirme donde yo esté.",
+"heard": "Un consejo, no hace falta que te concentres.  Si te pierdes una parte, vuelve a seguirme donde yo esté.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.58
+},
+"a9383532": {
+"text": "Dentro de un momento volverás a tu día. Elige qué recibirá primero tu atención. Una cosa, no cinco.",
+"heard": "Dentro de un momento volverás a tu día, elige qué recibirá primero tu atención, una cosa, no cinco.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.25
 }
 }

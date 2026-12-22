@@ -250,5 +250,131 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.7
+},
+"4e8f8c61": {
+"text": "Descansa aquí, y respira con naturalidad.",
+"heard": "Descansa aquí y respira con naturalidad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.38
+},
+"f15d998a": {
+"text": "Eras tú. La misma persona que está aquí.",
+"heard": "Eras tú, la misma persona que está aquí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.88
+},
+"823fe18a": {
+"text": "Lo estás haciendo muy bien. Inspira.",
+"heard": "Lo estás haciendo muy bien. Inspira.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.76
+},
+"c3ab20fc": {
+"text": "Muy bien. Cuarto día completado.",
+"heard": "Muy bien, cuarto día completado.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.63
+},
+"e7919548": {
+"text": "Un poco más, hasta arriba.",
+"heard": "Un poco más, hasta arriba.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.1
+},
+"6134f68b": {
+"text": "Buenas noches, Mostafa.",
+"heard": "Buenas noches, Mostafa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.98
+},
+"e1952bb4": {
+"text": "Buenas noches, Hassan.",
+"heard": "Buenas noches, Hassan.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.82
+},
+"858baad5": {
+"text": "Buenas noches, Layla.",
+"heard": "Buenas noches, Laila.",
+"wrong": 0.059,
+"seed": 1,
+"sec": 1.94
+},
+"fcee4fb0": {
+"text": "No me pasa solo a mí.",
+"heard": "No me pasa solo a mí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.67
+},
+"7b1fbae2": {
+"text": "Buenas noches, Emma.",
+"heard": "Buenas noches, Emma.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 1.89
+},
+"36287d99": {
+"text": "Buenas noches, Ben.",
+"heard": "Buenas noches, ven.",
+"wrong": 0.067,
+"seed": 1,
+"sec": 1.82
+},
+"07ec466d": {
+"text": "Inspira despacio",
+"heard": "Inspira despacio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.41
+},
+"6041a9cf": {
+"text": "Hola, Fatima.",
+"heard": "¡Hola, Fátima!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.44
+},
+"4973f3bc": {
+"text": "Hola, Osama.",
+"heard": "Hola Osama",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.28
+},
+"bf50e922": {
+"text": "Hola, Ahmed.",
+"heard": "Hola Ahmed.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.19
+},
+"47f35c5d": {
+"text": "Y toma aire",
+"heard": "Y toma aire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.25
+},
+"d4faafd5": {
+"text": "Hola, Nora.",
+"heard": "¡Hola, Nora!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.26
+},
+"2df295d8": {
+"text": "Mantén",
+"heard": "¡Mantén!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.09
 }
 }

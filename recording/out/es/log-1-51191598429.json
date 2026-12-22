@@ -1,0 +1,23 @@
+{
+"980bf18e": {
+"text": "El tren cruza una aldea tranquila. La torre de una iglesia. Un puente sobre un río pequeño. Un perro dormido en un porche, que levanta la cabeza cuando pasa el tren, y la vuelve a bajar.",
+"heard": "El tren cruza una aldea tranquila, la torre de una iglesia, un puente sobre un río pequeño,  un perro dormido en un porche que levanta la cabeza cuando pasa el tren y la vuelve a bajar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.51
+},
+"da05bd50": {
+"text": "Aparecen las estrellas, una a una. Primero una sola, brillante, muy cerca del agua. Luego unas pocas más. Luego docenas. Luego tantas que no se pueden contar.",
+"heard": "Aparecen las estrellas, una a una, primero una sola, brillante, muy cerca del agua,  luego unas pocas más, luego docenas, luego tantas que no se pueden contar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.88
+},
+"88122f13": {
+"text": "Piensas en el destino del tren. Un pueblo junto a un lago, donde mañana te despertarán el pan recién hecho y el café, y el sonido de las barcas.",
+"heard": "¿Piensas en el destino del tren, un pueblo junto a un lago,  donde mañana te despertarán el pan recién hecho y el café y el sonido de las barcas?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.9
+}
+}

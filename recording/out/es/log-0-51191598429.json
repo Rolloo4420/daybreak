@@ -61,5 +61,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.22
+},
+"06fb0faa": {
+"text": "Un consejo. No tienes que intentar dormir. Descansar en silencio ya te hace bien, y el sueño suele venir después.",
+"heard": "Un consejo, no tienes que intentar dormir, descansar en silencio ya te hace bien y el sueño suele venir después.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.22
+},
+"d96b972e": {
+"text": "Cada vez que notas que tu mente se ha ido y la traes de vuelta, fortaleces la concentración, como un músculo.",
+"heard": "Cada vez que notas que tu mente se ha ido y la traes de vuelta,  fortaleces la concentración como un músculo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.91
+},
+"70b12214": {
+"text": "Esta práctica ayuda cuando algo pesa. Tiene cuatro pasos suaves. Reconocer, permitir, explorar, y cuidar.",
+"heard": "Esta práctica ayuda cuando algo pesa.  Tiene cuatro pasos suaves.  Reconocer, permitir, explorar y cuidar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.32
+},
+"a4a48522": {
+"text": "Entre dos de los árboles, alguien ha colgado una hamaca, ancha y blanda, con una manta doblada dentro.",
+"heard": "Entre dos de los árboles, alguien ha colgado una hamaca, ancha y blanda, con una manta doblada dentro.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.5
+},
+"0e54647c": {
+"text": "Los adultos necesitan entre siete y nueve horas de sueño. Esta noche, te estás haciendo ese regalo.",
+"heard": "Los adultos necesitan entre 7 y 9 horas de sueño.  Esta noche te estás haciendo ese regalo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.29
+},
+"b350f0d2": {
+"text": "Hoy tratamos de los pensamientos. El objetivo no es pararlos, sino cambiar tu relación con ellos.",
+"heard": "Hoy tratamos de los pensamientos, el objetivo no es pararlos, sino cambiar tu relación con ellos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.84
+},
+"ed7d665b": {
+"text": "Quizá la duda te acompañe. No pasa nada. Puede ir en el asiento de atrás. No le toca conducir.",
+"heard": "Quizá la duda te acompañe, no pasa nada, puede ir en el asiento de atrás, no le toca conducir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.28
 }
 }

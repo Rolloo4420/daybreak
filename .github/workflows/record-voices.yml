@@ -1,0 +1,65 @@
+# Records the spoken meditations in other languages. Runs only when recording/job.json changes on the recording branch.
+name: Record voices
+on:
+  push:
+    branches: [claude/project-thread-pmstm3]
+    paths: [recording/job.json]
+permissions:
+  contents: read
+concurrency: record-voices
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.p.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: echo "matrix=$(python3 -c "import json;print(json.dumps([dict(job=k,shard=i,shards=n) for k,n in json.load(open('recording/job.json')).items() for i in range(n)]))")" >> "$GITHUB_OUTPUT"
+  record:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Install
+        run: |
+          grep -oE 'avx512_bf16|amx_bf16|avx512f|avx2|model name.*' /proc/cpuinfo | sort -u; nproc; free -g
+          sudo apt-get install -y -q ffmpeg > /dev/null
+          pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q transformers einops inflect addict wetext huggingface_hub pydantic tqdm simplejson sortedcontainers soundfile librosa safetensors argbind scipy faster-whisper
+          pip install -q --no-deps voxcpm==2.0.3
+          hf download openbmb/VoxCPM2 --local-dir "$RUNNER_TEMP/vox" > /dev/null
+      - name: Record
+        env:
+          PART: ${{ toJson(matrix.part) }}
+        run: |
+          export VOX="$RUNNER_TEMP/vox" TQDM_DISABLE=1
+          grep -q avx512_bf16 /proc/cpuinfo || export FLOAT32=1
+          python recording/run.py $(python3 -c "import json,os;p=json.loads(os.environ['PART']);print(p['job'],p['shard'],p['shards'])")
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: out-${{ matrix.part.job }}-${{ matrix.part.shard }}
+          path: recording/out
+  save:
+    needs: record
+    if: always() && needs.plan.result != 'failure'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: claude/project-thread-pmstm3 }
+      - uses: actions/download-artifact@v4
+        with: { pattern: out-*, path: recording/out, merge-multiple: true }
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add recording/out && git commit -q -m "Recorded voices" && git pull -q --rebase && git push -q || echo nothing new

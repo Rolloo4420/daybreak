@@ -11,10 +11,13 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       matrix: ${{ steps.p.outputs.matrix }}
+      max: ${{ steps.m.outputs.max }}
     steps:
       - uses: actions/checkout@v4
       - id: p
-        run: echo "matrix=$(python3 -c "import json;print(json.dumps([dict(job=k,shard=i,shards=n) for k,n in json.load(open('recording/job.json')).items() for i in range(n)]))")" >> "$GITHUB_OUTPUT"
+        run: echo "matrix=$(python3 -c "import json;print(json.dumps([dict(job=k,shard=i,shards=n) for k,n in json.load(open('recording/job.json'))['parts'].items() for i in range(n)]))")" >> "$GITHUB_OUTPUT"
+      - id: m
+        run: echo "max=$(python3 -c "import json;print(json.load(open('recording/job.json'))['max'])")" >> "$GITHUB_OUTPUT"
   record:
     needs: plan
     runs-on: ubuntu-latest
@@ -23,6 +26,7 @@ jobs:
     timeout-minutes: 355
     strategy:
       fail-fast: false
+      max-parallel: ${{ fromJson(needs.plan.outputs.max) }} # the account runs 20 at once; publishing the app needs some free
       matrix:
         part: ${{ fromJson(needs.plan.outputs.matrix) }}
     steps:

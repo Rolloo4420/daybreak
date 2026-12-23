@@ -103,5 +103,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.65
+},
+"e6b1b5ba": {
+"text": "Ein neuer Tag. Du musst nicht alles tun. Nur das Nächste, mit Sorgfalt.",
+"heard": "Ein neuer Tag. Du musst nicht alles tun. Nur das nächste mit Sorgfalt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.95
+},
+"4af1bea0": {
+"text": "Du hast heute genug getan. Und du bist genug, genau so, wie du bist.",
+"heard": "Du hast heute genug getan und du bist genug, genau so wie du bist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.67
+},
+"88d016f3": {
+"text": "Der Abend ist langsamer als der Tag. Beweg dich in seinem Tempo.",
+"heard": "Der Abend ist langsamer als der Tag.  Beweg dich in seinem Tempo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.98
+},
+"01c055a3": {
+"text": "Bemerke die Stellen, an denen dein Körper den Boden berührt.",
+"heard": "Bemerke die Stellen, an denen dein Körper den Boden berührt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.36
+},
+"58dd19d3": {
+"text": "Gut gemacht. Das war deine erste Meditation. Bis morgen.",
+"heard": "Gut gemacht. Das war deine erste Meditation. Bis morgen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.87
 }
 }

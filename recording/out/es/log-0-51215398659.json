@@ -82,5 +82,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.18
+},
+"37403bde": {
+"text": "Te doy la bienvenida a esta meditación guiada para los días difíciles.",
+"heard": "Te doy la bienvenida a esta meditación guiada para los días difíciles.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.3
+},
+"67b21cad": {
+"text": "Nota cualquier calor en el pecho. Deja que crezca, solo un poco.",
+"heard": "Nota cualquier calor en el pecho, deja que crezca solo un poco.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.52
+},
+"efd168d9": {
+"text": "Dite esto. Puedo con lo que venga, respiración a respiración.",
+"heard": "Dite esto, puedo con lo que venga, respiración a respiración.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.53
+},
+"d0a1cc4a": {
+"text": "Y ahora el más cercano. Quizá sea tu propia respiración.",
+"heard": "Y ahora el más cercano, quizás sea tu propia respiración.",
+"wrong": 0.022,
+"seed": 1,
+"sec": 3.88
+},
+"91427d56": {
+"text": "Suelta, más despacio. Tres. Cuatro. Cinco. Seis.",
+"heard": "¡Suelta! ¡Más despacio!  ¡Tres, cuatro, cinco, seis!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.57
 }
 }

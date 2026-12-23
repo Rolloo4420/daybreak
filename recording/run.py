@@ -59,18 +59,26 @@ def finish(x, sr):
 
 def main():
     job, shard, shards = sys.argv[1], int(sys.argv[2]), int(sys.argv[3])
+    # "<key>+redo" records the lines listed in redo/<key>.txt again with new seeds and keeps a take only when it beats the old one
+    redo = job.endswith('+redo')
+    job = job.removesuffix('+redo')
     v = VOICES[job]
     out = f'{HERE}/out/{job}'
     os.makedirs(out, exist_ok=True)
     lines = [l.rstrip('\n').split('|', 1) for l in open(f'{HERE}/lines/{job}.txt', encoding='utf8') if '|' in l]
     done = {}
-    for f in os.listdir(out):
+    for f in sorted(os.listdir(out)):  # zredo-*.json last, so a redone line wins
         if f.endswith('.json'):
             done.update(json.load(open(f'{out}/{f}', encoding='utf8')))
     # long lines first, dealt out like cards, so every shard gets a similar amount of speech;
     # dealt before leaving out finished lines, so parts that start later never overlap
     lines = sorted(lines, key=lambda l: (-len(l[1]), l[0]))[shard::shards]
-    lines = [(k, t) for k, t in lines if done.get(k, {}).get('text') != t]
+    if redo:
+        want_again = open(f'{HERE}/redo/{job}.txt', encoding='utf8').read().split()
+        every = dict(l.rstrip('\n').split('|', 1) for l in open(f'{HERE}/lines/{job}.txt', encoding='utf8') if '|' in l)
+        lines = [(k, every[k]) for k in want_again][shard::shards]
+    else:
+        lines = [(k, t) for k, t in lines if done.get(k, {}).get('text') != t]
     from voxcpm import VoxCPM
     from faster_whisper import WhisperModel
     m = VoxCPM(os.environ['VOX'], zipenhancer_model_path=None, enable_denoiser=False, optimize=False, device='cpu')
@@ -101,7 +109,7 @@ def main():
             break
         best = None
         want = norm(text, v['lang'])
-        for seed in (1, 2, 3, 4):
+        for seed in (range(5, 17) if redo else (1, 2, 3, 4)):
             torch.manual_seed(seed)
             t = time.time()
             a = np.asarray(m.generate(text=text, inference_timesteps=10, **kw), 'f4')
@@ -115,13 +123,16 @@ def main():
             print(k, 'seed', seed, 'wrong', round(wrong, 3), 'speech', round(len(a) / sr, 1), 'took', round(took, 1), '|', heard, flush=True)
             if best is None or score < best[0]:
                 best = (score, x, heard, seed, wrong)
-            if score <= (.05 if len(want) > 15 else .2):
+            if score <= (.0 if redo else .05 if len(want) > 15 else .2):
                 break
         _, x, heard, seed, wrong = best
+        if redo and wrong >= done.get(k, {}).get('wrong', 9):
+            print(k, 'old take stays')
+            continue
         af = ['-af', f"atempo={v['tempo']}"] if v.get('tempo') else []
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', '24000', '-ac', '1', '-i', '-', *af, '-c:a', 'aac', '-b:a', '40k', '-movflags', '+faststart', f'{out}/{k}.m4a'], input=x.astype('f4').tobytes(), check=True)
         log[k] = dict(text=text, heard=heard, wrong=round(wrong, 3), seed=seed, sec=round(len(x) / 24000 / v.get('tempo', 1), 2))
-        json.dump(log, open(f'{out}/log-{shard}-{os.environ.get("GITHUB_RUN_ID", "local")}.json', 'w', encoding='utf8'), ensure_ascii=False, indent=0)
+        json.dump(log, open(f'{out}/{"zredo" if redo else "log"}-{shard}-{os.environ.get("GITHUB_RUN_ID", "local")}.json', 'w', encoding='utf8'), ensure_ascii=False, indent=0)
 
 
 if __name__ == '__main__':

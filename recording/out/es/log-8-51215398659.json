@@ -26,5 +26,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.46
+},
+"e1bf99b9": {
+"text": "Ahora vamos a recorrer el cuerpo con la atención. Solo nota cada lugar cuando lo nombre. No hace falta moverse.",
+"heard": "Ahora vamos a recorrer el cuerpo con la atención, solo nota cada lugar cuando lo nombre, no hace falta moverse.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.59
+},
+"c6b71536": {
+"text": "No tienes que sentirte mejor al terminar. No hay nada que hacer bien. Solo vamos a hacer un poco de sitio.",
+"heard": "No tienes que sentirte mejor al terminar.  No hay nada que hacer bien.  Solo vamos a hacer un poco de sitio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.28
+},
+"17c73cc7": {
+"text": "Un consejo. Cuando te trates con dureza, pregúntate qué le dirías a una buena amistad, y dite eso.",
+"heard": "Un consejo, cuando te trates con dureza, pregúntate qué le dirías a una buena amistad y dite eso.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.46
 }
 }

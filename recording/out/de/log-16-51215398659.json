@@ -47,5 +47,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.31
+},
+"51aa51bf": {
+"text": "Du gehst langsam. Hier gibt es keine Eile. Jeder Schritt ist sanft. Jeder Atemzug ist langsam.",
+"heard": "Du gehst langsam. Hier gibt es keine Eile. Jeder Schritt ist sanft. Jeder Atemzug ist langsam.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.07
+},
+"e9d8bf27": {
+"text": "Komm an, und lass deinen Körper einen Moment still werden. Du musst nirgendwo anders sein.",
+"heard": "Komm an und lass deinen Körper einen Moment still werden.  Du musst nirgendwo anders sein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.32
+},
+"af09c404": {
+"text": "Lass den Atem dein Anker sein. Gedanken dürfen vorbeiziehen, wie Boote auf einem Fluss.",
+"heard": "Lass den Atem dein Anker sein. Gedanken dürfen vorbeiziehen wie Boote auf einem Fluss.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.13
+},
+"6c6763b0": {
+"text": "Atme tief ein, und komm sanft zurück. Sei für den Rest des Tages freundlich zu dir.",
+"heard": "Atme tief ein und komm sanft zurück. Sei für den Rest des Tages freundlich zu dir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.08
+},
+"8019b687": {
+"text": "Morgens ein paar Minuten still zu sitzen, ist ein Geschenk an deinen ganzen Tag.",
+"heard": "Morgens ein paar Minuten still zu sitzen, ist ein Geschenk an deinen ganzen Tag.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.5
+},
+"fd827945": {
+"text": "Schon eine Minute langsames Atmen kann deinem Körper helfen, ruhig zu werden.",
+"heard": "Schon eine Minute langsames Atmen kann deinem Körper helfen, ruhig zu werden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.36
 }
 }

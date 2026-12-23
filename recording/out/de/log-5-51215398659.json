@@ -75,5 +75,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.45
+},
+"c26ca5d2": {
+"text": "Ein Tipp. Mach deine Pläne an einem schweren Tag kleiner. Eine sanfte Sache ist genug.",
+"heard": "Ein Tipp. Mach deine Pläne an einem schweren Tag kleiner. Eine sanfte Sache ist genug.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.54
+},
+"787782f8": {
+"text": "Erinnere dich an deinen Wunsch vom Anfang. Wiederhole ihn dreimal, ganz herzlich.",
+"heard": "Erinnere dich an deinen Wunsch vom Anfang.  Wiederhole ihn dreimal ganz herzlich.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.12
+},
+"9093ec52": {
+"text": "Nimm drei langsame Atemzüge, jedes Ausatmen ein bisschen länger als das davor.",
+"heard": "Nimm drei langsame Atemzüge, jedes Ausatmen ein bisschen länger als das davor.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.3
 }
 }

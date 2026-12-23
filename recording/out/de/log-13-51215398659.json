@@ -40,5 +40,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.51
+},
+"ed7d665b": {
+"text": "Vielleicht kommt der Zweifel mit. Das ist in Ordnung. Er darf auf der Rückbank sitzen. Aber er fährt nicht.",
+"heard": "Vielleicht kommt der Zweifel mit. Das ist in Ordnung. Er darf auf der Rückbank sitzen, aber er fährt nicht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.63
+},
+"90e64074": {
+"text": "Beim Einschlafen sinkt deine Körpertemperatur ein wenig. Lass dich in das kühle, stille Dunkel sinken.",
+"heard": "Beim Einschlafen sinkt deine Körpertemperatur ein wenig.  Lass dich in das kühle, stille Dunkel sinken.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.35
+},
+"b350f0d2": {
+"text": "Heute geht es um Gedanken. Das Ziel ist nicht, sie anzuhalten, sondern anders mit ihnen umzugehen.",
+"heard": "Heute geht es um Gedanken. Das Ziel ist nicht, sie anzuhalten, sondern anders mit ihnen umzugehen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.29
+},
+"deda0723": {
+"text": "Spür jetzt den ganzen Körper auf einmal. Den ganzen Körper, der hier liegt, vollkommen in Ruhe.",
+"heard": "Spür jetzt den ganzen Körper auf einmal, den ganzen Körper, der hier liegt, vollkommen in Ruhe.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.63
 }
 }

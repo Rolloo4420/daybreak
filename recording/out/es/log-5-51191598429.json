@@ -68,5 +68,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.66
+},
+"a90429f1": {
+"text": "Los brazos y las manos. El pecho y el vientre. Nota cualquier tensión, y deja que la respiración la ablande.",
+"heard": "Los brazos y las manos, el pecho y el vientre, nota cualquier tensión y deja que la respiración la ablande.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.26
+},
+"d25dd097": {
+"text": "Sientas lo que sientas, puede estar aquí. Pasará, como pasa el tiempo. Tú eres el cielo, no la tormenta.",
+"heard": "Sientas lo que sientas, puede estar aquí, pasará como pasa el tiempo, tú eres el cielo, no la atormentes.",
+"wrong": 0.037,
+"seed": 1,
+"sec": 6.45
+},
+"37350a59": {
+"text": "Bebes la leche despacio. Te calienta por dentro. La galleta sabe a mantequilla y a un poco de canela.",
+"heard": "Bebes la leche despacio, te calienta por dentro, la galleta sabe a mantequilla y a un poco de canela.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.74
+},
+"05def13e": {
+"text": "Vamos a probar otra forma de hablarte. En vez de yo, usa tu nombre, como haría un buen entrenador.",
+"heard": "Vamos a probar otra forma de hablarte.  En vez de yo, usa tu nombre, como haría un buen entrenador.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.3
+},
+"fbff52a9": {
+"text": "Inspira con suavidad, y suelta el aire largo y despacio. Deja que la cama sostenga todo tu peso.",
+"heard": "Inspira con suavidad y suelta el aire largo y despacio.  Deja que la cama sostenga todo tu peso.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.54
+},
+"a905492e": {
+"text": "Un consejo. Si encuentras un punto tenso, no lo obligues a relajarse. Solo respira, y nótalo.",
+"heard": "Un consejo, si encuentras un punto tenso, no lo obligues a relajarse, solo respira y nótalo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.83
 }
 }

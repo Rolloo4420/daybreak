@@ -26,5 +26,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.63
+},
+"51d93b12": {
+"text": "Stell dir jetzt vor, dass jemand, den du sehr gern hast, mit genau demselben Problem zu dir kommt. Er sitzt vor dir, und ist traurig.",
+"heard": "Stell dir jetzt vor, dass jemand, den du sehr gern hast, mit genau demselben Problem zu dir kommt.  Er sitzt vor dir und ist traurig.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.36
+},
+"702427c3": {
+"text": "Ein Tipp. Wenn der Kopf wandert, ist das kein Versagen. Jedes Mal, wenn du es merkst, und zurückkommst, übst du Konzentration.",
+"heard": "Ein Tipp, wenn der Kopf wandert, ist das kein Versagen.  Jedes Mal, wenn du es merkst und zurückkommst, übst du Konzentration.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.83
+},
+"6d192582": {
+"text": "Bemerke fünf Dinge, die du spüren kannst. Deine Füße auf dem Boden. Deine Hände. Die Luft. Deine Kleidung. Deinen Atem.",
+"heard": "Bemerke fünf Dinge, die du spüren kannst.  Deine Füße auf dem Boden, deine Hände, die Luft, deine Kleidung, deinen Atem.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.0
 }
 }

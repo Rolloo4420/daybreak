@@ -19,5 +19,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.48
+},
+"313c6e03": {
+"text": "Fíjate en las manos. Fíjate en la mandíbula. ¿Hay algo un poquito más blando que hace unos minutos? No hace falta que sea un gran cambio.",
+"heard": "Fíjate en las manos, fíjate en la mandíbula, hay algo un poquito más blando que hace unos minutos, no hace falta que sea un gran cambio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.97
+},
+"75a827d1": {
+"text": "En algún punto, el tren entra en un túnel largo. El sonido cambia, más grave, más redondo, como si te envolviera una manta de sonido.",
+"heard": "En algún punto, el tren entra en un túnel largo, el sonido cambia, más grave, más redondo, como si te envolviera una manta de sonido.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.78
+},
+"4ac9bb37": {
+"text": "Si hay aburrimiento, nota cómo se siente el aburrimiento. Si hay inquietud, nótala también. Y luego, la siguiente respiración.",
+"heard": "Si hay aburrimiento, nota cómo se siente el aburrimiento.  Si hay inquietud, nótala también.  Y luego la siguiente respiración.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.71
+},
+"52d027c1": {
+"text": "Pie derecho... los dedos... la planta... el talón... el tobillo... la pantorrilla... la rodilla... el muslo... la cadera.",
+"heard": "Pie derecho, los dedos, la planta, el talón, el tobillo, la pantorrilla, la rodilla, el muslo, la cadera.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.96
 }
 }

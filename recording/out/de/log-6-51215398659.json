@@ -1,0 +1,23 @@
+{
+"e14dbcbd": {
+"text": "Das Licht dreht sich weiter über ihrem Kopf, mit einem leisen, stetigen Summen. Das Geräusch ist so vertraut, dass es sich anfühlt wie ein Wiegenlied.",
+"heard": "Das Licht dreht sich weiter über ihrem Kopf, mit einem leisen, stetigen Summen.  Das Geräusch ist so vertraut, dass es sich anfühlt wie ein Wiegenglied.",
+"wrong": 0.008,
+"seed": 1,
+"sec": 8.73
+},
+"44af76ea": {
+"text": "Hinter dem Teich liegt ein kleiner Obstgarten. Alte Apfelbäume, mit gewundenen Ästen, und Blättern, die flüstern, wenn der Wind hindurchgeht.",
+"heard": "Hinter dem Teich liegt ein kleiner Obstgarten.  Alte Apfelbäume mit gewundenen Ästen und Blättern, die flüstern, wenn der Wind hindurch geht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.4
+},
+"5482d578": {
+"text": "Dein Kopf wird wandern. Studien deuten darauf hin, dass er das fast die Hälfte unserer wachen Zeit tut. Es zu bemerken, ist die Übung.",
+"heard": "Dein Kopf wird wandern. Studien deuten darauf hin, dass er das fast die Hälfte unserer wachen Zeit tut.  Es zu bemerken ist die Übung.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.32
+}
+}

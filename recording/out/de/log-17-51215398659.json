@@ -26,5 +26,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.19
+},
+"37350a59": {
+"text": "Du trinkst die Milch langsam. Sie wärmt dich von innen. Der Keks schmeckt nach Butter und ein wenig Zimt.",
+"heard": "Du trinkst die Milch langsam. Sie wärmt dich von innen.  Der Keks schmeckt nach Butter und ein wenig Zimt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.86
+},
+"7af0f758": {
+"text": "Schau dich um, und finde fünf Dinge, die du sehen kannst. Benenne sie langsam, eins nach dem anderen.",
+"heard": "Schau dich um und finde fünf Dinge, die du sehen kannst.  Benenne sie langsam, eins nach dem anderen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.75
+},
+"1385f505": {
+"text": "Spür, wie diese Schwere in die Waden wandert, und in die Knie. Du musst jetzt nichts mehr halten.",
+"heard": "Spür, wie diese Schwere in die Waden wandert und in die Knie. Du musst jetzt nichts mehr halten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.54
+},
+"b7722895": {
+"text": "Dein Atem ist seit deinem allerersten Augenblick bei dir. Zu ihm kannst du immer zurückkommen.",
+"heard": "Dein Atem ist seit deinem allerersten Augenblick bei dir. Zu ihm kannst du immer zurückkommen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.77
+},
+"f8be851c": {
+"text": "Was würde den Tag heute schön machen, auch nur ein wenig? Halt diesen Gedanken ganz sanft.",
+"heard": "Was würde den Tag heute schön machen? Auch nur ein wenig. Halt diesen Gedanken ganz sanft.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.6
+},
+"bdd0f168": {
+"text": "Willkommen zu Tag sechs auf deinem Weg zum Meditieren. Heute geht es um Freundlichkeit.",
+"heard": "Willkommen zu Tag 6 auf deinem Weg zum Meditieren. Heute geht es um Freundlichkeit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.79
 }
 }

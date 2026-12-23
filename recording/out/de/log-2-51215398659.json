@@ -215,5 +215,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.33
+},
+"fe5d0636": {
+"text": "Hallo, Tamer.",
+"heard": "Hallo, Tamer!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.33
+},
+"a462aa21": {
+"text": "Hallo, Anna.",
+"heard": "Hallo Anna!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.17
+},
+"d7a45358": {
+"text": "Und aus.",
+"heard": "Und aus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.24
 }
 }

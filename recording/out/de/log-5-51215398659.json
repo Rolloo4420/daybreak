@@ -131,5 +131,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.07
+},
+"d416247a": {
+"text": "Heute weiten wir die Aufmerksamkeit auf den ganzen Körper.",
+"heard": "Heute weiten wir die Aufmerksamkeit auf den ganzen Körper.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.4
+},
+"638c2719": {
+"text": "Ich habe, was ich brauche, um diesem Tag zu begegnen.",
+"heard": "Ich habe, was ich brauche, um diesem Tag zu begegnen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.07
+},
+"f15d998a": {
+"text": "Das warst du. Derselbe Mensch, der jetzt hier ist.",
+"heard": "Das warst du. Derselbe Mensch, der jetzt hier ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.2
+},
+"946a1fc0": {
+"text": "Sag dir das. Ich werde geliebt, und ich liebe.",
+"heard": "Sag dir das, ich werde geliebt und ich liebe.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 3.04
+},
+"989500b1": {
+"text": "Lass für einen Moment alles still werden.",
+"heard": "Lass für einen Moment alles still werden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.52
+},
+"9f2d9601": {
+"text": "Und lass alles hinaus, ohne Eile.",
+"heard": "Und lass alles hinaus ohne Eile.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.42
 }
 }

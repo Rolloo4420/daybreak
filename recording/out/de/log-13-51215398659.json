@@ -152,5 +152,96 @@
 "wrong": 0.025,
 "seed": 1,
 "sec": 3.21
+},
+"33a22de9": {
+"text": "Heute ist ganz neu. Noch ist nichts entschieden.",
+"heard": "Heute ist ganz neu, noch ist nichts entschieden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.54
+},
+"b6899ba2": {
+"text": "Nimm die nächste Minute so langsam wie diese.",
+"heard": "Nimm die nächste Minute so langsam wie diese.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.71
+},
+"9167bd14": {
+"text": "Dein Atem ist jetzt langsam und leicht.",
+"heard": "Dein Atem ist jetzt langsam und leicht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.56
+},
+"1faf7b9f": {
+"text": "Komm sanft zurück. Gut gemacht.",
+"heard": "Komm sanft zurück. Gut gemacht!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.28
+},
+"4ff7f573": {
+"text": "Atme ein, ruhig und fest.",
+"heard": "Atme ein, ruhig und fest.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.3
+},
+"8fa73df7": {
+"text": "Und lass sie fallen.",
+"heard": "Und lass sie fallen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.47
+},
+"ac4d65a9": {
+"text": "Guten Abend, Ahmed.",
+"heard": "Guten Abend, Ahmet.",
+"wrong": 0.067,
+"seed": 1,
+"sec": 1.63
+},
+"728de3c7": {
+"text": "Langsam wieder aus",
+"heard": "Langsam wieder aus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.29
+},
+"6573e9ce": {
+"text": "Guten Abend, Ali.",
+"heard": "Guten Abend, Ali.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.48
+},
+"68237788": {
+"text": "Hallo, Mariam.",
+"heard": "Hallo, Maria!",
+"wrong": 0.091,
+"seed": 1,
+"sec": 1.33
+},
+"95291924": {
+"text": "Hallo, Rania.",
+"heard": "Hallo Rania!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.33
+},
+"58ab426b": {
+"text": "Hallo, Emma.",
+"heard": "Hallo Emma!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.17
+},
+"59c8bd6d": {
+"text": "Hallo, Ali.",
+"heard": "Hallo Ali!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.17
 }
 }

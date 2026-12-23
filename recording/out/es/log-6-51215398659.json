@@ -5,5 +5,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.94
+},
+"6016a6ec": {
+"text": "Si aparece un pensamiento sobre mañana, no pasa nada. La mente hace eso por la noche. Puedes decirle, con suavidad, ahora no. Nos vemos por la mañana.",
+"heard": "Si aparece un pensamiento sobre mañana, no pasa nada.  La mente hace eso por la noche.  Puedes decirle con suavidad, ahora no.  Nos vemos por la mañana.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.91
+},
+"f97d7c70": {
+"text": "Ahora piensa en alguien a quien agradeces que exista. Imagina su cara. Nota qué sientes en el pecho al apreciar a esa persona.",
+"heard": "Ahora piensa en alguien a quien agradeces que exista.  Imagina su cara.  Nota qué sientes en el pecho al apreciar a esa persona.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.54
+},
+"f6cfdbfc": {
+"text": "Los estudios relacionan la práctica del amor y la amabilidad con más cariño y más emociones agradables en el día a día.",
+"heard": "Los estudios relacionan la práctica del amor y la amabilidad con más cariño y más emociones agradables en el día a día.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.24
 }
 }

@@ -1,0 +1,23 @@
+{
+"2a601727": {
+"text": "Ahora con sinceridad, y con cariño. ¿Qué hay en ti que podría estorbarte? Quizá sea el cansancio. Quizá sea mirar el teléfono. Quizá sea decirte, luego.",
+"heard": "Ahora con sinceridad y con cariño, ¿qué hay en ti que podría estorbarte?  Quizás sea el cansancio, quizás sea mirar el teléfono, quizás sea decirte, ¡Luego!",
+"wrong": 0.025,
+"seed": 1,
+"sec": 10.23
+},
+"ec5dff51": {
+"text": "La farera escribe unas palabras en su cuaderno, con letra cuidada. Viento del oeste, flojo. Mar en calma. Una barca en casa. Todo está bien.",
+"heard": "La farera escribe unas palabras en su cuaderno, con letra cuidada, viento del oeste, flojo, mar en calma, una barca en casa, todo está bien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.19
+},
+"83ad728c": {
+"text": "Después enciende la lámpara. Empieza a girar, y pasa un haz de luz cálida sobre el agua. Vuelta... y vuelta... y vuelta.",
+"heard": "Después enciende la lámpara, empieza a girar y pasa un haz de luz cálida sobre el agua, vuelta y vuelta y vuelta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.16
+}
+}

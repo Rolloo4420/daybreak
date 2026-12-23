@@ -145,5 +145,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.22
+},
+"126754c3": {
+"text": "Buenas noches, Sherif.",
+"heard": "Buenas noches, sheriff.",
+"wrong": 0.056,
+"seed": 1,
+"sec": 2.07
+},
+"4f2d71b4": {
+"text": "Buenas noches, Sofia.",
+"heard": "Buenas noches, Sofía.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.93
+},
+"e8dfae24": {
+"text": "Buenas noches, Peter.",
+"heard": "Buenas noches, Peter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.82
+},
+"aa698804": {
+"text": "Y deja que se vaya.",
+"heard": "Y deja que se vaya.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.58
+},
+"90ebf691": {
+"text": "Hola, Ibrahim.",
+"heard": "¡Hola Ibrahim!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.4
+},
+"fd45856e": {
+"text": "Hola, Laila.",
+"heard": "Hola, Laila.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.28
+},
+"87689ef6": {
+"text": "Hola, Rami.",
+"heard": "¡Hola, Rami!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.28
+},
+"f77720e7": {
+"text": "Y suelta.",
+"heard": "Y suelta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.21
 }
 }

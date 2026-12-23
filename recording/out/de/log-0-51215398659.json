@@ -194,5 +194,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.71
+},
+"b756a88e": {
+"text": "Und langsam aus.",
+"heard": "Und langsam aus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.7
+},
+"d4b3ccd3": {
+"text": "Hallo, Thomas.",
+"heard": "Hallo Thomas!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.37
+},
+"d3796e53": {
+"text": "Hallo, David.",
+"heard": "Hallo David!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.35
+},
+"98f387c1": {
+"text": "Hallo, Noah.",
+"heard": "Hallo Noah!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.25
+},
+"1c9247bd": {
+"text": "Atme ein",
+"heard": "Atme ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 0.96
 }
 }

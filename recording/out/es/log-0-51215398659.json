@@ -54,5 +54,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.65
+},
+"2cc8f187": {
+"text": "Si te has perdido en los pensamientos, es una práctica perfecta. Vuelve una vez más.",
+"heard": "Si te has perdido en los pensamientos, es una práctica perfecta.  Vuelve una vez más.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.28
+},
+"71808eb6": {
+"text": "Empieza a respirar más hondo. Mueve despacio los dedos de las manos y de los pies.",
+"heard": "Empieza a respirar más hondo, mueve despacio los dedos de las manos y de los pies.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.02
+},
+"74d7bf1f": {
+"text": "Te doy la bienvenida a esta meditación guiada para dejarte llevar por el sueño.",
+"heard": "Te doy la bienvenida a esta meditación guiada para dejarte llevar por el sueño.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.38
+},
+"961a86b4": {
+"text": "Siente el espacio claro y tranquilo entre una respiración y la siguiente.",
+"heard": "Siente el espacio claro y tranquilo entre una respiración y la siguiente.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.18
 }
 }

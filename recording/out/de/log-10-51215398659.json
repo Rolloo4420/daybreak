@@ -75,5 +75,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.97
+},
+"d387acac": {
+"text": "Eine Sache, die du schmecken kannst. Oder spür einfach, wie deine Zunge im Mund ruht.",
+"heard": "Eine Sache, die du schmecken kannst.  Oder spür einfach, wie deine Zunge im Mund ruht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.23
+},
+"dacce87b": {
+"text": "Ein Tipp. Du musst deinen Atem nicht verändern. Ihn einfach zu spüren, ist genug.",
+"heard": "Ein Tipp, du musst deinen Atem nicht verändern.  Ihn einfach zu spüren ist genug.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.69
+},
+"7bda20ba": {
+"text": "Willkommen zu dieser geführten Meditation, die dich in den Moment zurückholt.",
+"heard": "Willkommen zu dieser geführten Meditation, die dich in den Moment zurückholt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.44
+},
+"1fff8165": {
+"text": "Du kannst den Tag jetzt loslassen. Er ist vorbei, und du hast genug getan.",
+"heard": "Du kannst den Tag jetzt loslassen.  Er ist vorbei und du hast genug getan.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.65
 }
 }

@@ -19,5 +19,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.91
+},
+"30f30b3c": {
+"text": "Quizá fue un buen día. Quizá fue largo, y un poco pesado. Sea como sea, ya ha terminado, y nadie te pide nada más.",
+"heard": "Quizá fue un buen día, quizá fue largo y un poco pesado, sea como sea, ya ha terminado y nadie te pide nada más.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.99
+},
+"f37e318c": {
+"text": "Sigue a tu propio ritmo. Es la espiración larga la que le dice a tu sistema nervioso que no hay peligro.",
+"heard": "Sigue a tu propio ritmo, es la inspiración larga la que le dice a tu sistema nervioso que no hay peligro.",
+"wrong": 0.024,
+"seed": 1,
+"sec": 6.22
+},
+"5002eecf": {
+"text": "Hoy practicamos la amabilidad. Los estudios muestran que puede mejorar el ánimo y reducir el estrés.",
+"heard": "Hoy practicamos la amabilidad, los estudios muestran que puede mejorar el ánimo y reducir el estrés.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.18
+},
+"63f119b9": {
+"text": "Otra vez. Inspira a fondo por la nariz... un sorbo más de aire... y un suspiro largo y lento.",
+"heard": "Otra vez, inspira a fondo por la nariz, un sorbo más de aire y un suspiro largo y lento.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.72
+},
+"af09c404": {
+"text": "Deja que la respiración sea tu ancla. Los pensamientos pueden pasar, como barcos en un río.",
+"heard": "Deja que la respiración sea tu ancla, los pensamientos pueden pasar como barcos en un río.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.99
+},
+"b7722895": {
+"text": "Tu respiración te acompaña desde tu primer instante. Es una buena amiga a la que volver.",
+"heard": "Tu respiración te acompaña desde tu primer instante, es una buena amiga a la que volver.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.13
 }
 }

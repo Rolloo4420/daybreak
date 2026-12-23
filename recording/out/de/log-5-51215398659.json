@@ -222,5 +222,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.33
+},
+"13fadf57": {
+"text": "Hallo, Nour.",
+"heard": "Hallo nur!",
+"wrong": 0.111,
+"seed": 1,
+"sec": 1.17
+},
+"c36be123": {
+"text": "Hallo, Rana.",
+"heard": "Hallo Rana!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.33
+},
+"712f3627": {
+"text": "Mehr.",
+"heard": "mehr.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 0.97
 }
 }

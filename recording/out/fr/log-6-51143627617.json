@@ -1,0 +1,373 @@
+{
+"1b97f764": {
+"text": "La gardienne du phare suit ce sentier chaque soir, à cette heure-ci. Elle n'est pas pressée. Elle s'arrête pour regarder une mouette se poser sur un piquet, et glisser sa tête sous son aile.",
+"heard": "La gardienne du phare suit ce sentier chaque soir.  À cette heure-ci, elle n'est pas pressée.  Elle s'arrête pour regarder une mouette se poser sur un piquet  et glisser sa tête sous son aile.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 19.92
+},
+"c235c37d": {
+"text": "Si tu peux, pense à quelqu'un d'un peu difficile. Pas la personne la plus dure. Juste quelqu'un qui te met à l'épreuve. Que tu sois en sécurité. Que tu trouves la paix.",
+"heard": "Si tu peux, pense à quelqu'un d'un peu difficile, pas la personne la plus dure, juste quelqu'un qui te met à l'épreuve.  Que tu sois en sécurité, que tu trouves la paix.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 17.46
+},
+"55524b07": {
+"text": "Si ça te paraît étrange, tu ne fais rien de travers. La plupart d'entre nous ont des années d'entraînement avec l'autre voix, et presque aucune avec celle-ci.",
+"heard": "Si ça te paraît étrange, tu ne fais rien de travers.  La plupart d'entre nous ont des années d'entraînement avec l'autre voix,  et presque aucune avec celle-ci.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.23
+},
+"76c2d14d": {
+"text": "Mais tu n'as pas besoin de rester en éveil pour voir le chemin. Le conducteur connaît le chemin. Les rails connaissent le chemin. Tu peux lâcher prise.",
+"heard": "Mais tu n'as pas besoin de rester en éveil pour voir le chemin.  Le conducteur connaît le chemin.  Les rails connaissent le chemin.  Tu peux lâcher prise.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.73
+},
+"ac9be3c4": {
+"text": "Maintenant, chaque fois qu'une pensée apparaît, donne-lui un nom en silence. Réflexion. Projet. Souvenir. Inquiétude. Puis reviens au souffle.",
+"heard": "Maintenant, chaque fois qu'une pensée apparaît, donne-lui un nom en silence.  Réflexion, projet, souvenir, inquiétude, puis revient au souffle.",
+"wrong": 0.009,
+"seed": 1,
+"sec": 17.36
+},
+"88122f13": {
+"text": "Tu penses à l'endroit où va le train. Une ville au bord d'un lac, où demain t'attendront du pain frais et du café, et le bruit des bateaux.",
+"heard": "Tu penses à l'endroit où va le train, une ville au bord d'un lac où demain t'attendront du pain frais et du café et le bruit des bateaux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.06
+},
+"1c22d73e": {
+"text": "Lentement, commence à respirer plus profondément. Bouge les doigts et les orteils. Roule sur le côté, et prends ton temps pour revenir.",
+"heard": "Lentement, commence à respirer plus profondément, bouge les doigts et les orteils, roule sur le côté et prends ton temps pour revenir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.12
+},
+"f142df11": {
+"text": "Pense à un moment récent où tu t'es parlé avec dureté. Pas le pire. Juste un moment ordinaire où cette voix critique a parlé fort.",
+"heard": "Pense à un moment récent où tu t'es parlé avec dureté, pas le pire.  Juste un moment ordinaire où cette voix critique a parlé fort.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.71
+},
+"d96b972e": {
+"text": "Chaque fois que tu remarques que l'esprit s'est échappé et que tu le ramènes, tu renforces ta concentration, comme un muscle.",
+"heard": "Chaque fois que tu remarques que l'esprit s'est échappé et que tu le ramènes,  tu renforces ta concentration comme un muscle.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.68
+},
+"ec75ebe4": {
+"text": "Commence par le sommet de la tête. Laisse descendre ton attention, lentement. Le front. La mâchoire. Le cou. Les épaules.",
+"heard": "Commence par le sommet de la tête.  Laisse descendre ton attention lentement.  Le front, la mâchoire, le cou, les épaules.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.27
+},
+"4d3899d1": {
+"text": "La respiration qu'on va utiliser a deux temps pour inspirer, et un long temps pour expirer. Je te guide à chaque fois.",
+"heard": "La respiration qu'on va utiliser a deux temps pour inspirer et un long temps pour expirer.  Je te guide à chaque fois.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.4
+},
+"889b66ec": {
+"text": "C'est une chaude nuit d'été. Tu es devant un petit portail en bois, peint en vert, avec un petit loquet de cuivre.",
+"heard": "C'est une chaude nuit d'été.  Tu es devant un petit portail en bois peint en verre,  avec un petit loquet de cuivre.",
+"wrong": 0.023,
+"seed": 1,
+"sec": 11.59
+},
+"be767700": {
+"text": "Si des larmes viennent, laisse-les venir. Si rien ne vient, c'est bien aussi. Le chagrin ne suit aucune règle.",
+"heard": "Si des larmes viennent, laisse-les venir.  Si rien ne vient, c'est bien aussi.  Le chagrin ne suit aucune règle.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.08
+},
+"d70fa9c8": {
+"text": "Tes cuisses. Tes hanches. Remarque comme le lit te porte, entièrement. Tu peux lui confier tout ton poids.",
+"heard": "Tes cuisses, tes hanches, à la marque, comme le lit te porte, entièrement, tu peux lui confier tout ton poids.",
+"wrong": 0.036,
+"seed": 1,
+"sec": 12.99
+},
+"4fabd39e": {
+"text": "La journée est finie. Trouve une position confortable, assise ou allongée, et laisse tes yeux se fermer.",
+"heard": "La journée est finie.  Trouve une position confortable, assise ou allongée, et laisse tes yeux se fermer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.24
+},
+"c6b71536": {
+"text": "Tu n'as pas besoin d'aller mieux à la fin. Il n'y a rien à réussir. On va juste faire un peu de place.",
+"heard": "Tu n'as pas besoin d'aller mieux à la fin.  Il n'y a rien à réussir.  On va juste faire un peu de place.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.19
+},
+"1d203d0d": {
+"text": "Quand ton esprit s'emballe, tes sens peuvent te ramener. Pour cet exercice, garde les yeux ouverts.",
+"heard": "Quand ton esprit s'emballe, tes sens peuvent te ramener.  Pour cet exercice, garde les yeux ouverts.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.51
+},
+"d22db4f8": {
+"text": "T'ancrer dans tes sens te ramène au présent, là où les choses sont souvent plus faciles à gérer.",
+"heard": "T'ancrer dans tes sens, te ramener au présent, là où les choses sont souvent plus faciles à gérer.",
+"wrong": 0.013,
+"seed": 1,
+"sec": 8.87
+},
+"c5f47803": {
+"text": "Tu n'as pas à traverser tous les jours. Seulement celui-ci. Et au fond, seulement ce souffle.",
+"heard": "Tu n'as pas à traverser tous les jours, seulement celui-ci est au fond, seulement ce souffle.",
+"wrong": 0.014,
+"seed": 1,
+"sec": 9.03
+},
+"0e54647c": {
+"text": "Un adulte a besoin d'environ sept à neuf heures de sommeil. Ce soir, tu te fais ce cadeau.",
+"heard": "Un adulte a besoin d'environ sept à neuf heures de sommeil.  Ce soir, tu te fais ce cadeau.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.76
+},
+"1385f505": {
+"text": "Sens cette lourdeur gagner tes mollets, puis tes genoux. Il n'y a plus rien à soutenir.",
+"heard": "Sans cette lourdeur gagner tes mollets, puis tes genoux, il n'y a plus rien à soutenir.",
+"wrong": 0.015,
+"seed": 1,
+"sec": 8.56
+},
+"2cc8f187": {
+"text": "Si tes pensées t'ont emporté, c'est un entraînement parfait. Reviens encore une fois.",
+"heard": "Si tes pensées t'ont emporté, c'est un entraînement parfait, reviens encore une fois.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.26
+},
+"9dab0a21": {
+"text": "Dehors, le ciel est devenu bleu profond. Le dernier rose s'est effacé dans la mer.",
+"heard": "De Hoare, le ciel est devenu bleu profond.  Le dernier rose s'est effacé dans la mer.",
+"wrong": 0.031,
+"seed": 1,
+"sec": 10.63
+},
+"b0cac105": {
+"text": "Ouvre lentement les yeux. Emporte cette sensation d'avoir assez dans ta journée.",
+"heard": "Ouvre lentement les yeux.  Emporte cette sensation d'avoir assez dans ta journée.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.59
+},
+"5c75eea9": {
+"text": "Tout avance, doucement, sans aucun effort de ta part. Tu n'as qu'à te reposer.",
+"heard": "Tout avance, doucement, sans aucun effort de ta part.  Tu n'as qu'à te reposer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.31
+},
+"74870046": {
+"text": "Maintenant, laisse tomber le compte. Reste là, en éveil, sans rien à faire.",
+"heard": "Maintenant, laisse tomber le conte.  Reste là, en éveil, sans rien à faire.",
+"wrong": 0.034,
+"seed": 1,
+"sec": 9.36
+},
+"97f826fb": {
+"text": "Bienvenue dans cette méditation guidée, pour les moments où tout déborde.",
+"heard": "Bienvenue dans cette méditation guidée pour les moments où tout déborde.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.21
+},
+"88d016f3": {
+"text": "Le soir est plus lent que la journée. Laisse-toi avancer à sa vitesse.",
+"heard": "Le soir est plus lent que la journée.  Laisse-toi avancer à sa vitesse.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.35
+},
+"d345e20a": {
+"text": "Que cette journée commence dans le calme, pas dans la précipitation.",
+"heard": "Que cette journée commence dans le calme, pas dans la précipitation.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.99
+},
+"8622db7b": {
+"text": "Encore deux ou trois. Laisse tomber les épaules à chaque soupir.",
+"heard": "Encore deux ou trois.  Laisse tomber les épaules à chaque soupir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.11
+},
+"d6c41528": {
+"text": "Bienvenue dans cette méditation guidée, pour ralentir le soir.",
+"heard": "Bienvenue dans cette méditation guidée pour ralentir le soir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.44
+},
+"c991d2c6": {
+"text": "Aujourd'hui, on apprend à connaître un peu mieux le souffle.",
+"heard": "Aujourd'hui, on apprend à connaître un peu mieux le souffle.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.57
+},
+"09e860be": {
+"text": "Sens ta respiration qui monte, et qui descend, doucement.",
+"heard": "sens ta respiration qui monte et qui descend doucement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.95
+},
+"c3cf21db": {
+"text": "Dis-toi ceci. Je suis stable, et mon esprit est clair.",
+"heard": "Dis-toi ceci, je suis stable et mon esprit est clair.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 6.81
+},
+"638c2719": {
+"text": "J'ai ce qu'il me faut pour accueillir cette journée.",
+"heard": "J'ai ce qu'il me faut pour accueillir cette journée.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.81
+},
+"2825dac9": {
+"text": "Dis-toi ceci. Je sais trouver mon propre calme.",
+"heard": "Dis-toi ceci, je sais trouver mon propre calme.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.83
+},
+"4e8f8c61": {
+"text": "Repose-toi ici, en respirant naturellement.",
+"heard": "Repose-toi ici, en respirant naturellement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.88
+},
+"6deb8303": {
+"text": "Inspire, et laisse ta poitrine s'ouvrir.",
+"heard": "Inspire et laisse ta poitrine s'ouvrir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.24
+},
+"5b8a7f3b": {
+"text": "C'est très bien. Deux jours de suite.",
+"heard": "C'est très bien.  Deux jours de suite.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.53
+},
+"189b9c53": {
+"text": "Ton histoire commence maintenant.",
+"heard": "Ton histoire commence maintenant.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.56
+},
+"c5576c7c": {
+"text": "Ouvre les yeux. On commence.",
+"heard": "Ouvre les yeux.  On commence.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.91
+},
+"86b2233f": {
+"text": "Inspire par le nez.",
+"heard": "Inspire par le nez.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.0
+},
+"153e6cd3": {
+"text": "Bonsoir, Hussein.",
+"heard": "Bonsoir, Hussein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.76
+},
+"ba447a39": {
+"text": "Bonjour, Hassan.",
+"heard": "Bonjour Hassan",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.76
+},
+"37191923": {
+"text": "Bonjour, Maria.",
+"heard": "Bonjour Maria",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.99
+},
+"52ac44a9": {
+"text": "Bonjour, Lucas.",
+"heard": "Bonjour, Lucas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.42
+},
+"bcb1fbc8": {
+"text": "Bonsoir, David.",
+"heard": "Bonsoir David",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.29
+},
+"4f2d71b4": {
+"text": "Bonsoir, Sofia.",
+"heard": "Bonsoir, Sophia.",
+"wrong": 0.167,
+"seed": 1,
+"sec": 2.88
+},
+"58ab426b": {
+"text": "Bonjour, Emma.",
+"heard": "Bonjour Emma.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.94
+},
+"d4faafd5": {
+"text": "Bonjour, Nora.",
+"heard": "Bonjour Nora.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.99
+},
+"7a286751": {
+"text": "Bonsoir, John.",
+"heard": "Bonsoir, John.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.88
+},
+"59c8bd6d": {
+"text": "Bonjour, Ali.",
+"heard": "Bonjour, Ali.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.63
+},
+"d7a45358": {
+"text": "Et expire.",
+"heard": "et expire",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.28
+}
+}

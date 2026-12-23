@@ -26,5 +26,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.28
+},
+"aa933249": {
+"text": "A los dos lados se alzan bosques de pinos, oscuros y quietos. Los árboles son altos y están muy juntos, y huelen a resina y a lluvia.",
+"heard": "A los dos lados se alzan bosques de pinos, oscuros y quietos.  Los árboles son altos y están muy juntos y huelen a resina y a lluvia.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.58
+},
+"ccb305f6": {
+"text": "Limpia la gran lente de cristal con un paño suave, en círculos lentos. Brilla un poco con la última luz del día, como la miel.",
+"heard": "Limpia la gran lente de cristal con un paño suave en círculos lentos.  Brilla un poco con la última luz del día como la miel.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.55
+},
+"ee150cfa": {
+"text": "Un consejo. Si mantener el aire te resulta incómodo, mantenlo menos tiempo. Lo que importa es ir despacio y sin esfuerzo.",
+"heard": "Un consejo, si mantener el aire te resulta incómodo,  mántenlo menos tiempo.  Lo que importa es ir despacio y sin esfuerzo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.02
+},
+"e14dbcbd": {
+"text": "La luz sigue girando sobre su cabeza, con un zumbido suave y constante. Es un sonido tan conocido que parece una nana.",
+"heard": "La luz sigue girando sobre su cabeza con un zumbido suave y constante.  Es un sonido tan conocido que parece una nana.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.59
+},
+"38d632d9": {
+"text": "La luz de la mañana ayuda a poner en hora tu reloj interno para todo el día. Más tarde, sal unos minutos si puedes.",
+"heard": "La luz de la mañana ayuda a poner en hora tu reloj interno para todo el día.  Más tarde, sal unos minutos si puedes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.11
+},
+"19d1fbf7": {
+"text": "Un consejo. Imaginar qué podría estorbarte, y decidir qué harás, hace que un objetivo sea más fácil de alcanzar.",
+"heard": "Un consejo, imaginar qué podría estorbarte y decidir qué harás, hace que un objetivo sea más fácil de alcanzar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.66
 }
 }

@@ -222,5 +222,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.92
+},
+"47f35c5d": {
+"text": "Und wieder ein",
+"heard": "Und wieder ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.15
+},
+"76f203c8": {
+"text": "Hallo, Chris.",
+"heard": "Hallo Chris!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.17
+},
+"46acef21": {
+"text": "Hallo, Hana.",
+"heard": "Hallo Hana!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.33
+},
+"0660deee": {
+"text": "Hallo, Mai.",
+"heard": "Hallo Mai!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.17
 }
 }

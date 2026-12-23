@@ -12,5 +12,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.64
+},
+"ec5dff51": {
+"text": "Die Wärterin schreibt ein paar Worte in ihr Logbuch, in sorgfältiger Schrift. Wind aus Westen, schwach. See ruhig. Ein Boot zu Hause. Alles ist gut.",
+"heard": "Die Wärterin schreibt ein paar Worte in ihr Logbuch, in sorgfältiger Schrift.  Wind aus Westen, schwach, seeruhig, ein Boot zu Hause. Alles ist gut.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.3
+},
+"3f2d2a30": {
+"text": "Wir atmen auf vier ein, halten auf sieben, und atmen langsam auf acht aus. Langes Ausatmen sagt deinem Körper, dass er sich entspannen darf.",
+"heard": "Wir atmen auf 4 ein, halten auf 7 und atmen langsam auf 8 aus.  Langes Ausatmen sagt deinem Körper, dass er sich entspannen darf.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.27
+},
+"0188fdb1": {
+"text": "Beim Meditieren geht es nicht darum, den Kopf zu leeren. Du übst einfach, in den jetzigen Moment zurückzukommen.",
+"heard": "Beim Meditieren geht es nicht darum, den Kopf zu leeren.  Du übst einfach, in den jetzigen Moment zurückzukommen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.4
 }
 }

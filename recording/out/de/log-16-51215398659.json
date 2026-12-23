@@ -138,5 +138,96 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.05
+},
+"9196e70d": {
+"text": "Sag dir das. Ich bin hier, und es geht mir gut.",
+"heard": "Sagt dir das? Ich bin hier und es geht mir gut.",
+"wrong": 0.029,
+"seed": 1,
+"sec": 3.23
+},
+"2e895a91": {
+"text": "Genau hier. Genau jetzt. Nur dieser Atemzug.",
+"heard": "Genau hier, genau jetzt, nur dieser Atemzug.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.87
+},
+"64ce28fe": {
+"text": "Atme tiefer ein, und öffne die Augen.",
+"heard": "Atme tiefer ein und öffne die Augen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.71
+},
+"42554842": {
+"text": "Noch ein kleiner Schluck Luft.",
+"heard": "Noch ein kleiner Schluck Luft.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.78
+},
+"928708c4": {
+"text": "Atme durch die Nase ein.",
+"heard": "Atme durch die Nase ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.05
+},
+"e1952bb4": {
+"text": "Guten Abend, Hassan.",
+"heard": "Guten Abend, Hassan.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.64
+},
+"c6ba8926": {
+"text": "Guten Abend, James.",
+"heard": "Guten Abend, James.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.56
+},
+"7b1fbae2": {
+"text": "Guten Abend, Emma.",
+"heard": "Guten Abend, Emma.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.48
+},
+"d3d67255": {
+"text": "Guten Abend, Mai.",
+"heard": "Guten Abend, Mai!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.43
+},
+"8d7898d2": {
+"text": "Hallo, Daniel.",
+"heard": "Hallo Daniel!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.31
+},
+"b54b6988": {
+"text": "Hallo, Tarek.",
+"heard": "Hallo Tarek!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.32
+},
+"7eafbe5a": {
+"text": "Und lass los",
+"heard": "Und lass los!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.31
+},
+"81fae550": {
+"text": "Gute Nacht.",
+"heard": "Gute Nacht!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.16
 }
 }

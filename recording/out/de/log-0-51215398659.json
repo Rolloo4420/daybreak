@@ -33,5 +33,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.87
+},
+"6523e54c": {
+"text": "Wir atmen im Quadrat. Ein auf vier. Halten auf vier. Aus auf vier. Halten auf vier. Folge dem Kreis.",
+"heard": "Wir atmen im Quadrat.  Ein auf vier, halten auf vier.  Aus auf vier, halten auf vier.  Folge dem Kreis.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.15
+},
+"c1773798": {
+"text": "Lass deinen Atem wieder normal werden. Spür, wie du dich jetzt fühlst, verglichen mit dem Anfang.",
+"heard": "Lass deinen Atem wieder normal werden.  Spür, wie du dich jetzt fühlst, verglichen mit dem Anfang.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.71
+},
+"40c2f1cf": {
+"text": "Lass alle Bilder gehen. Ruh in einfacher Aufmerksamkeit. Nichts zu tun. Nichts zu reparieren.",
+"heard": "Lass alle Bilder gehen. Ruhe in einfacher Aufmerksamkeit.  Nichts zu tun. Nichts zu reparieren.",
+"wrong": 0.013,
+"seed": 1,
+"sec": 6.1
+},
+"5c75eea9": {
+"text": "Alles bewegt sich vorwärts, ganz sanft, ohne dass du etwas tun musst. Du musst nur ruhen.",
+"heard": "Alles bewegt sich vorwärts, ganz sanft, ohne dass du etwas tun musst.  Du musst nur ruhen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.92
+},
+"07f1fd6f": {
+"text": "Deine Gedanken können vorauslaufen, aber dein Körper ist immer hier. Gehen wir zu ihm.",
+"heard": "Deine Gedanken können vorauslaufen, aber dein Körper ist immer hier.  Gehen wir zu ihm.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.44
+},
+"c239d2cf": {
+"text": "Mögest du glücklich sein. Möge es dir gut gehen. Mögest du mit Leichtigkeit leben.",
+"heard": "Mögest du glücklich sein, möge es dir gut gehen, mögest du mit Leichtigkeit leben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.11
+},
+"adb50f92": {
+"text": "Gut. Du brauchst jetzt nichts mehr mit deinem Atem zu tun. Er weiß, wie es geht.",
+"heard": "Gut, du brauchst jetzt nichts mehr mit deinem Atem zu tun.  Er weiß, wie es geht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.02
+},
+"9a22a112": {
+"text": "Willkommen zu dieser geführten Meditation, in der du einen guten Tag planst.",
+"heard": "Willkommen zu dieser geführten Meditation, in der du einen guten Tag planst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.31
 }
 }

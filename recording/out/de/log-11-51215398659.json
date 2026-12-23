@@ -47,5 +47,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.0
+},
+"28266a52": {
+"text": "Entspann dich, und lass dich von den Klängen tragen. Sie werden langsam leiser, wenn die Zeit zu Ende geht.",
+"heard": "Entspann dich und lass dich von den Klängen tragen. Sie werden langsam leiser, wenn die Zeit zu Ende geht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.58
+},
+"144c179b": {
+"text": "Sag dir das. Ich darf nervös sein, und es trotzdem gut machen. Ich habe schon schwere Dinge geschafft.",
+"heard": "Sagt ihr das? Ich darf nervös sein und es trotzdem gut machen.  Ich habe schon schwere Dinge geschafft.",
+"wrong": 0.025,
+"seed": 1,
+"sec": 5.79
+},
+"b9dcbc72": {
+"text": "Ein Tipp. Wenn dein Kopf voll ist, hör auf die kleinen Dinge. Die Blätter, das Wasser, die Grillen.",
+"heard": "Ein Tipp, wenn dein Kopf voll ist, hör auf die kleinen Dinge.  Die Blätter, das Wasser, die Grillen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.36
 }
 }

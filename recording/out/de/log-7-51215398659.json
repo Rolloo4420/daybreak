@@ -54,5 +54,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.34
+},
+"20f913af": {
+"text": "Ein Tipp. Dein Körper kennt diesen Atem schon. Es ist der tiefe Seufzer, der ganz von allein kommt.",
+"heard": "Ein Tipp, dein Körper kennt diesen Atem schon. Es ist der tiefe Seufzer, der ganz von allein kommt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.33
+},
+"f37e318c": {
+"text": "Mach in deinem Tempo weiter. Das lange Ausatmen sagt deinem Nervensystem, dass alles sicher ist.",
+"heard": "Mach in deinem Tempo weiter. Das lange Ausatmen sagt deinem Nervensystem, dass alles sicher ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.01
+},
+"cfbf972e": {
+"text": "Du bist der Mensch, der die Gedanken bemerkt. Ruh dich in dieser stillen Aufmerksamkeit aus.",
+"heard": "Du bist der Mensch, der die Gedanken bemerkt.  Ruhe dich in dieser stillen Aufmerksamkeit aus.",
+"wrong": 0.013,
+"seed": 1,
+"sec": 5.56
+},
+"d80807d9": {
+"text": "Ein Tipp. Je genauer du weißt, wofür du dankbar bist, desto leichter kannst du es fühlen.",
+"heard": "Ein Tipp, je genauer du weißt, wofür du dankbar bist, desto leichter kannst du es fühlen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.28
+},
+"6919bbc4": {
+"text": "Da kommt etwas auf dich zu, und ein Teil von dir ist nicht sicher, ob du es schaffst.",
+"heard": "Da kommt etwas auf dich zu und ein Teil von dir ist nicht sicher, ob du es schaffst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.49
 }
 }

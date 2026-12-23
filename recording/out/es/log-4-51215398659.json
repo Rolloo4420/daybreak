@@ -1,0 +1,37 @@
+{
+"c235c37d": {
+"text": "Si puedes, piensa en alguien un poco difícil. No la persona más difícil. Solo alguien que te cuesta. Que no te falte protección. Que encuentres la paz.",
+"heard": "Si puedes, piensa en alguien un poco difícil, no la persona más difícil,  solo alguien que te cuesta, que no te falte protección, que encuentres la paz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.49
+},
+"91001cd5": {
+"text": "Suena un silbato, largo y grave. Y entonces el tren empieza a moverse. Con suavidad al principio. Una pequeña sacudida, y luego se desliza.",
+"heard": "Suena un silbato largo y grave y entonces el tren empieza a moverse con suavidad al principio, una pequeña sacudida y luego se desliza.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.18
+},
+"ee59a6a1": {
+"text": "¿Dónde está tu mente ahora? Si se ha ido, estupendo. Te has dado cuenta. El momento en que te das cuenta, ese es el ejercicio.",
+"heard": "¿Dónde está tu mente ahora? Si se ha ido, estupendo, te has dado cuenta.  El momento en que te das cuenta, ese es el ejercicio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.83
+},
+"ae383897": {
+"text": "Un pequeño dato. Una espiración larga calma el corazón con suavidad. Una inspiración completa te despierta con suavidad.",
+"heard": "Un pequeño dato, una inspiración larga calma el corazón con suavidad, una inspiración completa te despierta con suavidad.",
+"wrong": 0.02,
+"seed": 1,
+"sec": 8.02
+},
+"248f5b90": {
+"text": "Sigue con este ritmo por tu cuenta unas cuantas veces. Dos inspiraciones, una larga espiración. Sin prisa.",
+"heard": "Sigue con este ritmo por tu cuenta unas cuantas veces, dos inspiraciones, una larga expiración, sin prisa.",
+"wrong": 0.012,
+"seed": 1,
+"sec": 7.19
+}
+}

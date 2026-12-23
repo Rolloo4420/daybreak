@@ -1,0 +1,23 @@
+{
+"df9d9baf": {
+"text": "Primero, reconoce. ¿Qué hay aquí ahora? Quizá sea preocupación, o tristeza, o frustración. Solo ponle nombre, con suavidad. Esto es preocupación. Esto es tristeza.",
+"heard": "Primero, reconoce qué hay aquí ahora.  Quizás sea preocupación o tristeza o frustración.  Solo ponle nombre con suavidad.  Esto es preocupación.  Esto es tristeza.",
+"wrong": 0.008,
+"seed": 1,
+"sec": 11.9
+},
+"627e3f6e": {
+"text": "Te sientas junto a la ventana y miras cómo las gotas de lluvia hacen carreras por el cristal. Una se une a otra, y bajan las dos.",
+"heard": "Te sientas junto a la ventana y miras cómo las gotas de lluvia hacen carreras por el cristal.  Una se une a otra y bajan las dos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.06
+},
+"eab4db77": {
+"text": "Llaman con suavidad a la puerta. Un empleado amable te trae una taza de leche caliente con miel, y una galletita en un plato.",
+"heard": "Llaman con suavidad a la puerta.  Un empleado amable te trae una taza de leche caliente con miel y una galletita en un plato.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.58
+}
+}

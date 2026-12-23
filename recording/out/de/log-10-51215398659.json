@@ -180,5 +180,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.72
+},
+"67daccb3": {
+"text": "Guten Abend, Khaled.",
+"heard": "Guten Abend, Khalid.",
+"wrong": 0.062,
+"seed": 1,
+"sec": 1.9
+},
+"933453dd": {
+"text": "Guten Abend, Zeina.",
+"heard": "Guten Abend, Zayna!",
+"wrong": 0.133,
+"seed": 1,
+"sec": 1.8
+},
+"633dd7b5": {
+"text": "Guten Abend, Mark.",
+"heard": "Guten Abend, Marc.",
+"wrong": 0.071,
+"seed": 1,
+"sec": 1.41
+},
+"58785631": {
+"text": "Guten Abend, Aya.",
+"heard": "Guten Abend, Aya!",
+"wrong": 0.0,
+"seed": 2,
+"sec": 1.76
+},
+"2df295d8": {
+"text": "Halte den Atem",
+"heard": "Halte den Atem.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.17
+},
+"5a0d924e": {
+"text": "Hallo, Nadia.",
+"heard": "Hallo Nadja!",
+"wrong": 0.1,
+"seed": 1,
+"sec": 1.33
+},
+"313d3bea": {
+"text": "Hallo, Omar.",
+"heard": "Hallo Oma!",
+"wrong": 0.111,
+"seed": 1,
+"sec": 1.17
+},
+"fc5b328e": {
+"text": "Hallo, Mary.",
+"heard": "Hallo Mary!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.17
 }
 }

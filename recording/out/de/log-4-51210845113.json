@@ -19,5 +19,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.77
+},
+"cb89339a": {
+"text": "Ich werde jetzt still sein. Wann immer du merkst, dass du abgeschweift bist, komm einfach zurück. Ab und zu lasse ich eine Klangschale erklingen.",
+"heard": "Ich werde jetzt still sein. Wann immer du merkst, dass du abgeschweift bist, komm einfach zurück.  Ab und zu lasse ich eine Klangschale erklingen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.93
+},
+"8e76fcb9": {
+"text": "Es gibt nichts, woran du dich festhalten musst. Nichts, woran du denken musst. Nur das Schaukeln der Hängematte, und das Lied der Grillen.",
+"heard": "Es gibt nichts, woran du dich festhalten musst.  Nichts, woran du denken musst.  Nur das Schaukeln der Hängematte und das Lied der Grillen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.65
+},
+"76c2d14d": {
+"text": "Aber du musst nicht wach bleiben, um den Weg zu sehen. Der Lokführer kennt den Weg. Die Schienen kennen den Weg. Du kannst loslassen.",
+"heard": "Aber du musst nicht wach bleiben, um den Weg zu sehen.  Der Lokführer kennt den Weg.  Die Schienen kennen den Weg.  Du kannst loslassen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.66
+},
+"1c22d73e": {
+"text": "Fang langsam an, tiefer zu atmen. Beweg deine Finger und Zehen. Roll dich auf die Seite, und lass dir Zeit beim Zurückkommen.",
+"heard": "Fang langsam an, tiefer zu atmen. Bewege deine Finger und Zehen.  Roll dich auf die Seite und lass dir Zeit beim Zurückkommen.",
+"wrong": 0.01,
+"seed": 1,
+"sec": 7.64
 }
 }

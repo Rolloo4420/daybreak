@@ -47,5 +47,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.24
+},
+"4fabd39e": {
+"text": "Der Tag ist vorbei. Such dir eine bequeme Haltung, im Sitzen oder im Liegen, und schließ die Augen.",
+"heard": "Der Tag ist vorbei. Such dir eine bequeme Haltung im Sitzen oder im Liegen und schließ die Augen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.08
+},
+"347a204f": {
+"text": "Jedes Mal, wenn du zum Atem zurückkommst, trainierst du deine Aufmerksamkeit, wie einen Muskel.",
+"heard": "Jedes Mal, wenn du zum Atem zurückkommst, trainierst du deine Aufmerksamkeit wie einen Muskel.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.12
+},
+"66c9ec0a": {
+"text": "Und wenn die Last zu schwer wird, dann lass bitte jemanden mittragen. Das hast du verdient.",
+"heard": "Und wenn die Last zu schwer wird, dann lass bitte jemanden mittragen.  Das hast du verdient.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.99
+},
+"f9229560": {
+"text": "Der Morgen muss kein Wettlauf sein. Lass deinen Körper in seinem eigenen Tempo aufwachen.",
+"heard": "Der Morgen muss kein Wettlauf sein. Lass deinen Körper in seinem eigenen Tempo aufwachen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.27
 }
 }

@@ -1,0 +1,30 @@
+{
+"4f83604c": {
+"text": "Túmbate boca arriba, los brazos a los lados, las palmas hacia arriba. Deja que los pies se abran. Esta es una práctica de descanso profundo, con una atención suave.",
+"heard": "Túmbate boca arriba, los brazos a los lados, las palmas hacia arriba, deja que los pies se abran.  Esta es una práctica de descanso profundo, con una atención suave.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.09
+},
+"e60701f2": {
+"text": "Esta noche no queda nada por hacer. La luz seguirá girando sola. Todas las barcas están en casa. Todo el mundo está a salvo. Todo está bien cuidado.",
+"heard": "Esta noche no queda nada por hacer, la luz seguirá girando sola, todas las barcas están en casa, todo el mundo está a salvo, todo está bien cuidado.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.6
+},
+"655bc318": {
+"text": "Te arrodillas un momento a la orilla del agua. Ves unos cuantos peces pequeños, que descansan cerca del fondo, y apenas se mueven.",
+"heard": "Te arrodillas un momento a la orilla del agua, ves unos cuantos peces pequeños que descansan cerca del fondo y apenas se mueven.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.68
+},
+"c22d44af": {
+"text": "Mira a tu alrededor, y busca una cosa que no hubieras visto hoy. Un color. Una sombra. La forma en que la luz cae sobre algo.",
+"heard": "Mira a tu alrededor y busca una cosa que no hubieras visto hoy.  Un color, una sombra, la forma en que la luz cae sobre algo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.33
+}
+}

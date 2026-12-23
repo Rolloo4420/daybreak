@@ -117,5 +117,75 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.57
+},
+"0d55f221": {
+"text": "Escucha el sonido más lejano que puedas oír.",
+"heard": "Escucha el sonido más lejano que puedas oír.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.1
+},
+"af0fa371": {
+"text": "Deja que la cama sostenga todo tu peso.",
+"heard": "Deja que la cama sostenga todo tu peso.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.77
+},
+"bda75da2": {
+"text": "Tatán... tatán... Que duermas bien.",
+"heard": "¡Tatán! ¡Tatán! ¡Que duermas bien!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.78
+},
+"19bc644f": {
+"text": "Abre los ojos con suavidad.",
+"heard": "¡Abre los ojos con suavidad!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.98
+},
+"238b114b": {
+"text": "Buenas noches, Tarek.",
+"heard": "Buenas noches, Tarek.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.66
+},
+"c6ba8926": {
+"text": "Buenas noches, James.",
+"heard": "Buenas noches, James.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 1.77
+},
+"6573e9ce": {
+"text": "Buenas noches, Ali.",
+"heard": "Buenas noches, Ali.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.95
+},
+"89dffc60": {
+"text": "Hola, Mostafa.",
+"heard": "¡Hola, Mostafa!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.36
+},
+"2a2634e5": {
+"text": "Hola, Amira.",
+"heard": "Hola, mira.",
+"wrong": 0.111,
+"seed": 1,
+"sec": 1.2
+},
+"82c5f79e": {
+"text": "Hola, Adam.",
+"heard": "¡Hola, Adam!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.19
 }
 }

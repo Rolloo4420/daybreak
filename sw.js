@@ -1,5 +1,5 @@
 /* Daybreak offline cache. Bump V when the app changes. */
-const V='daybreak-00b11abcb2';
+const V='daybreak-d68a72e5f2';
 /* recordings keep their own cache so an app update does not download them all again; bump M if a recording changes */
 const M='daybreak-media-1',MEDIA=/\/(voices|bells|beds|lines|fonts)\//;
 const CORE=['./','index.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png','fonts/nunito.woff2'];

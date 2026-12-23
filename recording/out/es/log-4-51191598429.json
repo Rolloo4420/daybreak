@@ -5,5 +5,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.23
+},
+"a3c8a2b6": {
+"text": "Fuera, pasan las luces del pueblo. Una panadería que cierra. Una mujer que pasea a un perrito bajo un paraguas. Una fila de casas con las cortinas echadas.",
+"heard": "Fuera pasan las luces del pueblo, una panadería que cierra, una mujer que pasea un perrito  bajo un paraguas, una fila de casas con las cortinas echadas.",
+"wrong": 0.008,
+"seed": 1,
+"sec": 9.69
+},
+"ac9be3c4": {
+"text": "Ahora, cada vez que aparezca un pensamiento, ponle nombre en silencio. Pensar. Planear. Recordar. Preocuparse. Y luego vuelve a la respiración.",
+"heard": "Ahora, cada vez que aparezca un pensamiento, ponle nombre en silencio.  Pensar, planear, recordar, preocuparse y luego vuelve a la respiración.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.04
 }
 }

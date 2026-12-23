@@ -68,5 +68,68 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.38
+},
+"97f826fb": {
+"text": "Te doy la bienvenida a esta meditación guiada para cuando todo te supera.",
+"heard": "Te doy la bienvenida a esta meditación guiada para cuando todo te supera.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.32
+},
+"7bda20ba": {
+"text": "Te doy la bienvenida a esta meditación guiada para volver al presente.",
+"heard": "Te doy la bienvenida a esta meditación guiada para volver al presente.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.01
+},
+"11136c11": {
+"text": "Y vuelve al peso de tu cuerpo, que descansa en la oscuridad.",
+"heard": "Y vuelve al peso de tu cuerpo, que descansa en la oscuridad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.82
+},
+"0db4f38c": {
+"text": "Ahora ábrelos a todas las personas que encontrarás hoy.",
+"heard": "Ahora ábrelos a todas las personas que encontrarás hoy.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.69
+},
+"b106f9a7": {
+"text": "Deja que los hombros bajen, lejos de las orejas.",
+"heard": "Deja que los hombros bajen lejos de las orejas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.04
+},
+"638c2719": {
+"text": "Tengo lo que necesito para recibir este día.",
+"heard": "Tengo lo que necesito para recibir este día.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.78
+},
+"989500b1": {
+"text": "Deja que todo se calme un momento.",
+"heard": "Deja que todo se calme un momento.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.43
+},
+"189b9c53": {
+"text": "Tu historia empieza ahora.",
+"heard": "¡Tu historia empieza ahora!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.82
+},
+"47abc01a": {
+"text": "Buenas noches, Farah.",
+"heard": "Buenas noches, Farah.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 1.71
 }
 }

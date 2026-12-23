@@ -47,5 +47,12 @@
 "wrong": 0.01,
 "seed": 1,
 "sec": 7.64
+},
+"444798ee": {
+"text": "Der Garten ist sicher. Die Nacht ist freundlich. Die Mauern sind alt und stark, und das Tor hinter dir ist geschlossen.",
+"heard": "Der Garten ist sicher, die Nacht ist freundlich, die Mauern sind alt und stark und das Tor hinter dir ist geschlossen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.17
 }
 }

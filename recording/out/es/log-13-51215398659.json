@@ -89,5 +89,89 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.04
+},
+"4d13db47": {
+"text": "Tu nombre, otra vez. Ya has hecho cosas difíciles antes.",
+"heard": "Tu nombre, otra vez, ya has hecho cosas difíciles antes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.1
+},
+"1d13823d": {
+"text": "Deja que la respiración se vuelva lenta por sí sola.",
+"heard": "Deja que la respiración se vuelva lenta por sí sola.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.24
+},
+"4f7bea49": {
+"text": "Di tu frase por dentro, una vez, despacio.",
+"heard": "Di tu frase por dentro, una vez, despacio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.42
+},
+"c41795c4": {
+"text": "Nuestra historia está llegando a su fin.",
+"heard": "Nuestra historia está llegando a su fin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.59
+},
+"5e49f99f": {
+"text": "Empieza a respirar más hondo.",
+"heard": "Empieza a respirar más hondo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.23
+},
+"1dbc8dd5": {
+"text": "Buenas noches, Michael.",
+"heard": "Buenas noches, Michael.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.98
+},
+"97f80622": {
+"text": "Buenas noches, Lucas.",
+"heard": "Buenas noches, Lucas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.88
+},
+"56408408": {
+"text": "Buenas noches, Lina.",
+"heard": "Buenas noches, Lina.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.78
+},
+"ee353928": {
+"text": "Buenas noches, Dana.",
+"heard": "Buenas noches, Dana.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.8
+},
+"b99910fc": {
+"text": "Hola, Yasmin.",
+"heard": "Hola, Yasmín.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.42
+},
+"a320f6b9": {
+"text": "Hola, Karim.",
+"heard": "¡Hola Karim!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.42
+},
+"0660deee": {
+"text": "Hola, Mai.",
+"heard": "¡Hola May!",
+"wrong": 0.143,
+"seed": 1,
+"sec": 1.12
 }
 }

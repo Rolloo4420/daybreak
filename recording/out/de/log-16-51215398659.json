@@ -19,5 +19,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.71
+},
+"01b35838": {
+"text": "Selbstvertrauen heißt nicht, keine Angst zu haben. Es heißt, trotzdem loszugehen, mit den Füßen auf dem Boden.",
+"heard": "Selbstvertrauen heißt nicht, keine Angst zu haben.  Es heißt, trotzdem loszugehen mit den Füßen auf dem Boden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.27
+},
+"b610820a": {
+"text": "Denk an etwas, worauf du dich heute freust, auch wenn es klein ist. Spür jetzt ein wenig von dieser Wärme.",
+"heard": "Denk an etwas, worauf du dich heute freust, auch wenn es klein ist.  Spür jetzt ein wenig von dieser Wärme.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.4
+},
+"1c984c71": {
+"text": "Du weißt, wohin du willst. Du weißt, was dich stolpern lassen könnte. Und du weißt, was du dann tust.",
+"heard": "Du weißt, wohin du willst.  Du weißt, was dich stolpern lassen könnte.  Und du weißt, was du dann tust.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.77
+},
+"f0523a7d": {
+"text": "Du bist der Himmel, und das hier ist nur Wetter. Warten wir hier zusammen, während es weiterzieht.",
+"heard": "Du bist der Himmel und das hier ist nur Wetter. Warten wir hier zusammen, während es weiterzieht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.31
 }
 }

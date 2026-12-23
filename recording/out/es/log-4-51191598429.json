@@ -33,5 +33,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.08
+},
+"51d93b12": {
+"text": "Ahora imagina que alguien a quien quieres mucho viene a ti exactamente con el mismo problema. Lo tienes delante, con tristeza.",
+"heard": "Ahora imagina que alguien a quien quieres mucho viene a ti exactamente con el mismo problema.  Lo tienes delante con tristeza.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.6
+},
+"e2594164": {
+"text": "Ahora pregúntate, ¿qué es lo que de verdad me gustaría que pasara hoy? Algo que te importe, y que puedas hacer de verdad.",
+"heard": "Ahora pregúntate, ¿qué es lo que de verdad me gustaría que pasara hoy?  Algo que te importe y que puedas hacer de verdad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.11
 }
 }

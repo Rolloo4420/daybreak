@@ -1,0 +1,23 @@
+{
+"10ad4b96": {
+"text": "Du hast ein kleines Abteil ganz für dich. Ein weiches Bett, frische, saubere Laken, und eine Lampe mit warmem gelbem Licht. Der Regen klopft leise ans Fenster.",
+"heard": "Du hast ein kleines Abteilgans für dich.  Ein weiches Bett, frische, saubere Laken und eine Lampe mit warmem, gelbem Licht.  Der Regen klopft leise ans Fenster.",
+"wrong": 0.008,
+"seed": 1,
+"sec": 10.45
+},
+"30ee7f40": {
+"text": "Schenk jetzt dir selbst dieselben Wünsche. Möge ich glücklich sein. Möge es mir gut gehen. Bemerke jeden Widerstand, und begegne auch ihm freundlich.",
+"heard": "Schenk jetzt dir selbst dieselben Wünsche.  Möge ich glücklich sein, möge es mir gut gehen.  Bemerke jeden Widerstand und begegne auch ihm freundlich.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.23
+},
+"4dedb4c0": {
+"text": "Dann bleibt die Stadt hinter dir zurück. Jetzt sind da Felder, dunkel und weit. Hier und da ein Bauernhaus mit einem einzigen hellen Fenster.",
+"heard": "Dann bleibt die Stadt hinter dir zurück.  Jetzt sind da Felder dunkel und weit.  Hier und da ein Bauernhaus mit einem einzigen hellen Fenster.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.8
+}
+}

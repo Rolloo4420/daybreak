@@ -26,5 +26,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.46
+},
+"b9dcbc72": {
+"text": "Un consejo. Si tienes la mente ocupada, escucha los pequeños detalles. Las hojas, el agua, los grillos.",
+"heard": "Un consejo, si tienes la mente ocupada, escucha los pequeños detalles.  Las hojas, el agua, los grillos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.11
+},
+"cc28ab71": {
+"text": "Te subes, y se balancea, despacio, despacio. Te tapas con la manta. Da justo el calor que necesitas.",
+"heard": "Te subes y se balancea, despacio, despacio, te tapas con la manta, da justo el calor que necesitas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.18
+},
+"c26ca5d2": {
+"text": "Un consejo. En un día difícil, haz planes más pequeños. Una sola cosa amable es suficiente.",
+"heard": "Un consejo, en un día difícil, haz planes más pequeños, una sola cosa amable es suficiente.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.95
 }
 }

@@ -47,5 +47,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.77
+},
+"aec92fa5": {
+"text": "Die meisten Erwachsenen atmen etwa zwölf bis zwanzig Mal in der Minute. Gerade atmest du viel langsamer.",
+"heard": "Die meisten Erwachsenen atmen etwa 12 bis 20 Mal in der Minute.  Gerade atmest du viel langsamer.",
+"wrong": 0.14,
+"seed": 1,
+"sec": 6.28
+},
+"d654421e": {
+"text": "Dein Herz schlägt von Natur aus etwas langsamer, wenn du ausatmest. Lass das Ausatmen lang sein.",
+"heard": "Dein Herz schlägt von Natur aus etwas langsamer, wenn du ausatmest.  Lass das Ausatmen lang sein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.24
+},
+"978b4ec9": {
+"text": "Du siehst zu, wie ein Glühwürmchen in die Zweige hinaufschwebt... leuchtet... und verlischt.",
+"heard": "Du siehst zu, wie ein Glühwürmchen in die Zweige hinaufschwebt, leuchtet und verlischt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.27
+},
+"bcaec795": {
+"text": "Lass deinen Mund ruhen. Lass deine Zunge ruhen. Löse die kleine Falte zwischen den Augen.",
+"heard": "Lass deinen Mund ruhen. Lass deine Zunge ruhen. Löse die kleine Falte zwischen den Augen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.45
 }
 }

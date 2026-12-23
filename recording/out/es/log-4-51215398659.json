@@ -68,5 +68,96 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.95
+},
+"01b35838": {
+"text": "Tener confianza no es no tener miedo. Es ir igualmente, con los pies en el suelo.",
+"heard": "Tener confianza no es no tener miedo, es ir igualmente con los pies en el suelo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.83
+},
+"3dc68071": {
+"text": "Un minuto, unas cuantas respiraciones lentas. No tienes que hacer nada más.",
+"heard": "Un minuto, unas cuantas respiraciones lentas, no tienes que hacer nada más.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.21
+},
+"e6b1b5ba": {
+"text": "Un nuevo día. No tienes que hacerlo todo. Solo lo siguiente, con cuidado.",
+"heard": "Un nuevo día, no tienes que hacerlo todo, solo lo siguiente, con cuidado.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.0
+},
+"b75b0504": {
+"text": "Te doy la bienvenida a esta meditación guiada de amor y amabilidad.",
+"heard": "Te doy la bienvenida a esta meditación guiada de amor y amabilidad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.23
+},
+"e65d194b": {
+"text": "Suelta lo que haya quedado sin terminar. Puede esperar a mañana.",
+"heard": "Suelta lo que haya quedado sin terminar, puede esperar a mañana.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.06
+},
+"544d04db": {
+"text": "Vamos a hacer una respiración sin nada más dentro. Inspira.",
+"heard": "Vamos a hacer una respiración sin nada más dentro.  Inspira.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.74
+},
+"11a1a377": {
+"text": "Dite esto. Ha llegado mi momento, y puedo hacerlo.",
+"heard": "Dite esto, ha llegado mi momento y puedo hacerlo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.91
+},
+"d1a67efe": {
+"text": "Afloja la mandíbula, y deja descansar las manos.",
+"heard": "Afloja la mandíbula y deja descansar las manos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.63
+},
+"76937295": {
+"text": "No tienes que estar en ningún otro sitio.",
+"heard": "No tienes que estar en ningún otro sitio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.63
+},
+"9167bd14": {
+"text": "Ahora tu respiración es lenta y fácil.",
+"heard": "Ahora tu respiración es lenta y fácil.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.85
+},
+"f83e6644": {
+"text": "Unas pocas más, conmigo. Inspira.",
+"heard": "Unas pocas más conmigo.  Inspira.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.75
+},
+"597d63fd": {
+"text": "Suelta, con confianza.",
+"heard": "¡Suelta con confianza!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.82
+},
+"59db0837": {
+"text": "Buenas noches, Dalia.",
+"heard": "Buenas noches, Dalia.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.93
 }
 }

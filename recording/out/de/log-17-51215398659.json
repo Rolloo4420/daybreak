@@ -68,5 +68,68 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.79
+},
+"04e2af6c": {
+"text": "Eine sanfte Brise zieht durch den Garten, mit dem Duft von Jasmin und warmer Erde.",
+"heard": "Eine sanfte Brise zieht durch den Garten mit dem Duft von Jasmin und warmer Erde.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.96
+},
+"93c9ba4e": {
+"text": "Wandere die Beine hinauf, bis zu den Hüften. Lass sie schwer sein, und getragen.",
+"heard": "Wandere die Beine hinauf bis zu den Hüften. Lass sie schwer sein und getragen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.06
+},
+"34239a1f": {
+"text": "Wenn du so weit bist, öffne die Augen. Nimm diese Ruhe mit in deinen Morgen.",
+"heard": "Wenn du soweit bist, öffne die Augen.  Nimm diese Ruhe mit in deinen Morgen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.39
+},
+"1d612833": {
+"text": "Bleib hier, so lange du magst. Ich lasse dich jetzt mit dem Regen allein.",
+"heard": "Bleib hier, solange du magst, ich lasse dich jetzt mit dem Regen allein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.16
+},
+"08928a78": {
+"text": "Leg dich hin, und mach es dir bequem. Du musst jetzt nichts mehr tun.",
+"heard": "Leg dich hin und mach es dir bequem. Du musst jetzt nichts mehr tun.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.18
+},
+"5d39acb4": {
+"text": "Und sag dir einmal leise diese Worte. Das ist ein schwerer Moment.",
+"heard": "Und sag dir einmal leise diese Worte, das ist ein schwerer Moment.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.94
+},
+"fae4f1e3": {
+"text": "Eins nach dem anderen. Mehr ist Konzentration eigentlich nicht.",
+"heard": "Eins nach dem anderen. Mehr ist Konzentration eigentlich nicht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.84
+},
+"37403bde": {
+"text": "Willkommen zu dieser geführten Meditation für schwere Tage.",
+"heard": "Willkommen zu dieser geführten Meditation für schwere Tage.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.51
+},
+"5996ba7c": {
+"text": "Ich kann das fühlen, und trotzdem ist alles in Ordnung.",
+"heard": "Ich kann das fühlen und trotzdem ist alles in Ordnung.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.27
 }
 }

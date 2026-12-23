@@ -1,0 +1,16 @@
+{
+"b6cf06fa": {
+"text": "Jetzt erforsche es, ganz freundlich. Wo spürst du es im Körper? In der Brust? Im Hals? Im Magen? Achte auf seine Form, seine Temperatur, sein Gewicht.",
+"heard": "Jetzt erforsche es ganz freundlich. Wo spürst du es im Körper? In der Brust? Im Hals? Im Magen? Achte auf seine Form, seine Temperatur, sein Gewicht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.16
+},
+"fe6b10e4": {
+"text": "Das warst du. Nicht ich. Du hast deinen eigenen Körper beruhigt, und das kannst du überall. In einer Besprechung. Im Bus. Mitten in der Nacht.",
+"heard": "Das warst du, nicht ich.  Du hast deinen eigenen Körper beruhigt und das kannst du überall in einer Besprechung, im Bus, mitten in der Nacht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.12
+}
+}

@@ -1,0 +1,58 @@
+{
+"980bf18e": {
+"text": "Der Zug fährt durch ein stilles Dorf. Ein Kirchturm. Eine Brücke über einen kleinen Fluss. Ein schlafender Hund auf einer Veranda, der den Kopf hebt, als der Zug vorbeifährt, und ihn dann wieder ablegt.",
+"heard": "Der Zug fährt durch ein stilles Dorf, ein Kirchturm, eine Brücke über einen kleinen Fluss,  ein schlafender Hund auf einer Veranda, der den Kopf hebt, als der Zug vorbeifährt und ihn dann wieder ablegt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.05
+},
+"1590b97b": {
+"text": "Rundherum und rundherum geht die Treppe, höher und höher. Kleine Fenster ziehen vorbei, und jedes zeigt ein bisschen mehr vom Meer, und ein bisschen mehr vom Himmel.",
+"heard": "Rundherum und rundherum geht die Treppe höher und höher.  Kleine Fenster ziehen vorbei und jedes zeigt ein bisschen mehr vom Meer und ein bisschen mehr vom Himmel.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.43
+},
+"e60701f2": {
+"text": "Heute Nacht gibt es nichts mehr zu tun. Das Licht dreht sich von allein weiter. Alle Boote sind zu Hause. Alle sind in Sicherheit. Für alles ist gesorgt.",
+"heard": "Heute Nacht gibt es nichts mehr zu tun.  Das Licht dreht sich von allein weiter.  Alle Boote sind zu Hause.  Alle sind in Sicherheit.  Für alles ist gesorgt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.77
+},
+"cb89339a": {
+"text": "Ich werde jetzt still sein. Wann immer du merkst, dass du abgeschweift bist, komm einfach zurück. Ab und zu lasse ich eine Klangschale erklingen.",
+"heard": "Ich werde jetzt still sein. Wann immer du merkst, dass du abgeschweift bist, komm einfach zurück.  Ab und zu lasse ich eine Klangschale erklingen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.93
+},
+"8e76fcb9": {
+"text": "Es gibt nichts, woran du dich festhalten musst. Nichts, woran du denken musst. Nur das Schaukeln der Hängematte, und das Lied der Grillen.",
+"heard": "Es gibt nichts, woran du dich festhalten musst.  Nichts, woran du denken musst.  Nur das Schaukeln der Hängematte und das Lied der Grillen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.65
+},
+"76c2d14d": {
+"text": "Aber du musst nicht wach bleiben, um den Weg zu sehen. Der Lokführer kennt den Weg. Die Schienen kennen den Weg. Du kannst loslassen.",
+"heard": "Aber du musst nicht wach bleiben, um den Weg zu sehen.  Der Lokführer kennt den Weg.  Die Schienen kennen den Weg.  Du kannst loslassen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.66
+},
+"1c22d73e": {
+"text": "Fang langsam an, tiefer zu atmen. Beweg deine Finger und Zehen. Roll dich auf die Seite, und lass dir Zeit beim Zurückkommen.",
+"heard": "Fang langsam an, tiefer zu atmen. Bewege deine Finger und Zehen.  Roll dich auf die Seite und lass dir Zeit beim Zurückkommen.",
+"wrong": 0.01,
+"seed": 1,
+"sec": 7.64
+},
+"444798ee": {
+"text": "Der Garten ist sicher. Die Nacht ist freundlich. Die Mauern sind alt und stark, und das Tor hinter dir ist geschlossen.",
+"heard": "Der Garten ist sicher, die Nacht ist freundlich, die Mauern sind alt und stark und das Tor hinter dir ist geschlossen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.17
+}
+}

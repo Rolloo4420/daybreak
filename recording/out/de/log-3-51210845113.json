@@ -1,0 +1,30 @@
+{
+"1b97f764": {
+"text": "Die Leuchtturmwärterin geht diesen Weg jeden Abend um diese Zeit. Sie hat keine Eile. Sie bleibt stehen, und schaut einer Möwe zu, die sich auf einen Zaunpfahl setzt, und den Kopf unter den Flügel steckt.",
+"heard": "Die Leuchtturmwärterin geht diesen Weg jeden Abend um diese Zeit.  Sie hat keine Eile, sie bleibt stehen und schaut einer Möwe zu,  die sich auf einen Zaunpfahl setzt und den Kopf unter den Flügel steckt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.7
+},
+"d1dc840a": {
+"text": "Ein langer blauer Zug wartet am Bahnsteig, und summt leise. Ein Schaffner in einem dunklen Mantel schaut auf seine Taschenuhr, und lächelt dich an, als du einsteigst.",
+"heard": "Ein langer blauer Zug wartet am Bahnsteig und summt leise.  Ein Schaffner in einem dunklen Mantel schaut auf seine Taschenuhr und lächelt dich an, als du einsteigst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.55
+},
+"9ca7276c": {
+"text": "Rechter Daumen... Zeigefinger... Mittelfinger... Ringfinger... kleiner Finger... Handfläche... Handgelenk... Unterarm... Ellbogen... Oberarm... Schulter.",
+"heard": "Rechter Daumen, Zeigefinger, Mittelfinger, Ringfinger, kleiner Finger, Handfläche, Handgelenk, Unterarm, Ellbogen, Oberarm, Schulter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.02
+},
+"c8339f80": {
+"text": "Ein zerstreuter Kopf ist kein kaputter Kopf. Er hatte nur zu viele Orte, an die er gehen konnte. In den nächsten Minuten geben wir ihm nur einen.",
+"heard": "Ein zerstreuter Kopf ist kein kaputter Kopf.  Er hatte nur zu viele Orte, an die er gehen konnte.  In den nächsten Minuten geben wir ihm nur einen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.47
+}
+}

@@ -1,0 +1,56 @@
+# Records the spoken meditations in other languages. Runs only when recording/job.json changes on the recording branch.
+name: Record voices
+on:
+  push:
+    branches: [claude/project-thread-pmstm3]
+    paths: [recording/job.json]
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.p.outputs.matrix }}
+      max: ${{ steps.m.outputs.max }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: echo "matrix=$(python3 -c "import json;print(json.dumps([dict(job=k,shard=i,shards=n) for k,n in json.load(open('recording/job.json'))['parts'].items() for i in range(n)]))")" >> "$GITHUB_OUTPUT"
+      - id: m
+        run: echo "max=$(python3 -c "import json;print(json.load(open('recording/job.json'))['max'])")" >> "$GITHUB_OUTPUT"
+  record:
+    needs: plan
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      max-parallel: ${{ fromJson(needs.plan.outputs.max) }} # the account runs 20 at once; publishing the app needs some free
+      matrix:
+        part: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: claude/project-thread-pmstm3 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Install
+        run: |
+          grep -oE 'avx512_bf16|amx_bf16|avx512f|avx2|model name.*' /proc/cpuinfo | sort -u; nproc; free -g
+          sudo apt-get install -y -q ffmpeg > /dev/null
+          pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q transformers einops inflect addict wetext huggingface_hub pydantic tqdm simplejson sortedcontainers soundfile librosa safetensors argbind scipy faster-whisper
+          pip install -q --no-deps voxcpm==2.0.3
+          hf download openbmb/VoxCPM2 --local-dir "$RUNNER_TEMP/vox" > /dev/null
+      - name: Record
+        env:
+          PART: ${{ toJson(matrix.part) }}
+        run: |
+          export VOX="$RUNNER_TEMP/vox" TQDM_DISABLE=1
+          grep -q avx512_bf16 /proc/cpuinfo || export FLOAT32=1
+          (while sleep 600; do bash recording/save.sh partial; done) & saver=$!
+          python recording/run.py $(python3 -c "import json,os;p=json.loads(os.environ['PART']);print(p['job'],p['shard'],p['shards'])")
+          kill $saver
+      - name: Save
+        if: always()
+        run: bash recording/save.sh "${{ matrix.part.job }} ${{ matrix.part.shard }}"

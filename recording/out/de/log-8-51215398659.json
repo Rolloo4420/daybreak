@@ -187,5 +187,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.61
+},
+"858baad5": {
+"text": "Guten Abend, Layla.",
+"heard": "Guten Abend, Leila.",
+"wrong": 0.133,
+"seed": 1,
+"sec": 1.48
+},
+"56408408": {
+"text": "Guten Abend, Lina.",
+"heard": "Guten Abend, Lina.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.8
+},
+"ee353928": {
+"text": "Guten Abend, Dana.",
+"heard": "Guten Abend, Dana.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.92
+},
+"cd591af4": {
+"text": "Hallo, Hussein.",
+"heard": "Hallo Hussein!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.31
+},
+"50fec85b": {
+"text": "Hallo, Salma.",
+"heard": "Hallo Salma!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.33
+},
+"1f444403": {
+"text": "Hallo, Maya.",
+"heard": "Hallo Maja!",
+"wrong": 0.111,
+"seed": 1,
+"sec": 1.33
+},
+"dc386dec": {
+"text": "Hallo, Mark.",
+"heard": "Hallo Marc!",
+"wrong": 0.111,
+"seed": 1,
+"sec": 1.1
 }
 }

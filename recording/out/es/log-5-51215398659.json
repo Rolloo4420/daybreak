@@ -1,0 +1,16 @@
+{
+"10ad4b96": {
+"text": "Tienes una pequeña cabina para ti. Una cama blanda, sábanas limpias, y una lámpara de luz cálida y amarilla. La lluvia golpea con suavidad la ventana.",
+"heard": "Tienes una pequeña cabina para ti, una cama blanda, sábanas limpias y una lámpara de luz cálida y amarilla.  La lluvia golpea con suavidad la ventana.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.64
+},
+"597b211c": {
+"text": "Un consejo. Una espiración larga y lenta es una de las formas más sencillas de ayudar a tu cuerpo a calmarse, y siempre la llevas contigo.",
+"heard": "Un consejo, una expiración larga y lenta es una de las formas más sencillas de ayudar a tu cuerpo a calmarse y siempre la llevas contigo.",
+"wrong": 0.009,
+"seed": 1,
+"sec": 8.55
+}
+}

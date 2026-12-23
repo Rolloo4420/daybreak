@@ -138,5 +138,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.2
+},
+"c991d2c6": {
+"text": "Heute lernen wir den Atem ein bisschen besser kennen.",
+"heard": "Heute lernen wir den Atem ein bisschen besser kennen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.41
+},
+"3b42befa": {
+"text": "Der Zug fährt weiter, und du kannst weiter ruhen.",
+"heard": "Der Zug fährt weiter und du kannst weiter ruhen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.89
+},
+"2507a673": {
+"text": "Aus auf sechs. Zwei. Drei. Vier. Fünf. Sechs.",
+"heard": "Aus auf 6. 2, 3, 4, 5, 6.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.28
+},
+"163790f2": {
+"text": "Und lass den ganzen Tag mit hinausgehen.",
+"heard": "Und lass den ganzen Tag mit hinausgehen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.72
+},
+"50d767d7": {
+"text": "Ich freue mich, dass du da bist.",
+"heard": "Ich freue mich, dass du da bist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.91
+},
+"139a64c1": {
+"text": "Und aus, bis ganz zum Ende.",
+"heard": "Und aus bis ganz zum Ende.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.21
+},
+"126754c3": {
+"text": "Guten Abend, Sherif.",
+"heard": "Guten Abend, Sherif!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.61
 }
 }

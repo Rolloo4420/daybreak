@@ -47,5 +47,26 @@
 "wrong": 0.013,
 "seed": 1,
 "sec": 6.31
+},
+"9ce3e318": {
+"text": "Deja que las tres cosas se queden juntas. Las cosas sencillas. Alguien que te importa. Y tú.",
+"heard": "Deja que las tres cosas se queden juntas, las cosas sencillas, alguien que te importa y tú.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.81
+},
+"71a85e21": {
+"text": "Descansa en ese calor. Nota que eres más grande que esta sensación. Puedes sostenerla.",
+"heard": "Descansa en ese calor, nota que eres más grande que esta sensación, puedes sostenerla.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.97
+},
+"c5f47803": {
+"text": "No tienes que superar todos los días. Solo este. En realidad, solo esta respiración.",
+"heard": "No tienes que superar todos los días, solo este, en realidad, solo esta respiración.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.8
 }
 }

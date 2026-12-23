@@ -138,5 +138,96 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.48
+},
+"4b2fc62d": {
+"text": "Willkommen zu dieser geführten Meditation für tiefe Ruhe.",
+"heard": "Willkommen zu dieser geführten Meditation für tiefe Ruhe.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.66
+},
+"c5b78cb7": {
+"text": "Und aus. Lang, als würdest du eine Scheibe anhauchen.",
+"heard": "Und aus. Lang, als würdest du eine Scheibe anhauchen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.0
+},
+"3577e93e": {
+"text": "Der Garten ist still, und du kannst weiter ruhen.",
+"heard": "Der Garten ist still und du kannst weiter ruhen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.89
+},
+"f909c493": {
+"text": "Atme ein, so viel, wie sich heute gut anfühlt.",
+"heard": "Atme ein, so viel, wie sich heute gut anfühlt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.36
+},
+"f1ae5b56": {
+"text": "Du hast dich tief ausgeruht. Gut gemacht.",
+"heard": "Du hast dich tief ausgeruht. Gut gemacht!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.68
+},
+"f83e6644": {
+"text": "Noch ein paar zusammen. Einatmen.",
+"heard": "Noch ein paar zusammen. Einatmen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.85
+},
+"0f274d84": {
+"text": "Einatmen. Zwei. Drei. Vier.",
+"heard": "Einatmen. 2, 3, 4.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.01
+},
+"fcbebf07": {
+"text": "Guten Abend, Mohamed.",
+"heard": "Guten Abend, Mohammed.",
+"wrong": 0.059,
+"seed": 1,
+"sec": 2.01
+},
+"7f181e2d": {
+"text": "Guten Abend, Nadia.",
+"heard": "Guten Abend, Nadja.",
+"wrong": 0.067,
+"seed": 1,
+"sec": 2.03
+},
+"445adafc": {
+"text": "Guten Abend, Nora.",
+"heard": "Guten Abend, Nora.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.7
+},
+"e8f673f4": {
+"text": "Guten Abend, Nada.",
+"heard": "Guten Abend. Nada.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.13
+},
+"c2186ff8": {
+"text": "Und ausseufzen.",
+"heard": "Und ausseufzen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.59
+},
+"50a1dcd1": {
+"text": "Hallo, Farah.",
+"heard": "Hallo Fahrer!",
+"wrong": 0.3,
+"seed": 1,
+"sec": 1.41
 }
 }

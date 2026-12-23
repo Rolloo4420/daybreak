@@ -26,5 +26,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.1
+},
+"3e78b431": {
+"text": "Ahora empieza a contar cada espiración. Uno... dos... tres... hasta diez. Y luego vuelve a empezar en uno.",
+"heard": "Ahora empieza a contar cada expiración.  Uno, dos, tres, hasta diez.  Y luego vuelve a empezar en uno.",
+"wrong": 0.013,
+"seed": 1,
+"sec": 6.8
+},
+"90e64074": {
+"text": "Al dormirte, la temperatura del cuerpo baja un poco. Déjate hundir en la oscuridad fresca y tranquila.",
+"heard": "Al dormirte, la temperatura del cuerpo baja un poco.  Déjate hundir en la oscuridad fresca y tranquila.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.57
+},
+"bcaec795": {
+"text": "Deja que la boca descanse. Deja que la lengua descanse. Afloja ese pequeño ceño entre los ojos.",
+"heard": "Deja que la boca descanse, deja que la lengua descanse, afloja ese pequeño ceño entre los ojos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.32
 }
 }

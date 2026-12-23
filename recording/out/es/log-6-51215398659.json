@@ -68,5 +68,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.8
+},
+"06c667dd": {
+"text": "En algún lugar, un búho llama con suavidad. Una vez. Y luego otra, más lejos.",
+"heard": "En algún lugar, un búho llama con suavidad una vez y luego otra más lejos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.66
+},
+"48e40ab5": {
+"text": "Te doy la bienvenida a esta meditación guiada para una concentración firme.",
+"heard": "Te doy la bienvenida a esta meditación guiada para una concentración firme.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.38
+},
+"817562b0": {
+"text": "Inspira cariño. Y suelta cariño, hacia todas las personas que te rodean.",
+"heard": "Inspira cariño y suelta cariño hacia todas las personas que te rodean.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.02
+},
+"e4344af6": {
+"text": "No hace falta que respires de una forma especial. Solo siente esta.",
+"heard": "No hace falta que respires de una forma especial, solo siente esta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.36
 }
 }

@@ -159,5 +159,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.93
+},
+"8a9256e8": {
+"text": "Buenas noches, Anna.",
+"heard": "Buenas noches, Ana.",
+"wrong": 0.062,
+"seed": 1,
+"sec": 1.78
+},
+"e2a8d09c": {
+"text": "Y deja que se vaya.",
+"heard": "Y deja que se vaya.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.58
+},
+"cd591af4": {
+"text": "Hola, Hussein.",
+"heard": "Hola, Hussein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.44
+},
+"ffaaf924": {
+"text": "Hola, Dalia.",
+"heard": "¡Hola, Dalia!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.4
+},
+"a462aa21": {
+"text": "Hola, Anna.",
+"heard": "¡Hola, Ana!",
+"wrong": 0.125,
+"seed": 1,
+"sec": 1.39
 }
 }

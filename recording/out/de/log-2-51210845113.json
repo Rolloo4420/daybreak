@@ -19,5 +19,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.95
+},
+"bc4a47da": {
+"text": "Durch eine Lücke in den Wolken erscheint der Vollmond. Er beleuchtet einen silbernen See, und der Schnee auf den Berggipfeln leuchtet sanft weiß.",
+"heard": "Durch eine Lücke in den Wolken erscheint der Vollmond.  Er beleuchtet einen silbernen See und der Schnee auf den Berggipfeln leuchtet sanft weiß.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.87
+},
+"4ac9bb37": {
+"text": "Wenn dir langweilig ist, achte darauf, wie sich Langeweile anfühlt. Wenn du Unruhe spürst, bemerke auch das. Und dann, der nächste Atemzug.",
+"heard": "Wenn dir langweilig ist, achte darauf, wie sich Langeweile anfühlt.  Wenn du Unruhe spürst, bemerke auch das und dann der nächste Atemzug.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.62
+},
+"5420fda5": {
+"text": "Etwas Interessantes. Schon einem Gefühl einen Namen zu geben, zu sagen, das ist Sorge, kann helfen, den Alarm im Gehirn zu beruhigen.",
+"heard": "Etwas Interessantes, schon einem Gefühl einen Namen zu geben, zu sagen, das ist Sorge, kann helfen, den Alarm im Gehirn zu beruhigen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.09
+},
+"553183bd": {
+"text": "Nimm drei langsame Atemzüge. Lass bei jedem Ausatmen dein Gesicht weicher werden. Deine Stirn. Deinen Kiefer. Deine Schultern.",
+"heard": "Nimm drei langsame Atemzüge.  Lass bei jedem Ausatmen dein Gesicht weicher werden.  Deine Stirn, deinen Kiefer, deine Schultern.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.49
 }
 }

@@ -103,5 +103,131 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.59
+},
+"93e9dcfb": {
+"text": "Leg weg, was du gerade tust. Diese drei Minuten sind nur für dich.",
+"heard": "Leg weg, was du gerade tust. Diese drei Minuten sind nur für dich.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.47
+},
+"6d3cc15f": {
+"text": "Sag dir das. Mein Kopf ist klar, und ich weiß, wo ich anfange.",
+"heard": "Sag dir das. Mein Kopf ist klar und ich weiß, wo ich anfange.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.66
+},
+"8499b78b": {
+"text": "Komm an. Sitz still mit deinem Atem, bis die Glocke klingt.",
+"heard": "Komm an, sitz still mit deinem Atem, bis die Glocke klingt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.76
+},
+"8f2bd9d7": {
+"text": "In den nächsten Minuten musst du nirgendwo anders sein.",
+"heard": "In den nächsten Minuten musst du nirgendwo anders sein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.81
+},
+"c966e7f0": {
+"text": "Was hat sie gesagt? Hör die Worte, und hör den Ton.",
+"heard": "Was hat sie gesagt? Hör die Worte und hör den Ton.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.36
+},
+"d1a67efe": {
+"text": "Löse deinen Kiefer, und lass deine Hände ruhen.",
+"heard": "Löse deinen Kiefer und lass deine Hände ruhen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.87
+},
+"faf5f685": {
+"text": "Und noch einmal, als würdest du ihn glauben.",
+"heard": "Und noch einmal, als würdest du ihn glauben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.71
+},
+"6ac831f1": {
+"text": "Diese Meditation geht jetzt zu Ende.",
+"heard": "Diese Meditation geht jetzt zu Ende.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.52
+},
+"396a11f7": {
+"text": "Komm, setz dich ein Weilchen.",
+"heard": "Komm, setz dich ein Weilchen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.19
+},
+"19bc644f": {
+"text": "Öffne sanft die Augen.",
+"heard": "Öffne sanft die Augen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.7
+},
+"0c7767fb": {
+"text": "Guten Abend, Sarah.",
+"heard": "Guten Abend, Sarah.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.71
+},
+"f07caab2": {
+"text": "Guten Abend, Amira.",
+"heard": "Guten Abend, Amira.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.87
+},
+"8a9256e8": {
+"text": "Guten Abend, Anna.",
+"heard": "Guten Abend, Anna.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.67
+},
+"0d43bba4": {
+"text": "Noch einmal ein.",
+"heard": "Noch einmal ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.52
+},
+"ba447a39": {
+"text": "Hallo, Hassan.",
+"heard": "Hallo Hassan!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.38
+},
+"cd9fbd3b": {
+"text": "Hallo, Emily.",
+"heard": "Hallo Emily!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.37
+},
+"87689ef6": {
+"text": "Hallo, Rami.",
+"heard": "Hallo Rami!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.25
+},
+"be73bab0": {
+"text": "Atme ein.",
+"heard": "Atme ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.28
 }
 }

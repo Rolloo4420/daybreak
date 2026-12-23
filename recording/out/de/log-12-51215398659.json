@@ -75,5 +75,124 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.28
+},
+"f88ae41d": {
+"text": "Bemerke, wo deine Aufmerksamkeit gerade ist, und bring sie sanft zurück zum Atem.",
+"heard": "Bemerke, wo deine Aufmerksamkeit gerade ist und bring sie sanft zurück zum Atem.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.8
+},
+"e0a05cf1": {
+"text": "Die Hängematte schaukelt ein wenig mit jeder Brise. Hin und her. Hin und her.",
+"heard": "Die Hängematte schaukelt ein wenig mit jeder Brise.  Hin und her, hin und her.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.71
+},
+"226ed4bf": {
+"text": "Willkommen zu dieser geführten Meditation, die schnell gegen Stress hilft.",
+"heard": "Willkommen zu dieser geführten Meditation, die schnell gegen Stress hilft.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.97
+},
+"2eac42e7": {
+"text": "Willkommen zu dieser geführten Meditation, in der Gefühle Platz haben.",
+"heard": "Willkommen zu dieser geführten Meditation, in der Gefühle Platz haben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.83
+},
+"e4344af6": {
+"text": "Du musst auf keine besondere Art atmen. Spür einfach diesen Atemzug.",
+"heard": "Du musst auf keine besondere Art atmen.  Spür einfach diesen Atemzug.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.86
+},
+"b94049cc": {
+"text": "Leg eine Hand dorthin. Als würdest du sagen, ich weiß. Ich weiß.",
+"heard": "Leg eine Hand dorthin, als würdest du sagen, ich weiß, ich weiß.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.59
+},
+"4a72d9bb": {
+"text": "Dieses Gefühl ist eine Welle. Es steigt, und es geht vorbei.",
+"heard": "Dieses Gefühl ist eine Welle, es steigt und es geht vorbei.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.1
+},
+"9b0921eb": {
+"text": "Sag dir das. Ich kann loslassen, und ruhig weitermachen.",
+"heard": "Sag dir das, ich kann loslassen und ruhig weitermachen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.65
+},
+"b2655a92": {
+"text": "Lass den Gedanken los, und fang wieder an, bei eins.",
+"heard": "Lass den Gedanken los und fang wieder an bei 1.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.32
+},
+"1258d1f7": {
+"text": "Sag dir das. Ich kann immer wieder neu anfangen.",
+"heard": "Sag dir das, ich kann immer wieder neu anfangen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.87
+},
+"91427d56": {
+"text": "Ausatmen, langsamer. Drei. Vier. Fünf. Sechs.",
+"heard": "Ausatmen, langsamer, 3, 4, 5, 6.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.32
+},
+"80b04926": {
+"text": "Öffne die Augen. Mach dich auf den Weg.",
+"heard": "Öffne die Augen, mach dich auf den Weg.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.56
+},
+"189b9c53": {
+"text": "Deine Geschichte beginnt jetzt.",
+"heard": "Deine Geschichte beginnt jetzt!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.98
+},
+"d9caace2": {
+"text": "Schwerer. Weicher. Wärmer.",
+"heard": "Schwerer, weicher, wärmer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.55
+},
+"7d8e0c35": {
+"text": "Guten Abend, George.",
+"heard": "Guten Abend, George.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.7
+},
+"9aa78b18": {
+"text": "Guten Abend, Emily.",
+"heard": "Guten Abend, Emily.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.86
+},
+"6817f491": {
+"text": "Guten Abend, Maha.",
+"heard": "Guten Abend, Maha.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.7
 }
 }

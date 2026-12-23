@@ -33,5 +33,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.01
+},
+"8bba4161": {
+"text": "Respira, y pregúntate, ¿cómo me siento ahora mismo? Sea cual sea la respuesta, deja que esté bien.",
+"heard": "Respira y pregúntate, ¿cómo me siento ahora mismo?  Sea cual sea la respuesta, deja que esté bien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.79
+},
+"d3d874a0": {
+"text": "Un consejo. Cuando aparezca un pensamiento, di en silencio, pensar, y vuelve a la respiración.",
+"heard": "Un consejo, cuando aparezca un pensamiento, di en silencio, pensar y vuelve a la respiración.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.58
+},
+"eb8124ad": {
+"text": "Te doy la bienvenida al séptimo día para aprender a meditar. Hoy practicas por tu cuenta.",
+"heard": "Te doy la bienvenida al séptimo día para aprender a meditar.  Hoy practicas por tu cuenta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.51
+},
+"b83a510f": {
+"text": "Las manos, los brazos y los hombros. Deja que los hombros bajen, lejos de las orejas.",
+"heard": "Las manos, los brazos y los hombros, deja que los hombros bajen lejos de las orejas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.06
+},
+"9d7e0e10": {
+"text": "Ahora suéltalo todo por la boca, largo y despacio, como un suspiro de alivio.",
+"heard": "Ahora suéltalo todo por la boca, largo y despacio, como un suspiro de alivio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.12
+},
+"fd827945": {
+"text": "Incluso un minuto de respiración lenta puede ayudar a tu cuerpo a calmarse.",
+"heard": "Incluso un minuto de respiración lenta puede ayudar a tu cuerpo a calmarse.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.92
+},
+"c4bfd730": {
+"text": "El día ha terminado, tal como fue. Esta noche nadie te pide nada más.",
+"heard": "El día ha terminado tal como fue. Esta noche nadie te pide nada más.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.78
+},
+"4d37b2cc": {
+"text": "Te doy la bienvenida a esta meditación guiada para soltar el día.",
+"heard": "Te doy la bienvenida a esta meditación guiada para soltar el día.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.91
 }
 }

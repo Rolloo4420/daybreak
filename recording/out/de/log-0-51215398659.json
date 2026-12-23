@@ -89,5 +89,110 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.31
+},
+"8354d6c4": {
+"text": "Willkommen zu dieser geführten Meditation, die den Sturm in dir beruhigt.",
+"heard": "Willkommen zu dieser geführten Meditation, die den Sturm in dir beruhigt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.44
+},
+"49d4be7a": {
+"text": "Spür deine Füße auf dem Boden. Der Boden ist fest, und er trägt dich.",
+"heard": "Spür deine Füße auf dem Boden. Der Boden ist fest und er trägt dich.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.78
+},
+"b77922e3": {
+"text": "Wo bemerkst du dieses Gefühl in deinem Körper? Atme sanft dorthin.",
+"heard": "Wo bemerkst du dieses Gefühl in deinem Körper? Atme sanft dorthin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.28
+},
+"bfd30a96": {
+"text": "Willkommen zu dieser geführten Meditation, die Angst beruhigt.",
+"heard": "Willkommen zu dieser geführten Meditation, die Angst beruhigt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.8
+},
+"b5772e16": {
+"text": "Sag dir das. Ich weiß, was heute zählt, und ich bin bereit.",
+"heard": "Sag dir das. Ich weiß, was heute zählt und ich bin bereit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.82
+},
+"b83f6a30": {
+"text": "Heute kommt alles zusammen, mit weniger Worten von mir.",
+"heard": "Heute kommt alles zusammen mit weniger Worten von mir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.17
+},
+"1045b2fa": {
+"text": "Sag dir das. Ich bin genug, genau so, wie ich bin.",
+"heard": "Sag dir das. Ich bin genug, genau so wie ich bin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.34
+},
+"d30fceaa": {
+"text": "Sag dir das. Ich bin in meinem Körper zu Hause.",
+"heard": "Sag dir das, ich bin in meinem Körper zu Hause.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.13
+},
+"3f0469ea": {
+"text": "Komm für ein paar Augenblicke beim Atem an.",
+"heard": "Komm für ein paar Augenblicke beim Atem an.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.69
+},
+"c3ab20fc": {
+"text": "Gut gemacht. Tag vier ist geschafft.",
+"heard": "Gut gemacht! Tag 4 ist geschafft!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.83
+},
+"90495233": {
+"text": "Ruh dich in dieser Wärme aus.",
+"heard": "Ruhe dich in dieser Wärme aus.",
+"wrong": 0.043,
+"seed": 1,
+"sec": 2.02
+},
+"6d2411f3": {
+"text": "Noch einmal, einatmen.",
+"heard": "Noch einmal einatmen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.09
+},
+"238b114b": {
+"text": "Guten Abend, Tarek.",
+"heard": "Guten Abend, Tarek.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.66
+},
+"f686519b": {
+"text": "Guten Abend, Osama.",
+"heard": "Guten Abend, Osama.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.18
+},
+"9a862542": {
+"text": "Guten Abend, Alex.",
+"heard": "Guten Abend, Alex.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.71
 }
 }

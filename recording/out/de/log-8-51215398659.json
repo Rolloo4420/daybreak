@@ -103,5 +103,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.97
+},
+"4955b1e7": {
+"text": "Lass deinen Atem jetzt wieder normal werden. Es gibt nichts zu steuern.",
+"heard": "Lass dein Atem jetzt wieder normal werden. Es gibt nichts zu steuern.",
+"wrong": 0.034,
+"seed": 1,
+"sec": 4.33
+},
+"23a95dfa": {
+"text": "Langsames Ausatmen sagt deinem Körper, dass er zur Ruhe kommen darf.",
+"heard": "Langsames Ausatmen sagt deinem Körper, dass er zur Ruhe kommen darf.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.01
+},
+"5af52666": {
+"text": "Sag dir das. Ich bin ruhig, ich bin sicher, und das geht vorbei.",
+"heard": "Sagt ihr das? Ich bin ruhig, ich bin sicher und das geht vorbei.",
+"wrong": 0.042,
+"seed": 1,
+"sec": 3.71
+},
+"a9bf26e6": {
+"text": "Willkommen zu dieser Einschlafgeschichte über einen Nachtzug.",
+"heard": "Willkommen zu dieser Einschlafgeschichte über einen Nachtzug.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.62
+},
+"4e2959dc": {
+"text": "Wo spürst du es? In der Brust, im Hals, hinter den Augen?",
+"heard": "Wo spürst du es? In der Brust, im Hals, hinter den Augen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.2
 }
 }

@@ -96,5 +96,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.64
+},
+"b83a510f": {
+"text": "Deine Hände, Arme und Schultern. Lass die Schultern sinken, weg von den Ohren.",
+"heard": "Deine Hände, Arme und Schultern. Lass die Schultern sinken, weg von den Ohren.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.57
+},
+"c3ef35e4": {
+"text": "Sag dir das. Ich habe Liebe zu geben, und ich verdiene es, sie zu bekommen.",
+"heard": "Sag dir das, ich habe Liebe zu geben und ich verdiene es, sie zu bekommen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.3
+},
+"d19a082e": {
+"text": "Gerade jetzt droht dir keine Gefahr. Lass uns zusammen langsamer werden.",
+"heard": "Gerade jetzt droht dir keine Gefahr. Lass uns zusammen langsamer werden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.8
+},
+"06c667dd": {
+"text": "Irgendwo ruft leise eine Eule. Einmal. Dann noch einmal, weiter weg.",
+"heard": "Irgendwo ruft leise eine Eule. Einmal, dann noch einmal, weiter weg.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.65
+},
+"8622db7b": {
+"text": "Noch zwei oder drei. Lass bei jedem Seufzer die Schultern sinken.",
+"heard": "Noch zwei oder drei, lass bei jedem Seufzer die Schultern sinken.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.19
+},
+"71808eb6": {
+"text": "Fang an, tiefer zu atmen. Beweg sanft deine Finger und Zehen.",
+"heard": "Fang an, tiefer zu atmen. Bewege sanft deine Finger und Zehen.",
+"wrong": 0.021,
+"seed": 1,
+"sec": 4.12
+},
+"02f28f51": {
+"text": "Sag dir das. Ich kann wählen, welchen Gedanken ich folge.",
+"heard": "Sag dir das. Ich kann wählen, welchen Gedanken ich folge.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.49
+},
+"72ab1ddf": {
+"text": "Lass deinen Körper mit jedem Atemzug schwerer werden.",
+"heard": "Lass deinen Körper mit jedem Atemzug schwerer werden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.22
 }
 }

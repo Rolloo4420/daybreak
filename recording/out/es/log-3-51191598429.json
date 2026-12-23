@@ -173,5 +173,75 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.39
+},
+"8f2bd9d7": {
+"text": "Durante los próximos minutos, no tienes que estar en ningún otro sitio.",
+"heard": "Durante los próximos minutos no tienes que estar en ningún otro sitio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.37
+},
+"19d1475a": {
+"text": "Di tu nombre por dentro, y luego, tienes todo lo necesario para esto.",
+"heard": "Di tu nombre por dentro y luego tienes todo lo necesario para esto.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.71
+},
+"4b2fc62d": {
+"text": "Te doy la bienvenida a esta meditación guiada de descanso profundo.",
+"heard": "Te doy la bienvenida a esta meditación guiada de descanso profundo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.07
+},
+"5850fc25": {
+"text": "Deja lo que tengas en las manos. Apoya los dos pies en el suelo.",
+"heard": "Déjalo que tengas en las manos, apoya los dos pies en el suelo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.07
+},
+"4a9fb922": {
+"text": "No hace falta que dejes de pensar. Solo date cuenta, y vuelve.",
+"heard": "No hace falta que dejes de pensar, solo date cuenta y vuelve.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.07
+},
+"223748c5": {
+"text": "En este momento no hay peligro. Aquí y ahora, estás bien.",
+"heard": "En este momento no hay peligro, aquí y ahora estás bien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.14
+},
+"bd2d1e1c": {
+"text": "Al inspirar, estás aquí. Al soltar el aire, descansas.",
+"heard": "Al inspirar, estás aquí, al soltar el aire, descansa.",
+"wrong": 0.024,
+"seed": 1,
+"sec": 4.23
+},
+"c3ef35e4": {
+"text": "Dite esto. Tengo amor que dar, y merezco recibirlo.",
+"heard": "Dite esto, tengo amor que dar y merezco recibirlo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.03
+},
+"c991d2c6": {
+"text": "Hoy vamos a conocer un poco mejor la respiración.",
+"heard": "Hoy vamos a conocer un poco mejor la respiración.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.36
+},
+"b6899ba2": {
+"text": "Vive el próximo minuto tan despacio como este.",
+"heard": "Vive el próximo minuto tan despacio como este.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.27
 }
 }

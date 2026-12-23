@@ -82,5 +82,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.38
+},
+"f81cdee5": {
+"text": "El estrés sube, y el estrés baja. Solo vamos a ayudarle a bajar.",
+"heard": "El estrés sube y el estrés baja. Solo vamos a ayudarle a bajar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.38
+},
+"57e2d99a": {
+"text": "Nota una cosa que puedas oír, y una cosa que puedas sentir.",
+"heard": "Nota una cosa que puedas oír y una cosa que puedas sentir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.0
+},
+"2378c028": {
+"text": "Trata tus emociones con la misma suavidad que hoy.",
+"heard": "Trata tus emociones con la misma suavidad que hoy.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.1
+},
+"01c055a3": {
+"text": "Nota los lugares donde tu cuerpo toca el suelo.",
+"heard": "Nota los lugares donde tu cuerpo toca el suelo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.92
+},
+"faf5f685": {
+"text": "Y una vez más, como si te la creyeras.",
+"heard": "Y una vez más, como si te la creyeras.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.76
+},
+"343433e7": {
+"text": "Ve despacio. Tú puedes con esto.",
+"heard": "¡Ve despacio! ¡Tú puedes con esto!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.78
 }
 }

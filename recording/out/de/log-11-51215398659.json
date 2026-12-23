@@ -12,5 +12,19 @@
 "wrong": 0.016,
 "seed": 1,
 "sec": 8.81
+},
+"661e64ae": {
+"text": "Bemerke die Schwere. Stell dir vor, der Körper wird schwer, und sinkt in den Boden... Bemerke nun die Leichtigkeit. Als könnte der Körper schweben.",
+"heard": "Bemerke die Schwere. Stell dir vor, der Körper wird schwer und sinkt in den Boden.  Bemerke nun die Leichtigkeit. Als könnte der Körper schweben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.32
+},
+"91001cd5": {
+"text": "Ein Pfiff ertönt, lang und tief. Und dann setzt sich der Zug in Bewegung. Ganz sanft zuerst. Ein kleiner Ruck, und dann ein ruhiges Gleiten.",
+"heard": "Ein Pfiff ertönt lang und tief und dann setzt sich der Zug in Bewegung, ganz sanft zuerst.  Ein kleiner Ruck und dann ein ruhiges Gleiten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.63
 }
 }

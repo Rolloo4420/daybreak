@@ -75,5 +75,103 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.1
+},
+"d80807d9": {
+"text": "Un consejo. Cuanto más concreto es lo que agradeces, más fácil es sentirlo.",
+"heard": "Un consejo, cuanto más concreto es lo que agradeces, más fácil es sentirlo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.46
+},
+"a3e309cd": {
+"text": "Te doy la bienvenida a esta meditación guiada, hecha solo para ti.",
+"heard": "Te doy la bienvenida a esta meditación guiada, hecha solo para ti.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.23
+},
+"f90dfbcc": {
+"text": "Ya hay algo pequeño y bueno aquí. Simplemente, vamos a mirarlo.",
+"heard": "Ya hay algo pequeño y bueno aquí, simplemente vamos a mirarlo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.43
+},
+"60172f32": {
+"text": "La luz sigue girando, y tú puedes seguir descansando.",
+"heard": "La luz sigue girando y tú puedes seguir descansando.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.87
+},
+"b2655a92": {
+"text": "Suelta el pensamiento, y vuelve a empezar, en uno.",
+"heard": "Suelta el pensamiento y vuelve a empezar en uno.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.42
+},
+"2d9d17f3": {
+"text": "Y suelta el aire con sonido, si quieres.",
+"heard": "Y suelta el aire con sonido si quieres.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.97
+},
+"338bad5d": {
+"text": "Primero, vamos a encontrar el suelo.",
+"heard": "Primero vamos a encontrar el suelo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.72
+},
+"139a64c1": {
+"text": "Y fuera, hasta el final.",
+"heard": "Y fuera, hasta el final.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.03
+},
+"9308cf4c": {
+"text": "Una última. Inspira...",
+"heard": "Una última, inspira.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.82
+},
+"361ef5ad": {
+"text": "Buenas noches, Mona.",
+"heard": "Buenas noches, Mona.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.82
+},
+"d5df0271": {
+"text": "Buenas noches, Sara.",
+"heard": "Buenas noches, Sara.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.66
+},
+"7245d243": {
+"text": "Inspira despacio.",
+"heard": "¡Inspira despacio!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.74
+},
+"76f203c8": {
+"text": "Hola, Chris.",
+"heard": "Hola, Cris.",
+"wrong": 0.111,
+"seed": 1,
+"sec": 1.35
+},
+"1f444403": {
+"text": "Hola, Maya.",
+"heard": "Hola Maya",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.28
 }
 }

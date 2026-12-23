@@ -19,5 +19,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.96
+},
+"48e07422": {
+"text": "Ein Tipp. Wenn du eine Weile wach liegst, schau nicht auf die Uhr. Komm einfach zurück zum Gefühl deines Atems.",
+"heard": "Ein Tipp, wenn du eine Weile wach liegst, schau nicht auf die Uhr.  Komm einfach zurück zum Gefühl deines Atems.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.18
+},
+"f8f2ef36": {
+"text": "Wenn dein Kopf zu deiner Aufgabenliste wandert, ist das in Ordnung. Bemerke es, und komm zurück zum Zählen.",
+"heard": "Wenn dein Kopf zu deiner Aufgabenliste wandert, ist das in Ordnung.  Bemerke es und komm zurück zum Zählen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.54
+},
+"c0b96dae": {
+"text": "Irgendwo auf dem Hügel ruft ein Schaf, einmal, und ist still. Eine Nachtbrise streicht durch das Gras.",
+"heard": "Irgendwo auf dem Hügel ruft ein Schaf. Einmal und ist still. Eine Nachtbrise streicht durch das Gras.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.08
+},
+"be767700": {
+"text": "Wenn Tränen kommen, lass sie kommen. Wenn nicht, ist das auch in Ordnung. Trauer hat keine Regeln.",
+"heard": "Wenn Tränen kommen, lass sie kommen. Wenn nicht, ist das auch in Ordnung. Trauer hat keine Regeln.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.03
+},
+"f4ccf36a": {
+"text": "Atme einmal tief ein... und lass die Luft langsam hinaus. Lass deine Schultern ins Bett sinken.",
+"heard": "Atme einmal tief ein und lass die Luft langsam hinaus.  Lass deine Schultern ins Bett sinken.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.6
 }
 }

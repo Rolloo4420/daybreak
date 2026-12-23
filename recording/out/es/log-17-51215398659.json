@@ -12,5 +12,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.02
+},
+"cb89339a": {
+"text": "Ahora me quedaré en silencio. Cuando notes que te has ido, simplemente vuelve. Haré sonar un cuenco de vez en cuando.",
+"heard": "Ahora me quedaré en silencio. Cuando notes que te has ido, simplemente vuelve.  Haré sonar un cuenco de vez en cuando.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.21
+},
+"d1bb035b": {
+"text": "Ahora la vía empieza a subir. Puedes sentirlo, con suavidad, cuando el tren se inclina en una curva larga y lenta.",
+"heard": "Ahora la vía empieza a subir, puedes sentirlo con suavidad cuando el tren se inclina en una curva larga y lenta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.46
 }
 }

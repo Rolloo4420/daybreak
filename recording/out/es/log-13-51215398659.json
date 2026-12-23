@@ -1,0 +1,30 @@
+{
+"11c8fb8f": {
+"text": "A mitad de camino, se para en una ventana, solo para mirar. El agua está quieta, y es de plata. Una línea de nube rosa descansa en el horizonte, como una cinta.",
+"heard": "A mitad de camino, se para en una ventana, solo para mirar.  El agua está quieta y es de plata.  Una línea de nube rosa descansa en el horizonte, como una cinta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.24
+},
+"094dc47a": {
+"text": "La farera sube despacio la escalera de caracol, peldaño a peldaño. Cada peldaño cruje con suavidad. Las paredes son lisas bajo su mano.",
+"heard": "La farera sube despacio la escalera de caracol, peldaño a peldaño.  Cada peldaño cruje con suavidad. Las paredes son lisas bajo su mano.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.14
+},
+"1c22d73e": {
+"text": "Poco a poco, empieza a respirar más hondo. Mueve los dedos de las manos y de los pies. Gírate hacia un lado, y vuelve sin prisa.",
+"heard": "Poco a poco empieza a respirar más hondo, mueve los dedos de las manos y de los pies,  gírate hacia un lado y vuelve sin prisa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.13
+},
+"889b66ec": {
+"text": "Es una noche cálida de verano. Estás ante una pequeña puerta de madera, pintada de verde, con un pestillo de latón.",
+"heard": "Es una noche cálida de verano, estás ante una pequeña puerta de madera pintada de verde con un pestillo de latón.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.36
+}
+}

@@ -33,5 +33,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.4
+},
+"26c1e66c": {
+"text": "Sie lässt jeden Gedanken kommen... und gehen... so wie der Lichtstrahl jede Welle berührt, und weiterzieht.",
+"heard": "Sie lässt jeden Gedanken kommen und gehen, so wie der Lichtstrahl jede Welle berührt und weiterzieht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.9
+},
+"f2011b2c": {
+"text": "Machen wir also einen kleinen Plan. Wenn dieser Moment kommt, dann werde ich. Und du beendest den Satz.",
+"heard": "Machen wir also einen kleinen Plan. Wenn dieser Moment kommt, dann werde ich. Und du beendest den Satz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.91
+},
+"8bba4161": {
+"text": "Atme, und frag dich, wie fühle ich mich gerade? Was auch die Antwort ist, lass sie in Ordnung sein.",
+"heard": "Atme und frag dich, wie fühle ich mich gerade?  Was auch die Antwort ist, lass sie in Ordnung sein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.89
 }
 }

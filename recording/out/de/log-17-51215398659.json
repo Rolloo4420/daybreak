@@ -131,5 +131,103 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.27
+},
+"bd2d1e1c": {
+"text": "Beim Einatmen bist du hier. Beim Ausatmen ruhst du.",
+"heard": "Beim Einatmen bist du hier, beim Ausatmen ruhst du.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.0
+},
+"9b5453d3": {
+"text": "Lass die Schultern sinken, und die Hände ruhen.",
+"heard": "Lass die Schultern sinken und die Hände ruhen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.74
+},
+"4f7bea49": {
+"text": "Sag deinen Satz im Stillen, einmal, langsam.",
+"heard": "Sag deinen Satz im Stillen, einmal langsam.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.36
+},
+"c41795c4": {
+"text": "Unsere Geschichte geht jetzt zu Ende.",
+"heard": "Unsere Geschichte geht jetzt zu Ende.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.52
+},
+"eff08486": {
+"text": "Und noch langsamer wieder aus.",
+"heard": "Und noch langsamer wieder aus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.05
+},
+"bc2f4c80": {
+"text": "Und aus, lang und weich.",
+"heard": "Und aus lang und weich.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.05
+},
+"e54dd34b": {
+"text": "Guten Abend, Daniel.",
+"heard": "Guten Abend, Daniel.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.71
+},
+"d2d82463": {
+"text": "Guten Abend, Chris.",
+"heard": "Guten Abend, Chris.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.64
+},
+"7e6ae5f6": {
+"text": "Guten Abend, Nour.",
+"heard": "Guten Abend, nur...",
+"wrong": 0.071,
+"seed": 1,
+"sec": 1.67
+},
+"e2a8d09c": {
+"text": "Und gehen lassen.",
+"heard": "Und gehen lassen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.44
+},
+"9bada132": {
+"text": "Hallo, Khaled.",
+"heard": "Hallo Khaled!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.25
+},
+"bc0d7217": {
+"text": "Hallo, Peter.",
+"heard": "Hallo Peter!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.25
+},
+"82c5f79e": {
+"text": "Hallo, Adam.",
+"heard": "Hallo Adam!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.25
+},
+"8e21a56a": {
+"text": "Schlaf gut.",
+"heard": "Schlaf gut!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.25
 }
 }

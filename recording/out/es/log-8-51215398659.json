@@ -5,5 +5,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.62
+},
+"d1dc840a": {
+"text": "Un largo tren azul espera junto al andén, con un zumbido tranquilo. Un revisor de abrigo oscuro mira su reloj de bolsillo, y te sonríe cuando subes.",
+"heard": "Un largo tren azul espera junto al andén con un zumbido tranquilo.  Un revisor de abrigo oscuro mira su reloj de bolsillo y te sonríe cuando subes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.87
+},
+"93085adc": {
+"text": "Piensa en una cosa sencilla que agradeces. Una bebida caliente. Una cama en la que dormiste. El aire que sigue entrando y saliendo.",
+"heard": "Piensa en una cosa sencilla que agradeces, una bebida caliente, una cama en la que dormiste,  el aire que sigue entrando y saliendo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.06
+},
+"6c2b3aca": {
+"text": "Respira con naturalidad. No cambies la respiración. Solo siente dónde es más fácil notarla. La nariz. El pecho. O el vientre.",
+"heard": "Respira con naturalidad, no cambies la respiración, solo siente dónde es más fácil notarla, la nariz, el pecho o el vientre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.46
 }
 }

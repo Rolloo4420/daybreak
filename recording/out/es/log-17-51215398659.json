@@ -47,5 +47,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.95
+},
+"c17b8640": {
+"text": "Un consejo. Si pierdes la cuenta, no pasa nada. Volver a empezar en uno es el ejercicio.",
+"heard": "Un consejo, si pierdes la cuenta no pasa nada, volver a empezar en uno es el ejercicio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.11
+},
+"53480260": {
+"text": "Los brazos pesan. Los hombros se alejan de las orejas. Un poco más. Y un poco más.",
+"heard": "Los brazos pesan, los hombros se alejan de las orejas, un poco más y un poco más.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.77
+},
+"4fac17ea": {
+"text": "Deja que llegue. No tienes que creértelo todo hoy. Basta con que se haya dicho.",
+"heard": "Deja que llegue, no tienes que creértelo todo hoy, basta con que se haya dicho.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.85
+},
+"b893cafe": {
+"text": "Vuelve a ti. Nota el calor en el pecho. Que sea feliz. Que viva en paz.",
+"heard": "Vuelve a ti, nota el calor en el pecho, que sea feliz, que viva en paz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.86
 }
 }

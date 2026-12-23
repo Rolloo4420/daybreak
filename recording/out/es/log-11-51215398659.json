@@ -1,0 +1,37 @@
+{
+"a1cc61f4": {
+"text": "Busca una postura cómoda, y deja que la cabeza se hunda en la almohada. Esta noche no tienes que estar en ningún sitio. Solo escucha... y duérmete cuando quieras.",
+"heard": "Busca una postura cómoda y deja que la cabeza se hunda en la almohada.  Esta noche no tienes que estar en ningún sitio, solo escucha y duérmete cuando quieras.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.51
+},
+"dbb2598a": {
+"text": "Pulgar de la mano izquierda... índice... corazón... anular... meñique... palma... muñeca... antebrazo... codo... brazo... hombro.",
+"heard": "Pulgar de la mano izquierda, índice, corazón, anular, meñique, palma, muñeca, antebrazo, codo, brazo, hombro.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.5
+},
+"5fe768ff": {
+"text": "Entra... y sale. El mar respira así desde mucho antes de que se construyera el faro. Y seguirá respirando así toda la noche.",
+"heard": "Entra y sale. El mar respira así desde mucho antes de que se construyera el faro y seguirá respirando así toda la noche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.34
+},
+"6c9992ce": {
+"text": "Sobre ti, entre las hojas, brillan las estrellas. Puedes ver la franja pálida de la Vía Láctea, que cruza el cielo.",
+"heard": "Sobre ti, entre las hojas, brillan las estrellas.  Puedes ver la franja pálida de la Vía Láctea que cruza el cielo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.42
+},
+"51b3838b": {
+"text": "Un consejo. Ponerle nombre a una emoción puede quitarle parte de su fuerza. No hace falta arreglarla primero.",
+"heard": "Un consejo, ponerle nombre a una emoción puede quitarle parte de su fuerza.  No hace falta arreglarla primero.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.01
+}
+}

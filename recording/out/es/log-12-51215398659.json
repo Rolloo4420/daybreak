@@ -47,5 +47,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.47
+},
+"4fabd39e": {
+"text": "El día ha terminado. Busca una postura cómoda, en la silla o en la cama, y cierra los ojos.",
+"heard": "El día ha terminado, busca una postura cómoda en la silla o en la cama y cierra los ojos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.45
+},
+"eebc1df6": {
+"text": "La ansiedad es tu cuerpo, que intenta protegerte. Vamos a decirle que ya puede descansar.",
+"heard": "La ansiedad es tu cuerpo, que intenta protegerte.  Vamos a decirle que ya puede descansar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.67
+},
+"be767700": {
+"text": "Si vienen lágrimas, déjalas venir. Si no, también está bien. La pena no tiene reglas.",
+"heard": "Si vienen lágrimas, déjalas venir.  Si no, también está bien.  La pena no tiene reglas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.67
+},
+"f43d0932": {
+"text": "Dos cosas que puedas oler. O dos olores que te encantan, si aquí no hay ninguno.",
+"heard": "Dos cosas que puedas oler o dos olores que te encantan, si aquí no hay ninguno.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.18
+},
+"b77922e3": {
+"text": "¿Dónde notas esa emoción en el cuerpo? Respira hacia ese lugar, con suavidad.",
+"heard": "¿Dónde notas esa emoción en el cuerpo?  Respira hacia ese lugar con suavidad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.03
+},
+"9a22a112": {
+"text": "Te doy la bienvenida a esta meditación guiada para planear un buen día.",
+"heard": "Te doy la bienvenida a esta meditación guiada para planear un buen día.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.23
+},
+"fe088ef3": {
+"text": "Si notas un pensamiento, ponle nombre con suavidad, pensar, y vuelve.",
+"heard": "Si notas un pensamiento, ponle nombre con suavidad, pensar y vuelve.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.53
+},
+"5d39acb4": {
+"text": "Y prueba a decirte esto, en voz baja. Este es un momento difícil.",
+"heard": "Y prueba a decirte esto en voz baja.  Este es un momento difícil.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.93
 }
 }

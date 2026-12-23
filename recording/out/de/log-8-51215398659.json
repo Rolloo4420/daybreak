@@ -75,5 +75,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.27
+},
+"a696aa94": {
+"text": "Willkommen zu dieser geführten Meditation, in der du deine Aufmerksamkeit trainierst.",
+"heard": "Willkommen zu dieser geführten Meditation, in der du deine Aufmerksamkeit trainierst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.75
+},
+"b8efd17a": {
+"text": "Lass deinen Bauch weich werden. Lass ihn sich heben, und senken, ganz von allein.",
+"heard": "Lass deinen Bauch weich werden. Lass ihn sich heben und senken ganz von allein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.81
+},
+"5af877ac": {
+"text": "Die Nacht ist gekommen, und die Welt wird still. Auch du darfst still werden.",
+"heard": "Die Nacht ist gekommen und die Welt wird still. Auch du darfst still werden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.35
+},
+"f3287568": {
+"text": "Okay. Halt an, nur für einen Moment. Alles andere kann drei Minuten warten.",
+"heard": "Okay, halt an, nur für einen Moment. Alles andere kann drei Minuten warten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.97
 }
 }

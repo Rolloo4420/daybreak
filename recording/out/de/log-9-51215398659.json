@@ -19,5 +19,33 @@
 "wrong": 0.009,
 "seed": 1,
 "sec": 8.79
+},
+"f97d7c70": {
+"text": "Denk nun an einen Menschen, für den du dankbar bist. Stell dir sein Gesicht vor. Spür, was in deiner Brust passiert, wenn du ihn wertschätzt.",
+"heard": "Denk nun an einen Menschen, für den du dankbar bist.  Stell dir sein Gesicht vor.  Spür, was in deiner Brust passiert, wenn du ihn wertschätzt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.0
+},
+"0fd78330": {
+"text": "Dann stellt sie den Kessel auf den kleinen Herd. Bald ist ein leises Pfeifen zu hören, und der Duft von Tee erfüllt den kleinen Raum.",
+"heard": "Dann stellt sie den Kessel auf den kleinen Herd.  Bald ist ein leises Pfeifen zu hören und der Duft von Tee erfüllt den kleinen Raum.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.84
+},
+"52d027c1": {
+"text": "Rechter Fuß... die Zehen... die Fußsohle... die Ferse... der Knöchel... die Wade... das Knie... der Oberschenkel... die Hüfte.",
+"heard": "Rechter Fuß, die Zehen, die Fußsohle, die Ferse, der Knöchel, die Wade, das Knie, der Oberschenkel, die Hüfte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.94
+},
+"17c73cc7": {
+"text": "Ein Tipp. Wenn du hart zu dir bist, frag dich, was du einem lieben Menschen sagen würdest, und sag dir das stattdessen.",
+"heard": "Ein Tipp, wenn du hart zu dir bist, frag dich, was du einem lieben Menschen sagen würdest und sag dir das stattdessen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.87
 }
 }

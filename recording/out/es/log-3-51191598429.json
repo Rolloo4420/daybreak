@@ -124,5 +124,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.99
+},
+"c39b8c5e": {
+"text": "Un consejo. No hay una forma correcta de sentirse. Haber venido ya es un buen comienzo.",
+"heard": "Un consejo. No hay una forma correcta de sentirse.  Haber venido ya es un buen comienzo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.78
+},
+"226ed4bf": {
+"text": "Te doy la bienvenida a esta meditación guiada para aliviar el estrés en poco tiempo.",
+"heard": "Te doy la bienvenida a esta meditación guiada para aliviar el estrés en poco tiempo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.19
+},
+"aef6514a": {
+"text": "Si llegan pensamientos, imagínalos como hojas en un arroyo, que se alejan despacio.",
+"heard": "Si llegan pensamientos, imagínalos como hojas en un arroyo que se alejan despacio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.63
+},
+"dacce87b": {
+"text": "Un consejo. No hace falta que cambies la respiración. Con sentirla es suficiente.",
+"heard": "Un consejo, no hace falta que cambies la respiración, consentirla es suficiente.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.78
+},
+"f88ae41d": {
+"text": "Nota dónde está ahora tu atención, y devuélvela con suavidad a la respiración.",
+"heard": "Nota dónde está ahora tu atención y devuélvela con suavidad a la respiración.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.02
+},
+"d0f3cd05": {
+"text": "Piensa en un buen momento de hoy. Quédate con él unas cuantas respiraciones.",
+"heard": "Piensa en un buen momento de hoy, quédate con él unas cuantas respiraciones.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.65
+},
+"d6c41528": {
+"text": "Te doy la bienvenida a esta meditación guiada para relajarte por la noche.",
+"heard": "Te doy la bienvenida a esta meditación guiada para relajarte por la noche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.39
 }
 }

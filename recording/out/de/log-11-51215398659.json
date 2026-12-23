@@ -89,5 +89,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.07
+},
+"b3b2a1ab": {
+"text": "Sag jetzt deinen Namen, und dann, du musst nicht perfekt sein. Du musst nur da sein.",
+"heard": "Sag jetzt deinen Namen. Und dann, du musst nicht perfekt sein. Du musst nur da sein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.95
+},
+"eecf395f": {
+"text": "Willkommen zu Tag eins auf deinem Weg zum Meditieren. Heute geht es ums Ankommen.",
+"heard": "Willkommen zu Tag 1 auf deinem Weg zum Meditieren.  Heute geht es ums Ankommen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.25
+},
+"976fb97a": {
+"text": "Du musst nicht gegen das Gefühl kämpfen. Mach ihm einfach ein bisschen Platz.",
+"heard": "Du musst nicht gegen das Gefühl kämpfen. Mach ihm einfach ein bisschen Platz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.51
+},
+"223748c5": {
+"text": "In diesem Moment bist du sicher. Genau hier, genau jetzt, geht es dir gut.",
+"heard": "In diesem Moment bist du sicher. Genau hier, genau jetzt geht es dir gut.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.96
+},
+"16b5fd76": {
+"text": "Atme langsam ein. Du bist hier, in diesem Moment, und es geht dir gut.",
+"heard": "Atme langsam ein. Du bist hier in diesem Moment und es geht dir gut.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.96
 }
 }

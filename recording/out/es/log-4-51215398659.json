@@ -33,5 +33,40 @@
 "wrong": 0.012,
 "seed": 1,
 "sec": 7.19
+},
+"76e55359": {
+"text": "Te recuestas. El suave balanceo del tren te mece, de un lado a otro, de un lado a otro, como una cuna.",
+"heard": "Te recuestas el suave balanceo del tren TMS, de un lado a otro, de un lado a otro, como una cuna.",
+"wrong": 0.053,
+"seed": 3,
+"sec": 6.77
+},
+"bc2f3e82": {
+"text": "El cuello, la mandíbula, los pequeños músculos alrededor de los ojos. Deja que todo se ablande.",
+"heard": "El cuello, la mandíbula, los pequeños músculos alrededor de los ojos, deja que todo se ablande.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.19
+},
+"6a590137": {
+"text": "Ahora dite lo que le habrías dicho a esa persona a la que quieres. Con tus propias palabras.",
+"heard": "Ahora dite lo que le habrías dicho a esa persona a la que quieres, con tus propias palabras.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.48
+},
+"d70fa9c8": {
+"text": "Los muslos. Las caderas. Nota cómo la cama te sostiene por completo. Dale todo tu peso.",
+"heard": "Los muslos, las caderas, nota cómo la cama te sostiene por completo, dale todo tu peso.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.22
+},
+"641cb0a1": {
+"text": "Cada vez que sueltes el aire, deja que la mandíbula y los hombros bajen un poco más.",
+"heard": "Cada vez que sueltes el aire, deja que la mandíbula y los hombros bajen un poco más.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.95
 }
 }

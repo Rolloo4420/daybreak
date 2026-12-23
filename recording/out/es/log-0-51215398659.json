@@ -33,5 +33,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.07
+},
+"d654421e": {
+"text": "El corazón late un poco más despacio cada vez que sueltas el aire. Deja que la espiración sea larga.",
+"heard": "El corazón late un poco más despacio cada vez que sueltas el aire.  Deja que la expiración se alarga.",
+"wrong": 0.013,
+"seed": 1,
+"sec": 6.3
+},
+"b61219ac": {
+"text": "La lámpara gira, y gira. Las olas llegan, y se van. Los ojos le pesan, y deja que se cierren.",
+"heard": "La lámpara gira y gira, las olas llegan y se van, los ojos le pesan y deja que se cierren.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.42
+},
+"c41e317b": {
+"text": "Y luego sale otra vez a la noche abierta. Ahora hay algunas estrellas. Ha dejado de llover.",
+"heard": "Y luego sale otra vez a la noche abierta.  Ahora hay algunas estrellas.  Ha dejado de llover.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.65
 }
 }

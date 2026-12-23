@@ -166,5 +166,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.62
+},
+"805242c2": {
+"text": "Hola, Sherif.",
+"heard": "Hola, Sherif.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.26
+},
+"7702481a": {
+"text": "Hola, Zeina.",
+"heard": "¡Hola, Seina!",
+"wrong": 0.111,
+"seed": 1,
+"sec": 1.31
+},
+"26326a92": {
+"text": "Hola, Mina.",
+"heard": "¡Hola, mina!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.2
 }
 }

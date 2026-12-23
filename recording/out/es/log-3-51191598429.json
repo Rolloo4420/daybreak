@@ -47,5 +47,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.96
+},
+"bc4a47da": {
+"text": "Entre las nubes aparece la luna llena. Ilumina un lago de plata, y la nieve de las cumbres brilla con un blanco suave.",
+"heard": "Entre las nubes aparece la luna llena, ilumina un lago de plata y la nieve de las cumbres brilla con un blanco suave.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.51
+},
+"b3cb0841": {
+"text": "La luz llega muy lejos, mar adentro. Toca la cresta de las olas, y sigue. Toca las rocas de un cabo lejano, y sigue.",
+"heard": "La luz llega muy lejos, mar adentro, toca la cresta de las olas y sigue, toca las rocas de un cabo lejano y sigue.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.75
+},
+"ffd0c801": {
+"text": "Inspira despacio... y suelta el aire largo y sin esfuerzo. Deja que los brazos pesen. Deja que las piernas pesen.",
+"heard": "Inspira despacio y suelta el aire largo y sin esfuerzo, deja que los brazos pesen, deja que las piernas pesen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.62
+},
+"84cdcb4b": {
+"text": "Nota cómo se despierta tu cuerpo. Su peso. El aire en la piel. Los sonidos de alrededor, cercanos y lejanos.",
+"heard": "Nota cómo se despierta tu cuerpo, su peso, el aire en la piel, los sonidos de alrededor, cercanos y lejanos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.11
+},
+"7f6ec5c2": {
+"text": "Una última respiración sin esfuerzo. Date las gracias por haber parado. Y cuando quieras, abre los ojos.",
+"heard": "Una última respiración sin esfuerzo.  Date las gracias por haber parado.  Y cuando quieras, abre los ojos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.61
 }
 }

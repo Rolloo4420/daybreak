@@ -110,5 +110,75 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.08
+},
+"f5f5c769": {
+"text": "Ahora mismo, voy a tratarme con cariño.",
+"heard": "Ahora mismo voy a tratarme con cariño.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.72
+},
+"9f2d9601": {
+"text": "Y deja que salga todo, sin prisa.",
+"heard": "Y deja que salga todo sin prisa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.71
+},
+"3eaa73ce": {
+"text": "Buenas noches, Thomas.",
+"heard": "Buenas noches, Tomás.",
+"wrong": 0.056,
+"seed": 2,
+"sec": 1.87
+},
+"4ff7f573": {
+"text": "Inspira, con firmeza.",
+"heard": "¡Inspira con firmeza!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.06
+},
+"f07caab2": {
+"text": "Buenas noches, Amira.",
+"heard": "Buenas noches, Amira.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 2.02
+},
+"d3d67255": {
+"text": "Buenas noches, Mai.",
+"heard": "Buenas noches, May.",
+"wrong": 0.067,
+"seed": 1,
+"sec": 1.79
+},
+"9e17682e": {
+"text": "Buenas noches.",
+"heard": "Buenas noches.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.46
+},
+"fe5d0636": {
+"text": "Hola, Tamer.",
+"heard": "¡Hola, Tamer!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.28
+},
+"98f387c1": {
+"text": "Hola, Noah.",
+"heard": "¡Hola, Noah!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.27
+},
+"be73bab0": {
+"text": "Inspira.",
+"heard": "¡Inspira!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.1
 }
 }

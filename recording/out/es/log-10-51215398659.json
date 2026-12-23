@@ -61,5 +61,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.19
+},
+"e41ef9c8": {
+"text": "Todas las personas que encontrarás hoy también quieren ser felices, igual que tú.",
+"heard": "Todas las personas que encontrarás hoy también quieren ser felices, igual que tú.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.18
+},
+"8499b78b": {
+"text": "Acomódate. Quédate en silencio con tu respiración hasta que suene la campana.",
+"heard": "¡Acomódate! Quédate en silencio con tu respiración hasta que suene la campana.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.5
+},
+"f49b9455": {
+"text": "Bien. Respira con normalidad, y vuelve a tu día con la mente clara y firme.",
+"heard": "Bien, respira con normalidad y vuelve a tu día con la mente clara y firme.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.54
+},
+"9c8e1959": {
+"text": "Si te cuesta enviar amabilidad, no pasa nada. Con la intención basta.",
+"heard": "Si te cuesta enviar amabilidad, no pasa nada, con la intención basta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.79
+},
+"2d2e9e43": {
+"text": "Te doy la bienvenida a esta meditación guiada sobre la confianza.",
+"heard": "Te doy la bienvenida a esta meditación guiada sobre la confianza.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.84
+},
+"ac54c03b": {
+"text": "¿Qué le dirías? ¿Qué haría tu cara? ¿Cómo sonaría tu voz?",
+"heard": "¿Qué le dirías? ¿Qué haría tu cara? ¿Cómo sonaría tu voz?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.84
 }
 }

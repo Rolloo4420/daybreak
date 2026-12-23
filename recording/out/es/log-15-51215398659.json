@@ -1,0 +1,23 @@
+{
+"352ff9c5": {
+"text": "Antes de irte, elige una cosa amable para hoy. Una ducha. Una comida. Un mensaje a alguien de confianza, que diga solo, hoy es difícil.",
+"heard": "Antes de irte, elige una cosa amable para hoy, una ducha, una comida, un mensaje a alguien de confianza, que diga solo, hoy es difícil.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.85
+},
+"5420fda5": {
+"text": "Algo interesante. Solo con ponerle nombre a una emoción, con decir, esto es preocupación, se puede calmar la alarma del cerebro.",
+"heard": "Algo interesante, solo con ponerle nombre a una emoción, con decir, esto es preocupación,  se puede calmar la alarma del cerebro.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.15
+},
+"702427c3": {
+"text": "Un consejo. Que la mente se vaya no es un fracaso. Cada vez que te das cuenta, y vuelves, practicas la concentración.",
+"heard": "Un consejo, que la mente se vaya, no es un fracaso.  Cada vez que te das cuenta y vuelves, practicas la concentración.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.7
+}
+}

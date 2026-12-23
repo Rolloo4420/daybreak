@@ -26,5 +26,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.24
+},
+"9e174311": {
+"text": "Dos inspiraciones cortas, y un suspiro largo, son una de las formas más rápidas que tiene el cuerpo de calmarse.",
+"heard": "Dos inspiraciones cortas y un suspiro largo son una de las formas más rápidas que tiene el cuerpo de calmarse.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.92
+},
+"b29ac356": {
+"text": "Lleva la atención a los pies. Hoy te han llevado a todas partes. Deja que pesen. Ya han terminado por hoy.",
+"heard": "Lleva la atención a los pies, hoy te han llevado a todas partes, deja que pesen, ya han terminado por hoy.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.46
+},
+"20f913af": {
+"text": "Un consejo. Tu cuerpo ya conoce esta respiración. Es el suspiro profundo que haces sin pensar.",
+"heard": "Un consejo, tu cuerpo ya conoce esta respiración, es el suspiro profundo que hace sin pensar.",
+"wrong": 0.013,
+"seed": 1,
+"sec": 6.31
 }
 }

@@ -54,5 +54,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.05
+},
+"aef6514a": {
+"text": "Wenn Gedanken kommen, stell sie dir als Blätter auf einem Bach vor, die langsam davontreiben.",
+"heard": "Wenn Gedanken kommen, stell sie dir als Blätter auf einem Bach vor, die langsam davon treiben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.97
+},
+"9ccdac8c": {
+"text": "Leg eine Hand auf die Brust, und eine auf den Bauch. Spür, wie sie sich heben und senken.",
+"heard": "Leck eine Hand auf die Brust und eine auf den Bauch. Spür, wie sie sich heben und senken.",
+"wrong": 0.029,
+"seed": 1,
+"sec": 5.0
+},
+"30329293": {
+"text": "Die Hälfte ist geschafft. Bemerke, wo deine Aufmerksamkeit ist, und komm sanft zurück.",
+"heard": "Die Hälfte ist geschafft.  Bemerke, wo deine Aufmerksamkeit ist und komm sanft zurück.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.27
+},
+"e41ef9c8": {
+"text": "Alle Menschen, denen du heute begegnest, wollen auch glücklich sein, genau wie du.",
+"heard": "Alle Menschen, denen du heute begegnest, wollen auch glücklich sein, genau wie du.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.99
+},
+"af8b1688": {
+"text": "Willkommen zu Tag fünf auf deinem Weg zum Meditieren. Heute geht es um Gefühle.",
+"heard": "Willkommen zu Tag 5 auf deinem Weg zum Meditieren. Heute geht es um Gefühle.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.44
 }
 }

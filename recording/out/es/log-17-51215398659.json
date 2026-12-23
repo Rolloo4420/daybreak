@@ -117,5 +117,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.65
+},
+"0f274d84": {
+"text": "Inspira. Dos. Tres. Cuatro.",
+"heard": "Inspira, dos, tres, cuatro.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.62
+},
+"0d43bba4": {
+"text": "Una vez más, inspira.",
+"heard": "Una vez más, ¡inspira!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.15
+},
+"bf8809c0": {
+"text": "Buenas noches, Salma.",
+"heard": "Buenas noches, Salma.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.98
+},
+"774846db": {
+"text": "Buenas noches, Yara.",
+"heard": "Buenas noches, Yara.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.98
+},
+"81fae550": {
+"text": "Buenas noches.",
+"heard": "Buenas noches.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.32
+},
+"264059d0": {
+"text": "Hola, Sarah.",
+"heard": "¡Hola, Sara!",
+"wrong": 0.111,
+"seed": 1,
+"sec": 1.2
+},
+"7d61ec8c": {
+"text": "Hola, Mona.",
+"heard": "¡Hola Mona!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.2
+},
+"b0a45902": {
+"text": "Hola, Ben.",
+"heard": "¡Hola, ven!",
+"wrong": 0.143,
+"seed": 1,
+"sec": 1.18
 }
 }

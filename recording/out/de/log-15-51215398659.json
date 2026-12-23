@@ -33,5 +33,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.61
+},
+"248f5b90": {
+"text": "Bleib noch ein paar Atemzüge allein in diesem Rhythmus. Zweimal ein, einmal lang aus. Kein Grund zur Eile.",
+"heard": "Bleibt noch ein paar Atemzüge allein in diesem Rhythmus.  Zweimal ein, einmal lang aus. Kein Grund zur Eile.",
+"wrong": 0.012,
+"seed": 1,
+"sec": 6.4
+},
+"c4c4fa62": {
+"text": "Ein Tipp. Gönn dir ein paar ruhige Minuten, bevor du auf dein Handy schaust. Der Tag kann kurz warten.",
+"heard": "Ein Tipp, gönn dir ein paar ruhige Minuten, bevor du auf dein Handy schaust.  Der Tag kann kurz warten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.4
+},
+"d70fa9c8": {
+"text": "Deine Oberschenkel. Deine Hüften. Merk, wie das Bett dich ganz trägt. Gib ihm dein ganzes Gewicht.",
+"heard": "Deine Oberschenkel, deine Hüften. Merk, wie das Bett dich ganz trägt. Gib ihm dein ganzes Gewicht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.56
+},
+"f619eceb": {
+"text": "Ein letztes Mal. Füße auf dem Boden. Schultern weit. Dein Name, und dann, los. Du schaffst das.",
+"heard": "Ein letztes Mal. Füße auf dem Boden, Schultern weit, dein Name und dann los. Du schaffst das.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.83
+},
+"d17e8dd1": {
+"text": "Du hebst den Riegel, und das Tor schwingt mit einem leisen Knarren auf. Du gehst hindurch.",
+"heard": "Du hebst den Riegel und das Tor schwingt mit einem leisen Knarren auf.  Du gehst hindurch.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.39
+},
+"8562f989": {
+"text": "Ein Tipp. Geh langsam vor, und benenne jedes Ding im Kopf. Das Benennen hält dich hier.",
+"heard": "Ein Tipp, geh langsam vor und benenne jedes Ding im Kopf. Das Benennen hält dich hier.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.44
+},
+"32ae1981": {
+"text": "Der Regen wird zu einem Flüstern. Die Räder singen ihr Lied weiter. Tadamm, tadamm.",
+"heard": "Der Regen wird zu einem flüstern, die Räder singen ihr Lied weiter.  Tadam Tadam",
+"wrong": 0.03,
+"seed": 1,
+"sec": 5.29
+},
+"40cb0000": {
+"text": "Etwas tut weh. Dagegen reden wir nicht an. Du kannst einfach sagen, das tut weh.",
+"heard": "Etwas tut weh. Dagegen reden wir nicht an. Du kannst einfach sagen, das tut weh.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.26
 }
 }

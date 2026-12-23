@@ -152,5 +152,96 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.22
+},
+"11a1a377": {
+"text": "Sag dir das. Ich bin bereit, und ich schaffe das.",
+"heard": "Sag dir das. Ich bin bereit und ich schaffe das.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.19
+},
+"d3a93f08": {
+"text": "Und aus, und lass die Schultern schwer werden.",
+"heard": "Und aus und lass die Schultern schwer werden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.88
+},
+"af0fa371": {
+"text": "Lass das Bett dein ganzes Gewicht tragen.",
+"heard": "Lass das Bett dein ganzes Gewicht tragen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.42
+},
+"a0ab4cab": {
+"text": "Vor dir liegt ein ganz neuer Tag.",
+"heard": "Vor dir liegt ein ganz neuer Tag.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.32
+},
+"c5576c7c": {
+"text": "Öffne die Augen. Los geht's.",
+"heard": "Öffne die Augen. Los geht's!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.4
+},
+"eed425b0": {
+"text": "Atme diese Wärme ein.",
+"heard": "Atme diese Wärme ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.76
+},
+"7bd58d85": {
+"text": "Guten Abend, Laila.",
+"heard": "Guten Abend, Layla.",
+"wrong": 0.067,
+"seed": 1,
+"sec": 1.68
+},
+"42a20fa2": {
+"text": "Guten Abend, Maya.",
+"heard": "Guten Abend, Maya.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.7
+},
+"e235c8d2": {
+"text": "Guten Abend, Rana.",
+"heard": "Guten Abend, Rana!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.67
+},
+"90ebf691": {
+"text": "Hallo, Ibrahim.",
+"heard": "Hallo Ibrahim!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.41
+},
+"4973f3bc": {
+"text": "Hallo, Osama.",
+"heard": "Hallo Osama!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.55
+},
+"18ba83f4": {
+"text": "Hallo, Amir.",
+"heard": "Hallo Amir!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.25
+},
+"cd913f44": {
+"text": "Hallo, Sara.",
+"heard": "Hallo Sarah!",
+"wrong": 0.111,
+"seed": 1,
+"sec": 1.41
 }
 }

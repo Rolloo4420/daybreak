@@ -12,5 +12,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.5
+},
+"4dedb4c0": {
+"text": "Luego el pueblo queda atrás. Ahora hay campos, oscuros y anchos. Aquí y allá, una granja con una sola ventana encendida.",
+"heard": "Luego el pueblo queda atrás, ahora hay campos oscuros y anchos, aquí y allá, una granja con una sola ventana encendida.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.49
+},
+"e653435a": {
+"text": "La hierba es suave y fresca bajo tus pies descalzos. Cerca cantan los grillos, una canción tranquila que sube y baja.",
+"heard": "La hierba es suave y fresca bajo tus pies descalzos, cerca cantan los grillos una canción tranquila que sube y baja.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.73
+},
+"fc60ceaa": {
+"text": "Llega al cuerpo. Encuentra la respiración. Deja que los pensamientos y las emociones vengan y se vayan.",
+"heard": "Llega al cuerpo, encuentra la respiración, deja que los pensamientos y las emociones vengan y se vayan.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.07
 }
 }

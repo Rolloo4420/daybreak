@@ -1,0 +1,16 @@
+{
+"e9d70051": {
+"text": "En una isla tranquila, a la orilla del mar, hay un viejo faro blanco. El día se acaba, y el cielo toma el color del melocotón y de la lavanda.",
+"heard": "En una isla tranquila, a la orilla del mar, hay un viejo faro blanco.  El día se acaba y el cielo toma el color del melocotón y de la lavanda.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.02
+},
+"69cc4840": {
+"text": "En el agua, una pequeña barca de pesca ve la luz, y gira hacia casa. El pescador sonríe. Ahora conoce el camino. Sabe que está a salvo.",
+"heard": "En el agua, una pequeña barca de pesca ve la luz y gira hacia casa.  El pescador sonríe, ahora conoce el camino, sabe que está a salvo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.02
+}
+}

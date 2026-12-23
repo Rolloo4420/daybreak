@@ -103,5 +103,131 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.47
+},
+"b7ce01cc": {
+"text": "Willkommen zu dieser Meditation von einer Minute, mit deinem Atem.",
+"heard": "Willkommen zu dieser Meditation von einer Minute mit deinem Atem.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.24
+},
+"0326c3c6": {
+"text": "Geben wir ihm eine Richtung, bevor er sich selbst eine sucht.",
+"heard": "Geben wir ihm eine Richtung, bevor er sich selbst eine sucht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.32
+},
+"dea8d6ec": {
+"text": "Willkommen zu dieser geführten Meditation über Dankbarkeit.",
+"heard": "Willkommen zu dieser geführten Meditation über Dankbarkeit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.45
+},
+"c1fe43c9": {
+"text": "Wenn Gedanken kommen, lass sie vorbeiziehen wie Wolken.",
+"heard": "Wenn Gedanken kommen, lass sie vorbeiziehen wie Wolken.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.2
+},
+"2089ecab": {
+"text": "Ruh dich hier in der Stille noch ein bisschen aus.",
+"heard": "rute ich hier in der Stille noch ein bisschen aus.",
+"wrong": 0.05,
+"seed": 1,
+"sec": 2.69
+},
+"d556ebb8": {
+"text": "Und lass die Luft wieder gehen, ohne jede Eile.",
+"heard": "Und lass die Luft wieder gehen, ohne jede Eile.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.01
+},
+"4e8f8c61": {
+"text": "Ruh dich hier aus, und atme ganz natürlich.",
+"heard": "Ruhe dich hier aus und atme ganz natürlich.",
+"wrong": 0.029,
+"seed": 1,
+"sec": 3.01
+},
+"1b248e6a": {
+"text": "Lass dich sinken. Tiefer. Weicher.",
+"heard": "Lass dich sinken, tiefer, weicher.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.85
+},
+"d5211dd1": {
+"text": "Beim nächsten Ausatmen, zwei.",
+"heard": "Beim nächsten Ausatmen.  Zwei.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.4
+},
+"153e6cd3": {
+"text": "Guten Abend, Hussein.",
+"heard": "Guten Abend Hussein!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.7
+},
+"47abc01a": {
+"text": "Guten Abend, Farah.",
+"heard": "Guten Abend, Hara!",
+"wrong": 0.133,
+"seed": 2,
+"sec": 1.87
+},
+"031bc5ef": {
+"text": "Guten Abend, Omar.",
+"heard": "Guten Abend, Oma.",
+"wrong": 0.071,
+"seed": 1,
+"sec": 1.81
+},
+"ac5d5f1f": {
+"text": "Guten Abend, Jack.",
+"heard": "Guten Abend, Jack.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.47
+},
+"1f959279": {
+"text": "Halte ihn sanft",
+"heard": "Halte ihn sanft.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.36
+},
+"23b91f45": {
+"text": "Hallo, James.",
+"heard": "Hallo James!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.37
+},
+"fd45856e": {
+"text": "Hallo, Laila.",
+"heard": "Hallo Laila!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.39
+},
+"9e17682e": {
+"text": "Guten Abend.",
+"heard": "Guten Abend.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.33
+},
+"8e6ec346": {
+"text": "Atme aus",
+"heard": "Atme auf.",
+"wrong": 0.143,
+"seed": 1,
+"sec": 0.96
 }
 }

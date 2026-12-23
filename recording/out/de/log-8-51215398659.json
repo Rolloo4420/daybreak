@@ -5,5 +5,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.43
+},
+"88d80a75": {
+"text": "Die Rückseite des Körpers. Die ganze Wirbelsäule. Der Hinterkopf. Die Stirn... die Augenbrauen... die Augen... die Wangen... die Lippen... das Kinn.",
+"heard": "Die Rückseite des Körpers, die ganze Wirbelsäule, der Hinterkopf, die Stirn, die Augenbrauen, die Augen, die Wangen, die Lippen, das Kinn.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.26
+},
+"55524b07": {
+"text": "Wenn sich das komisch anfühlt, machst du nichts falsch. Die meisten von uns haben die andere Stimme jahrelang geübt, und diese hier fast nie.",
+"heard": "Wenn sich das komisch anfühlt, machst du nichts falsch.  Die meisten von uns haben die andere Stimme jahrelang geübt und diese hier fast nie.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.53
+},
+"fca00a01": {
+"text": "Der Zug überquert eine hohe Brücke über einem tiefen Tal. Weit unten schimmert schwach ein Fluss, der sich zwischen den Hügeln windet.",
+"heard": "Der Zug überquert eine hohe Brücke über einem tiefen Tal.  Weit unten schimmert schwach ein Fluss, der sich zwischen den Hügeln windet.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.53
 }
 }

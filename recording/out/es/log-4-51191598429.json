@@ -19,5 +19,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.04
+},
+"661e64ae": {
+"text": "Nota el peso. Imagina que el cuerpo se vuelve pesado, y se hunde en el suelo... Ahora nota la ligereza. Como si el cuerpo pudiera flotar.",
+"heard": "Nota el peso, imagina que el cuerpo se vuelve pesado y se hunde en el suelo.  Ahora nota la ligereza, como si el cuerpo pudiera flotar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.69
+},
+"76c2d14d": {
+"text": "Pero no hace falta que sigas en vela para ver el camino. El maquinista conoce el camino. Las vías conocen el camino. Puedes soltarte.",
+"heard": "Pero no hace falta que sigas en vela para ver el camino.  El maquinista conoce el camino.  Las vías conocen el camino.  ¡Puedes soltarte!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.08
 }
 }

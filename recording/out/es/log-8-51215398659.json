@@ -68,5 +68,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.41
+},
+"fecc6858": {
+"text": "Te doy la bienvenida al tercer día para aprender a meditar. Hoy se trata del cuerpo.",
+"heard": "Te doy la bienvenida al tercer día para aprender a meditar.  Hoy se trata del cuerpo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.18
+},
+"40cb0000": {
+"text": "Algo duele. No vamos a discutir con eso. Puedes decir, simplemente, me duele.",
+"heard": "Algo duele, no vamos a discutir con eso, puedes decir simplemente me duele.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.45
+},
+"b2a9bad8": {
+"text": "Lleva la atención a los pies. Nota cualquier tensión, y deja que se afloje.",
+"heard": "Lleva la tensión a los pies, nota cualquier tensión y deja que se afloje.",
+"wrong": 0.034,
+"seed": 1,
+"sec": 4.86
+},
+"30329293": {
+"text": "Vas por la mitad. Nota dónde está tu atención, y vuelve con suavidad.",
+"heard": "Vas por la mitad, nota dónde está tu atención y vuelve con suavidad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.38
+},
+"1a6ec3ed": {
+"text": "Empezaremos con tres respiraciones lentas. Inspira por la nariz...",
+"heard": "Empezaremos con tres respiraciones lentas, inspira por la nariz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.17
 }
 }

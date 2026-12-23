@@ -54,5 +54,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.26
+},
+"60ff80aa": {
+"text": "Tápate con algo suave, si tienes algo cerca. Deja que tu cuerpo se sienta sostenido.",
+"heard": "Tápate con algo suave, si tienes algo cerca, deja que tu cuerpo se sienta sostenido.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.93
+},
+"f03f7fc5": {
+"text": "Apagas la lámpara. Ahora la única luz es el débil brillo del cielo por la ventana.",
+"heard": "Apagas la lámpara, ahora la única luz es el débil brillo del cielo por la ventana.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.28
+},
+"df2647f2": {
+"text": "La luna está llena y brillante. Lo vuelve todo plata y azul en el jardín.",
+"heard": "La luna está llena y brillante, lo vuelve todo plata y azul en el jardín.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.54
+},
+"976fb97a": {
+"text": "No hace falta luchar contra la sensación. Solo hazle un poco de sitio.",
+"heard": "No hace falta luchar contra la sensación, solo hazle un poco de sitio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.48
+},
+"e1c9ba1b": {
+"text": "Que a nadie le falte protección. Que todos los seres tengan paz.",
+"heard": "Que a nadie le falte protección, que todos los seres tengan paz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.71
+},
+"3577e93e": {
+"text": "El jardín está en silencio, y tú puedes seguir descansando.",
+"heard": "El jardín está en silencio y tú puedes seguir descansando.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.15
+},
+"c3cf21db": {
+"text": "Dite esto. Tengo firmeza, y mi mente está clara.",
+"heard": "Dite esto, tengo firmeza y mi mente está clara.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.91
+},
+"b83f6a30": {
+"text": "Hoy lo juntas todo, con menos palabras mías.",
+"heard": "Hoy lo juntas todo, con menos palabras mías.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.08
 }
 }

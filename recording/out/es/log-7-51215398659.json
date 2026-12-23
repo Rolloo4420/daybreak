@@ -19,5 +19,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.15
+},
+"25fafce9": {
+"text": "Cierra los ojos, y haz una respiración larga y lenta. Esta noche vamos a pasear por un jardín tranquilo, bajo la luna.",
+"heard": "Cierra los ojos y haz una respiración larga y lenta.  Esta noche vamos a pasear por un jardín tranquilo bajo la luna.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.73
+},
+"444798ee": {
+"text": "El jardín es seguro. La noche es amable. Los muros son viejos y fuertes, y la puerta está cerrada detrás de ti.",
+"heard": "El jardín es seguro, la noche es amable, los muros son viejos y fuertes y la puerta está cerrada detrás de ti.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.36
+},
+"c0b96dae": {
+"text": "En algún lugar de la colina, una oveja llama una vez, y se calla. Una brisa nocturna pasa entre la hierba.",
+"heard": "En algún lugar de la colina, una oveja llama una vez y se calla.  Una brisa nocturna pasa entre la hierba.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.02
+},
+"40c2f1cf": {
+"text": "Deja ir todas las imágenes. Descansa en la simple atención. Nada que hacer. Nada que arreglar.",
+"heard": "Deja ir todas las imágenes, descansa en la simple atención, nada que hacer, nada que arreglar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.14
+},
+"c8660680": {
+"text": "Deja que sea lo último que te llevas. Todo lo demás puede esperar al otro lado de la puerta.",
+"heard": "Deja que sea lo último que te llevas, todo lo demás puede esperar al otro lado de la puerta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.67
 }
 }

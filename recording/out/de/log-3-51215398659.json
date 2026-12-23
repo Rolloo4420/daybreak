@@ -1,0 +1,37 @@
+{
+"2fd5c05a": {
+"text": "Sie sitzt am Fenster in einem alten Sessel, in eine Wolldecke gehüllt. Der Tee ist warm in ihren Händen. Ihre Füße sind warm in dicken Socken.",
+"heard": "Sie sitzt am Fenster in einem alten Sessel in eine Wolldecke gehüllt.  Der Tee ist warm in ihren Händen. Ihre Füße sind warm in dicken Socken.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.72
+},
+"a5629551": {
+"text": "Das ist eine schnelle Pause für stressige Momente. Sie nutzt einen Atem, den dein Körper schon von selbst kennt, den doppelten Seufzer.",
+"heard": "Das ist eine schnelle Pause für stressige Momente.  Sie nutzt einen Atem, den dein Körper schon von selbst kennt, den doppelten Seufzer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.52
+},
+"84cdcb4b": {
+"text": "Spür, wie es ist, wach zu sein... das Gewicht deines Körpers. Die Luft auf deiner Haut. Die Geräusche um dich herum, nah und fern.",
+"heard": "Spür, wie es ist, wach zu sein, das Gewicht deines Körpers, die Luft auf deiner Haut, die Geräusche um dich herum nah und fern.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.45
+},
+"ae383897": {
+"text": "Etwas Kleines zum Merken. Langes Ausatmen lässt dein Herz sanft langsamer schlagen. Volles Einatmen macht dich sanft wach.",
+"heard": "Etwas Kleines zum Merken.  Langes Ausatmen lässt dein Herz sanft langsamer schlagen.  Volles Einatmen macht dich sanft wach.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.06
+},
+"892a3318": {
+"text": "Oft tut etwas so sehr weh, weil es so wichtig war. Beides darf gleichzeitig wahr sein. Der Schmerz, und die Liebe.",
+"heard": "Oft tut etwas so sehr weh, weil es so wichtig war.  Beides darf gleichzeitig wahr sein.  Der Schmerz und die Liebe.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.87
+}
+}

@@ -117,5 +117,75 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.4
+},
+"84c43118": {
+"text": "Dite esto. He empezado, y eso cuenta.",
+"heard": "Dite esto, he empezado y eso cuenta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.52
+},
+"50d767d7": {
+"text": "Me alegra que estés aquí.",
+"heard": "Me alegra que estés aquí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.83
+},
+"7d8e0c35": {
+"text": "Buenas noches, George.",
+"heard": "Buenas noches, George.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.78
+},
+"7bd58d85": {
+"text": "Buenas noches, Laila.",
+"heard": "Buenas noches, Laila.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.82
+},
+"af482e7f": {
+"text": "Buenas noches, Adam.",
+"heard": "Buenas noches, Adam.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.82
+},
+"b756a88e": {
+"text": "Y suelta despacio.",
+"heard": "Y suelta despacio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.71
+},
+"5a0d924e": {
+"text": "Hola, Nadia.",
+"heard": "¡Hola, Nadia!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.28
+},
+"18ba83f4": {
+"text": "Hola, Amir.",
+"heard": "Hola, Mir.",
+"wrong": 0.125,
+"seed": 1,
+"sec": 1.12
+},
+"c36be123": {
+"text": "Hola, Rana.",
+"heard": "¡Hola, rana!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.28
+},
+"712f3627": {
+"text": "Más.",
+"heard": "Más.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 0.79
 }
 }

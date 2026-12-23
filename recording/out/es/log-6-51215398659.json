@@ -131,5 +131,68 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.08
+},
+"5dc06bf4": {
+"text": "Inspira en cuatro. Dos. Tres. Cuatro.",
+"heard": "Inspira en 4, 2, 3, 4.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.39
+},
+"396a11f7": {
+"text": "Ven y siéntate un ratito.",
+"heard": "Ven y siéntate un ratito.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.13
+},
+"779a5afd": {
+"text": "Buenas noches, Mariam.",
+"heard": "Buenas noches, Mariam.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.66
+},
+"7accab08": {
+"text": "Buenas noches, Maria.",
+"heard": "Buenas noches María.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.66
+},
+"ac5d5f1f": {
+"text": "Buenas noches, Jack.",
+"heard": "Buenas noches, Jack.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.5
+},
+"7eafbe5a": {
+"text": "Y deja que se vaya",
+"heard": "Y deja que se vaya.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.33
+},
+"52ac44a9": {
+"text": "Hola, Lucas.",
+"heard": "¡Hola, Lucas!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.34
+},
+"13fadf57": {
+"text": "Hola, Nour.",
+"heard": "¡Hola, Naur!",
+"wrong": 0.125,
+"seed": 1,
+"sec": 1.2
+},
+"bb3d632d": {
+"text": "Hola, Lina.",
+"heard": "¡Hola Lina!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.2
 }
 }

@@ -19,5 +19,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.11
+},
+"51c8375f": {
+"text": "Wenn du dich verzählst, oder auf einmal bei fünfzehn bist, lächle. Das ist die Übung. Fang einfach wieder bei eins an.",
+"heard": "Wenn du dich verzählst oder auf einmal bei 15 bist, lächle.  Das ist die Übung. Fang einfach wieder bei 1 an.",
+"wrong": 0.086,
+"seed": 1,
+"sec": 6.86
+},
+"4d3899d1": {
+"text": "Der Atem, den wir üben, hat zwei Einatmungen, und eine lange Ausatmung. Ich führe dich durch jede einzelne.",
+"heard": "Der Atem, den wir üben, hat zwei Einatmungen und eine lange Ausatmung.  Ich führe dich durch jede einzelne.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.73
+},
+"5002eecf": {
+"text": "Heute üben wir Freundlichkeit. Studien zeigen, dass sie die Stimmung heben und Stress verringern kann.",
+"heard": "Heute üben wir Freundlichkeit. Studien zeigen, dass sie die Stimmung heben und Stress verringern kann.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.41
+},
+"6a590137": {
+"text": "Sag dir jetzt das, was du dem Menschen gesagt hättest, den du gern hast. In deinen eigenen Worten.",
+"heard": "Sag dir jetzt das, was du dem Menschen gesagt hättest, den du gern hast, in deinen eigenen Worten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.11
+},
+"c41e317b": {
+"text": "Dann wieder hinaus in die offene Nacht. Jetzt sind da ein paar Sterne. Der Regen hat aufgehört.",
+"heard": "Dann wieder hinaus in die offene Nacht.  Jetzt sind da ein paar Sterne.  Der Regen hat aufgehört.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.92
+},
+"15d574b5": {
+"text": "Wenn du magst, folge dem Kreis. Atme ein, wenn er wächst... und aus, wenn er kleiner wird.",
+"heard": "Wenn du magst, folge dem Kreis. Atme ein, wenn er wächst und aus, wenn er kleiner wird.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.02
+},
+"f43d0932": {
+"text": "Zwei Dinge, die du riechen kannst. Oder zwei Düfte, die du liebst, wenn hier nichts ist.",
+"heard": "Zwei Dinge, die du riechen kannst.  Oder zwei Düfte, die du liebst, wenn hier nichts ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.1
+},
+"bc2f3e82": {
+"text": "Dein Nacken, dein Kiefer, die kleinen Muskeln um die Augen. Lass alles weich werden.",
+"heard": "Dein Nacken, dein Kiefer, die kleinen Muskeln um die Augen. Lass alles weich werden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.28
 }
 }

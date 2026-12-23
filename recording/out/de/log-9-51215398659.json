@@ -47,5 +47,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.87
+},
+"c55e16b4": {
+"text": "Glühwürmchen schweben vorbei, leuchten auf und verlöschen, leuchten auf und verlöschen, so langsam wie dein Atem.",
+"heard": "Glühwindchen schweben vorbei, leuchten auf und verlöschen.  Leuchten auf und verlöschen, so langsam wie dein Atem.",
+"wrong": 0.032,
+"seed": 1,
+"sec": 6.67
+},
+"f03f7fc5": {
+"text": "Du machst die Lampe aus. Jetzt ist das einzige Licht der schwache Schein des Himmels durch das Fenster.",
+"heard": "Du machst die Lampe aus. Jetzt ist das einzige Licht der schwache Schein des Himmels durch das Fenster.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.33
+},
+"63f119b9": {
+"text": "Noch einmal. Tief durch die Nase ein... noch ein Schluck Luft... und ein langer, langsamer Seufzer.",
+"heard": "Noch einmal tief durch die Nase, noch ein Schluck Luft und ein langer, langsamer Seufzer.",
+"wrong": 0.04,
+"seed": 1,
+"sec": 6.94
+},
+"4ac01f1b": {
+"text": "Du ziehst dir etwas Weiches an, und legst dich ins Bett. Die Laken sind zuerst kühl, dann warm.",
+"heard": "Du ziehst dir etwas Weiches an und legst dich ins Bett.  Die Laken sind zuerst kühl, dann warm.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.56
+},
+"c4bfd730": {
+"text": "Der Tag ist zu Ende, genau so, wie er war. Heute Abend verlangt niemand mehr etwas von dir.",
+"heard": "Der Tag ist zu Ende, genau so wie er war.  Heute Abend verlangt niemand mehr etwas von dir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.77
 }
 }

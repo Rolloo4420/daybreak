@@ -35,6 +35,19 @@ def distance(a, b):
     return p[-1]
 
 
+def accent_ear():
+    """returns f(24 kHz speech at natural speed) -> how Egyptian it sounds, 0 to 1"""
+    from transformers import AutoFeatureExtractor, AutoModelForAudioClassification
+    name = 'badrex/mms-300m-arabic-dialect-identifier'
+    m, f = AutoModelForAudioClassification.from_pretrained(name).eval(), AutoFeatureExtractor.from_pretrained(name)
+    i = next(i for i, l in m.config.id2label.items() if l == 'Egyptian')
+
+    def score(x):
+        with torch.inference_mode():
+            return float(m(**f(resample_poly(x, 2, 3)[:160000].astype('f4'), sampling_rate=16000, return_tensors='pt')).logits.softmax(-1)[0][int(i)])
+    return score
+
+
 rng = np.random.default_rng(1)
 n = int(1.4 * 24000)
 IR = sosfilt(butter(2, [200, 3500], 'bandpass', fs=24000, output='sos'), rng.standard_normal(n) * np.exp(-6.9 * np.arange(n) / 24000 / 1.4))
@@ -61,7 +74,9 @@ def main():
     job, shard, shards = sys.argv[1], int(sys.argv[2]), int(sys.argv[3])
     # "<key>+redo" records the lines listed in redo/<key>.txt again with new seeds and keeps a take only when it beats the old one
     redo = job.endswith('+redo')
-    job = job.removesuffix('+redo')
+    # "<key>+accent" does the same for the lines in accent/<key>.txt (id, old accent score) that don't sound Egyptian
+    accent = job.endswith('+accent')
+    job = job.removesuffix('+redo').removesuffix('+accent')
     v = VOICES[job]
     out = f'{HERE}/out/{job}'
     os.makedirs(out, exist_ok=True)
@@ -73,7 +88,11 @@ def main():
     # long lines first, dealt out like cards, so every shard gets a similar amount of speech;
     # dealt before leaving out finished lines, so parts that start later never overlap
     lines = sorted(lines, key=lambda l: (-len(l[1]), l[0]))[shard::shards]
-    if redo:
+    if accent:
+        old = {k: float(a) for k, a in (l.split() for l in open(f'{HERE}/accent/{job}.txt'))}
+        every = dict(l.rstrip('\n').split('|', 1) for l in open(f'{HERE}/lines/{job}.txt', encoding='utf8') if '|' in l)
+        lines, egyptian = [(k, every[k]) for k in old][shard::shards], accent_ear()
+    elif redo:
         want_again = open(f'{HERE}/redo/{job}.txt', encoding='utf8').read().split()
         every = dict(l.rstrip('\n').split('|', 1) for l in open(f'{HERE}/lines/{job}.txt', encoding='utf8') if '|' in l)
         lines = [(k, every[k]) for k in want_again][shard::shards]
@@ -109,7 +128,7 @@ def main():
             break
         best = None
         want = norm(text, v['lang'])
-        for seed in (range(5, 17) if redo else (1, 2, 3, 4)):
+        for seed in (range(5, 17) if redo else range(20, 26) if accent else (1, 2, 3, 4)):
             torch.manual_seed(seed)
             t = time.time()
             a = np.asarray(m.generate(text=text, inference_timesteps=10, **kw), 'f4')
@@ -120,19 +139,26 @@ def main():
             pace = len(a) / sr / max(1, len(want))
             # far too slow or fast for its length means repeated or skipped speech
             score = wrong + (.3 if len(want) > 15 and not .035 < pace < .17 else 0)
+            if accent:
+                near = egyptian(x)
+                score += .4 * (1 - near)
+                print(k, 'seed', seed, 'egyptian', round(near, 2), flush=True)
             print(k, 'seed', seed, 'wrong', round(wrong, 3), 'speech', round(len(a) / sr, 1), 'took', round(took, 1), '|', heard, flush=True)
             if best is None or score < best[0]:
                 best = (score, x, heard, seed, wrong)
-            if score <= (.0 if redo else .05 if len(want) > 15 else .2):
+            if score <= (.1 if accent else .0 if redo else .05 if len(want) > 15 else .2):
                 break
         _, x, heard, seed, wrong = best
         if redo and wrong >= done.get(k, {}).get('wrong', 9):
             print(k, 'old take stays')
             continue
+        if accent and best[0] >= done[k]['wrong'] + .4 * (1 - old[k]):
+            print(k, 'old take stays')
+            continue
         af = ['-af', f"atempo={v['tempo']}"] if v.get('tempo') else []
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', '24000', '-ac', '1', '-i', '-', *af, '-c:a', 'aac', '-b:a', '40k', '-movflags', '+faststart', f'{out}/{k}.m4a'], input=x.astype('f4').tobytes(), check=True)
         log[k] = dict(text=text, heard=heard, wrong=round(wrong, 3), seed=seed, sec=round(len(x) / 24000 / v.get('tempo', 1), 2))
-        json.dump(log, open(f'{out}/{"zredo" if redo else "log"}-{shard}-{os.environ.get("GITHUB_RUN_ID", "local")}.json', 'w', encoding='utf8'), ensure_ascii=False, indent=0)
+        json.dump(log, open(f'{out}/{"zredo" if redo or accent else "log"}-{shard}-{os.environ.get("GITHUB_RUN_ID", "local")}.json', 'w', encoding='utf8'), ensure_ascii=False, indent=0)
 
 
 if __name__ == '__main__':

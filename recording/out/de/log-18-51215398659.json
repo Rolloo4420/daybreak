@@ -222,5 +222,12 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.39
+},
+"b0a45902": {
+"text": "Hallo, Ben.",
+"heard": "Hallo Ben!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.25
 }
 }

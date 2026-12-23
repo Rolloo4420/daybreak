@@ -96,5 +96,82 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.57
+},
+"a0ab4cab": {
+"text": "Tienes un día entero por delante, a estrenar.",
+"heard": "Tienes un día entero por delante a estrenar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.06
+},
+"92e230fa": {
+"text": "Te hundes un poco más con cada espiración.",
+"heard": "Te hundes un poco más con cada expiración.",
+"wrong": 0.029,
+"seed": 2,
+"sec": 2.74
+},
+"5b8a7f3b": {
+"text": "Qué bien. Dos días seguidos.",
+"heard": "¡Qué bien! ¡Dos días seguidos!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.39
+},
+"32159566": {
+"text": "Buenas noches, Ibrahim.",
+"heard": "Buenas noches, Ibrahim.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.99
+},
+"ac4d65a9": {
+"text": "Buenas noches, Ahmed.",
+"heard": "Buenas noches, Ahmed.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.8
+},
+"633dd7b5": {
+"text": "Buenas noches, Mark.",
+"heard": "Buenas noches, Mar.",
+"wrong": 0.062,
+"seed": 1,
+"sec": 1.72
+},
+"67f28713": {
+"text": "Hola, Youssef.",
+"heard": "¡Hola, Yousef!",
+"wrong": 0.091,
+"seed": 1,
+"sec": 1.28
+},
+"d4b3ccd3": {
+"text": "Hola, Thomas.",
+"heard": "¡Hola, Tomás!",
+"wrong": 0.1,
+"seed": 1,
+"sec": 1.35
+},
+"b54b6988": {
+"text": "Hola, Tarek.",
+"heard": "¡Hola Tarek!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.24
+},
+"58ab426b": {
+"text": "Hola, Emma.",
+"heard": "Hola, Emma.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.28
+},
+"59c8bd6d": {
+"text": "Hola, Ali.",
+"heard": "Hola, Ali.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.42
 }
 }

@@ -89,5 +89,96 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.94
+},
+"641cb0a1": {
+"text": "Lass bei jedem Ausatmen den Kiefer und die Schultern ein bisschen mehr sinken.",
+"heard": "Lass bei jedem Ausatmen den Kiefer und die Schultern ein bisschen mehr sinken.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.28
+},
+"8158de8b": {
+"text": "Sag dir das. Ich kann sanft zu mir sein, und zu den Menschen um mich herum.",
+"heard": "Sag dir das, ich kann sanft zu mir sein und zu den Menschen um mich herum.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.46
+},
+"57e2d99a": {
+"text": "Bemerke eine Sache, die du hören kannst, und eine, die du spüren kannst.",
+"heard": "Bemerke eine Sache, die du hören kannst und eine, die du spüren kannst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.0
+},
+"e7f2afba": {
+"text": "Willkommen zu dieser Einschlafgeschichte über einen Garten bei Nacht.",
+"heard": "Willkommen zu dieser Einschlafgeschichte über einen Garten bei Nacken.",
+"wrong": 0.05,
+"seed": 1,
+"sec": 3.35
+},
+"3dc68071": {
+"text": "Eine Minute, ein paar langsame Atemzüge. Mehr musst du nicht tun.",
+"heard": "Eine Minute, ein paar langsame Atemzüge.  Mehr musst du nicht tun.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.48
+},
+"4d13db47": {
+"text": "Noch einmal dein Name. Du hast schon schwere Dinge geschafft.",
+"heard": "Noch einmal dein Name. Du hast schon schwere Dinge geschafft.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.56
+},
+"90cfb329": {
+"text": "Spür die Luft, kühl beim Einatmen, und warm beim Ausatmen.",
+"heard": "Spür die Luft kühl beim Einatmen und warm beim Ausatmen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.46
+},
+"cdb46679": {
+"text": "Lass deine Augen ruhen, und dein Gesicht weich werden.",
+"heard": "Lass deine Augen ruhen und dein Gesicht weich werden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.16
+},
+"e1019f13": {
+"text": "Gut gemacht, dass du dir diese Zeit genommen hast.",
+"heard": "Gut gemacht, dass du dir diese Zeit genommen hast.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.79
+},
+"09e860be": {
+"text": "Spür, wie dein Atem sich sanft hebt und senkt.",
+"heard": "Spür, wie dein Atem sich sanft hebt und senkt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.34
+},
+"e7919548": {
+"text": "Noch ein bisschen mehr, bis ganz nach oben.",
+"heard": "Noch ein bisschen mehr, bis ganz nach oben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.54
+},
+"823fe18a": {
+"text": "Du machst das sehr gut. Einatmen.",
+"heard": "Du machst das sehr gut. Einatmen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.65
+},
+"40b41d0a": {
+"text": "Noch einmal. Das ist schwer.",
+"heard": "Noch einmal, das ist schwer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.4
 }
 }

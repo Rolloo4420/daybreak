@@ -12,5 +12,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.36
+},
+"75a827d1": {
+"text": "Irgendwo weiter vorn fährt der Zug in einen langen Tunnel. Der Klang verändert sich, tiefer, runder, als würde dich eine Decke aus Klang umhüllen.",
+"heard": "Irgendwo weiter vorn fährt der Zug in einen langen Tunnel.  Der Klang verändert sich tiefer runder, als würde dich eine Decke aus Klang umhüllen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.49
+},
+"eab4db77": {
+"text": "Es klopft leise an der Tür. Ein freundlicher Begleiter bringt dir eine Tasse warme Milch mit Honig, und einen kleinen Keks auf einem Teller.",
+"heard": "Es klopft leise an der Tür. Ein freundlicher Begleiter bringt dir eine Tasse warme Milch mit Honig und einen kleinen Keks auf einem Teller.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.78
+},
+"6c2b3aca": {
+"text": "Atme ganz natürlich. Verändere den Atem nicht. Spür nur, wo du ihn am leichtesten bemerkst. An der Nase. In der Brust. Oder im Bauch.",
+"heard": "Atme ganz natürlich. Verändere den Atem nicht. Spür nur, wo du ihn am leichtesten bemerkst. An der Nase, in der Brust oder im Bauch.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.44
+},
+"0f638150": {
+"text": "Und auch du darfst ruhen. Lass das Bett dich halten, so wie die Insel den Leuchtturm hält. Fest. Still. Sicher.",
+"heard": "Und auch du darfst ruhen. Lass das Bett dich halten, so wie die Insel den Leuchtturm hält. Fest, still, sicher.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.51
 }
 }

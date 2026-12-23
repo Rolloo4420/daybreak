@@ -1,0 +1,23 @@
+{
+"315e3c96": {
+"text": "Ponte de pie, o siéntate con la espalda recta. Siente los dos pies, los talones y los dedos. Haz un poco de fuerza hacia abajo, y nota cómo el suelo te sostiene.",
+"heard": "Ponte de pie o siéntate con la espalda recta.  Siente los dos pies, los talones y los dedos.  Haz un poco de fuerza hacia abajo y nota cómo el suelo te sostiene.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.09
+},
+"88d80a75": {
+"text": "La parte de atrás del cuerpo. Toda la columna. La nuca. La frente... las cejas... los ojos... las mejillas... los labios... la barbilla.",
+"heard": "La parte de atrás del cuerpo, toda la columna, la nuca, la frente, las cejas, los ojos, las mejillas, los labios, la barbilla.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.67
+},
+"182619ed": {
+"text": "Deja ahí la atención, como una mano que descansa con suavidad sobre un gato dormido. Siente cómo llega y se va cada respiración.",
+"heard": "Deja ahí la tensión, como una mano que descansa con suavidad sobre un gato dormido,  siente cómo llega y se va cada respiración.",
+"wrong": 0.019,
+"seed": 1,
+"sec": 8.07
+}
+}

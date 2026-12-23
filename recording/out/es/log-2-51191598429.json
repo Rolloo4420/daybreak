@@ -278,5 +278,103 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.79
+},
+"eff08486": {
+"text": "Y suelta aún más despacio.",
+"heard": "Y suelta aún más despacio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.05
+},
+"90495233": {
+"text": "Descansa en este calor.",
+"heard": "¡Descansa en este calor!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.98
+},
+"e54dd34b": {
+"text": "Buenas noches, Daniel.",
+"heard": "Buenas noches, Daniel.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.82
+},
+"90400517": {
+"text": "Buenas noches, Rania.",
+"heard": "Buenas noches, Rania.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.94
+},
+"031bc5ef": {
+"text": "Buenas noches, Omar.",
+"heard": "Buenas noches, Omar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.66
+},
+"7e6ae5f6": {
+"text": "Buenas noches, Nour.",
+"heard": "Buenas noches, Nour.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.82
+},
+"58785631": {
+"text": "Buenas noches, Aya.",
+"heard": "Buenas noches allá.",
+"wrong": 0.133,
+"seed": 1,
+"sec": 1.82
+},
+"728de3c7": {
+"text": "Suelta despacio",
+"heard": "Suelta despacio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.34
+},
+"68237788": {
+"text": "Hola, Mariam.",
+"heard": "Hola, Mariam.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.44
+},
+"50a1dcd1": {
+"text": "Hola, Farah.",
+"heard": "¡Hola, Fara!",
+"wrong": 0.111,
+"seed": 1,
+"sec": 1.28
+},
+"cd9fbd3b": {
+"text": "Hola, Emily.",
+"heard": "Hola, Emily.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.39
+},
+"57548d34": {
+"text": "Hola, Maha.",
+"heard": "Hola, maja.",
+"wrong": 0.125,
+"seed": 1,
+"sec": 1.28
+},
+"dc386dec": {
+"text": "Hola, Mark.",
+"heard": "Hola Marc",
+"wrong": 0.125,
+"seed": 3,
+"sec": 1.06
+},
+"a521c1ff": {
+"text": "Hola.",
+"heard": "¡Hola!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 0.92
 }
 }

@@ -12,5 +12,19 @@
 "wrong": 0.009,
 "seed": 1,
 "sec": 8.55
+},
+"f89d6812": {
+"text": "¿Dónde estás? ¿Cómo se siente tu cuerpo? Quizá haya alivio. Quizá un orgullo tranquilo. Disfrútalo, como si ya hubiera pasado.",
+"heard": "¿Dónde estás? ¿Cómo se siente tu cuerpo?  Quizá hay alivio, quizá un orgullo tranquilo.  ¡Disfrútalo! Como si ya hubiera pasado.",
+"wrong": 0.01,
+"seed": 1,
+"sec": 8.37
+},
+"bc1876ab": {
+"text": "Ella mira cómo el farol de la barquita se balancea despacio por la bahía, hasta que llega al puerto, y se queda quieto.",
+"heard": "Ella mira cómo el farol de la barquita se balancea despacio por la bahía hasta que llega al puerto y se queda quieto.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.1
 }
 }

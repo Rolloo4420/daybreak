@@ -103,5 +103,75 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.98
+},
+"48e40ab5": {
+"text": "Willkommen zu dieser geführten Meditation für ruhige Konzentration.",
+"heard": "Willkommen zu dieser geführten Meditation für ruhige Konzentration.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.99
+},
+"be7595a2": {
+"text": "Bleib genau so, wie du bist, und lass den Schlaf zu dir kommen.",
+"heard": "Bleib genau so, wie du bist und lass den Schlaf zu dir kommen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.37
+},
+"aa1f5453": {
+"text": "Die Hälfte ist geschafft. Lass deine Schultern weich werden.",
+"heard": "Die Hälfte ist geschafft. Lass deine Schultern weich werden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.46
+},
+"2378c028": {
+"text": "Sei so sanft zu deinen Gefühlen, wie du es heute warst.",
+"heard": "Sei so sanft zu deinen Gefühlen, wie du es heute warst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.18
+},
+"fc31c65a": {
+"text": "Bring deine Aufmerksamkeit sanft zurück in den Raum.",
+"heard": "Bring deine Aufmerksamkeit sanft zurück in den Raum.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.33
+},
+"84c43118": {
+"text": "Sag dir das. Ich habe angefangen, und das zählt.",
+"heard": "Sag dir das. Ich habe angefangen und das zählt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.93
+},
+"f6c69e4e": {
+"text": "Und ich kann auf meiner eigenen Seite stehen.",
+"heard": "Und ich kann auf meiner eigenen Seite stehen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.56
+},
+"e18ed7b9": {
+"text": "Öffne sanft die Augen. Du bist fast da.",
+"heard": "Öffne sanft die Augen. Du bist fast da.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.82
+},
+"76937295": {
+"text": "Du musst nirgendwo anders sein.",
+"heard": "Du musst nirgendwo anders sein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.18
+},
+"5e49f99f": {
+"text": "Fang an, tiefer zu atmen.",
+"heard": "Fang an, tiefer zu atmen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.32
 }
 }

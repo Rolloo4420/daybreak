@@ -1,0 +1,23 @@
+{
+"06b15acb": {
+"text": "Vielleicht sagt dir jemand, du solltest längst darüber hinweg sein. Andere Menschen, oder du selbst. Leg das beiseite. Es gibt keinen Tag, an dem es dir wieder gut gehen muss.",
+"heard": "Vielleicht sagt dir jemand, du solltest längst darüber hinweg sein.  Andere Menschen oder du selbst.  Leg das beiseite.  Es gibt keinen Tag, an dem es dir wieder gut gehen muss.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.64
+},
+"3d0e367e": {
+"text": "Lass deinen Körper weich ins Bett sinken. Deine Füße. Deine Beine. Deinen Rücken. Deine Hände. Lass sie alle warm und schwer werden.",
+"heard": "Lass deinen Körper weich ins Bett sinken. Deine Füße, deine Beine, dein Rücken, deine Hände. Lass sie alle warm und schwer werden.",
+"wrong": 0.019,
+"seed": 1,
+"sec": 8.32
+},
+"06fb0faa": {
+"text": "Ein Tipp. Du musst nicht versuchen zu schlafen. Ruhig dazuliegen, tut dir schon gut, und der Schlaf kommt oft danach.",
+"heard": "Ein Tipp, du musst nicht versuchen zu schlafen, ruhig da zu liegen, tut dir schon gut und der Schlaf kommt oft danach.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.71
+}
+}

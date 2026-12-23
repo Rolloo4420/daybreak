@@ -250,5 +250,26 @@
 "wrong": 0.029,
 "seed": 2,
 "sec": 2.9
+},
+"d416247a": {
+"text": "Hoy abrimos la atención a todo el cuerpo.",
+"heard": "Hoy abrimos la atención a todo el cuerpo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.68
+},
+"d3a93f08": {
+"text": "Y suelta, y deja que pesen los hombros.",
+"heard": "Y suelta, y deja que pesen los hombros.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.79
+},
+"e1019f13": {
+"text": "Muy bien hecho, por darte este rato.",
+"heard": "Muy bien hecho por darte este rato.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.47
 }
 }

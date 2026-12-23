@@ -124,5 +124,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.78
+},
+"67daccb3": {
+"text": "Buenas noches, Khaled.",
+"heard": "Buenas noches, Kaled.",
+"wrong": 0.056,
+"seed": 2,
+"sec": 1.73
+},
+"59fd769d": {
+"text": "Buenas noches, Tamer.",
+"heard": "Buenas noches, Tamer.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 1.77
+},
+"9a862542": {
+"text": "Buenas noches, Alex.",
+"heard": "Buenas noches, Alex.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.66
+},
+"6d2411f3": {
+"text": "Otra vez, inspira.",
+"heard": "¡Otra vez! ¡Inspira!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.84
+},
+"d0372377": {
+"text": "Otra vez. Uno.",
+"heard": "Otra vez, uno.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.68
+},
+"50fec85b": {
+"text": "Hola, Salma.",
+"heard": "¡Hola Salma!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.33
+},
+"09a6ca8a": {
+"text": "Hola, Yara.",
+"heard": "¡Hola, Yara!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.2
+},
+"b890f26a": {
+"text": "Hola, Jack.",
+"heard": "Hola Jack",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.11
 }
 }

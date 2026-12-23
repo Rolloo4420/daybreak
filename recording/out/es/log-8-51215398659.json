@@ -103,5 +103,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.17
+},
+"c8c398f0": {
+"text": "Tómate un momento para notar cómo te sientes, sin cambiar nada.",
+"heard": "Tómate un momento para notar cómo te sientes sin cambiar nada.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.22
+},
+"d23293b0": {
+"text": "Inspira, y haz un poco de espacio alrededor del dolor.",
+"heard": "Inspira y haz un poco de espacio alrededor del dolor.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.58
+},
+"7459ac81": {
+"text": "Sigue hasta diez, y luego vuelve a empezar en uno.",
+"heard": "Sigue hasta 10 y luego vuelve a empezar en 1.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.08
+},
+"946a1fc0": {
+"text": "Dite esto. Me quieren, y yo también quiero.",
+"heard": "Dite esto, me quieren y yo también quiero.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.57
+},
+"163790f2": {
+"text": "Y deja que el día entero salga con ella.",
+"heard": "Y deja que el día entero salga con ella.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.55
 }
 }

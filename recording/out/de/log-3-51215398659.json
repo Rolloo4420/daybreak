@@ -33,5 +33,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.87
+},
+"efbfed03": {
+"text": "Ein Tipp. Gezähltes Atmen gibt einem vollen Kopf eine einzige einfache Aufgabe, und alles andere kann warten.",
+"heard": "Ein Tipp. Gezähltes Atmen gibt einem vollen Kopf eine einzige einfache Aufgabe und alles andere kann warten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.52
+},
+"514d3542": {
+"text": "Denk an eines davon. Ein Mal, als du Angst hattest, und es trotzdem getan hast. Denk daran, wo du warst.",
+"heard": "Denk an eines davon.  Einmal, als du Angst hattest und es trotzdem getan hast.  Denk daran, wo du warst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.68
+},
+"92030265": {
+"text": "Ein Tipp. Fang mit jemandem an, den du leicht gernhaben kannst. Von dort breitet sich die Wärme aus.",
+"heard": "Ein Tipp, fang mit jemandem an, den du leicht gern haben kannst.  Von dort breitet sich die Wärme aus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.37
+},
+"2cc8f187": {
+"text": "Wenn du dich in Gedanken verloren hast, ist das die perfekte Übung. Komm noch einmal zurück.",
+"heard": "Wenn du dich in Gedanken verloren hast, ist das die perfekte Übung.  Komm noch einmal zurück.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.89
+},
+"9ce3e318": {
+"text": "Lass alle drei nebeneinander stehen. Einfache Dinge. Jemand, der dir wichtig ist. Und du.",
+"heard": "Lass alle drei nebeneinander stehen.  Einfache Dinge.  Jemand, der dir wichtig ist.  Und du?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.1
+},
+"b2a9bad8": {
+"text": "Richte deine Aufmerksamkeit auf deine Füße. Bemerke jede Anspannung, und lass sie los.",
+"heard": "Richte deine Aufmerksamkeit auf deine Füße.  Bemerke jede Anspannung und lass sie los.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.43
+},
+"fecc6858": {
+"text": "Willkommen zu Tag drei auf deinem Weg zum Meditieren. Heute geht es um den Körper.",
+"heard": "Willkommen zu Tag 3 auf deinem Weg zum Meditieren. Heute geht es um den Körper.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.63
 }
 }

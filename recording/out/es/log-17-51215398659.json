@@ -75,5 +75,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.86
+},
+"e263610d": {
+"text": "Me alegra mucho que hayas venido, en vez de cargar con esto a solas.",
+"heard": "Me alegra mucho que hayas venido, en vez de cargar con esto a solas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.22
+},
+"8622db7b": {
+"text": "Dos o tres más. Deja que los hombros caigan con cada suspiro.",
+"heard": "Dos o tres más. Deja que los hombros caigan con cada suspiro.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.34
+},
+"88d016f3": {
+"text": "La noche va más despacio que el día. Muévete a su ritmo.",
+"heard": "La noche va más despacio que el día. Muévete a su ritmo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.99
+},
+"f909c493": {
+"text": "Inspira, tanto como te resulte agradable hoy.",
+"heard": "Inspira tanto como te resulte agradable hoy.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.26
+},
+"28ffb5ee": {
+"text": "Esta vez, deja caer los hombros. Inspira.",
+"heard": "Esta vez deja caer los hombros, inspira.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.1
+},
+"64ce28fe": {
+"text": "Respira más hondo, y abre los ojos.",
+"heard": "Respira más hondo y abre los ojos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.65
 }
 }

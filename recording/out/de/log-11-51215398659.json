@@ -124,5 +124,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.96
+},
+"7f186813": {
+"text": "Drei Dinge, die du hören kannst. Nahe Geräusche und ferne Geräusche.",
+"heard": "Drei Dinge, die du hören kannst. Nahegeräusche und Fernegeräusche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.04
+},
+"9b1291a4": {
+"text": "Lass deine Hände locker werden. Deine Finger. Deine Handflächen.",
+"heard": "Lass deine Hände locker werden, deine Finger, deine Hand flächen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.85
+},
+"19d1475a": {
+"text": "Sag im Stillen deinen Namen, und dann, du bist bereit dafür.",
+"heard": "Sag im Stillen deinen Namen und dann, du bist bereit dafür.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.87
+},
+"60172f32": {
+"text": "Das Licht dreht sich weiter, und du kannst weiter ruhen.",
+"heard": "Das Licht dreht sich weiter und du kannst weiter ruhen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.14
+},
+"f51f964e": {
+"text": "Zieh die Schultern hoch zu den Ohren. Drück sie fest.",
+"heard": "Zieh die Schultern hoch zu den Ohren. Drück sie fest.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.29
 }
 }

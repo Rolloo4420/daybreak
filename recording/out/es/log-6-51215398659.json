@@ -96,5 +96,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.36
+},
+"1d612833": {
+"text": "Quédate aquí todo el tiempo que quieras. Te dejo con la lluvia.",
+"heard": "Quédate aquí todo el tiempo que quieras.  Te dejo con la lluvia.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.89
+},
+"c966e7f0": {
+"text": "¿Qué te dijo? Escucha las palabras, y escucha el tono.",
+"heard": "¿Qué te dijo? Escucha las palabras y escucha el tono.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.71
+},
+"25e11a77": {
+"text": "Bien. Inspira, y siente cómo se alarga la espalda.",
+"heard": "Bien, inspira y siente cómo se alarga la espalda.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.42
+},
+"2507a673": {
+"text": "Suelta en seis. Dos. Tres. Cuatro. Cinco. Seis.",
+"heard": "Suelta en 6, 2, 3, 4, 5, 6.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.3
+},
+"e18ed7b9": {
+"text": "Abre los ojos con suavidad. Ya casi está.",
+"heard": "¡Abre los ojos con suavidad! ¡Ya casi está!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.08
 }
 }

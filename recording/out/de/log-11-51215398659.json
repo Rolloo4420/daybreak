@@ -68,5 +68,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.36
+},
+"bfb37133": {
+"text": "Ein Tipp. Such, wo das Gefühl in deinem Körper sitzt. Das ist oft leichter, als es zu erklären.",
+"heard": "Ein Tipp. Such, wo das Gefühl in deinem Körper sitzt. Das ist oft leichter, als es zu erklären.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.9
+},
+"f1f27178": {
+"text": "Hast du es? Dann machen wir es wirklich. Stell dir vor, es ist Abend, und es ist geschafft.",
+"heard": "Hast du es? Dann machen wir es wirklich. Stell dir vor, es ist Abend und es ist geschafft.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.84
+},
+"d3d874a0": {
+"text": "Ein Tipp. Wenn ein Gedanke auftaucht, sag leise, denken, und komm zurück zu deinem Atem.",
+"heard": "Ein Tipp, wenn ein Gedanke auftaucht, sag leise, denken und komm zurück zu deinem Atem.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.07
 }
 }

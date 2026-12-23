@@ -19,5 +19,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.58
+},
+"4b868425": {
+"text": "Siéntate con comodidad, y pon una mano sobre el corazón si te resulta agradable. Deja que la respiración sea suave.",
+"heard": "Siéntate con comodidad y pon una mano sobre el corazón si te resulta agradable, deja que la respiración sea suave.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.25
+},
+"1cab7b0a": {
+"text": "Un camino de piedra serpentea entre la lavanda. Pasas la mano por encima, y sube su aroma, tranquilo y dulce.",
+"heard": "Un camino de piedra serpentea entre la lavanda, pasas la mano por encima y sube su aroma tranquilo y dulce.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.11
+},
+"514d3542": {
+"text": "Recuerda una de ellas. Una vez que tuviste miedo, y lo hiciste igualmente. Recuerda dónde estabas.",
+"heard": "Recuerda una de ellas, una vez que tuviste miedo y lo hiciste igualmente, recuerda dónde estabas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.74
+},
+"d1f11f22": {
+"text": "Y ahora las manos. Deja que los dedos se abran. Lo que hayan sujetado hoy, ya pueden soltarlo.",
+"heard": "Y ahora las manos, deja que los dedos se abran, lo que hayan sujetado hoy ya pueden soltarlo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.05
+},
+"deda0723": {
+"text": "Ahora siente todo el cuerpo a la vez. El cuerpo entero, aquí tumbado, en completo reposo.",
+"heard": "Ahora siente todo el cuerpo a la vez, el cuerpo entero aquí tumbado, en completo reposo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.84
+},
+"2ebbece7": {
+"text": "Has cargado con mucho. Durante los próximos tres minutos, puedes dejarlo en el suelo.",
+"heard": "Has cargado con mucho. Durante los próximos tres minutos puedes dejarlo en el suelo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.19
 }
 }

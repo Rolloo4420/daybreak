@@ -26,5 +26,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.74
+},
+"1385f505": {
+"text": "Siente cómo ese peso sube por las pantorrillas, y por las rodillas. No tienes que sostener nada ahora.",
+"heard": "Siente como ese peso sube por las pantorrillas y por las rodillas.  No tienes que sostener nada ahora.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.76
+},
+"03ee5496": {
+"text": "Las nubes se mueven, y la luna se esconde otra vez. No pasa nada. La has visto. Sabes que está ahí.",
+"heard": "Las nubes se mueven y la luna se esconde otra vez.  No pasa nada, la has visto, ¿sabes que está ahí?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.46
+},
+"c6b506c5": {
+"text": "Ahora respira con normalidad. Nota cómo se siente tu cuerpo, comparado con hace unos minutos.",
+"heard": "Ahora respira con normalidad, nota cómo se siente tu cuerpo comparado con hace unos minutos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.95
+},
+"0188fdb1": {
+"text": "Meditar no es vaciar la mente. Es, simplemente, practicar cómo volver al momento presente.",
+"heard": "Meditar no es vaciar la mente, es simplemente practicar cómo volver al momento presente.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.8
+},
+"8562f989": {
+"text": "Un consejo. Ve despacio, y nombra cada cosa en tu mente. Nombrar te mantiene aquí.",
+"heard": "Un consejo, ve despacio y nombra cada cosa en tu mente. Nombrar te mantiene aquí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.67
+},
+"8354d6c4": {
+"text": "Te doy la bienvenida a esta meditación guiada para calmar la tormenta interior.",
+"heard": "Te doy la bienvenida a esta meditación guiada para calmar la tormenta interior.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.38
 }
 }

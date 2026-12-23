@@ -166,5 +166,75 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.08
+},
+"bda75da2": {
+"text": "Tadamm... tadamm... Schlaf gut.",
+"heard": "Tadam, Tadam, schlaf gut!",
+"wrong": 0.095,
+"seed": 1,
+"sec": 2.88
+},
+"86b2233f": {
+"text": "Einatmen, durch die Nase.",
+"heard": "Einatmen durch die Nase",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.18
+},
+"c3039bbe": {
+"text": "Guten Abend, Fatima.",
+"heard": "Guten Abend, Fatima.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.02
+},
+"bf8809c0": {
+"text": "Guten Abend, Salma.",
+"heard": "Guten Abend, Salma!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.71
+},
+"7a286751": {
+"text": "Guten Abend, John.",
+"heard": "Guten Abend, John.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.54
+},
+"aa698804": {
+"text": "Und gehen lassen.",
+"heard": "Und gehen lassen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.44
+},
+"805242c2": {
+"text": "Hallo, Sherif.",
+"heard": "Hallo Sharif!",
+"wrong": 0.091,
+"seed": 1,
+"sec": 1.28
+},
+"addb9e9e": {
+"text": "Hallo, Layla.",
+"heard": "Hallo Leila!",
+"wrong": 0.2,
+"seed": 1,
+"sec": 1.25
+},
+"7d61ec8c": {
+"text": "Hallo, Mona.",
+"heard": "Hallo Mona!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.25
+},
+"7e3b7260": {
+"text": "Und diesen.",
+"heard": "Und diesen...",
+"wrong": 0.0,
+"seed": 1,
+"sec": 0.95
 }
 }

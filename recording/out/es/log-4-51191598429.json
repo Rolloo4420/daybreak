@@ -68,5 +68,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.06
+},
+"8e76fcb9": {
+"text": "No hay nada a lo que agarrarse. Nada que recordar. Solo el vaivén de la hamaca, y la canción de los grillos.",
+"heard": "No hay nada a lo que agarrarse, nada que recordar, solo el vaivén de la hamaca y la canción de los grillos.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 6.48
+},
+"b57e74cd": {
+"text": "Al inspirar, imagina que respiras esa sensación de tener suficiente. Al soltar, deja ir cualquier prisa.",
+"heard": "Al inspirar, imagina que respiras esa sensación de tener suficiente.  Al soltar, deja ir cualquier prisa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.95
 }
 }

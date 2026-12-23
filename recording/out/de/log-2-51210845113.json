@@ -47,5 +47,12 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.49
+},
+"03ee5496": {
+"text": "Die Wolken ziehen, und der Mond versteckt sich wieder. Das macht nichts. Du hast ihn gesehen. Du weißt, dass er da ist.",
+"heard": "Die Wolken ziehen und der Mond versteckt sich wieder. Das macht nichts.  Du hast ihn gesehen. Du weißt, dass er da ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.27
 }
 }

@@ -1,0 +1,23 @@
+{
+"980bf18e": {
+"text": "Der Zug fährt durch ein stilles Dorf. Ein Kirchturm. Eine Brücke über einen kleinen Fluss. Ein schlafender Hund auf einer Veranda, der den Kopf hebt, als der Zug vorbeifährt, und ihn dann wieder ablegt.",
+"heard": "Der Zug fährt durch ein stilles Dorf, ein Kirchturm, eine Brücke über einen kleinen Fluss,  ein schlafender Hund auf einer Veranda, der den Kopf hebt, als der Zug vorbeifährt und ihn dann wieder ablegt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.05
+},
+"1590b97b": {
+"text": "Rundherum und rundherum geht die Treppe, höher und höher. Kleine Fenster ziehen vorbei, und jedes zeigt ein bisschen mehr vom Meer, und ein bisschen mehr vom Himmel.",
+"heard": "Rundherum und rundherum geht die Treppe höher und höher.  Kleine Fenster ziehen vorbei und jedes zeigt ein bisschen mehr vom Meer und ein bisschen mehr vom Himmel.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.43
+},
+"e60701f2": {
+"text": "Heute Nacht gibt es nichts mehr zu tun. Das Licht dreht sich von allein weiter. Alle Boote sind zu Hause. Alle sind in Sicherheit. Für alles ist gesorgt.",
+"heard": "Heute Nacht gibt es nichts mehr zu tun.  Das Licht dreht sich von allein weiter.  Alle Boote sind zu Hause.  Alle sind in Sicherheit.  Für alles ist gesorgt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.77
+}
+}

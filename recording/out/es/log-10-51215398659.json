@@ -103,5 +103,68 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.84
+},
+"94d4a140": {
+"text": "Puedo con el día de hoy, y puedo vivirlo paso a paso.",
+"heard": "Puedo con el día de hoy y puedo vivirlo paso a paso.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.42
+},
+"c1fe43c9": {
+"text": "Si llegan pensamientos, deja que pasen como nubes.",
+"heard": "Si llegan pensamientos, deja que pasen como nubes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.41
+},
+"1258d1f7": {
+"text": "Dite esto. Siempre puedo volver a empezar.",
+"heard": "Dite esto, siempre puedo volver a empezar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.24
+},
+"3b98704f": {
+"text": "Quédate tal como estás, y déjate llevar.",
+"heard": "Quédate tal como estás y déjate llevar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.76
+},
+"d9caace2": {
+"text": "Más peso. Más calma. Más calor.",
+"heard": "Más peso, más calma, más calor.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.1
+},
+"80b04926": {
+"text": "Abre los ojos. Adelante.",
+"heard": "¡Abre los ojos! ¡Adelante!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.24
+},
+"9efcea35": {
+"text": "Buenas noches, Yasmin.",
+"heard": "Buenas noches, Yasmín.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.82
+},
+"3ee9f2e4": {
+"text": "Buenas noches, Hana.",
+"heard": "Buenas noches, Ana.",
+"wrong": 0.062,
+"seed": 1,
+"sec": 1.61
+},
+"e235c8d2": {
+"text": "Buenas noches, Rana.",
+"heard": "Buenas noches, rana.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.62
 }
 }

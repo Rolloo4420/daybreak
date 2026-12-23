@@ -19,5 +19,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.57
+},
+"6e497849": {
+"text": "Such dir nun eine Absicht für den Tag aus. Vielleicht Geduld. Vielleicht Konzentration. Vielleicht Freundlichkeit. Sag sie dir leise im Stillen.",
+"heard": "Such dir nun eine Absicht für den Tag aus.  Vielleicht Geduld, vielleicht Konzentration, vielleicht Freundlichkeit.  Sag sie dir leise im Stillen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.37
+},
+"182619ed": {
+"text": "Lass deine Aufmerksamkeit dort ruhen, wie eine Hand, die sanft auf einem schlafenden Tier liegt. Spür, wie jeder Atemzug kommt und geht.",
+"heard": "Lass deine Aufmerksamkeit dort ruhen, wie eine Hand, die sanft auf einem schlafenden Tier liegt.  Spür, wie jeder Atemzug kommt und geht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.83
+},
+"ad5559b0": {
+"text": "Jedes Mal, wenn du zurückkommst, übst du genau das, was du für deine Arbeit brauchst. Nicht perfekte Konzentration. Das Zurückkommen.",
+"heard": "Jedes Mal, wenn du zurückkommst, übst du genau das, was du für deine Arbeit brauchst.  Nicht perfekte Konzentration, das Zurückkommen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.99
+},
+"5fe768ff": {
+"text": "Ein... und aus. Das Meer atmet so, schon lange bevor der Leuchtturm gebaut wurde. Und es wird die ganze Nacht so weiteratmen.",
+"heard": "Ein und aus. Das Meer atmet so, schon lange bevor der Leuchtturm gebaut wurde und es wird die ganze Nacht so weiter atmen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.16
 }
 }

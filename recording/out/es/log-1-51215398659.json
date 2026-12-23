@@ -131,5 +131,54 @@
 "wrong": 0.0,
 "seed": 2,
 "sec": 1.71
+},
+"d2d82463": {
+"text": "Buenas noches, Chris.",
+"heard": "Buenas noches, Cris.",
+"wrong": 0.059,
+"seed": 1,
+"sec": 1.66
+},
+"77e20170": {
+"text": "Llena hasta arriba.",
+"heard": "¡Llena hasta arriba!",
+"wrong": 0.0,
+"seed": 2,
+"sec": 1.42
+},
+"8e6ec346": {
+"text": "Suelta el aire",
+"heard": "¡Suelta el aire!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.17
+},
+"32313eb3": {
+"text": "Hola, Sofia.",
+"heard": "¡Hola, Sofía!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.36
+},
+"d3796e53": {
+"text": "Hola, David.",
+"heard": "Hola David",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.17
+},
+"8588e991": {
+"text": "Hola, Nada.",
+"heard": "Hola, nada.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.2
+},
+"d7a45358": {
+"text": "Y suelta.",
+"heard": "¡Y suelta!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.17
 }
 }

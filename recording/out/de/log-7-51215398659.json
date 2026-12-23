@@ -19,5 +19,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.8
+},
+"6c9992ce": {
+"text": "Über dir, zwischen den Blättern, leuchten die Sterne. Du kannst das blasse Band der Milchstraße sehen, das sich über den Himmel zieht.",
+"heard": "Über dir, zwischen den Blättern, leuchten die Sterne.  Du kannst das blasse Band der Milchstraße sehen, das sich über den Himmel zieht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.15
+},
+"d96b972e": {
+"text": "Jedes Mal, wenn du merkst, dass dein Kopf gewandert ist, und ihn zurückholst, stärkst du deine Konzentration, wie einen Muskel.",
+"heard": "Jedes Mal, wenn du merkst, dass dein Kopf gewandert ist und ihn zurückholst, stärkst du deine Konzentration wie einen Muskel.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.01
+},
+"a58541bf": {
+"text": "Wenn dir alles zu viel wird, ist das kein Versagen. Es heißt, dass du lange Zeit viel getragen hast, ohne es abzusetzen.",
+"heard": "Wenn dir alles zu viel wird, ist das kein Versagen.  Es heißt, dass du lange Zeit viel getragen hast, ohne es abzusetzen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.2
+},
+"1ac14f19": {
+"text": "Ein Tipp. Wenn dich noch etwas beschäftigt, schreib es vor dem Schlafen auf. Dann kann es bis morgen früh warten.",
+"heard": "Ein Tipp, wenn dich noch etwas beschäftigt, schreib es vor dem Schlafen auf.  Dann kann es bis morgen früh warten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.21
+},
+"d1f11f22": {
+"text": "Und jetzt deine Hände. Lass die Finger aufgehen. Was sie heute auch gehalten haben, sie dürfen es loslassen.",
+"heard": "Und jetzt deine Hände. Lass die Finger aufgehen.  Was sie heute auch gehalten haben, sie dürfen es loslassen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.34
 }
 }

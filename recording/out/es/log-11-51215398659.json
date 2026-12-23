@@ -89,5 +89,96 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.91
+},
+"9b1291a4": {
+"text": "Deja que las manos se aflojen. Los dedos. Las palmas.",
+"heard": "Deja que las manos se aflojen, los dedos, las palmas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.91
+},
+"3cafe831": {
+"text": "Dite esto. Empiezo el día con calma, y con ganas.",
+"heard": "Dite esto, empiezo el día con calma y con ganas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.91
+},
+"2d87a40d": {
+"text": "Descansa ahora. No hay nada más que hacer.",
+"heard": "¡Descansa ahora! ¡No hay nada más que hacer!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.26
+},
+"5996ba7c": {
+"text": "Puedo sentir esto, y aun así estar bien.",
+"heard": "Puedo sentir esto y aún así estar bien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.9
+},
+"0bb296b2": {
+"text": "Apóyate en ella, solo un poco.",
+"heard": "Apóyate en ella, solo un poco.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.4
+},
+"bc2f4c80": {
+"text": "Y suelta, largo y suave.",
+"heard": "Y suelta largo y suave.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.21
+},
+"c3039bbe": {
+"text": "Buenas noches, Fatima.",
+"heard": "Buenas noches, Fátima.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.98
+},
+"42a20fa2": {
+"text": "Buenas noches, Maya.",
+"heard": "Buenas noches, Maya.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.82
+},
+"e8f673f4": {
+"text": "Buenas noches, Nada.",
+"heard": "Buenas noches, nada.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.94
+},
+"8d7898d2": {
+"text": "Hola, Daniel.",
+"heard": "¡Hola, Daniel!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.39
+},
+"7e3b7260": {
+"text": "Y esta otra.",
+"heard": "Y esta otra.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.17
+},
+"313d3bea": {
+"text": "Hola, Omar.",
+"heard": "Hola, Omar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.44
+},
+"e71efd4b": {
+"text": "Hola, Alex.",
+"heard": "Hola, Alex.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.56
 }
 }

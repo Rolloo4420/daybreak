@@ -26,5 +26,68 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.36
+},
+"c9709f0f": {
+"text": "Siéntate con comodidad y cierra los ojos. Nota que estás en tu asiento. Siente la silla, el suelo, las manos.",
+"heard": "Siéntate con comodidad y cierra los ojos, nota que estás en tu asiento, siente la silla, el suelo, las manos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.57
+},
+"e9d8bf27": {
+"text": "Acomódate, y deja que el cuerpo se quede quieto un momento. No tienes que estar en ningún otro sitio.",
+"heard": "Acomódate y deja que el cuerpo se quede quieto un momento.  No tienes que estar en ningún otro sitio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.35
+},
+"f2011b2c": {
+"text": "Así que vamos a hacer un pequeño plan. Si llega ese momento, entonces yo haré. Y termina la frase.",
+"heard": "Así que vamos a hacer un pequeño plan.  Si llega ese momento, entonces yo haré.  Y termina la frase.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.33
+},
+"00fc2ae2": {
+"text": "Vamos a contar, para que la mente tenga algo a lo que agarrarse. Al soltar el aire, uno.",
+"heard": "Vamos a contar para que la mente tenga algo a lo que agarrarse.  Al soltar el aire.  Uno.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.82
+},
+"d22db4f8": {
+"text": "Volver a los sentidos te trae al presente, donde las cosas suelen ser más llevaderas.",
+"heard": "Volver a los sentidos te trae al presente, donde las cosas suelen ser más llevaderas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.22
+},
+"f9229560": {
+"text": "La mañana no tiene que ser una carrera. Deja que tu cuerpo despierte a su ritmo.",
+"heard": "La mañana no tiene que ser una carrera, deja que tu cuerpo despierte a su ritmo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.99
+},
+"1f80d9ae": {
+"text": "Por ejemplo. Si miro el teléfono, entonces lo dejo, y trabajo cinco minutos.",
+"heard": "Por ejemplo, si miro el teléfono, entonces lo dejo y trabajo cinco minutos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.29
+},
+"03380667": {
+"text": "Estás aquí. No en la próxima reunión, ni en el último mensaje. Aquí.",
+"heard": "Estás aquí, no en la próxima reunión, ni en el último mensaje.  Aquí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.79
+},
+"6ebd66fe": {
+"text": "No tienes que hacerlo todo ahora. Solo tienes que hacer una cosa.",
+"heard": "No tienes que hacerlo todo ahora, solo tienes que hacer una cosa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.04
 }
 }

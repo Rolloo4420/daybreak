@@ -61,5 +61,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.13
+},
+"eecf395f": {
+"text": "Te doy la bienvenida al primer día para aprender a meditar. Hoy se trata de llegar.",
+"heard": "Te doy la bienvenida al primer día para aprender a meditar.  Hoy se trata de llegar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.03
+},
+"32ae1981": {
+"text": "La lluvia se vuelve un susurro. Las ruedas siguen con su canción. Tatán, tatán.",
+"heard": "La lluvia se vuelve un susurro, las ruedas siguen con su canción.  ¡Tatán, tatán!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.35
+},
+"df61744b": {
+"text": "Merezco amabilidad, y también la merecen todas las personas que encuentro.",
+"heard": "Merezco mabilidad y también la merecen todas las personas que encuentro.",
+"wrong": 0.016,
+"seed": 1,
+"sec": 4.33
+},
+"b7ce01cc": {
+"text": "Te doy la bienvenida a esta meditación de un minuto con tu respiración.",
+"heard": "Te doy la bienvenida a esta meditación de un minuto con tu respiración.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.23
+},
+"b8efd17a": {
+"text": "Deja que el vientre se ablande. Que suba, y que baje, por su cuenta.",
+"heard": "Deja que el vientre se ablande, que suba y que baje por su cuenta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.22
+},
+"7f186813": {
+"text": "Tres cosas que puedas oír. Sonidos cercanos y sonidos lejanos.",
+"heard": "Tres cosas que puedas oír, sonidos cercanos y sonidos lejanos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.31
+},
+"73a8cc65": {
+"text": "Todo el mundo lo pasa mal a veces. No me pasa solo a mí.",
+"heard": "Todo el mundo lo pasa mal a veces, no me pasa solo a mí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.85
+},
+"02f28f51": {
+"text": "Dite esto. Puedo elegir qué pensamientos seguir.",
+"heard": "Dite esto, puedo elegir qué pensamiento seguir.",
+"wrong": 0.025,
+"seed": 1,
+"sec": 3.43
 }
 }

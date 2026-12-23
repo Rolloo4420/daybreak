@@ -131,5 +131,117 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.16
+},
+"76c6aeb4": {
+"text": "Willkommen zu dieser geführten Meditation zum sanften Aufwachen.",
+"heard": "Willkommen zu dieser geführten Meditation zum sanften Aufwachen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.99
+},
+"b75b0504": {
+"text": "Willkommen zu dieser geführten Meditation der liebenden Güte.",
+"heard": "Willkommen zu dieser geführten Meditation der liebenden Güte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.67
+},
+"73a8cc65": {
+"text": "Alle haben es manchmal schwer. Das geht nicht nur mir so.",
+"heard": "Alle haben es manchmal schwer, das geht nicht nur mir so.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.35
+},
+"e1aaba12": {
+"text": "Vor einer Woche war das neu. Jetzt kennst du den Weg.",
+"heard": "Vor einer Woche war das neu. Jetzt kennst du den Weg.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.4
+},
+"92e230fa": {
+"text": "Mit jedem Ausatmen sinkst du ein bisschen tiefer.",
+"heard": "Mit jedem Ausatmen sinkst du ein bisschen tiefer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.03
+},
+"2d9d17f3": {
+"text": "Und mit einem Laut wieder aus, wenn du magst.",
+"heard": "Und mit einem Laut wieder aus, wenn du magst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.72
+},
+"5daacf62": {
+"text": "Atme langsam ein... und lass wieder los.",
+"heard": "Atme langsam ein und lass wieder los.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.72
+},
+"5b487105": {
+"text": "Ich bin ruhig, und ich bin klar.",
+"heard": "Ich bin ruhig und ich bin klar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.33
+},
+"56ab67f2": {
+"text": "Und noch ein kleines Stück.",
+"heard": "Und noch ein kleines Stück.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.69
+},
+"3eaa73ce": {
+"text": "Guten Abend, Thomas.",
+"heard": "Guten Abend, Thomas!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.71
+},
+"90400517": {
+"text": "Guten Abend, Rania.",
+"heard": "Guten Abend, Rania.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.69
+},
+"564a3b95": {
+"text": "Guten Abend, Amir.",
+"heard": "Guten Abend, Amir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.7
+},
+"36287d99": {
+"text": "Guten Abend, Ben.",
+"heard": "Guten Abend, Ben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.54
+},
+"eb1e06de": {
+"text": "Hallo, Michael.",
+"heard": "Hallo Michael!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.39
+},
+"52ac44a9": {
+"text": "Hallo, Lucas.",
+"heard": "Hallo Lukas!",
+"wrong": 0.1,
+"seed": 1,
+"sec": 1.37
+},
+"26326a92": {
+"text": "Hallo, Mina.",
+"heard": "Hallo Mina!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.25
 }
 }

@@ -61,5 +61,89 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.25
+},
+"51921d27": {
+"text": "Ahora el vientre y el pecho. Siente cómo se mueve ahí la respiración, lenta y fácil.",
+"heard": "Ahora el vientre y el pecho, siente cómo se mueve ahí la respiración, lenta y fácil.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.44
+},
+"cf459a8f": {
+"text": "Ahora suelta la cuenta. Descansa con la respiración, sin hacer absolutamente nada.",
+"heard": "Ahora suelta la cuenta, descansa con la respiración, sin hacer absolutamente nada.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.6
+},
+"211a3689": {
+"text": "Te doy la bienvenida a esta meditación guiada para tratarte con más cariño.",
+"heard": "Te doy la bienvenida a esta meditación guiada para tratarte con más cariño.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.52
+},
+"b2049776": {
+"text": "La puerta está abierta, el aire es suave, y aquí no hay nadie más que tú.",
+"heard": "La puerta está abierta, el aire es suave y aquí no hay nadie más que tú.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.55
+},
+"8158de8b": {
+"text": "Dite esto. Puedo tratarme con suavidad, y también a quienes me rodean.",
+"heard": "Dite esto, puedo tratarme con suavidad y también a quienes me rodean.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.87
+},
+"dea8d6ec": {
+"text": "Te doy la bienvenida a esta meditación guiada sobre la gratitud.",
+"heard": "Te doy la bienvenida a esta meditación guiada sobre la gratitud.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.84
+},
+"16b5fd76": {
+"text": "Respira despacio. Estás aquí, en este momento, y estás bien.",
+"heard": "Respira despacio, estás aquí en este momento y estás bien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.87
+},
+"e58d2d05": {
+"text": "Deja que el resto de la noche sea lento y sencillo.",
+"heard": "Deja que el resto de la noche sea lento y sencillo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.11
+},
+"b94049cc": {
+"text": "Pon una mano ahí. Como si dijeras, lo sé. Lo sé.",
+"heard": "Pon una mano ahí, como si dijeras, lo sé, lo sé.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.0
+},
+"9b0921eb": {
+"text": "Dite esto. Puedo soltar, y seguir con calma.",
+"heard": "Dite esto, puedo soltar y seguir con calma.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.75
+},
+"f1ae5b56": {
+"text": "Has descansado profundamente. Muy bien.",
+"heard": "Has descansado profundamente, muy bien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.17
+},
+"fd2779d5": {
+"text": "Y suelta lo que quede de la noche.",
+"heard": "Y suelta lo que quede de la noche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.22
 }
 }

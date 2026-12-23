@@ -89,5 +89,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.36
+},
+"00fc2ae2": {
+"text": "Wir zählen, damit der Kopf etwas zum Festhalten hat. Beim Ausatmen, eins.",
+"heard": "Wir zählen, damit der Kopf etwas zum Festhalten hat. Beim Ausatmen 1.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.0
+},
+"961a86b4": {
+"text": "Spür den klaren, stillen Raum zwischen einem Atemzug und dem nächsten.",
+"heard": "Spür den klaren stillen Raum zwischen einem Atemzug und dem nächsten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.19
+},
+"17a372b9": {
+"text": "Sag dir das. Ich weiß schon, wie das geht. Ich kann mir vertrauen.",
+"heard": "Sagt ihr das? Ich weiß schon, wie das geht. Ich kann mir vertrauen.",
+"wrong": 0.039,
+"seed": 1,
+"sec": 3.55
+},
+"df61744b": {
+"text": "Ich verdiene Freundlichkeit, und alle, denen ich begegne, auch.",
+"heard": "Ich verdiene Freundlichkeit und alle, denen ich begegne, auch",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.67
+},
+"0db4f38c": {
+"text": "Weite es jetzt auf alle aus, denen du heute begegnen wirst.",
+"heard": "Weite es jetzt auf alle aus, denen du heute begegnen wirst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.7
+},
+"3b98704f": {
+"text": "Bleib genau so, wie du bist, und lass dich davontragen.",
+"heard": "Bleib genau so, wie du bist und lass dich davon tragen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.39
+},
+"57e97605": {
+"text": "Wenn ein Gefühl zurückkommt, sag ihm einfach hallo.",
+"heard": "Wenn ein Gefühl zurückkommt, sag ihm einfach Hallo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.05
 }
 }

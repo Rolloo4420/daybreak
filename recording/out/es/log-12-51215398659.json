@@ -19,5 +19,33 @@
 "wrong": 0.019,
 "seed": 1,
 "sec": 8.07
+},
+"7852c588": {
+"text": "Siéntate con la espalda recta, sin tensión, como una montaña. Descansa las manos en las piernas, y cierra los ojos.",
+"heard": "Siéntate con la espalda recta, sin tensión, como una montaña.  Descansa las manos en las piernas y cierra los ojos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.25
+},
+"ad5559b0": {
+"text": "Cada vez que vuelves, practicas justo lo que necesitas para tu trabajo. No la concentración perfecta. Volver.",
+"heard": "Cada vez que vuelves, practicas justo lo que necesitas para tu trabajo,  no la concentración perfecta.  Volver...",
+"wrong": 0.0,
+"seed": 2,
+"sec": 6.89
+},
+"e2f1eeea": {
+"text": "Cuenta tus respiraciones hacia atrás, desde diez. Si pierdes la cuenta, simplemente vuelve a empezar.",
+"heard": "Cuenta tus respiraciones hacia atrás, desde 10.  Si pierdes la cuenta, simplemente vuelve a empezar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.39
+},
+"950e4376": {
+"text": "Nota cómo la energía se despierta poco a poco en tu cuerpo, en las manos, en el pecho, en la cara.",
+"heard": "Nota cómo la energía se despierta poco a poco en tu cuerpo, en las manos, en el pecho, en la cara.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.47
 }
 }

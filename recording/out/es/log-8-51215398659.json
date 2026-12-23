@@ -47,5 +47,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.46
+},
+"bfb37133": {
+"text": "Un consejo. Busca en qué parte del cuerpo está la emoción. Suele ser más fácil que explicarla.",
+"heard": "Un consejo, busca en qué parte del cuerpo está la emoción, suele ser más fácil que explicarla.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.3
+},
+"bdd0f168": {
+"text": "Te doy la bienvenida al sexto día para aprender a meditar. Hoy se trata de la amabilidad.",
+"heard": "Te doy la bienvenida al sexto día para aprender a meditar, hoy se trata de la amabilidad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.18
+},
+"c7272eca": {
+"text": "Cierra los ojos, y haz unas cuantas respiraciones lentas. Siente que algo te sostiene.",
+"heard": "Cierra los ojos y haz unas cuantas respiraciones lentas.  Siente que algo te sostiene.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.41
 }
 }

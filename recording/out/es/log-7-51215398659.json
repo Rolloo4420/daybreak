@@ -1,0 +1,23 @@
+{
+"46433806": {
+"text": "Inspira despacio por la nariz... y suelta por la boca. Una vez más, un poco más hondo... y deja que se vaya. Ahora deja que la respiración encuentre su propio ritmo.",
+"heard": "Inspira despacio por la nariz y suelta por la boca, una vez más, un poco más hondo y deja que se vaya, ahora deja que la respiración encuentre su propio ritmo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.94
+},
+"16a4b410": {
+"text": "Descubre dónde sientes la respiración con más claridad. La nariz, el pecho, o el vientre. No hay respuesta equivocada. Elige un sitio, y quédate ahí.",
+"heard": "Descubre dónde sientes la respiración con más claridad, la nariz, el pecho o el vientre.  No hay respuesta equivocada, elige un sitio y quédate ahí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.15
+},
+"30ee7f40": {
+"text": "Ahora ofrécete los mismos deseos. Que sea feliz. Que esté bien. Nota cualquier resistencia, y ofrécele cariño también a ella.",
+"heard": "Ahora ofrécete los mismos deseos, que sea feliz, que esté bien, nota cualquier resistencia y ofrécele cariño también a ella.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.15
+}
+}

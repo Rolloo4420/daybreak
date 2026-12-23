@@ -68,5 +68,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.63
+},
+"51921d27": {
+"text": "Jetzt dein Bauch und deine Brust. Spür, wie sich der Atem hier bewegt, langsam und leicht.",
+"heard": "Jetzt dein Bauch und deine Brust.  Spür, wie sich der Atem hier bewegt, langsam und leicht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.64
+},
+"091862d6": {
+"text": "Dein Platz ist warm, das Licht ist gedämpft, und vor dir liegt ein langer, stiller Weg.",
+"heard": "Dein Platz ist warm, das Licht ist gedämpft und vor dir liegt ein langer, stiller Weg.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.88
+},
+"c7272eca": {
+"text": "Schließ die Augen, und nimm ein paar langsame Atemzüge. Spür, dass dich etwas trägt.",
+"heard": "Schließ die Augen und nimm ein paar langsame Atemzüge, spür, dass dich etwas trägt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.11
+},
+"2dba7d49": {
+"text": "Willkommen zu Tag vier auf deinem Weg zum Meditieren. Heute geht es um Gedanken.",
+"heard": "Willkommen zu Tag 4, auf deinem Weg zu meditieren. Heute geht es um Gedanken.",
+"wrong": 0.015,
+"seed": 1,
+"sec": 5.62
+},
+"eb8124ad": {
+"text": "Willkommen zu Tag sieben auf deinem Weg zum Meditieren. Heute übst du allein.",
+"heard": "Willkommen zu Tag 7 auf deinem Weg zum Meditieren. Heute übst du allein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.3
 }
 }

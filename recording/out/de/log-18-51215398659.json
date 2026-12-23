@@ -68,5 +68,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.58
+},
+"8112f558": {
+"text": "Irgendwo weit weg dreht sich ein Licht über einem stillen Meer. Gehen wir dorthin.",
+"heard": "Irgendwo weit weg dreht sich ein Licht über einem stillen Meer. Gehen wir dorthin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.81
+},
+"9dab0a21": {
+"text": "Draußen ist der Himmel jetzt tiefblau. Das letzte Rosa ist im Meer verschwunden.",
+"heard": "Draußen ist der Himmel jetzt tiefblau. Das letzte Rosa ist im Meer verschwunden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.48
+},
+"49e720f7": {
+"text": "Frag dieses Gefühl sanft, was brauchst du gerade von mir? Hör zu, ohne Eile.",
+"heard": "Frag dieses Gefühl sanft, was brauchst du gerade von mir?  Hör zu, ohne Eile.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.24
+},
+"3e209b89": {
+"text": "Sei freundlich zu dir, während du übst. Jedes Zurückkommen ist die Übung.",
+"heard": "Sei freundlich zu dir, während du übst. Jedes Zurückkommen ist die Übung.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.46
+},
+"09077306": {
+"text": "Bemerke die kleine Pause am Ende jedes Ausatmens. Ruh dich darin aus.",
+"heard": "Bemerke die kleine Pause am Ende jedes Ausatmens.  Ruhe dich darin aus.",
+"wrong": 0.018,
+"seed": 1,
+"sec": 4.64
+},
+"7f44f65b": {
+"text": "Sag dir das. Ich bin ruhig, und ich bin bereit für das, was kommt.",
+"heard": "Sag dir das. Ich bin ruhig und ich bin bereit für das, was kommt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.82
+},
+"065d37e9": {
+"text": "Ihr Atem wird langsamer. Ein mit der Welle. Aus mit der Welle.",
+"heard": "Ihr Atem wird langsamer, ein mit der Welle, aus mit der Welle.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.42
 }
 }

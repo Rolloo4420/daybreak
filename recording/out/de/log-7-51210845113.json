@@ -82,5 +82,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.56
+},
+"c17b8640": {
+"text": "Ein Tipp. Wenn du dich verzählst, ist das in Ordnung. Wieder bei eins anzufangen, ist die Übung.",
+"heard": "Ein Tipp, wenn du dich verzählst, ist das in Ordnung. Wieder bei 1 anzufangen ist die Übung.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.28
+},
+"60ff80aa": {
+"text": "Deck dich mit etwas Weichem zu, wenn etwas in der Nähe ist. Lass deinen Körper gehalten sein.",
+"heard": "Deck dich mit etwas Weichem zu, wenn etwas in der Nähe ist.  Lass deinen Körper gehalten sein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.6
 }
 }

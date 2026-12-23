@@ -159,5 +159,82 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.53
+},
+"3084c642": {
+"text": "Lass deine Füße den Boden spüren.",
+"heard": "Lass deine Füße den Boden spüren.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.4
+},
+"338bad5d": {
+"text": "Zuerst suchen wir den Boden.",
+"heard": "Zuerst suchen wir den Boden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.35
+},
+"2bddc278": {
+"text": "Guten Abend, Youssef.",
+"heard": "Guten Abend, Youssef.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.11
+},
+"59db0837": {
+"text": "Guten Abend, Dalia.",
+"heard": "Guten Abend, Dahlia.",
+"wrong": 0.067,
+"seed": 1,
+"sec": 2.02
+},
+"1e390aff": {
+"text": "Guten Abend, Rami.",
+"heard": "Guten Abend, Rami.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.68
+},
+"c3610117": {
+"text": "Guten Abend, Mary.",
+"heard": "Guten Abend, Mary.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.71
+},
+"6cc94d80": {
+"text": "Hallo, Mohamed.",
+"heard": "Hallo Mohamed!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.4
+},
+"2a2634e5": {
+"text": "Hallo, Amira.",
+"heard": "Hallo Amira!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.41
+},
+"ffaaf924": {
+"text": "Hallo, Dalia.",
+"heard": "Hallo Dahlia!",
+"wrong": 0.1,
+"seed": 1,
+"sec": 1.24
+},
+"b890f26a": {
+"text": "Hallo, Jack.",
+"heard": "Hallo Jack!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.19
+},
+"f77720e7": {
+"text": "Und aus.",
+"heard": "Und aus!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.27
 }
 }

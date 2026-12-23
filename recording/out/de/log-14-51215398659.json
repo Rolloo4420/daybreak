@@ -54,5 +54,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.6
+},
+"9c8e1959": {
+"text": "Wenn es dir schwerfällt, Freundlichkeit zu senden, ist das in Ordnung. Die Absicht genügt.",
+"heard": "Wenn es dir schwerfällt, Freundlichkeit zu senden, ist das in Ordnung. Die Absicht genügt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.8
+},
+"1d203d0d": {
+"text": "Wenn dein Kopf rast, können deine Sinne dich zurückholen. Lass diesmal die Augen offen.",
+"heard": "Wenn dein Kopf rast, können deine Sinne dich zurückholen.  Lass diesmal die Augen offen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.37
+},
+"31bf3657": {
+"text": "Schon ein paar Minuten Übung am Tag können die Aufmerksamkeit mit der Zeit stärken.",
+"heard": "Schon ein paar Minuten Übung am Tag können die Aufmerksamkeit mit der Zeit stärken.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.63
+},
+"3cd05efa": {
+"text": "Nur eine Minute. Atme ein, wenn der Kreis wächst, und aus, wenn er kleiner wird.",
+"heard": "Nur eine Minute. Atme ein, wenn der Kreis wächst und aus, wenn er kleiner wird.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.55
+},
+"f49b9455": {
+"text": "Gut. Atme ganz normal, und geh mit klarem, ruhigem Kopf zurück in deinen Tag.",
+"heard": "Gut, atme ganz normal und geh mit klarem, ruhigem Kopf zurück in deinen Tag.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.23
+},
+"b0cac105": {
+"text": "Öffne sanft die Augen. Lass dieses Gefühl von genug heute bei dir bleiben.",
+"heard": "Öffne sanft die Augen. Lass dieses Gefühl von genug heute bei dir bleiben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.57
+},
+"503ce43a": {
+"text": "Sag dir das. Ich bin freundlich, und das schließt mich selbst mit ein.",
+"heard": "Sag dir das. Ich bin freundlich und das schließt mich selbst mit ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.98
 }
 }

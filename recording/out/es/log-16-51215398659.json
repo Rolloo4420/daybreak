@@ -117,5 +117,82 @@
 "wrong": 0.025,
 "seed": 1,
 "sec": 3.43
+},
+"e9976029": {
+"text": "Ahora elige una sola cosa para hacer después.",
+"heard": "Ahora elige una sola cosa para hacer después.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.98
+},
+"204ed7c8": {
+"text": "Precioso. Otra vez. Inspira por la nariz.",
+"heard": "Precioso, otra vez, inspira por la nariz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.6
+},
+"3084c642": {
+"text": "Deja que los pies sientan el suelo.",
+"heard": "Deja que los pies sientan el suelo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.31
+},
+"e29186a2": {
+"text": "La meditación empieza ahora.",
+"heard": "La meditación empieza ahora.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.15
+},
+"0c7767fb": {
+"text": "Buenas noches, Sarah.",
+"heard": "Buenas noches, Sara.",
+"wrong": 0.059,
+"seed": 1,
+"sec": 1.66
+},
+"bcb1fbc8": {
+"text": "Buenas noches, David.",
+"heard": "Buenas noches, David.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.82
+},
+"6817f491": {
+"text": "Buenas noches, Maha.",
+"heard": "Buenas noches, Maja.",
+"wrong": 0.062,
+"seed": 1,
+"sec": 1.77
+},
+"6cc94d80": {
+"text": "Hola, Mohamed.",
+"heard": "Hola, Mohamed.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.4
+},
+"23b91f45": {
+"text": "Hola, James.",
+"heard": "¡Hola Cámez!",
+"wrong": 0.222,
+"seed": 2,
+"sec": 1.29
+},
+"5ef6aec4": {
+"text": "Hola, John.",
+"heard": "Hola John",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.28
+},
+"6e3bc6c8": {
+"text": "Hola, Sam.",
+"heard": "¡Hola, Sam!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.28
 }
 }

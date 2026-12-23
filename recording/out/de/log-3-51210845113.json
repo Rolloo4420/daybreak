@@ -5,5 +5,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.7
+},
+"d1dc840a": {
+"text": "Ein langer blauer Zug wartet am Bahnsteig, und summt leise. Ein Schaffner in einem dunklen Mantel schaut auf seine Taschenuhr, und lächelt dich an, als du einsteigst.",
+"heard": "Ein langer blauer Zug wartet am Bahnsteig und summt leise.  Ein Schaffner in einem dunklen Mantel schaut auf seine Taschenuhr und lächelt dich an, als du einsteigst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.55
+},
+"9ca7276c": {
+"text": "Rechter Daumen... Zeigefinger... Mittelfinger... Ringfinger... kleiner Finger... Handfläche... Handgelenk... Unterarm... Ellbogen... Oberarm... Schulter.",
+"heard": "Rechter Daumen, Zeigefinger, Mittelfinger, Ringfinger, kleiner Finger, Handfläche, Handgelenk, Unterarm, Ellbogen, Oberarm, Schulter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.02
 }
 }

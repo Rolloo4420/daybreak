@@ -138,5 +138,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.55
+},
+"1b248e6a": {
+"text": "Déjate hundir. Más hondo. Más suave.",
+"heard": "Déjate hundir, más hondo, más suave.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.06
+},
+"ad4f2386": {
+"text": "Estoy aquí, y estoy bien.",
+"heard": "Estoy aquí y estoy bien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.3
+},
+"86b2233f": {
+"text": "Inspira, por la nariz.",
+"heard": "Inspira por la nariz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.82
+},
+"1e390aff": {
+"text": "Buenas noches, Rami.",
+"heard": "Buenas noches, Rami.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.63
+},
+"c3610117": {
+"text": "Buenas noches, Mary.",
+"heard": "Buenas noches, Mari.",
+"wrong": 0.062,
+"seed": 1,
+"sec": 1.64
+},
+"eed425b0": {
+"text": "Inspira ese calor.",
+"heard": "Inspira ese calor.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.98
+},
+"67303235": {
+"text": "Un poco más.",
+"heard": "Un poco más.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.47
+},
+"18bd14cd": {
+"text": "Hola, Dana.",
+"heard": "¡Hola, Dana!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.2
 }
 }

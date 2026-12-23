@@ -19,5 +19,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.16
+},
+"55524b07": {
+"text": "Si te suena raro, no lo estás haciendo mal. Casi todos hemos practicado la otra voz durante años, y esta casi nunca.",
+"heard": "Si te suena raro, no lo estás haciendo mal.  Casi todos hemos practicado la otra voz durante años y esta casi nunca.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.67
+},
+"1b74b5d5": {
+"text": "Busca el lugar donde sientes la respiración con más claridad. La punta de la nariz, el pecho, o el vientre.",
+"heard": "Busca el lugar donde sientes la respiración con más claridad, la punta de la nariz, el pecho o el vientre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.71
+},
+"6d192582": {
+"text": "Nota cinco cosas que puedas sentir. Los pies en el suelo. Las manos. El aire. La ropa. La respiración.",
+"heard": "Nota cinco cosas que puedas sentir, los pies en el suelo, las manos, el aire, la ropa, la respiración.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.43
+},
+"f8be851c": {
+"text": "¿Qué haría que hoy fuera un buen día, aunque sea un poco? Quédate con esa idea, con suavidad.",
+"heard": "¿Qué haría que hoy fuera un buen día, aunque sea un poco?  Quédate con esa idea, con suavidad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.5
+},
+"48e07422": {
+"text": "Un consejo. Si tardas en dormirte, no mires el reloj. Solo vuelve a sentir la respiración.",
+"heard": "Un consejo, si tardas en dormirte, no mires el reloj, solo vuelve a sentir la respiración.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.26
 }
 }

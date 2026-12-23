@@ -159,5 +159,68 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.29
+},
+"f753cfa2": {
+"text": "Sag dir das. Ich habe genug, und ich bin dankbar.",
+"heard": "Sag dir das, ich habe genug und ich bin dankbar.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 3.03
+},
+"84ebff23": {
+"text": "Ich bin ruhig, ich bin da, und ich bin genug.",
+"heard": "Ich bin ruhig, ich bin da und ich bin genug.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.14
+},
+"204ed7c8": {
+"text": "Schön. Noch einmal. Durch die Nase ein.",
+"heard": "Schön, noch einmal durch die Nase ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.39
+},
+"0bb296b2": {
+"text": "Lehn dich an, nur ein bisschen.",
+"heard": "Lehn dich an, nur ein bisschen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.43
+},
+"fcee4fb0": {
+"text": "Ich bin damit nicht allein.",
+"heard": "Ich bin damit nicht allein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.92
+},
+"779a5afd": {
+"text": "Guten Abend, Mariam.",
+"heard": "Guten Abend, Mariam.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.96
+},
+"97f80622": {
+"text": "Guten Abend, Lucas.",
+"heard": "Guten Abend, Lukas.",
+"wrong": 0.067,
+"seed": 1,
+"sec": 1.59
+},
+"67303235": {
+"text": "Ein bisschen mehr.",
+"heard": "Ein bisschen mehr.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.43
+},
+"597d63fd": {
+"text": "Atme aus, bereit.",
+"heard": "Atme aus. Bereit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.92
 }
 }

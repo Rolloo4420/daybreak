@@ -19,5 +19,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.32
+},
+"bc1876ab": {
+"text": "Sie schaut zu, wie die Laterne des kleinen Bootes langsam über die Bucht schaukelt, bis sie den Hafen erreicht, und still wird.",
+"heard": "Sie schaut zu, wie die Laterne des kleinen Bootes langsam über die Bucht schaukelt, bis sie den Hafen erreicht und still wird.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.77
+},
+"e2594164": {
+"text": "Frag dich jetzt, was wünsche ich mir für heute wirklich? Etwas, das dir wichtig ist, und das du auch wirklich tun kannst.",
+"heard": "Frag dich jetzt, was wünsche ich mir für heute wirklich?  Etwas, das dir wichtig ist und das du auch wirklich tun kannst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.55
+},
+"ffd0c801": {
+"text": "Atme langsam ein... und lang und leicht wieder aus. Lass deine Arme schwer werden. Lass deine Beine schwer werden.",
+"heard": "Atme langsam ein und lang und leicht wieder aus.  Lass deine Arme schwer werden.  Lass deine Beine schwer werden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.01
+},
+"c9709f0f": {
+"text": "Setz dich bequem hin, und schließ die Augen. Bemerke, dass du sitzt. Spür den Stuhl, den Boden, deine Hände.",
+"heard": "Setz dich bequem hin und schließ die Augen.  Bemerke, dass du sitzt.  Spür den Stuhl, den Boden, deine Hände.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.85
+},
+"17a58704": {
+"text": "Du hast gelernt zu meditieren. Mach weiter, auch wenn es nur ein paar Minuten am Tag sind. Gut gemacht.",
+"heard": "Du hast gelernt zu meditieren. Mach weiter, auch wenn es nur ein paar Minuten am Tag sind. Gut gemacht!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.88
 }
 }

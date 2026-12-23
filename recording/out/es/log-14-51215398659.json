@@ -61,5 +61,117 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.65
+},
+"09077306": {
+"text": "Nota la pequeña pausa al final de cada espiración. Permítete descansar en ella.",
+"heard": "Nota la pequeña pausa al final de cada estiración.  Permítete descansar en ella.",
+"wrong": 0.015,
+"seed": 1,
+"sec": 5.19
+},
+"44ca5f40": {
+"text": "No hay nada malo en ello. Saberlo de antemano es lo que marca la diferencia.",
+"heard": "No hay nada malo en ello, saberlo de antemano es lo que marca la diferencia.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.71
+},
+"a9bf26e6": {
+"text": "Te doy la bienvenida a este cuento para dormir, sobre un tren nocturno.",
+"heard": "Te doy la bienvenida a este cuento para dormir sobre un tren nocturno.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.38
+},
+"4e2959dc": {
+"text": "¿Dónde lo sientes? ¿En el pecho, en la garganta, detrás de los ojos?",
+"heard": "¿Dónde lo sientes? En el pecho, en la garganta, detrás de los ojos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.58
+},
+"4af1bea0": {
+"text": "Hoy has hecho suficiente. Y tú eres suficiente, tal como eres.",
+"heard": "Hoy has hecho suficiente y tú eres suficiente, tal como eres.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.32
+},
+"5af52666": {
+"text": "Dite esto. Tengo calma, no corro peligro, y esto pasará.",
+"heard": "Dite esto, tengo calma, no corro peligro y esto pasará.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.5
+},
+"6919bbc4": {
+"text": "Se acerca algo, y una parte de ti no sabe si podrás.",
+"heard": "Se acerca algo y una parte de ti no sabe si podrás.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.09
+},
+"503ce43a": {
+"text": "Dite esto. Soy amable, y eso me incluye a mí.",
+"heard": "Dite esto, soy amable y eso me incluye a mí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.75
+},
+"57e97605": {
+"text": "Cuando vuelva una emoción, solo dile hola.",
+"heard": "Cuando vuelva una emoción, solo dile hola.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.08
+},
+"d556ebb8": {
+"text": "Y suelta el aire, sin ninguna prisa.",
+"heard": "Y suelta el aire sin ninguna prisa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.7
+},
+"f9c67233": {
+"text": "Has llegado al final del día.",
+"heard": "Has llegado al final del día.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.09
+},
+"2bddc278": {
+"text": "Buenas noches, Youssef.",
+"heard": "Buenas noches, Yousef.",
+"wrong": 0.053,
+"seed": 1,
+"sec": 1.98
+},
+"9aa78b18": {
+"text": "Buenas noches, Emily.",
+"heard": "Buenas noches, Emily.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.98
+},
+"564a3b95": {
+"text": "Buenas noches, Amir.",
+"heard": "Buenas noches, Amir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.8
+},
+"56ab67f2": {
+"text": "Y un poco más.",
+"heard": "Y un poco más.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.41
+},
+"ba447a39": {
+"text": "Hola, Hassan.",
+"heard": "¡Hola, Hassan!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.28
 }
 }

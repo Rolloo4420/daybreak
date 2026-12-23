@@ -26,5 +26,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.53
+},
+"2d7df944": {
+"text": "Ein einzelner Frosch gleitet leise ins Wasser. Der Mond zittert... und beruhigt sich dann, wieder rund und still.",
+"heard": "Ein einzelner Frosch gleitet leise ins Wasser.  Der Mond zittert und beruhigt sich dann wieder rund und still.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.51
+},
+"d25dd097": {
+"text": "Was du auch fühlst, es darf hier sein. Es zieht vorbei, wie das Wetter. Du bist der Himmel, nicht der Sturm.",
+"heard": "Was du auch fühlst, es darf hier sein.  Es zieht vorbei wie das Wetter.  Du bist der Himmel, nicht der Sturm.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.41
+},
+"d7ae079f": {
+"text": "Denk daran, wie du dich gleich danach gefühlt hast. Lass dieses Gefühl deine Brust füllen, genau jetzt.",
+"heard": "Denk daran, wie du dich gleich danach gefühlt hast.  Lass dieses Gefühl deine Brust füllen, genau jetzt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.24
 }
 }

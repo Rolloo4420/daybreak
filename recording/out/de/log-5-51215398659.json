@@ -173,5 +173,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.42
+},
+"9308cf4c": {
+"text": "Ein letztes Mal. Atme ein...",
+"heard": "Ein letztes Mal. Atme ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.03
+},
+"6134f68b": {
+"text": "Guten Abend, Mostafa.",
+"heard": "Guten Abend, Mustafa.",
+"wrong": 0.059,
+"seed": 1,
+"sec": 1.79
+},
+"7accab08": {
+"text": "Guten Abend, Maria.",
+"heard": "Guten Abend, Maria.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.96
+},
+"3ee9f2e4": {
+"text": "Guten Abend, Hana.",
+"heard": "Guten Abend, Hannah.",
+"wrong": 0.143,
+"seed": 1,
+"sec": 1.59
+},
+"d5df0271": {
+"text": "Guten Abend, Sara.",
+"heard": "Guten Abend, Sarah.",
+"wrong": 0.071,
+"seed": 1,
+"sec": 1.59
+},
+"89dffc60": {
+"text": "Hallo, Mostafa.",
+"heard": "Hallo Mustafa!",
+"wrong": 0.083,
+"seed": 1,
+"sec": 1.33
+},
+"37191923": {
+"text": "Hallo, Maria.",
+"heard": "Hallo Maria!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.33
 }
 }

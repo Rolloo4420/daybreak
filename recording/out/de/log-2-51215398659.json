@@ -89,5 +89,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.44
+},
+"31e191c4": {
+"text": "Leg eine Hand auf deine Brust, oder halt deine eigene Hand. Spür die Wärme.",
+"heard": "Leck eine Hand auf deine Brust oder halt deine eigene Hand, spür die Wärme.",
+"wrong": 0.034,
+"seed": 1,
+"sec": 4.36
+},
+"e65d194b": {
+"text": "Lass los, was heute nicht fertig geworden ist. Es kann bis morgen warten.",
+"heard": "Lass los, was heute nicht fertig geworden ist. Es kann bis morgen warten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.33
+},
+"b2049776": {
+"text": "Das Tor ist offen, die Luft ist mild, und außer dir ist niemand hier.",
+"heard": "Das Tor ist offen, die Luft ist mild und außer dir ist niemand hier.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.32
+},
+"d6c41528": {
+"text": "Willkommen zu dieser geführten Meditation zum Entspannen am Abend.",
+"heard": "Willkommen zu dieser geführten Meditation zum Entspannen am Abend.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.18
+},
+"3cafe831": {
+"text": "Sag dir das. Ich bin wach, ich bin ruhig, und ich bin bereit.",
+"heard": "Sagt ihr das? Ich bin wach, ich bin ruhig und ich bin bereit.",
+"wrong": 0.044,
+"seed": 1,
+"sec": 3.54
+},
+"544d04db": {
+"text": "Nehmen wir einen Atemzug, in dem gar nichts ist. Einatmen.",
+"heard": "Nehmen wir einen Atemzug, in dem gar nichts ist. Einatmen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.88
+},
+"d345e20a": {
+"text": "Lass den Tag aus der Ruhe beginnen, nicht aus der Eile.",
+"heard": "Lass den Tag aus der Ruhe beginnen, nicht aus der Eile.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.3
 }
 }

@@ -40,5 +40,68 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.59
+},
+"aed6410c": {
+"text": "Sag dir das. Ich verdiene dieselbe Geduld und Fürsorge, die ich den Menschen gebe, die ich liebe.",
+"heard": "Sag dir das, ich verdiene dieselbe Geduld und Fürsorge, die ich den Menschen gebe, die ich liebe.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.26
+},
+"2756b771": {
+"text": "Ruhe musst du nicht erst finden. Sie ist schon darunter, wie stilles Wasser unter den Wellen.",
+"heard": "Ruhe musst du nicht erst finden. Sie ist schon darunter wie stilles Wasser unter den Wellen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.63
+},
+"2984d5c9": {
+"text": "Lass deinen Körper ankommen. Rück das Kissen zurecht. Zieh die Decke hoch. Nimm dir Zeit.",
+"heard": "Lass deinen Körper ankommen, rück das Kissen zurecht, zieh die Decke hoch, nimm dir Zeit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.14
+},
+"03380667": {
+"text": "Du bist hier. Nicht in der nächsten Besprechung, nicht in der letzten Nachricht. Hier.",
+"heard": "Du bist hier. Nicht in der nächsten Besprechung. Nicht in der letzten Nachricht. Hier.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.9
+},
+"97f826fb": {
+"text": "Willkommen zu dieser geführten Meditation für Momente, in denen alles zu viel ist.",
+"heard": "Willkommen zu dieser geführten Meditation für Momente, in denen alles zu viel ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.63
+},
+"a92d61a6": {
+"text": "Bemerke jetzt deinen Atem, ohne ihn zu verändern. Ein... und aus. Das ist alles.",
+"heard": "Bemerke jetzt deinen Atem, ohne ihn zu verändern. Ein und aus. Das ist alles.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.6
+},
+"589b94d1": {
+"text": "Wenn du so weit bist, öffne die Augen. Ich freue mich sehr, dass du da bist.",
+"heard": "Wenn du soweit bist, öffne die Augen. Ich freue mich sehr, dass du da bist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.11
+},
+"74870046": {
+"text": "Lass jetzt das Zählen los. Sitz einfach da, wach und klar, und tu nichts.",
+"heard": "Lass jetzt das Zählen los, sitz einfach da, wach und klar und tu nichts.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.1
+},
+"1a6ec3ed": {
+"text": "Wir beginnen mit drei langsamen Atemzügen. Atme durch die Nase ein...",
+"heard": "Wir beginnen mit drei langsamen Atemzügen.  Atme durch die Nase ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.59
 }
 }

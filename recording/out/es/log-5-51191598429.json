@@ -173,5 +173,82 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.92
+},
+"a92d61a6": {
+"text": "Ahora nota la respiración, sin cambiarla. Entra... y sale. Eso es todo.",
+"heard": "Ahora nota la respiración sin cambiarla, entra y sale, eso es todo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.6
+},
+"67edca39": {
+"text": "Te doy la bienvenida a esta meditación guiada sobre la concentración.",
+"heard": "Te doy la bienvenida a esta meditación guiada sobre la concentración.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.23
+},
+"cef916cf": {
+"text": "Dite esto. Puedo volver a mi respiración, como quien vuelve a casa.",
+"heard": "Dite esto, puedo volver a mi respiración como quien vuelve a casa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.71
+},
+"93e9dcfb": {
+"text": "Deja lo que estés haciendo. Estos tres minutos son solo para ti.",
+"heard": "¡Deja lo que estés haciendo! ¡Estos tres minutos son sólo para ti!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.39
+},
+"589b94d1": {
+"text": "Cuando quieras, abre los ojos. Me alegra mucho que estés aquí.",
+"heard": "Cuando quieras, abre los ojos. Me alegra mucho que estés aquí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.04
+},
+"e1aaba12": {
+"text": "Hace una semana, esto era nuevo. Ahora conoces el camino.",
+"heard": "Hace una semana esto era nuevo, ahora conoces el camino.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.45
+},
+"cdb46679": {
+"text": "Deja que los ojos descansen, y que la cara se ablande.",
+"heard": "Deja que los ojos descansen y que la cara se ablande.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.55
+},
+"fc31c65a": {
+"text": "Con suavidad, devuelve la atención a la habitación.",
+"heard": "Con suavidad, devuelve la atención a la habitación.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.33
+},
+"09e860be": {
+"text": "Siente el suave subir y bajar de tu respiración.",
+"heard": "Siente el suave subir y bajar de tu respiración.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.25
+},
+"2825dac9": {
+"text": "Dite esto. Sé cómo encontrar mi propia calma.",
+"heard": "¡Dite esto! ¡Sé cómo encontrar mi propia calma!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.7
+},
+"f51f964e": {
+"text": "Sube los hombros hacia las orejas. Aprieta.",
+"heard": "Sube los hombros hacia las orejas, ¡apriete!",
+"wrong": 0.029,
+"seed": 2,
+"sec": 2.9
 }
 }

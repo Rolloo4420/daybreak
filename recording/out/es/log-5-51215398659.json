@@ -47,5 +47,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.32
+},
+"8595d1d3": {
+"text": "Nota que los pensamientos vienen y van solos, como las nubes. No tienes que seguirlos todos.",
+"heard": "Nota que los pensamientos vienen y van solos, como las nubes.  No tienes que seguirlos todos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.61
+},
+"b3b2a1ab": {
+"text": "Ahora di tu nombre, y luego, no hace falta la perfección. Solo hace falta estar ahí.",
+"heard": "Ahora di tu nombre y luego no hace falta la perfección, solo hace falta estar ahí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.68
+},
+"1c6eda78": {
+"text": "Tu respiración siempre va contigo. Hoy puedes volver a ella en cualquier momento.",
+"heard": "Tu respiración siempre va contigo, hoy puedes volver a ella en cualquier momento.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.02
+},
+"4570ffa0": {
+"text": "Te doy la bienvenida a este cuento para dormir, sobre un faro al anochecer.",
+"heard": "Te doy la bienvenida a este cuento para dormir sobre un faro al anochecer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.38
+},
+"e7f2afba": {
+"text": "Te doy la bienvenida a este cuento para dormir, sobre un jardín de noche.",
+"heard": "Te doy la bienvenida a este cuento para dormir sobre un jardín de noche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.38
 }
 }

@@ -54,5 +54,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.89
+},
+"71a85e21": {
+"text": "Ruh dich in dieser Wärme aus. Spür, dass du größer bist als dieses Gefühl. Du kannst es halten.",
+"heard": "Ruhe dich in dieser Wärme aus. Spür, dass du größer bist als dieses Gefühl. Du kannst es halten.",
+"wrong": 0.013,
+"seed": 1,
+"sec": 5.96
+},
+"da749a55": {
+"text": "Lass jedes Ausatmen ein bisschen länger sein als das letzte. Lass den Garten mit dir atmen.",
+"heard": "Lass jedes Ausatmen ein bisschen länger sein als das letzte.  Lass den Garten mit dir atmen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.77
+},
+"4fac17ea": {
+"text": "Lass es ankommen. Du musst es heute nicht ganz glauben. Es reicht, dass es gesagt wurde.",
+"heard": "Lass es ankommen. Du musst es heute nicht ganz glauben. Es reicht, dass es gesagt wurde.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.97
 }
 }

@@ -334,5 +334,12 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.57
+},
+"726f8a2c": {
+"text": "Hola, George.",
+"heard": "¡Hola, George!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.41
 }
 }

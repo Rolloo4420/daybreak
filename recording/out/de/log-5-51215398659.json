@@ -26,5 +26,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.08
+},
+"51b3838b": {
+"text": "Ein Tipp. Einem Gefühl einen Namen zu geben, kann ihm etwas von seiner Macht nehmen. Du musst es nicht zuerst reparieren.",
+"heard": "Ein Tipp, einem Gefühl einen Namen zu geben, kann ihm etwas von seiner Macht nehmen.  Du musst es nicht zuerst reparieren.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.19
+},
+"ec75ebe4": {
+"text": "Fang ganz oben am Kopf an. Wandere mit deiner Aufmerksamkeit langsam nach unten. Stirn. Kiefer. Nacken. Schultern.",
+"heard": "Fang ganz oben am Kopf an. Wandere mit deiner Aufmerksamkeit langsam nach unten. Stirn, Kiefer, Nacken, Schultern.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.71
+},
+"6bc64dd6": {
+"text": "Der Körper ist immer im jetzigen Moment. Wann immer du dich zerstreut fühlst, kannst du zu ihm zurückkommen.",
+"heard": "Der Körper ist immer im jetzigen Moment.  Wann immer du dich zerstreut fühlst, kannst du zu ihm zurückkommen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.77
 }
 }

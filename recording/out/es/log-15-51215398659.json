@@ -47,5 +47,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.99
+},
+"7af0f758": {
+"text": "Mira a tu alrededor y busca cinco cosas que puedas ver. Nómbralas despacio, una por una.",
+"heard": "Mira a tu alrededor y busca cinco cosas que puedas ver.  Nómbralas despacio, una por una.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.83
+},
+"2eac42e7": {
+"text": "Te doy la bienvenida a esta meditación guiada para hacer sitio a las emociones.",
+"heard": "Te doy la bienvenida a esta meditación guiada para hacer sitio a las emociones.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.55
+},
+"4955b1e7": {
+"text": "Ahora deja que la respiración vuelva a lo normal. No hay nada que controlar.",
+"heard": "Ahora deja que la respiración vuelva a lo normal, no hay nada que controlar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.64
+},
+"ad6f3e8b": {
+"text": "Las ruedas encuentran su ritmo en las vías. Tatán, tatán. Tatán, tatán.",
+"heard": "Las ruedas encuentran su ritmo en las vías.  Tatán, tatán, tatán, tatán.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.3
+},
+"5c6f028f": {
+"text": "Y cuando tu mente se vaya, y se irá, ya conoces el camino de vuelta.",
+"heard": "Y cuando tu mente se vaya y se irá, ya conoces el camino de vuelta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.77
+},
+"6d3cc15f": {
+"text": "Dite esto. Tengo la mente clara, y sé por dónde empezar.",
+"heard": "Dite esto, tengo la mente clara y sé por dónde empezar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.23
+},
+"90cfb329": {
+"text": "Siente el aire, fresco al entrar, y cálido al salir.",
+"heard": "Siente el aire, fresco al entrar y cálido al salir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.57
 }
 }

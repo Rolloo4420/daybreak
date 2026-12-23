@@ -180,5 +180,68 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.4
+},
+"32159566": {
+"text": "Guten Abend, Ibrahim.",
+"heard": "Guten Abend, Ibrahim.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.02
+},
+"59fd769d": {
+"text": "Guten Abend, Tamer.",
+"heard": "Guten Abend, Tama.",
+"wrong": 0.133,
+"seed": 1,
+"sec": 2.01
+},
+"361ef5ad": {
+"text": "Guten Abend, Mona.",
+"heard": "Guten Abend, Mona.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.69
+},
+"d0372377": {
+"text": "Noch einmal. Eins.",
+"heard": "Noch einmal eins.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.14
+},
+"77e20170": {
+"text": "Ganz auffüllen.",
+"heard": "Ganz auffüllen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.56
+},
+"32313eb3": {
+"text": "Hallo, Sofia.",
+"heard": "Hallo Sophia!",
+"wrong": 0.2,
+"seed": 1,
+"sec": 1.4
+},
+"09a6ca8a": {
+"text": "Hallo, Yara.",
+"heard": "Hallo Yara!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.41
+},
+"bb3d632d": {
+"text": "Hallo, Lina.",
+"heard": "Hallo Lina!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.25
+},
+"a521c1ff": {
+"text": "Hallo.",
+"heard": "Hallo!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 0.89
 }
 }

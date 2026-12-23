@@ -82,5 +82,82 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.63
+},
+"c5f47803": {
+"text": "Du musst nicht alle Tage überstehen. Nur diesen. Eigentlich nur diesen Atemzug.",
+"heard": "Du musst nicht alle Tage überstehen.  Nur diesen, eigentlich nur diesen Atemzug.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.94
+},
+"5c6f028f": {
+"text": "Und wenn dein Kopf wandert, und das wird er, dann kennst du den Weg zurück.",
+"heard": "Und wenn dein Kopf wandert und das wird er, dann kennst du den Weg zurück.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.09
+},
+"fe088ef3": {
+"text": "Wenn du einen Gedanken bemerkst, nenn ihn leise, denken, und komm zurück.",
+"heard": "Wenn du einen Gedanken bemerkst, nenn ihn leise, denken und komm zurück.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.63
+},
+"cf459a8f": {
+"text": "Lass jetzt das Zählen los. Ruh dich beim Atem aus, und tu gar nichts.",
+"heard": "Lass jetzt das Zählen los.  Ruhe dich beim Atem aus und tu gar nichts.",
+"wrong": 0.019,
+"seed": 1,
+"sec": 4.27
+},
+"0d55f221": {
+"text": "Hör auf das am weitesten entfernte Geräusch, das du hören kannst.",
+"heard": "Hör auf das am weitesten entfernte Geräusch, das du hören kannst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.63
+},
+"44d97b9e": {
+"text": "Rundherum, und rundherum. Ein, und aus. Sanft... und langsam.",
+"heard": "Rundherum und rundherum, ein und aus, sanft und langsam.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.05
+},
+"74d7bf1f": {
+"text": "Willkommen zu dieser geführten Meditation zum Einschlafen.",
+"heard": "Willkommen zu dieser geführten Meditation zum Einschlafen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.67
+},
+"4d437080": {
+"text": "Steh langsam auf, und behalte etwas von dieser Stille.",
+"heard": "Steh langsam auf und behalte etwas von dieser Stille.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.5
+},
+"7b5bc851": {
+"text": "Und wenn du so weit bist, lass die Augen zufallen.",
+"heard": "Und wenn du soweit bist, lass die Augen zufallen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.03
+},
+"fd2779d5": {
+"text": "Und atme aus, was von der Nacht noch übrig ist.",
+"heard": "Und atme aus, was von der Nacht noch übrig ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.21
+},
+"ae350e3e": {
+"text": "Heute freunden wir uns mit den Gefühlen an.",
+"heard": "Heute freunden wir uns mit den Gefühlen an.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.53
 }
 }

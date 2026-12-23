@@ -173,5 +173,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.28
+},
+"addb9e9e": {
+"text": "Hola, Layla.",
+"heard": "Hola, Laila.",
+"wrong": 0.111,
+"seed": 1,
+"sec": 1.28
+},
+"22908d92": {
+"text": "Hola, Aya.",
+"heard": "¡Hola, Aya!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.43
 }
 }

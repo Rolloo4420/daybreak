@@ -19,5 +19,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.35
+},
+"ee150cfa": {
+"text": "Ein Tipp. Wenn sich das Anhalten unangenehm anfühlt, halte den Atem kürzer. Langsam und leicht, darauf kommt es an.",
+"heard": "Ein Tipp, wenn sich das Anhalten unangenehm anfühlt, halte den Atem kürzer.  Langsam und leicht, darauf kommt es an.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.8
+},
+"b893cafe": {
+"text": "Komm zurück zu dir. Spür die Wärme in deiner Brust. Möge ich glücklich sein. Möge ich mit Leichtigkeit leben.",
+"heard": "Komm zurück zu dir. Spür die Wärme in deiner Brust.  Möge ich glücklich sein. Möge ich mit Leichtigkeit leben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.72
+},
+"3e78b431": {
+"text": "Fang jetzt an, jedes Ausatmen zu zählen. Eins... zwei... drei... bis zehn. Dann fang wieder bei eins an.",
+"heard": "Fang jetzt an, jedes Ausatmen zu zählen. 1, 2, 3 bis 10. Dann fang wieder bei 1 an.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.55
+},
+"7852c588": {
+"text": "Setz dich aufrecht und bequem hin, wie ein Berg. Leg die Hände auf die Beine, und schließ die Augen.",
+"heard": "Setz dich aufrecht und bequem hin wie ein Berg, leg die Hände auf die Beine und schließ die Augen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.47
+},
+"a7dcce15": {
+"text": "Das Atmen im Quadrat nutzen manche Sportler und Rettungskräfte, um unter Druck ruhig zu bleiben.",
+"heard": "Das Atmen im Quadrat nutzen manche Sportler und Rettungskräfte, um unter Druck ruhig zu bleiben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.05
 }
 }

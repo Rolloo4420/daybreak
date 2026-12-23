@@ -26,5 +26,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.33
+},
+"51f6f4c8": {
+"text": "Inspira por la nariz. Y justo arriba, toma un segundo sorbo de aire, corto, para llenar los pulmones del todo.",
+"heard": "Inspira por la nariz y justo arriba toma un segundo sorbo de aire corto para llenar los pulmones del todo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.34
+},
+"6cbc93c3": {
+"text": "Más adelante hay un pequeño estanque, completamente quieto. La luna flota en él como una moneda de plata.",
+"heard": "Más adelante hay un pequeño estanque, completamente quieto.  La luna flota en él como una moneda de plata.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.63
+},
+"4d3899d1": {
+"text": "La respiración que haremos tiene dos inspiraciones, y una larga espiración. Te guiaré en cada una.",
+"heard": "La respiración que haremos tiene dos inspiraciones y una larga expiración.  Te guiaré en cada una.",
+"wrong": 0.013,
+"seed": 1,
+"sec": 6.08
+},
+"c6e1cd2c": {
+"text": "No tienes que intentar dormir. Descansar así ya es suficiente. El sueño llegará cuando llegue.",
+"heard": "No tienes que intentar dormir, descansar así ya es suficiente.  El sueño llegará cuando llegue.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.31
+},
+"ee371f64": {
+"text": "Deja que tu respiración siga el ritmo de las ruedas. Entra... y sale. Entra... y sale.",
+"heard": "Deja que tu respiración siga el ritmo de las ruedas.  Entra y sale.  Entra y sale.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.15
+},
+"17a58704": {
+"text": "Has aprendido a meditar. Sigue así, aunque sean solo unos minutos al día. Muy bien.",
+"heard": "Has aprendido a meditar. Sigue así, aunque sean solo unos minutos al día. ¡Muy bien!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.92
+},
+"8112f558": {
+"text": "En algún lugar lejano, una luz gira sobre un mar tranquilo. Vamos hacia allí.",
+"heard": "En algún lugar lejano, una luz gira sobre un mar tranquilo. ¡Vamos hacia allí!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.1
 }
 }

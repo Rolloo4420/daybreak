@@ -82,5 +82,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.77
+},
+"1f80d9ae": {
+"text": "Zum Beispiel. Wenn ich zum Handy greife, dann lege ich es weg, und arbeite fünf Minuten.",
+"heard": "Zum Beispiel, wenn ich zum Handy greife, dann lege ich es weg und arbeite 5 Minuten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.55
+},
+"c39b8c5e": {
+"text": "Ein Tipp. Es gibt kein richtiges Gefühl. Dass du da bist, ist schon ein guter Anfang.",
+"heard": "Ein Tipp, es gibt kein richtiges Gefühl, dass du da bist, ist schon ein guter Anfang.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.94
+},
+"c8c398f0": {
+"text": "Nimm dir einen Moment, um zu spüren, wie du dich fühlst, ohne etwas zu verändern.",
+"heard": "Nimm dir einen Moment, um zu spüren, wie du dich fühlst, ohne etwas zu verändern.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.72
+},
+"5fb607a1": {
+"text": "Hüften, Beine und Füße. Spür den ganzen Körper, wie er hier sitzt, und atmet.",
+"heard": "Hüften, Beine und Füße. Spür den ganzen Körper, wie er hier sitzt und atmet.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.04
+},
+"f81cdee5": {
+"text": "Stress steigt, und Stress sinkt. Wir helfen ihm nur auf dem Weg nach unten.",
+"heard": "Stress steigt und Stress sinkt. Wir helfen ihm nur auf dem Weg nach unten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.42
+},
+"67b21cad": {
+"text": "Bemerke jede Wärme in deiner Brust. Lass sie wachsen, nur ein bisschen.",
+"heard": "Bemerke jede Wärme in deiner Brust. Lass sie wachsen, nur ein bisschen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.63
+},
+"44ca5f40": {
+"text": "Daran ist nichts falsch. Es vorher zu wissen, macht den Unterschied.",
+"heard": "Daran ist nichts falsch. Es vorher zu wissen, macht den Unterschied.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.16
 }
 }

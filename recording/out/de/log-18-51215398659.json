@@ -117,5 +117,110 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.42
+},
+"5b6abc6a": {
+"text": "Such dir eine sanfte Sache aus, die du heute für dich tust.",
+"heard": "Such dir eine sanfte Sache aus, die du heute für dich tust.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.52
+},
+"7459ac81": {
+"text": "Mach weiter bis zehn, und fang dann wieder bei eins an.",
+"heard": "Mach weiter bis 10 und fang dann wieder bei 1 an.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.33
+},
+"c3cf21db": {
+"text": "Sag dir das. Ich bin ruhig, und mein Kopf ist klar.",
+"heard": "Sag dir das, ich bin ruhig und mein Kopf ist klar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.18
+},
+"b106f9a7": {
+"text": "Lass deine Schultern sinken, weg von den Ohren.",
+"heard": "Lass deine Schultern sinken, weg von den Ohren.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.06
+},
+"f9c67233": {
+"text": "Du hast es bis ans Ende des Tages geschafft.",
+"heard": "Du hast es bis ans Ende des Tages geschafft.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.8
+},
+"5dc06bf4": {
+"text": "Atme auf vier ein. Zwei. Drei. Vier.",
+"heard": "Atme auf 4, 1, 2, 3, 4.",
+"wrong": 0.038,
+"seed": 1,
+"sec": 3.84
+},
+"343433e7": {
+"text": "Geh langsam. Du schaffst das.",
+"heard": "Geh langsam, du schaffst das!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.36
+},
+"ed07e5a0": {
+"text": "Noch einmal, einatmen...",
+"heard": "Noch einmal einatmen.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 1.87
+},
+"0b749812": {
+"text": "Guten Abend, Karim.",
+"heard": "Guten Abend, Karim.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.71
+},
+"e8dfae24": {
+"text": "Guten Abend, Peter.",
+"heard": "Guten Abend, Peter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.7
+},
+"80620310": {
+"text": "Guten Abend, Noah.",
+"heard": "Guten Abend, Noah.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.01
+},
+"07ec466d": {
+"text": "Atme langsam ein",
+"heard": "Atme langsam ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.6
+},
+"b99910fc": {
+"text": "Hallo, Yasmin.",
+"heard": "Hallo Jasmin!",
+"wrong": 0.091,
+"seed": 1,
+"sec": 1.41
+},
+"bf50e922": {
+"text": "Hallo, Ahmed.",
+"heard": "Hallo Ahmed!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.34
+},
+"8588e991": {
+"text": "Hallo, Nada.",
+"heard": "Hallo Nada!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.39
 }
 }

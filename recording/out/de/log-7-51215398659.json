@@ -229,5 +229,19 @@
 "wrong": 0.3,
 "seed": 1,
 "sec": 1.41
+},
+"18bd14cd": {
+"text": "Hallo, Dana.",
+"heard": "Hallo Dana!",
+"wrong": 0.0,
+"seed": 2,
+"sec": 1.21
+},
+"d4faafd5": {
+"text": "Hallo, Nora.",
+"heard": "Hallo Nora!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.41
 }
 }

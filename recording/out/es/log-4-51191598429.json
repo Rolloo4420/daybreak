@@ -47,5 +47,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.11
+},
+"ce4c02ac": {
+"text": "Un consejo. No tienes que sentir nada especial. Desearle el bien a alguien, aunque sea en silencio, ya es la práctica.",
+"heard": "Un consejo, no tienes que sentir nada especial, desearle el bien a alguien, aunque sea en silencio, ya es la práctica.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.15
+},
+"daac0e65": {
+"text": "Hay un banco de madera bajo un arco de rosas. Las rosas se han cerrado por la noche, pero aún huelen un poco a miel.",
+"heard": "Hay un banco de madera bajo un arco de rosas.  Las rosas se han cerrado por la noche, pero aún huelen un poco a miel.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.79
+},
+"0cb9ac40": {
+"text": "Ahora cuatro cosas que puedas sentir. Los pies en los zapatos. La espalda contra la silla. El aire en las manos.",
+"heard": "Ahora cuatro cosas que puedas sentir, los pies en los zapatos, la espalda contra la silla, el aire en las manos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.06
 }
 }

@@ -19,5 +19,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.7
+},
+"cec12bd3": {
+"text": "Recuerda una pequeña cosa buena de hoy. Puede ser muy pequeña. Una bebida caliente. Una canción. La voz de alguien.",
+"heard": "Recuerda una pequeña cosa buena de hoy, puede ser muy pequeña, una bebida caliente, una canción, la voz de alguien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.55
+},
+"4ac01f1b": {
+"text": "Te pones ropa suave, y te metes en la cama. Las sábanas están frescas al principio, y luego cálidas.",
+"heard": "Te pones ropa suave y te metes en la cama.  Las sábanas están frescas al principio y luego cálidas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.57
+},
+"26c1e66c": {
+"text": "Deja que cada pensamiento venga... y se vaya... igual que la luz toca cada ola y sigue su camino.",
+"heard": "Deja que cada pensamiento venga y se vaya, igual que la luz toca cada ola y sigue su camino.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.31
+},
+"aed6410c": {
+"text": "Dite esto. Merezco la misma paciencia y el mismo cuidado que doy a las personas que quiero.",
+"heard": "Dite esto, merezco la misma paciencia y el mismo cuidado que doy a las personas que quiero.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.99
 }
 }

@@ -1,0 +1,30 @@
+{
+"e4ab1679": {
+"text": "Imagina, una por una. Un lago en calma al amanecer... la llama de una vela... un cielo lleno de estrellas... un sendero blando por el bosque... una habitación cálida y segura.",
+"heard": "Imagina, una por una, un lago en calma, al amanecer, la llama de una vela, un cielo lleno de estrellas,  un sendero blando por el bosque, una habitación cálida y segura.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.28
+},
+"2fd5c05a": {
+"text": "Se sienta junto a la ventana en un viejo sillón, envuelta en una manta de lana. El té le calienta las manos. Los calcetines gruesos le calientan los pies.",
+"heard": "Se sienta junto a la ventana en un viejo sillón, envuelta en una manta de lana, el té le calienta las manos, los calcetines gruesos le calientan los pies.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.16
+},
+"ad8e6fe7": {
+"text": "Imagínate tal como eres ahora. En silencio, ofrécete estos deseos. Que no me falte protección. Que tenga salud. Que sea feliz. Que viva en paz.",
+"heard": "Imagínate tal como eres ahora, en silencio, ofrécete estos deseos, que no me falte protección,  que tenga salud, que sea feliz, que viva en paz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.06
+},
+"a5629551": {
+"text": "Esta es una pausa rápida para los momentos de estrés. Usa una respiración que tu cuerpo ya hace por sí solo, llamada suspiro fisiológico.",
+"heard": "Esta es una pausa rápida para los momentos de estrés.  Usa una respiración que tu cuerpo ya hace por sí solo, llamada suspiro fisiológico.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.28
+}
+}

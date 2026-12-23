@@ -1,0 +1,23 @@
+{
+"acde65c9": {
+"text": "Ahora alguien neutral. Alguien del vecindario, o con quien te cruzas en la calle. También quiere ser feliz, igual que tú. Que no te falte protección. Que tengas salud. Que seas feliz.",
+"heard": "Ahora alguien neutral, alguien del vecindario o con quien te cruzas en la calle, también quiere ser feliz, igual que tú.  Que no te falte protección, que tengas salud, que seas feliz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.84
+},
+"8d3eba5b": {
+"text": "Ahora deja que los deseos lleguen a todo el mundo. Tu ciudad. Tu país. La Tierra entera. Que a nadie le falte protección. Que todos los seres sean felices.",
+"heard": "Ahora deja que los deseos lleguen a todo el mundo, tu ciudad, tu país, la tierra entera.  Que a nadie le falte protección.  Que todos los seres sean felices.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.33
+},
+"91e2238f": {
+"text": "Cuando la mente se vaya, y se irá, nota con suavidad adónde ha ido, y vuelve a la respiración. Ese momento de darse cuenta es toda la práctica.",
+"heard": "Cuando la mente se vaya y se irá, nota con suavidad a dónde ha ido y vuelve a la respiración.  Ese momento de darse cuenta es toda la práctica.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.48
+}
+}

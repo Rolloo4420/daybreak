@@ -1,0 +1,30 @@
+{
+"1cab7b0a": {
+"text": "Ein Steinweg schlängelt sich zwischen Beeten voller Lavendel. Du streichst mit der Hand darüber, und der Duft steigt auf, ruhig und süß.",
+"heard": "Ein Steinweg schlängelt sich zwischen Beeten voller Lavendel.  Du streichst mit der Hand darüber und der Duft steigt auf, ruhig und süß.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.13
+},
+"655bc318": {
+"text": "Du kniest einen Moment am Rand des Wassers. Du siehst ein paar kleine Fische, die nah am Grund ruhen, und sich kaum bewegen.",
+"heard": "Du kniest einen Moment am Rand des Wassers.  Du siehst ein paar kleine Fische, die nah am Grund ruhen und sich kaum bewegen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.93
+},
+"ff9daaca": {
+"text": "Der Wind ist sanft heute Abend. Er trägt den Geruch von Salz, und von wildem Thymian, der zwischen den Felsen wächst.",
+"heard": "Der Wind ist sanft heute Abend. Er trägt den Geruch von Salz und von wildem Thymian, der zwischen den Felsen wächst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.57
+},
+"a4a48522": {
+"text": "Zwischen zwei Bäumen hat jemand eine Hängematte aufgehängt, breit und weich, mit einer gefalteten Decke darin.",
+"heard": "Zwischen zwei Bäumen hat jemand eine Hängematte aufgehängt, breit und weich, mit einer gefalteten Decke darin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.02
+}
+}

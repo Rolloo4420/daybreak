@@ -12,5 +12,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.12
+},
+"ccb305f6": {
+"text": "Sie poliert die große Glaslinse mit einem weichen Tuch, in langsamen Kreisen. Im letzten Tageslicht schimmert sie ein wenig, wie Honig.",
+"heard": "Sie poliert die große Glaslinse mit einem weichen Tuch in langsamen Kreisen.  Im letzten Tageslicht schimmert sie ein wenig wie Honig.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.37
+},
+"0855599b": {
+"text": "Wünsch dir etwas Einfaches, in wenigen Worten. Zum Beispiel, ich bin ruhig. Ich bin ausgeruht. Wiederhole es dreimal im Stillen.",
+"heard": "Wünsch dir etwas Einfaches in wenigen Worten.  Zum Beispiel, ich bin ruhig, ich bin ausgeruht.  Wiederhole es dreimal im Stillen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.08
 }
 }

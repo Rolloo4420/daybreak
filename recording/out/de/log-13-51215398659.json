@@ -103,5 +103,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.3
+},
+"2ebbece7": {
+"text": "Du hast viel getragen. In den nächsten drei Minuten darfst du es absetzen.",
+"heard": "Du hast viel getragen. In den nächsten drei Minuten darfst du es absetzen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.63
+},
+"4d37b2cc": {
+"text": "Willkommen zu dieser geführten Meditation, in der du den Tag loslässt.",
+"heard": "Willkommen zu dieser geführten Meditation, in der du den Tag loslässt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.33
+},
+"2d2e9e43": {
+"text": "Willkommen zu dieser geführten Meditation für mehr Selbstvertrauen.",
+"heard": "Willkommen zu dieser geführten Meditation für mehr Selbstvertrauen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.01
+},
+"e1c9ba1b": {
+"text": "Mögen alle Wesen sicher sein. Mögen alle Wesen in Frieden leben.",
+"heard": "Mögen alle Wesen sicher sein. Mögen alle Wesen in Frieden leben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.17
+},
+"6ebd66fe": {
+"text": "Du musst jetzt nicht alles tun. Du musst nur eine Sache tun.",
+"heard": "Du musst jetzt nicht alles tun. Du musst nur eine Sache tun.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.55
+},
+"d23293b0": {
+"text": "Atme ein, und mach ein wenig Platz um den Schmerz herum.",
+"heard": "Atme ein und mach ein wenig Platz um den Schmerz herum.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.52
+},
+"cef916cf": {
+"text": "Sag dir das. Bei meinem Atem kann ich zu Hause sein.",
+"heard": "Sagt dir das? Bei meinem Atem kann ich zu Hause sein.",
+"wrong": 0.025,
+"seed": 1,
+"sec": 3.21
 }
 }

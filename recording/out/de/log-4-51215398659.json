@@ -33,5 +33,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.36
+},
+"53480260": {
+"text": "Deine Arme sind schwer. Deine Schultern sinken, weg von den Ohren. Noch ein bisschen. Und noch ein bisschen.",
+"heard": "Deine Arme sind schwer, deine Schultern sinken, weg von den Ohren.  Noch ein bisschen und noch ein bisschen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.04
+},
+"91aa5438": {
+"text": "Freundlich zu dir zu sein, macht dich nicht faul. Es macht es möglich, dass du es noch einmal versuchst.",
+"heard": "Freundlich zu dir zu sein, macht dich nicht faul.  Es macht es möglich, dass du es noch einmal versuchst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.24
+},
+"c6e1cd2c": {
+"text": "Du musst nicht versuchen zu schlafen. So zu ruhen, ist schon genug. Der Schlaf kommt, wann er kommt.",
+"heard": "Du musst nicht versuchen zu schlafen, so zu ruhen ist schon genug.  Der Schlaf kommt, wann er kommt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.36
+},
+"c6b506c5": {
+"text": "Atme jetzt ganz normal. Spür, wie sich dein Körper anfühlt, verglichen mit vor ein paar Minuten.",
+"heard": "Atme jetzt ganz normal. Spür, wie sich dein Körper anfühlt, verglichen mit vor ein paar Minuten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.76
+},
+"8595d1d3": {
+"text": "Bemerke, dass Gedanken von selbst kommen und gehen, wie Wolken. Du musst nicht jedem folgen.",
+"heard": "Bemerke, dass Gedanken von selbst kommen und gehen wie Wolken.  Du musst nicht jedem folgen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.28
+},
+"a90429f1": {
+"text": "Arme und Hände. Brust und Bauch. Bemerke jede Enge, und lass den Atem sie weicher machen.",
+"heard": "Arme und Hände, Brust und Bauch.  Bemerke jede Enge und lass den Atem sie weicher machen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.04
+},
+"b47de7f4": {
+"text": "Zähl weiter, ganz sanft. Es muss nicht perfekt sein. Komm einfach immer wieder zurück.",
+"heard": "Zähl weiter, ganz sanft. Es muss nicht perfekt sein. Komm einfach immer wieder zurück.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.58
+},
+"0806d80a": {
+"text": "Stell dir jemanden vor, der dich anlächelt. Lass dieses Lächeln bei dir ankommen.",
+"heard": "Stell dir jemanden vor, der dich anlächelt. Lass dieses Lächeln bei dir ankommen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.94
 }
 }

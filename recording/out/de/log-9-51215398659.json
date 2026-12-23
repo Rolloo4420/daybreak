@@ -243,5 +243,12 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.25
+},
+"e71efd4b": {
+"text": "Hallo, Alex.",
+"heard": "Hallo Alex!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.25
 }
 }

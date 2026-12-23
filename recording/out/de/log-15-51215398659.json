@@ -89,5 +89,82 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.26
+},
+"f90dfbcc": {
+"text": "Etwas Kleines und Gutes ist schon da. Wir schauen es uns einfach zusammen an.",
+"heard": "Etwas Kleines und Gutes ist schon da. Wir schauen es uns einfach zusammen an.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.94
+},
+"bdf94144": {
+"text": "Eine kurze Pause wie diese kann die nächste Stunde Arbeit leichter machen.",
+"heard": "Eine kurze Pause wie diese kann die nächste Stunde Arbeit leichter machen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.16
+},
+"94d4a140": {
+"text": "Ich bin bereit für heute, und ich kann es Schritt für Schritt angehen.",
+"heard": "Ich bin bereit für heute und ich kann es Schritt für Schritt angehen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.61
+},
+"4a9fb922": {
+"text": "Du musst nicht aufhören zu denken. Bemerke es nur, und komm zurück.",
+"heard": "Du musst nicht aufhören zu denken, bemerke es nur und komm zurück.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.12
+},
+"d0a1cc4a": {
+"text": "Und jetzt auf das nächste. Vielleicht ist es dein eigener Atem.",
+"heard": "Und jetzt auf das nächste. Vielleicht ist es dein eigener Atem.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.66
+},
+"e9976029": {
+"text": "Such dir jetzt nur eine Sache aus, die du als Nächstes tust.",
+"heard": "Such dir jetzt nur eine Sache aus, die du als nächstes tust.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.52
+},
+"2825dac9": {
+"text": "Sag dir das. Ich weiß, wie ich meine eigene Ruhe finde.",
+"heard": "Sag dir das, ich weiß, wie ich meine eigene Ruhe finde.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.65
+},
+"25e11a77": {
+"text": "Gut. Atme ein, und spür, wie dein Rücken lang wird.",
+"heard": "Gut, atme ein und spür, wie dein Rücken lang wird.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.74
+},
+"1d13823d": {
+"text": "Lass den Atem ganz von allein langsamer werden.",
+"heard": "Lass den Atem ganz von allein langsamer werden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.03
+},
+"28ffb5ee": {
+"text": "Lass diesmal die Schultern fallen. Atme ein.",
+"heard": "Lass diesmal die Schultern fallen. Atme ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.06
+},
+"f5f5c769": {
+"text": "Ich will jetzt freundlich zu mir sein.",
+"heard": "Ich will jetzt freundlich zu mir sein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.08
 }
 }

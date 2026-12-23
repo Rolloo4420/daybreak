@@ -243,5 +243,96 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.27
+},
+"5b6abc6a": {
+"text": "Elige una cosa amable que hacer por ti hoy.",
+"heard": "Elige una cosa amable que hacer por ti hoy.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.13
+},
+"6deb8303": {
+"text": "Inspira, y deja que el pecho se ensanche.",
+"heard": "Inspira y deja que el pecho se ensanche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.02
+},
+"6ac831f1": {
+"text": "Esta meditación está llegando a su fin.",
+"heard": "Esta meditación está llegando a su fin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.71
+},
+"9196e70d": {
+"text": "Dite esto. Estoy aquí, y estoy bien.",
+"heard": "¡Dite esto! ¡Estoy aquí y estoy bien!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.26
+},
+"c5576c7c": {
+"text": "Abre los ojos. Vamos a empezar.",
+"heard": "¡Abre los ojos! ¡Vamos a empezar!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.4
+},
+"f6c69e4e": {
+"text": "Y puedo estar de mi parte.",
+"heard": "Y puedo estar de mi parte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.0
+},
+"fcbebf07": {
+"text": "Buenas noches, Mohamed.",
+"heard": "Buenas noches, Mohamed.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.97
+},
+"0b749812": {
+"text": "Buenas noches, Karim.",
+"heard": "Buenas noches, Karim.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.82
+},
+"928708c4": {
+"text": "Inspira por la nariz.",
+"heard": "Inspira por la nariz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.81
+},
+"13253413": {
+"text": "Buenas noches, Mina.",
+"heard": "Buenas noches, Mina.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 1.96
+},
+"80620310": {
+"text": "Buenas noches, Noah.",
+"heard": "¡Buenas noches, Noah!",
+"wrong": 0.0,
+"seed": 4,
+"sec": 1.64
+},
+"5fcb042b": {
+"text": "Buenas noches, Sam.",
+"heard": "Buenas noches, Sam.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.66
+},
+"8fa73df7": {
+"text": "Y déjalos caer.",
+"heard": "Y déjalos caer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.57
 }
 }

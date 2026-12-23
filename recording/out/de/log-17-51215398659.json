@@ -1,0 +1,30 @@
+{
+"e9d70051": {
+"text": "Auf einer stillen Insel, am Rand des Meeres, steht ein alter weißer Leuchtturm. Der Tag geht zu Ende, und der Himmel färbt sich in den Farben von Pfirsich und zartem Lavendel.",
+"heard": "Auf einer stillen Insel am Rand des Meeres steht ein alter weißer Leuchtturm.  Der Tag geht zu Ende und der Himmel färbt sich in den Farben von Pfirsich und zartem Lavendel.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.23
+},
+"38d632d9": {
+"text": "Morgenlicht hilft, deine innere Uhr für den ganzen Tag zu stellen. Geh später ein paar Minuten nach draußen, wenn du kannst.",
+"heard": "Morgenlicht hilft, deine innere Uhr für den ganzen Tag zu stellen.  Geh später ein paar Minuten nach draußen, wenn du kannst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.39
+},
+"d1bb035b": {
+"text": "Jetzt beginnt die Strecke zu steigen. Du kannst es sanft spüren, als sich der Zug in eine lange, langsame Kurve legt.",
+"heard": "Jetzt beginnt die Strecke zu steigen. Du kannst es sanft spüren, als sich der Zug in eine lange, langsame Kurve legt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.69
+},
+"4b868425": {
+"text": "Setz dich bequem hin, und leg eine Hand auf dein Herz, wenn sich das gut anfühlt. Lass deinen Atem weich sein.",
+"heard": "Setz dich bequem hin und leg eine Hand auf dein Herz, wenn sich das gut anfühlt.  Lass deinen Atem weich sein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.19
+}
+}

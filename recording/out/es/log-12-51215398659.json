@@ -103,5 +103,96 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.93
+},
+"3b42befa": {
+"text": "El tren sigue su camino, y tú puedes seguir descansando.",
+"heard": "El tren sigue su camino y tú puedes seguir descansando.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.83
+},
+"be8caa79": {
+"text": "Nada que arreglar, nada que resolver. Solo descansar.",
+"heard": "Nada que arreglar, nada que resolver, solo descansar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.74
+},
+"c5b78cb7": {
+"text": "Y fuera. Largo, como si empañaras una ventana.",
+"heard": "Y fuera, largo, como si empañaras una ventana.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.66
+},
+"4a72d9bb": {
+"text": "Esta sensación es una ola. Sube, y pasará.",
+"heard": "Esta sensación es una ola, sube y pasará.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.84
+},
+"ae350e3e": {
+"text": "Hoy nos hacemos amigos de las emociones.",
+"heard": "¡Hoy nos hacemos amigos de las emociones!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.71
+},
+"1faf7b9f": {
+"text": "Vuelve con suavidad. Muy bien.",
+"heard": "¡Vuelve con suavidad! ¡Muy bien!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.31
+},
+"153e6cd3": {
+"text": "Buenas noches, Hussein.",
+"heard": "Buenas noches Hussein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.98
+},
+"933453dd": {
+"text": "Buenas noches, Zeina.",
+"heard": "Buenas noches, Seina.",
+"wrong": 0.059,
+"seed": 1,
+"sec": 1.82
+},
+"445adafc": {
+"text": "Buenas noches, Nora.",
+"heard": "Buenas noches, Nora.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.81
+},
+"ed07e5a0": {
+"text": "Otra vez, inspira...",
+"heard": "Otra vez, inspira.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.76
+},
+"9bada132": {
+"text": "Hola, Khaled.",
+"heard": "¡Hola, Kale!",
+"wrong": 0.2,
+"seed": 1,
+"sec": 1.28
+},
+"95291924": {
+"text": "Hola, Rania.",
+"heard": "¡Hola, Rania!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.28
+},
+"fc5b328e": {
+"text": "Hola, Mary.",
+"heard": "Hola, Mari.",
+"wrong": 0.125,
+"seed": 1,
+"sec": 1.28
 }
 }

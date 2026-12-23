@@ -89,5 +89,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.49
+},
+"ad6f3e8b": {
+"text": "Die Räder finden ihren Rhythmus auf den Schienen. Tadamm, tadamm. Tadamm, tadamm.",
+"heard": "Die Räder finden ihren Rhythmus auf den Schienen.  Tadam tadam, tadam tadam.",
+"wrong": 0.062,
+"seed": 1,
+"sec": 5.12
+},
+"fc60ceaa": {
+"text": "Komm im Körper an. Finde den Atem. Lass Gedanken und Gefühle kommen und gehen.",
+"heard": "Komm im Körper an, finde den Atem, lass Gedanken und Gefühle kommen und gehen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.92
+},
+"d0f3cd05": {
+"text": "Denk an einen guten Moment von heute. Bleib ein paar Atemzüge lang bei ihm.",
+"heard": "Denk an einen guten Moment von heute.  Bleib ein paar Atemzüge lang bei ihm.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.09
+},
+"e263610d": {
+"text": "Ich freue mich so, dass du hergekommen bist, statt das allein zu tragen.",
+"heard": "Ich freue mich so, dass du hergekommen bist, statt das allein zu tragen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.93
+},
+"0c797b6d": {
+"text": "Wenn dir ein bisschen schwindelig wird, atme eine Weile ganz normal.",
+"heard": "Wenn dir ein bisschen schwindelig wird, atme eine Weile ganz normal.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.79
+},
+"11136c11": {
+"text": "Und komm zurück zur Schwere deines Körpers, der im Dunkeln ruht.",
+"heard": "Und komm zurück zur Schwere deines Körpers, der im Dunkeln ruht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.8
+},
+"817562b0": {
+"text": "Atme Fürsorge ein. Atme Fürsorge aus, zu allen um dich herum.",
+"heard": "Atme Fürsorge ein, atme Fürsorge aus zu allen um dich herum.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.48
 }
 }

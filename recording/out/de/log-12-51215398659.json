@@ -194,5 +194,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.7
+},
+"5fcb042b": {
+"text": "Guten Abend, Sam.",
+"heard": "Guten Abend Sam.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.55
+},
+"6041a9cf": {
+"text": "Hallo, Fatima.",
+"heard": "Hallo Fatima!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.41
+},
+"7702481a": {
+"text": "Hallo, Zeina.",
+"heard": "Hallo Zeiner!",
+"wrong": 0.2,
+"seed": 1,
+"sec": 1.4
+},
+"57548d34": {
+"text": "Hallo, Maha.",
+"heard": "Hallo Maha!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.25
+},
+"22908d92": {
+"text": "Hallo, Aya.",
+"heard": "Hallo Aya!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.25
 }
 }

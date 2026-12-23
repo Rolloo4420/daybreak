@@ -96,5 +96,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.3
+},
+"a86120a9": {
+"text": "Ruhe musst du dir nicht verdienen. Gerade ist Nichtstun genau das Richtige.",
+"heard": "Ruhe musst du dir nicht verdienen. Gerade ist Nichtstun genau das Richtige.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.2
+},
+"a3e309cd": {
+"text": "Willkommen zu dieser geführten Meditation, die nur für dich gemacht ist.",
+"heard": "Willkommen zu dieser geführten Meditation, die nur für dich gemacht ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.18
+},
+"efd168d9": {
+"text": "Sag dir das. Ich kann allem begegnen, was kommt, Atemzug für Atemzug.",
+"heard": "Sagt ihr das? Ich kann allem begegnen, was kommt, Atemzug für Atemzug.",
+"wrong": 0.037,
+"seed": 1,
+"sec": 4.61
+},
+"67edca39": {
+"text": "Willkommen zu dieser geführten Meditation für mehr Konzentration.",
+"heard": "Willkommen zu dieser geführten Meditation für mehr Konzentration.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.01
+},
+"52b7501b": {
+"text": "Freundlichkeit beginnt damit, wie du mit dir selbst sprichst.",
+"heard": "Freundlichkeit beginnt damit, wie du mit dir selbst sprichst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.07
 }
 }

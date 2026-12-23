@@ -138,5 +138,82 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.3
+},
+"2d87a40d": {
+"text": "Ruh dich jetzt aus. Es gibt nichts anderes zu tun.",
+"heard": "Ruhe dich jetzt aus, es gibt nichts anderes zu tun.",
+"wrong": 0.026,
+"seed": 1,
+"sec": 3.24
+},
+"d6f76f30": {
+"text": "Und ein langer, sanfter Seufzer durch den Mund.",
+"heard": "Und ein langer, sanfter Säufzer durch den Mund.",
+"wrong": 0.026,
+"seed": 1,
+"sec": 3.05
+},
+"6deb8303": {
+"text": "Atme ein, und lass deine Brust weit werden.",
+"heard": "Atme ein und lass deine Brust weit werden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.94
+},
+"ad4f2386": {
+"text": "Ich bin hier, und es geht mir gut.",
+"heard": "Ich bin hier und es geht mir gut.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.4
+},
+"e29186a2": {
+"text": "Die Meditation beginnt jetzt.",
+"heard": "Die Meditation beginnt jetzt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.96
+},
+"1dbc8dd5": {
+"text": "Guten Abend, Michael.",
+"heard": "Guten Abend, Michael.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.64
+},
+"4f2d71b4": {
+"text": "Guten Abend, Sofia.",
+"heard": "Guten Abend, Sophia.",
+"wrong": 0.133,
+"seed": 1,
+"sec": 1.64
+},
+"13253413": {
+"text": "Guten Abend, Mina.",
+"heard": "Guten Abend, Mina.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.8
+},
+"af482e7f": {
+"text": "Guten Abend, Adam.",
+"heard": "Guten Abend, Adam.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.96
+},
+"67f28713": {
+"text": "Hallo, Youssef.",
+"heard": "Hallo Youssef!",
+"wrong": 0.0,
+"seed": 3,
+"sec": 1.43
+},
+"264059d0": {
+"text": "Hallo, Sarah.",
+"heard": "Hallo, Sarah!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.33
 }
 }

@@ -12,5 +12,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.71
+},
+"51c8375f": {
+"text": "Si pierdes la cuenta, o descubres que vas por quince, sonríe. Ese es el ejercicio. Simplemente, vuelve a empezar en uno.",
+"heard": "Si pierdes la cuenta o descubres que vas por 15, sonríe.  Ese es el ejercicio.  Simplemente vuelve a empezar en uno.",
+"wrong": 0.064,
+"seed": 1,
+"sec": 8.17
+},
+"fca00a01": {
+"text": "El tren cruza un puente alto sobre un valle profundo. Muy abajo, un río brilla apenas, y serpentea entre las colinas.",
+"heard": "El tren cruza un puente alto sobre un valle profundo.  Muy abajo, un río brilla apenas y serpentea entre las colinas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.74
 }
 }

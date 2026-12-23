@@ -54,5 +54,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.88
+},
+"0e54647c": {
+"text": "Erwachsene brauchen etwa sieben bis neun Stunden Schlaf. Heute Nacht machst du dir dieses Geschenk.",
+"heard": "Erwachsene brauchen etwa sieben bis neun Stunden Schlaf.  Heute Nacht machst du dir dieses Geschenk.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.6
+},
+"e2f1eeea": {
+"text": "Zähl deine Atemzüge rückwärts, von zehn an. Wenn du dich verzählst, fang einfach noch einmal an.",
+"heard": "Zähl deine Atemzüge rückwärts, von 10 an.  Wenn du dich verzählst, fang einfach noch einmal an.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.58
+},
+"9d7e0e10": {
+"text": "Lass jetzt alles durch den Mund hinaus, lang und langsam, wie ein Seufzer der Erleichterung.",
+"heard": "Lass jetzt alles durch den Mund hinaus, lang und langsam, wie ein Säufzer der Erleichterung.",
+"wrong": 0.013,
+"seed": 1,
+"sec": 4.98
+},
+"c8660680": {
+"text": "Lass das das Letzte sein, was du mitnimmst. Alles andere kann draußen vor der Tür warten.",
+"heard": "Lass das das Letzte sein, was du mitnimmst. Alles andere kann draußen vor der Tür warten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.23
+},
+"4570ffa0": {
+"text": "Willkommen zu dieser Einschlafgeschichte über einen Leuchtturm in der Abenddämmerung.",
+"heard": "Willkommen zu dieser Einschlafgeschichte über einen Leuchtturm in der Abenddämmerung.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.27
+},
+"ac54c03b": {
+"text": "Was würdest du sagen? Was würde dein Gesicht tun? Wie würde deine Stimme klingen?",
+"heard": "Was würdest du sagen? Was würde dein Gesicht tun? Wie würde deine Stimme klingen?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.64
 }
 }

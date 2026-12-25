@@ -3,18 +3,12 @@ on:
   push:
     branches: [claude/project-thread-kxn5vd]
     paths: ['tools/shortcut/**', '.github/workflows/shortcut-lab.yml']
-permissions: { contents: write }
+permissions: { contents: read }
 jobs:
   lab:
-    runs-on: macos-15
-    timeout-minutes: 40
+    strategy: { fail-fast: false, matrix: { os: [macos-14, macos-15, macos-15-intel, macos-26] } }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-      - name: probe
-        run: |
-          mkdir -p out; bash tools/shortcut/lab.sh > out/log.txt 2>&1 || true
-      - name: save
-        if: always()
-        run: |
-          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -B claude/project-thread-kxn5vd-lab; rm -rf .github; git add -A; git commit -qm "Lab results [skip ci]"; git push -qf origin HEAD
+      - run: bash tools/shortcut/lab.sh 2>&1

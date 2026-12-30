@@ -26,5 +26,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.22
+},
+"58dbea1a": {
+"text": "Où que tu en sois dans le compte, c'est le bon endroit.",
+"heard": "Où que tu en sois dans le compte, c'est le bon endroit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.03
+},
+"0124ff72": {
+"text": "Tu es en éveil, et tu te reposes. Les deux à la fois.",
+"heard": "Tu es en éveil et tu te reposes, les deux à la fois.",
+"wrong": 0.0,
+"seed": 4,
+"sec": 6.44
+},
+"3e281b48": {
+"text": "Remarque la lumière qu'il y a là, et le silence.",
+"heard": "Remarque la lumière qu'il y a là et le silence.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.56
 }
 }

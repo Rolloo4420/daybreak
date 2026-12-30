@@ -1,0 +1,37 @@
+{
+"96429b1a": {
+"text": "Pense à la façon dont tu resterais près de quelqu'un que tu aimes, un jour difficile. Reste près de toi de la même façon.",
+"heard": "Pense à la façon dont tu resterais près de quelqu'un que tu aimes.  Un jour difficile, reste près de toi de la même façon.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.63
+},
+"a79f3489": {
+"text": "Vois son visage aussi clairement que possible. Imagine que ces souhaits l'atteignent, et le font sourire.",
+"heard": "Voye son visage aussi clairement que possible.  Imagine que ses souhaits l'atteignent et le font sourire.",
+"wrong": 0.035,
+"seed": 1,
+"sec": 9.36
+},
+"5b3116fc": {
+"text": "Tu n'as rien à pardonner, et tu peux rester en désaccord. Tu lui souhaites seulement un peu de paix.",
+"heard": "Tu n'as rien à pardonner, et tu peux rester en désaccord.  Tu lui souhaites seulement un peu de paix.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.29
+},
+"5b9f2e55": {
+"text": "Si l'esprit cherche quelque chose à faire, laisse-le sentir la prochaine inspiration arriver.",
+"heard": "Si l'esprit cherche quelque chose à faire, laisse-le sentir la prochaine inspiration arriver.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.57
+},
+"fd78c81c": {
+"text": "Un seul mot, tout bas, suffit. Puis laisse partir la pensée, et sens la respiration suivante.",
+"heard": "Un seul mot, tout bas, suffit, puis laisse partir la pensée et sens la respiration suivante.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.33
+}
+}

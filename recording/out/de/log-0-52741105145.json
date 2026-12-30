@@ -187,5 +187,96 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.7
+},
+"46c2b664": {
+"text": "Spür die Wärme deiner Hand, und lass diese Worte in dir ankommen.",
+"heard": "Spür die Wärme deiner Hand und lass diese Worte in dir ankommen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.98
+},
+"a6113609": {
+"text": "Manche sind laut, und manche sind leise. Sie alle ziehen weiter.",
+"heard": "Manche sind laut und manche sind leise. Sie alle ziehen weiter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.44
+},
+"fac6f9ca": {
+"text": "Drück deine Füße sanft in den Boden, und spür, wie er dich hält.",
+"heard": "Drück deine Füße sanft in den Boden und spür, wie er dich hält.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.8
+},
+"58dbea1a": {
+"text": "Wo du beim Zählen auch gerade bist, es ist die richtige Stelle.",
+"heard": "Wo du beim Zählen auch gerade bist, es ist die richtige Stelle.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.35
+},
+"ee0c6f12": {
+"text": "Lass die Wünsche immer weiter ziehen, wie Kreise auf einem See.",
+"heard": "Lass die Wünsche immer weiterziehen wie Kreise auf einem See.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.51
+},
+"0dce30eb": {
+"text": "Spür, wie es sich anfühlt, diesem Menschen Gutes zu wünschen.",
+"heard": "Spür, wie es sich anfühlt, diesem Menschen Gutes zu wünschen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.61
+},
+"3ad3ae86": {
+"text": "Spür, wie dein Bauch sich hebt, und spür, wie er sich senkt.",
+"heard": "Spür, wie dein Bauch sich hebt und spür, wie er sich senkt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.82
+},
+"c9505e20": {
+"text": "Du musst nirgendwo mehr hin. Nur diese tiefe, stille Ruhe.",
+"heard": "Du musst nirgendwo mehr hin. Nur diese tiefe, stille Ruhe.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.95
+},
+"2021d68b": {
+"text": "Lausch auf das leiseste Geräusch, das du finden kannst.",
+"heard": "Lausch auf das leiseste Geräusch, das du finden kannst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.06
+},
+"7c8ead4d": {
+"text": "Einatmend, es ist genug. Ausatmend, es gibt keine Eile.",
+"heard": "Einatmend, es ist genug. Ausatmend, es gibt keine Eile.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.4
+},
+"07db5cb8": {
+"text": "Ein Atemzug. Eine Zahl. Mehr gibt es nicht zu tun.",
+"heard": "Ein Atemzug, eine Zahl, mehr gibt es nicht zu tun.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.32
+},
+"8483c3ba": {
+"text": "Der Garten schläft, und du darfst auch schlafen.",
+"heard": "Der Garten schläft und du darfst auch schlafen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.83
+},
+"1bf8d999": {
+"text": "Der Zug rollt weiter, durch die stille Nacht.",
+"heard": "Der Zug rollt weiter durch die stille Nacht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.72
 }
 }

@@ -33,5 +33,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.79
+},
+"25baa51e": {
+"text": "S'il s'échappe dix fois, reviens dix fois. C'est comme ça qu'on fait.",
+"heard": "S'il s'échappe dix fois, revient dix fois, c'est comme ça qu'on fait.",
+"wrong": 0.02,
+"seed": 1,
+"sec": 6.8
+},
+"62c12590": {
+"text": "Laisse ce souhait pénétrer en toi, comme l'eau pénètre dans la terre.",
+"heard": "Laisse ce souhait pénétrer en toi, comme l'eau pénètre dans la terre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.6
+},
+"8aa607cd": {
+"text": "Sens où tes pieds touchent le sol, et où ton corps touche la chaise.",
+"heard": "sens où tes pieds touchent le sol et où ton corps touche la chaise.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.99
 }
 }

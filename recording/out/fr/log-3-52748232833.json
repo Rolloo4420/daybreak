@@ -26,5 +26,12 @@
 "wrong": 0.019,
 "seed": 1,
 "sec": 8.2
+},
+"c4405262": {
+"text": "Vois cette personne clairement. Sa façon de rire. Le son de sa voix.",
+"heard": "Voyez cette personne clairement.  Sa façon de rire, le son de sa voix.",
+"wrong": 0.057,
+"seed": 1,
+"sec": 7.44
 }
 }

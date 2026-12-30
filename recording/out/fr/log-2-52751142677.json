@@ -26,5 +26,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.64
+},
+"db8540d6": {
+"text": "Imagine que quelque chose de bien lui arrive aujourd'hui.",
+"heard": "Imagine que quelque chose de bien lui arrive aujourd'hui.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.72
+},
+"7c8ead4d": {
+"text": "En inspirant, c'est assez. En expirant, rien ne presse.",
+"heard": "En inspirant, c'est assez, en expirant rien ne presse.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.93
+},
+"0dce30eb": {
+"text": "Remarque ce que tu ressens en lui souhaitant du bien.",
+"heard": "Remarque ce que tu ressens en lui souhaitant du bien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.91
+},
+"33bcbfe2": {
+"text": "Un à un, les grillons se taisent.",
+"heard": "Un à un, les grillons se taisent.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 3.95
 }
 }

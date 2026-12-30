@@ -1,12 +1,14 @@
 /* Daybreak offline cache. Bump V when the app changes. */
-const V='daybreak-f18d1f9236';
-/* release: 3.1.8 (the next build reads this line and adds one) */
-/* built: 2026-12-30T22:55:36.365Z (Settings reads this line to see if there is a newer version) */
+const V='daybreak-a84917f8ab';
+/* release: 3.1.9 (the next build reads this line and adds one) */
+/* built: 2026-12-30T22:59:39.889Z (Settings reads this line to see if there is a newer version) */
 /* recordings keep their own cache so an app update does not download them all again; bump M if a recording changes */
 const M='daybreak-media-1',MEDIA=/\/(voices|bells|beds|lines|fonts)\//;
+/* saved recordings the app no longer plays: the first German voice (see VREV in index.html) and spoken Arabic (see NOVOICE) */
+const OLD=u=>/\/voices\/ar-[mf]\//.test(u.pathname)||/\/voices\/de\//.test(u.pathname)&&u.search!=='?r=2';
 const CORE=['./','index.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png','fonts/nunito.woff2'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
-self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V&&k!==M).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
+self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V&&k!==M).map(k=>caches.delete(k)))).then(()=>caches.open(M)).then(c=>c.keys().then(rs=>Promise.all(rs.filter(r=>OLD(new URL(r.url))).map(r=>c.delete(r))))).catch(()=>{}).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{
   const r=e.request;if(r.method!=='GET')return;
   const u=new URL(r.url);

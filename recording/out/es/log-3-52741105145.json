@@ -1,0 +1,37 @@
+{
+"d006b0f6": {
+"text": "Puede resultar raro tratarse con cariño. Di las palabras de todos modos, como a una buena amistad.",
+"heard": "Puede resultar raro tratarse con cariño y las palabras de todos modos como a una buena amistad.",
+"wrong": 0.025,
+"seed": 1,
+"sec": 6.1
+},
+"fd78c81c": {
+"text": "Basta una palabra en voz baja. Luego deja ir el pensamiento, y siente la próxima respiración.",
+"heard": "Basta una palabra en voz baja, luego deja ir el pensamiento y siente la próxima respiración.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.31
+},
+"eb14863c": {
+"text": "Permitirlo no significa que te guste. Solo significa que, por ahora, has dejado de luchar.",
+"heard": "Permitirlo no significa que te guste, solo significa que por ahora has dejado de luchar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.52
+},
+"89d6462a": {
+"text": "Puede haber más de una respuesta. Puede que no haya ninguna. Las dos cosas están bien.",
+"heard": "Puede haber más de una respuesta, puede que no haya ninguna, las dos cosas están bien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.62
+},
+"cd243f58": {
+"text": "Busca un lugar del cuerpo que esté un poco más tranquilo. Descansa ahí la atención.",
+"heard": "Busca un lugar del cuerpo que esté un poco más tranquilo.  Descansa ahí la atención.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.15
+}
+}

@@ -26,5 +26,26 @@
 "wrong": 0.021,
 "seed": 1,
 "sec": 5.64
+},
+"93fd1f72": {
+"text": "Dis-les lentement, et laisse un peu d'espace après chacun.",
+"heard": "Dysse-les lentement et laisse un peu d'espace après chacun.",
+"wrong": 0.065,
+"seed": 1,
+"sec": 6.04
+},
+"d2d784f4": {
+"text": "Savoure-la un instant, comme si elle était là, avec toi.",
+"heard": "Savoure-la un instant, comme si elle était là, avec toi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.82
+},
+"6da0b4ec": {
+"text": "Tu peux le dire doucement. Ah, voilà ce qui est là.",
+"heard": "Tu peux le dire doucement.  Ah, voilà ce qui est là.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.14
 }
 }

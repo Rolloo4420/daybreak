@@ -26,5 +26,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.47
+},
+"36511beb": {
+"text": "Wenn es zu viel wird, öffne die Augen, schau dich im Raum um, und komm zurück, wenn du so weit bist.",
+"heard": "Wenn es zu viel wird, öffne die Augen, schau dich im Raum um und komm zurück, wenn du soweit bist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.61
+},
+"63ba283b": {
+"text": "Spür, wie es ist, alle drei zu halten. Vielleicht warm. Vielleicht leicht. Vielleicht einfach still.",
+"heard": "Spür, wie es ist, alle drei zu halten.  Vielleicht warm, vielleicht leicht, vielleicht einfach still.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.79
+},
+"e4af6509": {
+"text": "Vielleicht möchte es Ruhe. Vielleicht möchte es Trost. Vielleicht möchte es nur gehört werden.",
+"heard": "Vielleicht möchte es Ruhe, vielleicht möchte es Trost, vielleicht möchte es nur gehört werden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.12
+},
+"f1c854fe": {
+"text": "Sag es noch einmal, langsam, und von Herzen. Mögest du glücklich sein. Möge es dir gut gehen.",
+"heard": "Sag es noch einmal langsam und von Herzen.  Mögest du glücklich sein.  Möge es dir gut gehen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.43
+},
+"a53dd8d2": {
+"text": "Bleib bei dieser einen Sache. Stell dir vor, wo du sein wirst, und wer vielleicht dabei ist.",
+"heard": "Bleib bei dieser einen Sache. Stell dir vor, wo du sein wirst und wer vielleicht dabei ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.15
 }
 }

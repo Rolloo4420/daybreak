@@ -138,5 +138,82 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.91
+},
+"9f740748": {
+"text": "Si quieres, dale las gracias ahora, en silencio, en tu mente.",
+"heard": "Si quieres, dale las gracias ahora, en silencio, en tu mente.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.53
+},
+"42416dfb": {
+"text": "Si te vas, elige un lugar, como las manos, y vuelve por ahí.",
+"heard": "Si te vas, elige un lugar como Las Manos y vuelve por ahí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.21
+},
+"68576370": {
+"text": "Toma aire por la nariz. Un poquito más. Y un suspiro largo.",
+"heard": "Toma aire por la nariz, un poquito más y un suspiro largo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.45
+},
+"7c8ead4d": {
+"text": "Al inspirar, esto es suficiente. Al espirar, no hay prisa.",
+"heard": "Al inspirar, esto es suficiente. Al expirar, no hay prisa.",
+"wrong": 0.022,
+"seed": 1,
+"sec": 4.64
+},
+"d2d784f4": {
+"text": "Disfrútala un momento, como si la tuvieras aquí contigo.",
+"heard": "Disfrútala un momento como si la tuvieras aquí contigo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.06
+},
+"75b029b1": {
+"text": "Nada más que hacer. Solo los cuatro lados de la caja.",
+"heard": "Nada más que hacer, solo los cuatro lados de la caja.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.43
+},
+"40fa9270": {
+"text": "Ya no hay números. Solo la sensación de respirar.",
+"heard": "Ya no hay números, solo la sensación de respirar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.21
+},
+"3ad3ae86": {
+"text": "Siente cómo sube el vientre, y siente cómo baja.",
+"heard": "Siente cómo sube el vientre y siente cómo baja.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.41
+},
+"3996b304": {
+"text": "La luz gira, despacio, sobre el agua oscura.",
+"heard": "La luz gira despacio sobre el agua oscura.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.41
+},
+"33bcbfe2": {
+"text": "Uno a uno, los grillos se van callando.",
+"heard": "Uno a uno, los grillos se van callando.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.91
+},
+"ff7c7d82": {
+"text": "De una en una. No hay prisa.",
+"heard": "De una en una, no hay prisa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.58
 }
 }

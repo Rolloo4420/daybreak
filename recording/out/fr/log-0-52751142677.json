@@ -40,5 +40,12 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.65
+},
+"ff7c7d82": {
+"text": "Prends-les une par une. Rien ne presse.",
+"heard": "Prends-les une par une, rien ne presse.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.24
 }
 }

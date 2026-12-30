@@ -19,5 +19,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.13
+},
+"5d3493d1": {
+"text": "Deja ir el peso, y deja que quede la ligereza. Flotando, en silencio, en calma y a salvo.",
+"heard": "Deja ir el peso y deja que quede la ligereza, flotando, en silencio, en calma y a salvo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.29
+},
+"49404a91": {
+"text": "En algún lugar, alguien necesita este deseo ahora mismo. Deja que le llegue también.",
+"heard": "En algún lugar, alguien necesita este deseo ahora mismo.  Deja que le llegue también.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.34
+},
+"6c671cb0": {
+"text": "Piensa en algo que te haya costado últimamente, y date un poco de cariño por ello.",
+"heard": "Piensa en algo que te haya costado últimamente y date un poco de cariño por ello.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.86
 }
 }

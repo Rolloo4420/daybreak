@@ -40,5 +40,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.07
+},
+"36511beb": {
+"text": "Si c'est trop, ouvre les yeux, regarde la pièce autour de toi, et reviens quand tu veux.",
+"heard": "Si c'est trop, ouvre les yeux, regarde la pièce autour de toi et reviens quand tu veux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.54
+},
+"a7afd6b2": {
+"text": "Choisis-en une seule, et regarde-la de près. À quoi ressemble-t-elle ? Que ressens-tu ?",
+"heard": "Choisis sans une seule, et regarde-la de près.  À quoi ressemble-t-elle ? Que ressens-tu ?",
+"wrong": 0.046,
+"seed": 1,
+"sec": 8.92
+},
+"3178ff3a": {
+"text": "Quand tu veux, ouvre les yeux, et reste immobile le temps d'une dernière respiration.",
+"heard": "Quand tu veux, ouvre les yeux et reste immobile le temps d'une dernière respiration.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.48
+},
+"520f446f": {
+"text": "Voilà une autre feuille. Laisse-la flotter. Tu n'as pas besoin de voir où elle va.",
+"heard": "Voilà une autre feuille, laisse-la flotter, tu n'as pas besoin de voir où elle va.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.8
 }
 }

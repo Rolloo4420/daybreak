@@ -1,0 +1,37 @@
+{
+"163916a8": {
+"text": "Lass deine Zehen locker werden. Deine Füße sind für heute genug gelaufen.",
+"heard": "Lass deine Zehen locker werden. Deine Füße sind für heute genug gelaufen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.12
+},
+"9f740748": {
+"text": "Wenn du magst, sag diesem Menschen jetzt danke, ganz leise, in Gedanken.",
+"heard": "Wenn du magst, sag diesem Menschen jetzt Danke ganz leise in Gedanken.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.65
+},
+"448930f3": {
+"text": "Du brauchst nicht nach Gedanken zu suchen. Warte, und schau, was kommt.",
+"heard": "Du brauchst nicht nach Gedanken zu suchen. Warte und schau, was kommt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.19
+},
+"755b6e29": {
+"text": "Das Licht erreicht deine Knie, und deine Beine werden warm und schwer.",
+"heard": "Das Licht erreicht deine Knie und deine Beine werden warm und schwer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.52
+},
+"8fba7f2c": {
+"text": "Achte auf kleine Dinge. Eine Farbe. Ein Schatten. Der Rand von etwas.",
+"heard": "Achte auf kleine Dinge, eine Farbe, ein Schatten, der Rand von etwas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.95
+}
+}

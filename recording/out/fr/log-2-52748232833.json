@@ -1,0 +1,58 @@
+{
+"f0b1f0f8": {
+"text": "Tu n'as pas besoin de provoquer la respiration suivante. Ton corps sait faire.",
+"heard": "Tu n'as pas besoin de provoquer la respiration suivante.  Ton corps sait faire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.31
+},
+"a53dd8d2": {
+"text": "Reste avec cette seule chose. Imagine où tu seras, et qui sera peut-être là.",
+"heard": "Reste avec cette seule chose.  Imagine où tu seras et qui sera peut-être là.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.44
+},
+"ee0c6f12": {
+"text": "Laisse ces souhaits aller de plus en plus loin, comme des ondes sur un lac.",
+"heard": "Laisse ses souhaites aller de plus en plus loin, comme des ondes sur un lac.",
+"wrong": 0.034,
+"seed": 2,
+"sec": 7.77
+},
+"42416dfb": {
+"text": "Si tu t'éloignes, choisis un endroit, comme tes mains, et reviens par là.",
+"heard": "Si tu t'éloignes, choisis un endroit comme tes mains et reviens par là.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.96
+},
+"7f5d4ec4": {
+"text": "Reste avec l'image que tu as préférée. Regarde lentement autour de toi.",
+"heard": "Reste avec l'image que tu as préférée.  Regarde lentement autour de toi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.79
+},
+"25baa51e": {
+"text": "S'il s'échappe dix fois, reviens dix fois. C'est comme ça qu'on fait.",
+"heard": "S'il s'échappe dix fois, revient dix fois, c'est comme ça qu'on fait.",
+"wrong": 0.02,
+"seed": 1,
+"sec": 6.8
+},
+"62c12590": {
+"text": "Laisse ce souhait pénétrer en toi, comme l'eau pénètre dans la terre.",
+"heard": "Laisse ce souhait pénétrer en toi, comme l'eau pénètre dans la terre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.6
+},
+"8aa607cd": {
+"text": "Sens où tes pieds touchent le sol, et où ton corps touche la chaise.",
+"heard": "sens où tes pieds touchent le sol et où ton corps touche la chaise.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.99
+}
+}

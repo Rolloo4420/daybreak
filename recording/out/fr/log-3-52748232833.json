@@ -1,0 +1,37 @@
+{
+"a20996a5": {
+"text": "Laisse chaque chiffre se poser doucement, juste à la fin de l'expiration.",
+"heard": "Laisse chaque chiffre se poser doucement, juste à la fin de l'expiration.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.58
+},
+"885393ff": {
+"text": "Reste avec une respiration à la fois. Celle-ci. Et maintenant celle-ci.",
+"heard": "Reste avec une respiration à la fois.  Celle-ci, et maintenant celle-ci.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.72
+},
+"428cc547": {
+"text": "Remercie-toi pour cela, comme tu remercierais quelqu'un que tu aimes.",
+"heard": "Remercie-toi pour cela, comme tu remercierais quelqu'un que tu aimes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.14
+},
+"8bb478ea": {
+"text": "Sens le poids de tes jambes, et laisse ce qui est sous toi le porter.",
+"heard": "Sense le poids de tes jambes et laisse ce qui est sous toi le porter.",
+"wrong": 0.019,
+"seed": 1,
+"sec": 8.2
+},
+"c4405262": {
+"text": "Vois cette personne clairement. Sa façon de rire. Le son de sa voix.",
+"heard": "Voyez cette personne clairement.  Sa façon de rire, le son de sa voix.",
+"wrong": 0.057,
+"seed": 1,
+"sec": 7.44
+}
+}

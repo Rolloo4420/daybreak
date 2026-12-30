@@ -47,5 +47,75 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.8
+},
+"d71dba10": {
+"text": "Das Gute, das wir selbst tun, übersehen wir leicht. Nimm dir Zeit, und lass etwas auftauchen.",
+"heard": "Das Gute, das wir selbst tun, übersehen wir leicht.  Nimm dir Zeit und lass etwas auftauchen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.22
+},
+"7a77bdf3": {
+"text": "Der Mensch im Laden. Der Fremde auf der Straße. Jemand, an dem du ohne ein Wort vorbeigehst.",
+"heard": "Der Mensch im Laden, der Fremde auf der Straße, jemand, an dem du ohne ein Wort vorbeigehst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.25
+},
+"3a509eed": {
+"text": "Wenn es zu schwer ist, geh zurück zu einem lieben Menschen, und fang von dort wieder an.",
+"heard": "Wenn es zu schwer ist, geh zurück zu einem lieben Menschen und fang von dort wieder an.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.75
+},
+"3f8c44f5": {
+"text": "Stell dir vor, du legst es auf einen Tisch neben der Tür. Morgen früh liegt es noch da.",
+"heard": "Stell dir vor, du legst es auf einen Tisch neben der Tür. Morgen früh liegt es noch da.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.73
+},
+"aa949160": {
+"text": "Du musst die Welle nicht schieben, und nicht aufhalten. Du kannst dich treiben lassen.",
+"heard": "Du musst die Welle nicht schieben und nicht aufhalten.  Du kannst dich treiben lassen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.6
+},
+"fd78c81c": {
+"text": "Ein leises Wort genügt. Dann lass den Gedanken gehen, und spür den nächsten Atemzug.",
+"heard": "Ein leises Wort genügt, dann lass den Gedanken gehen und spür den nächsten Atemzug.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.28
+},
+"5cc55063": {
+"text": "Bemerke, wo dieses Gefühl gerade ist. Steigt es noch, oder zieht es schon vorbei?",
+"heard": "Bemerke, wo dieses Gefühl gerade ist, steigt es noch oder zieht es schon vorbei?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.08
+},
+"7f5d4ec4": {
+"text": "Bleib bei dem Bild, das dir am besten gefallen hat. Schau dich langsam darin um.",
+"heard": "Bleib bei dem Bild, das dir am besten gefallen hat. Schau dich langsam darin um.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.45
+},
+"304bb2f1": {
+"text": "Stell dir vor, die Worte landen sanft, wie eine warme Hand auf deiner Schulter.",
+"heard": "Stell dir vor, die Worte landen sanft wie eine warme Hand auf deiner Schulter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.45
+},
+"8aa607cd": {
+"text": "Spür, wo deine Füße den Boden berühren, und wo dein Körper den Stuhl berührt.",
+"heard": "Spür, wo deine Füße den Boden berühren und wo dein Körper den Stuhl berührt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.62
 }
 }

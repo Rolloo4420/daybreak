@@ -117,5 +117,54 @@
 "wrong": 0.037,
 "seed": 1,
 "sec": 8.88
+},
+"4883a2f2": {
+"text": "Desserre les dents. Laisse ta langue se reposer. Tu n'as rien à dire.",
+"heard": "Desserre les dents.  Laisse ta langue se reposer.  Tu n'as rien à dire.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 8.15
+},
+"864f0deb": {
+"text": "Reste tout près, avec douceur, pendant quelques respirations encore.",
+"heard": "Reste tout prêt, avec douceur, pendant quelques respirations encore.",
+"wrong": 0.018,
+"seed": 1,
+"sec": 6.48
+},
+"d5df8f69": {
+"text": "Remarque comme le sol te porte, sans que tu fasses quoi que ce soit.",
+"heard": "Remarque comme le sol te porte, sans que tu fasses quoi que ce soit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.63
+},
+"293de315": {
+"text": "À chaque expiration, laisse ton ventre devenir un peu plus souple.",
+"heard": "A chaque expiration, laisse ton ventre devenir un peu plus souple.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.43
+},
+"8db505d1": {
+"text": "Sens toute la respiration derrière le chiffre, du début à la fin.",
+"heard": "Sens toute la respiration derrière le chiffre, du début à la fin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.1
+},
+"49928355": {
+"text": "Remarque si quelque chose s'est adouci, même un tout petit peu.",
+"heard": "Remarque si quelque chose s'est adouci, même un tout petit peu.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.66
+},
+"26209f3e": {
+"text": "Rien ne presse. Laisse la pièce revenir à toi, petit à petit.",
+"heard": "Rien ne presse, laisse la pièce revenir à toi, petit à petit.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 7.28
 }
 }

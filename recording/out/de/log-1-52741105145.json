@@ -1,0 +1,30 @@
+{
+"d006b0f6": {
+"text": "Es kann sich seltsam anfühlen, freundlich zu sich selbst zu sein. Sag die Worte trotzdem, wie zu einem lieben Menschen.",
+"heard": "Es kann sich seltsam anfühlen, freundlich zu sich selbst zu sein, sagt die Worte trotzdem wie zu einem lieben Menschen.",
+"wrong": 0.01,
+"seed": 1,
+"sec": 6.87
+},
+"407b46a5": {
+"text": "Vielleicht ist es eng, oder schwer, oder warm. Bemerke es einfach, als würdest du ihm zum ersten Mal begegnen.",
+"heard": "Vielleicht ist es eng oder schwer oder warm.  Bemerke es einfach, als würdest du ihm zum ersten Mal begegnen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.76
+},
+"a7afd6b2": {
+"text": "Such dir nur eine Sache davon aus, und schau sie dir genau an. Wie sieht sie aus? Wie fühlt sie sich an?",
+"heard": "Such dir nur eine Sache davon aus und schau sie dir genau an.  Wie sieht sie aus? Wie fühlt sie sich an?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.8
+},
+"5b3116fc": {
+"text": "Du musst nichts verzeihen, und du musst nicht zustimmen. Du wünschst diesem Menschen nur etwas Frieden.",
+"heard": "Du musst nichts verzeihen und du musst nicht zustimmen.  Du wünschst diesem Menschen nur etwas Frieden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.47
+}
+}

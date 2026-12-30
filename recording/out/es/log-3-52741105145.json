@@ -33,5 +33,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.15
+},
+"97d5143c": {
+"text": "Deja que la respiración vaya hasta ese lugar, y abra un poco de espacio alrededor.",
+"heard": "Deja que la respiración vaya hasta ese lugar y abra un poco de espacio alrededor.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.03
+},
+"5b9f2e55": {
+"text": "Si la mente busca algo que hacer, deja que sienta entrar la próxima respiración.",
+"heard": "Si la mente busca algo que hacer, deja que sienta entrar la próxima respiración.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.84
+},
+"3f8c44f5": {
+"text": "Imagina que lo dejas en una mesa junto a la puerta. Por la mañana seguirá ahí.",
+"heard": "Imagina que lo dejas en una mesa junto a la puerta, por la mañana seguirá ahí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.89
+},
+"a53dd8d2": {
+"text": "Quédate con esa única cosa. Imagina dónde estarás, y quién podría estar allí.",
+"heard": "Quédate con esa única cosa, imagina dónde estarás y quién podría estar allí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.24
+},
+"36511beb": {
+"text": "Si es demasiado, abre los ojos, mira la habitación, y vuelve cuando quieras.",
+"heard": "Si es demasiado, abre los ojos, mira la habitación y vuelve cuando quieras.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.66
+},
+"a20996a5": {
+"text": "Deja que cada número caiga con suavidad, justo al final de la espiración.",
+"heard": "Deja que cada número caiga con suavidad justo al final de la expiración.",
+"wrong": 0.017,
+"seed": 1,
+"sec": 4.71
+},
+"8bb478ea": {
+"text": "Siente el peso de las piernas, y deja que lo sostenga lo que hay debajo.",
+"heard": "Siente el peso de las piernas y deja que lo sostenga lo que hay debajo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.37
 }
 }

@@ -138,5 +138,12 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.98
+},
+"f0b1f0f8": {
+"text": "Du musst den nächsten Atemzug nicht machen. Dein Körper weiß, wie es geht.",
+"heard": "Du musst den nächsten Atemzug nicht machen. Dein Körper weiß, wie es geht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.67
 }
 }

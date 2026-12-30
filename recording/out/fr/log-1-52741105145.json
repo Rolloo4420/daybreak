@@ -33,5 +33,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.33
+},
+"22e781b2": {
+"text": "Souviens-toi d'une chose que cette personne a faite pour toi. Même une toute petite chose.",
+"heard": "Souviens-toi d'une chose que cette personne a faite pour toi, même une toute petite chose.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.44
+},
+"3a509eed": {
+"text": "Si c'est trop difficile, reviens à quelqu'un que tu aimes, et recommence à partir de là.",
+"heard": "Si c'est trop difficile, reviens à quelqu'un que tu aimes et recommence à partir de là.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.18
+},
+"abbc946d": {
+"text": "Tu es peut-être arrivé à dix plusieurs fois. Ou peut-être pas. Les deux vont très bien.",
+"heard": "Tu es peut-être arrivé à dix plusieurs fois, ou peut-être pas.  Les deux vont très bien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.71
+},
+"cd243f58": {
+"text": "Cherche un endroit de ton corps qui se sent un peu plus calme. Pose ton attention là.",
+"heard": "Cherche un endroit de ton corps qui se sent un peu plus calme.  Pose ton attention là.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.97
+},
+"a320577f": {
+"text": "L'émotion est peut-être encore là, et toi aussi. Il y a de la place pour les deux.",
+"heard": "L'émotion est peut-être encore là.  Et toi aussi, il y a de la place pour les deux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.52
+},
+"cc1fda97": {
+"text": "Les roues tournent, douces et régulières. Tu n'as besoin de descendre nulle part.",
+"heard": "Les roues tournent, douces et régulières.  Tu n'as besoin de descendre nulle part.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.83
 }
 }

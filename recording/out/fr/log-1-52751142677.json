@@ -47,5 +47,12 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.56
+},
+"cba3e8b9": {
+"text": "L'eau est lente, sombre, et calme.",
+"heard": "L'eau est lente, sombre et calme.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.72
 }
 }

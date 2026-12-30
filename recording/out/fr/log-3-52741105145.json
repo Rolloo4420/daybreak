@@ -12,5 +12,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.86
+},
+"407b46a5": {
+"text": "C'est peut-être serré, ou lourd, ou chaud. Observe simplement, comme si c'était la première fois.",
+"heard": "C'est peut-être serré, ou lourd, ou chaud.  Observe simplement, comme si c'était la première fois.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.42
+},
+"b476aeec": {
+"text": "Si l'émotion devient plus forte un instant, laisse-la faire. Reste avec la longue expiration.",
+"heard": "Si l'émotion devient plus forte un instant, laisse-la faire.  Reste avec la longue expiration.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.13
+},
+"ba29fefe": {
+"text": "Pense à une belle chose que tu pourrais remarquer plus tard aujourd'hui. Tu sauras la voir.",
+"heard": "Pense à une belle chose que tu pourrais remarquer plus tard aujourd'hui.  Tu sauras la voir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.8
+},
+"49404a91": {
+"text": "Quelque part, quelqu'un a besoin de ce souhait en ce moment. Laisse-le l'atteindre aussi.",
+"heard": "Quelque part, quelqu'un a besoin de ce souhait en ce moment.  Laisse-le l'atteindre aussi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.35
 }
 }

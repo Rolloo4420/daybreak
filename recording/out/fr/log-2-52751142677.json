@@ -5,5 +5,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.92
+},
+"356e3d0b": {
+"text": "Du sommet de la tête au bout des orteils, un seul corps, au repos.",
+"heard": "Du sommet, dit la tête au bout des orteils, un seul corps au repos.",
+"wrong": 0.04,
+"seed": 3,
+"sec": 8.57
+},
+"fac6f9ca": {
+"text": "Appuie doucement tes pieds sur le sol, et sens qu'il te soutient.",
+"heard": "Appuie doucement tes pieds sur le sol et sens ce qu'il te soutient.",
+"wrong": 0.039,
+"seed": 3,
+"sec": 5.68
+},
+"07db5cb8": {
+"text": "Une respiration. Un chiffre. C'est tout ce qu'il y a à faire.",
+"heard": "Une respiration, un chiffre, c'est tout ce qu'il y a à faire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.64
 }
 }

@@ -12,5 +12,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.04
+},
+"523e1d7b": {
+"text": "Chaque chiffre te fait descendre d'une marche, dans le calme.",
+"heard": "Chaque chiffre te fait descendre d'une marche dans le calme.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.97
+},
+"ec309c9d": {
+"text": "Chaque soupir peut être un peu plus doux que le précédent.",
+"heard": "Chaque soupir peut être un peu plus doux que le précédent.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.09
+},
+"af2eece8": {
+"text": "Laisse tes bras être lourds, jusqu'au bout des doigts.",
+"heard": "Laisse tes bras être lourds jusqu'au bout des doigts.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.98
+},
+"f9d217b6": {
+"text": "Laisse ces mots être vrais, juste pour maintenant.",
+"heard": "Laisse ces mots être vrais, juste pour maintenant.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.65
 }
 }

@@ -26,5 +26,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.75
+},
+"49928355": {
+"text": "Schau, ob etwas weicher geworden ist, und sei es nur ein wenig.",
+"heard": "Schau, ob etwas weicher geworden ist und sei es nur ein wenig.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.56
+},
+"db8540d6": {
+"text": "Stell dir vor, dass diesem Menschen heute etwas Gutes passiert.",
+"heard": "Stell dir vor, dass diesem Menschen heute etwas Gutes passiert.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.37
+},
+"d2d784f4": {
+"text": "Genieß sie einen Moment lang, als wäre sie jetzt hier bei dir.",
+"heard": "Genieß sie einen Moment lang, als wäre sie jetzt hier bei dir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.55
+},
+"d5df8f69": {
+"text": "Spür, wie der Boden dich trägt, ohne dass du etwas tun musst.",
+"heard": "Spür, wie der Boden dich trägt, ohne dass du etwas tun musst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.39
+},
+"75b029b1": {
+"text": "Sonst ist nichts zu tun. Nur die vier Seiten des Quadrats.",
+"heard": "Sonst ist nichts zu tun. Nur die vier Seiten des Quadrats.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.85
+},
+"864f0deb": {
+"text": "Bleib sanft in seiner Nähe, noch ein paar Atemzüge lang.",
+"heard": "Bleibt sanft in seiner Nähe noch ein paar Atemzüge lang.",
+"wrong": 0.022,
+"seed": 1,
+"sec": 3.55
 }
 }

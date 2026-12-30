@@ -68,5 +68,40 @@
 "wrong": 0.022,
 "seed": 1,
 "sec": 3.55
+},
+"523e1d7b": {
+"text": "Jede Zahl bringt dich eine Stufe tiefer, in die Stille.",
+"heard": "Jede Zahl bringt dich eine Stufe tiefer in die Stille.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.24
+},
+"6da0b4ec": {
+"text": "Du kannst es leise sagen. Ah, das ist also gerade da.",
+"heard": "Du kannst es leise sagen. Ah, das ist also gerade da.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.97
+},
+"1a35eb8d": {
+"text": "Spür, wie der Atem kommt, und spür, wie er geht.",
+"heard": "Spür, wie der Atem kommt und spür, wie er geht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.91
+},
+"cba3e8b9": {
+"text": "Das Wasser ist langsam, und dunkel, und ruhig.",
+"heard": "Das Wasser ist langsam und dunkel und ruhig.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.16
+},
+"0124ff72": {
+"text": "Du bist wach, und du ruhst. Beides zugleich.",
+"heard": "Du bist wach und du ruhst. Beides zugleich.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.07
 }
 }

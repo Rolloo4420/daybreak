@@ -12,5 +12,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.28
+},
+"e4d36ebd": {
+"text": "Ça peut être une poitrine serrée, un visage chaud, ou un ventre lourd. Ou rien que tu puisses nommer.",
+"heard": "Ça peut être une poitrine serrée, un visage chaud, ou un ventre lourd, ou rien que tu puisses nommer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.84
+},
+"6c671cb0": {
+"text": "Pense à une chose qui a été difficile ces derniers temps, et offre-toi un peu de douceur pour ça.",
+"heard": "Pense à une chose qui a été difficile ces derniers temps, et offre-toi un peu de douceur pour ça.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.03
+},
+"e4af6509": {
+"text": "Elle a peut-être besoin de repos. Peut-être de réconfort. Peut-être seulement qu'on l'écoute.",
+"heard": "Elle a peut-être besoin de repos, peut-être de réconfort, peut-être seulement qu'on l'écoute.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.23
+},
+"d71dba10": {
+"text": "On oublie facilement ce qu'on fait de bien. Prends ton temps, et laisse une chose te venir.",
+"heard": "On oublie facilement ce qu'on fait de bien.  Prends ton temps et laisse une chose te venir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.07
 }
 }

@@ -61,5 +61,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.8
+},
+"d6a76632": {
+"text": "Es erreicht deine Schultern, deinen Nacken, dein Gesicht. Sogar deine Augen ruhen jetzt.",
+"heard": "Es erreicht deine Schultern, deine Nacken, dein Gesicht, sogar deine Augen ruhen jetzt.",
+"wrong": 0.014,
+"seed": 1,
+"sec": 5.6
+},
+"eecd7331": {
+"text": "Ist er kühl, oder warm? Ist er tief, oder flach? Bemerke es nur, ohne ihn zu verändern.",
+"heard": "Ist er kühl oder warm, ist er tief oder flach, bemerke es nur, ohne ihn zu verändern.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.92
+},
+"f2f70071": {
+"text": "Wenn du einem weit gefolgt bist, ist das in Ordnung. Lass ihn ohne dich weiterziehen.",
+"heard": "Wenn du einem weit gefolgt bist, ist das in Ordnung. Lass ihn ohne dich weiterziehen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.81
+},
+"5b9f2e55": {
+"text": "Wenn der Kopf etwas zu tun sucht, lass ihn spüren, wie der nächste Atemzug kommt.",
+"heard": "Wenn der Kopf etwas zu tun sucht, lass ihn spüren, wie der nächste Atemzug kommt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.33
+},
+"02d42797": {
+"text": "Wenn es mehr als ein Gefühl ist, nimm das, das am meisten Aufmerksamkeit möchte.",
+"heard": "Wenn es mehr als ein Gefühl ist, nimm das, das am meisten Aufmerksamkeit möchte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.49
 }
 }

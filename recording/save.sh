@@ -1,6 +1,6 @@
 #!/bin/bash
 # commits the clips recorded so far to the recording branch; several machines do this at once, so it retries
-B=claude/project-thread-pmstm3
+B=claude/project-thread-qct0ji
 git config user.name "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 git add recording/out && { git diff --cached --quiet || git commit -q -m "Recorded voices ($1)"; }

@@ -1,0 +1,23 @@
+{
+"a021f6e8": {
+"text": "Il n'y a plus rien à envoyer, plus rien à dire. Ressens-la, simplement.",
+"heard": "Il n'y a plus rien à envoyer, plus rien à dire.  Restons là, simplement.",
+"wrong": 0.038,
+"seed": 2,
+"sec": 8.92
+},
+"c9505e20": {
+"text": "Il n'y a nulle part où aller. Juste ce repos profond et silencieux.",
+"heard": "Il n'y a nulle part où aller.  Juste ce repos profond et silencieux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.63
+},
+"664e6792": {
+"text": "Suis une respiration entière, du tout début jusqu'à la toute fin.",
+"heard": "suis une respiration entière,  du tout début jusqu'à la toute fin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.76
+}
+}

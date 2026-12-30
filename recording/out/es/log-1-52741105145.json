@@ -75,5 +75,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.83
+},
+"5cc55063": {
+"text": "Nota dónde está ahora esta sensación. ¿Está subiendo, o ya está pasando?",
+"heard": "Nota dónde está ahora esta sensación. ¿Está subiendo o ya está pasando?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.52
+},
+"c9505e20": {
+"text": "No hay ningún sitio adonde ir. Solo este descanso, profundo y tranquilo.",
+"heard": "No hay ningún sitio a donde ir, solo este descanso profundo y tranquilo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.15
+},
+"c4405262": {
+"text": "Mira a esa persona con claridad. Su forma de reír. El sonido de su voz.",
+"heard": "Mira a esa persona con claridad, su forma de reír, el sonido de su voz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.0
+},
+"8aa607cd": {
+"text": "Siente dónde tocan los pies el suelo, y dónde toca tu cuerpo la silla.",
+"heard": "Siente dónde tocan los pies el suelo y dónde toca tu cuerpo la silla.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.65
 }
 }

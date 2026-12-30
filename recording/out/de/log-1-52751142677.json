@@ -1,0 +1,44 @@
+{
+"3996b304": {
+"text": "Das Licht dreht sich, langsam, über dem dunklen Wasser.",
+"heard": "Das Licht dreht sich langsam über dem dunklen Wasser.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.47
+},
+"93fd1f72": {
+"text": "Sag sie langsam, und lass nach jedem ein bisschen Raum.",
+"heard": "Sag sie langsam und lass nach jedem ein bisschen Raum.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.2
+},
+"d0ff844b": {
+"text": "Nur die Dunkelheit, und die Wärme, und dein Atem.",
+"heard": "Nur die Dunkelheit und die Wärme und dein Atem.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.43
+},
+"33bcbfe2": {
+"text": "Eine nach der anderen werden die Grillen still.",
+"heard": "Einen nach der anderen werden die Grillen still.",
+"wrong": 0.026,
+"seed": 1,
+"sec": 2.72
+},
+"ff7c7d82": {
+"text": "Nimm sie dir einzeln vor. Es gibt keine Eile.",
+"heard": "Nimm sie dir einzeln vor. Es gibt keine Eile.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.47
+},
+"f9d217b6": {
+"text": "Lass diese Worte wahr sein, nur für jetzt.",
+"heard": "Lasst diese Worte wahr sein, nur für jetzt.",
+"wrong": 0.03,
+"seed": 1,
+"sec": 2.74
+}
+}

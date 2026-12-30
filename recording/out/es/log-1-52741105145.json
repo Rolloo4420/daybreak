@@ -40,5 +40,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.86
+},
+"343bf87a": {
+"text": "Si no llega ninguna respuesta, no pasa nada. Preguntar con cariño es suficiente.",
+"heard": "Si no llega ninguna respuesta, no pasa nada.  Preguntar con cariño es suficiente.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.49
+},
+"e4af6509": {
+"text": "Quizá quiere descanso. Quizá quiere consuelo. Quizá solo quiere que la escuches.",
+"heard": "Quizá quiere descanso, quizá quiere consuelo, quizá solo quiere que la escuches.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.68
+},
+"b476aeec": {
+"text": "Si la sensación crece por un momento, déjala. Quédate con la espiración larga.",
+"heard": "Si la sensación crece por un momento, déjala, quédate con la inspiración larga.",
+"wrong": 0.032,
+"seed": 1,
+"sec": 5.01
+},
+"ba29fefe": {
+"text": "Piensa en algo bueno que podrías notar más tarde. Sabrás verlo cuando llegue.",
+"heard": "Piensa en algo bueno que podrías notar más tarde, sabrás verlo cuando llegue.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.7
+},
+"22e781b2": {
+"text": "Recuerda una cosa que esa persona hizo por ti. Puede ser algo muy pequeño.",
+"heard": "Recuerda una cosa que esa persona hizo por ti, puede ser algo muy pequeño.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.83
 }
 }

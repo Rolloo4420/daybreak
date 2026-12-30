@@ -1,7 +1,7 @@
 /* Daybreak offline cache. Bump V when the app changes. */
-const V='daybreak-9176156d40';
-/* release: 3.1.3 (the next build reads this line and adds one) */
-/* built: 2026-12-30T18:19:16.641Z (Settings reads this line to see if there is a newer version) */
+const V='daybreak-0019070cae';
+/* release: 3.1.4 (the next build reads this line and adds one) */
+/* built: 2026-12-30T18:56:57.849Z (Settings reads this line to see if there is a newer version) */
 /* recordings keep their own cache so an app update does not download them all again; bump M if a recording changes */
 const M='daybreak-media-1',MEDIA=/\/(voices|bells|beds|lines|fonts)\//;
 const CORE=['./','index.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png','fonts/nunito.woff2'];

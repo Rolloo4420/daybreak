@@ -1,0 +1,72 @@
+{
+"7a77bdf3": {
+"text": "La persona de la tienda. Alguien desconocido en la calle. Alguien con quien te cruzarás sin decir nada.",
+"heard": "La persona de la tienda, alguien desconocido en la calle, alguien con quien te cruzarás sin decir nada.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.47
+},
+"44242cf4": {
+"text": "Deja las manos completamente quietas, y siente lo que pasa dentro. Calor, quizá, o un hormigueo.",
+"heard": "Deja las manos completamente quietas y siente lo que pasa dentro, calor, quizá, o un hormigueo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.77
+},
+"e4d36ebd": {
+"text": "Puede ser el pecho tenso, la cara caliente, o el estómago pesado. O nada que puedas nombrar.",
+"heard": "Puede ser el pecho tenso, la cara caliente, o el estómago pesado, o nada que puedas nombrar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.42
+},
+"3a509eed": {
+"text": "Si resulta demasiado difícil, vuelve a alguien que quieres, y empieza otra vez desde ahí.",
+"heard": "Si resulta demasiado difícil, vuelve a alguien que quieres y empieza otra vez desde ahí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.71
+},
+"407b46a5": {
+"text": "Quizá está tenso, o pesado, o caliente. Solo obsérvalo, como si fuera la primera vez.",
+"heard": "Quizá está tenso, o pesado, o caliente. Solo obsérvalo como si fuera la primera vez.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.6
+},
+"304bb2f1": {
+"text": "Imagina que las palabras se posan con suavidad, como una mano cálida en el hombro.",
+"heard": "Imagina que las palabras se posan con suavidad como una mano cálida en el hombro.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.09
+},
+"b8ee4ca6": {
+"text": "Deja que los números se vuelvan más suaves, como un susurro al fondo de tu mente.",
+"heard": "Deja que los números se vuelvan más suaves, como un susurro al fondo de tu mente.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.71
+},
+"dae4765e": {
+"text": "Todavía no hace falta contar. Solo siente una respiración, y luego la siguiente.",
+"heard": "Todavía no hace falta contar, solo siente una respiración y luego la siguiente.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.11
+},
+"66e16015": {
+"text": "Recuerda los pequeños detalles. La luz, los sonidos, la gente que estaba allí.",
+"heard": "Recuerda los pequeños detalles, la luz, los sonidos, la gente que estaba allí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.19
+},
+"abbc946d": {
+"text": "Quizá ya has llegado a diez varias veces. Quizá no. Las dos cosas están bien.",
+"heard": "Quizá ya has llegado a 10 varias veces.  Quizá no.  Las dos cosas están bien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.18
+}
+}

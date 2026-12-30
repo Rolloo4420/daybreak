@@ -1,0 +1,30 @@
+{
+"e4307a47": {
+"text": "Spür, was in deiner Brust passiert, wenn du jemandem Gutes wünschst.",
+"heard": "Spür, was in deiner Brust passiert, wenn du jemandem Gutes wünschst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.82
+},
+"293de315": {
+"text": "Lass deinen Bauch mit jedem Ausatmen ein bisschen weicher werden.",
+"heard": "Lass deinen Bauch mit jedem Ausatmen ein bisschen weicher werden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.53
+},
+"cca81030": {
+"text": "Wenn sich einer der Wünsche heute richtig anfühlt, bleib bei ihm.",
+"heard": "Wenn sich einer der Wünsche heute richtig anfühlt, bleibt bei ihm.",
+"wrong": 0.019,
+"seed": 1,
+"sec": 3.69
+},
+"f60f19b0": {
+"text": "Was du heute auch gefunden hast, du bist ihm liebevoll begegnet.",
+"heard": "Was du heute auch gefunden hast, du bist ihm liebevoll begegnet.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.75
+}
+}

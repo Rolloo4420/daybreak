@@ -82,5 +82,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.37
+},
+"fac6f9ca": {
+"text": "Presiona suavemente los pies contra el suelo, y siente cómo te sostiene.",
+"heard": "Presiona suavemente los pies contra el suelo y siente cómo te sostiene.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.69
+},
+"0124ff72": {
+"text": "La mente está despierta, y el cuerpo descansa. Las dos cosas a la vez.",
+"heard": "La mente está despierta y el cuerpo descansa, las dos cosas a la vez.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.71
+},
+"f1c854fe": {
+"text": "Dilo otra vez, despacio, y de corazón. Que seas feliz. Que estés bien.",
+"heard": "Dilo otra vez, despacio y de corazón, que seas feliz, que estés bien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.35
+},
+"f60f19b0": {
+"text": "Sea lo que sea que hayas encontrado hoy, lo has recibido con cariño.",
+"heard": "Sea lo que sea que hayas encontrado hoy, lo has recibido con cariño.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.32
+},
+"428cc547": {
+"text": "Date las gracias por ello, como se las darías a una buena amistad.",
+"heard": "Date las gracias por ello, como se las darías a una buena amistad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.07
+},
+"f2f70071": {
+"text": "Si has seguido uno muy lejos, no pasa nada. Deja que siga sin ti.",
+"heard": "Si has seguido uno muy lejos, no pasa nada. Deja que siga sin ti.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.65
+},
+"5e8648cc": {
+"text": "Ahora siéntelo todo a la vez, como una sola forma, que respira.",
+"heard": "Ahora siéntelo todo a la vez como una sola forma que respira.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.48
+},
+"e4307a47": {
+"text": "Nota qué pasa en el pecho cuando le deseas lo mejor a alguien.",
+"heard": "Nota qué pasa en el pecho cuando le deseas lo mejor a alguien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.91
 }
 }

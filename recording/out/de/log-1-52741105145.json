@@ -96,5 +96,47 @@
 "wrong": 0.03,
 "seed": 1,
 "sec": 4.33
+},
+"a320577f": {
+"text": "Vielleicht ist das Gefühl noch da, und du bist es auch. Es ist Platz für beides.",
+"heard": "Vielleicht ist das Gefühl noch da und du bist es auch. Es ist Platz für beides.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.66
+},
+"3178ff3a": {
+"text": "Wenn du so weit bist, öffne die Augen, und bleib noch einen Atemzug lang still.",
+"heard": "Wenn du soweit bist, öffne die Augen und bleib noch einen Atemzug lang still.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.81
+},
+"8bb478ea": {
+"text": "Spür das Gewicht deiner Beine, und lass es von dem tragen, was unter dir ist.",
+"heard": "Spür das Gewicht deiner Beine und lass es von dem tragen, was unter dir ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.67
+},
+"a021f6e8": {
+"text": "Es gibt nichts mehr zu schicken, und nichts mehr zu sagen. Spür es einfach.",
+"heard": "Es gibt nichts mehr zu schicken und nichts mehr zu sagen.  Spür es einfach.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.95
+},
+"343bf87a": {
+"text": "Wenn keine Antwort kommt, ist das in Ordnung. Freundlich zu fragen genügt.",
+"heard": "Wenn keine Antwort kommt, ist das in Ordnung.  Freundlich zu fragen genügt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.62
+},
+"521ab2b3": {
+"text": "Wenn du die Zahlen ganz verloren hast, gut so. Du brauchst sie nicht mehr.",
+"heard": "Wenn du die Zahlen ganz verloren hast, gut so, du brauchst sie nicht mehr.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.98
 }
 }

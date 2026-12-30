@@ -166,5 +166,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.16
+},
+"885393ff": {
+"text": "Quédate con una respiración cada vez. Esta. Y ahora esta.",
+"heard": "Quédate con una respiración cada vez, esta y ahora esta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.22
+},
+"e5328d57": {
+"text": "Deja la frente lisa. Contar no necesita ningún esfuerzo.",
+"heard": "¡Deja la frente lisa! Contar no necesita ningún esfuerzo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.02
+},
+"6da0b4ec": {
+"text": "Puedes decirlo con suavidad. Ah, esto es lo que hay.",
+"heard": "Puedes decirlo con suavidad, ¡ah, esto es lo que hay!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.86
+},
+"49928355": {
+"text": "Nota si algo se ha suavizado, aunque sea un poco.",
+"heard": "Nota si algo se ha suavizado, aunque sea un poco...",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.26
+},
+"1a35eb8d": {
+"text": "Siente cómo entra el aire, y siente cómo sale.",
+"heard": "Siente cómo entra el aire y siente cómo sale.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.23
+},
+"0dce30eb": {
+"text": "Nota qué se siente al desearle lo mejor.",
+"heard": "Nota qué se siente al desearle lo mejor.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.63
+},
+"cba3e8b9": {
+"text": "El agua es lenta, oscura, y tranquila.",
+"heard": "El agua es lenta, oscura y tranquila.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.07
 }
 }

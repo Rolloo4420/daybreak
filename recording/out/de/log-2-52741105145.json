@@ -131,5 +131,12 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.49
+},
+"77b77e54": {
+"text": "Wenn du abgeschweift bist, hast du es gerade bemerkt. Geh zurück zur Eins.",
+"heard": "Wenn du abgeschweift bist, hast du es gerade bemerkt. Geh zurück zur 1.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.33
 }
 }

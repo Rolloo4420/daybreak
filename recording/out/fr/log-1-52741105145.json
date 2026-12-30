@@ -75,5 +75,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.83
+},
+"66e16015": {
+"text": "Souviens-toi des petits détails. La lumière, les sons, les gens qui étaient là.",
+"heard": "Souviens-toi des petits détails, la lumière, les sons, les gens qui étaient là.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.2
+},
+"163916a8": {
+"text": "Laisse tes orteils se relâcher. Tes pieds ont assez marché pour aujourd'hui.",
+"heard": "Laisse tes orteils se relâcher.  Tes pieds ont assez marché pour aujourd'hui.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.8
+},
+"97d5143c": {
+"text": "Laisse ton souffle aller vers cet endroit, et créer un peu d'espace autour.",
+"heard": "Laisse ton souffle aller vers cet endroit et créer un peu d'espace autour.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.12
+},
+"aa949160": {
+"text": "Tu n'as pas besoin de pousser la vague, ni de la retenir. Tu peux flotter.",
+"heard": "Tu n'as pas besoin de pousser la vague, ni de la retenir.  Tu peux flotter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.11
+},
+"234ba32b": {
+"text": "Tu ne connais pas ses soucis, mais cette personne en a, tout comme toi.",
+"heard": "Tu ne connais pas ses soucis, mais cette personne en a, tout comme toi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.11
+},
+"8fba7f2c": {
+"text": "Cherche de petites choses. Une couleur. Une ombre. Le bord d'un objet.",
+"heard": "Je cherche de petites choses, une couleur, une ombre, le bord d'un objet.",
+"wrong": 0.037,
+"seed": 1,
+"sec": 8.88
 }
 }

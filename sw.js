@@ -1,5 +1,6 @@
 /* Daybreak offline cache. Bump V when the app changes. */
-const V='daybreak-a5cf235c0b';
+const V='daybreak-0fc173719c';
+/* built: 2026-12-30T16:42:02.722Z (Settings reads this line to see if there is a newer version) */
 /* recordings keep their own cache so an app update does not download them all again; bump M if a recording changes */
 const M='daybreak-media-1',MEDIA=/\/(voices|bells|beds|lines|fonts)\//;
 const CORE=['./','index.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png','fonts/nunito.woff2'];
@@ -8,6 +9,7 @@ self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.
 self.addEventListener('fetch',e=>{
   const r=e.request;if(r.method!=='GET')return;
   const u=new URL(r.url);
+  if(u.searchParams.has('now'))return; // asked for fresh: straight from the internet, and not kept
   if(u.hostname==='api.anthropic.com')return;
   if(/(^|\.)googleapis\.com$/.test(u.hostname)&&u.hostname!=='fonts.googleapis.com')return; // Google sign-in and backup: never cached
   if(r.mode==='navigate'&&!/\/(index\.html)?$/.test(u.pathname))return; // other pages, such as privacy.html, must not replace the saved app

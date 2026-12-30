@@ -54,5 +54,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.94
+},
+"f930c1c5": {
+"text": "Si ton esprit s'est échappé, laisse-le se reposer, comme la neige se pose sur le sol.",
+"heard": "Si ton esprit s'est échappé, laisse-le se reposer, comme la neige se pose sur le sol.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.07
+},
+"b8ee4ca6": {
+"text": "Laisse les chiffres devenir plus discrets, comme un murmure au fond de ton esprit.",
+"heard": "Laisse les chiffres devenir plus discrets, comme un murmure au fond de ton esprit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.03
+},
+"e4307a47": {
+"text": "Remarque ce qui se passe dans ta poitrine quand tu souhaites du bien à quelqu'un.",
+"heard": "Remarque ce qui se passe dans ta poitrine quand tu souhaites du bien à quelqu'un.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.67
 }
 }

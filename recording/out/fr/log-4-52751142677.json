@@ -19,5 +19,12 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.76
+},
+"46c2b664": {
+"text": "Sens la chaleur de ta main, et laisse ces mots entrer en toi.",
+"heard": "Sense la chaleur de ta main et laisse ces mots entrer en toi.",
+"wrong": 0.021,
+"seed": 1,
+"sec": 5.64
 }
 }

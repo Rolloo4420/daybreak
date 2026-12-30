@@ -26,5 +26,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.73
+},
+"68576370": {
+"text": "Inspire par le nez. Encore un petit peu. Et un long soupir.",
+"heard": "Inspire par le nez, encore un petit peu et un long soupir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.76
+},
+"3996b304": {
+"text": "La lumière tourne, lentement, au-dessus de l'eau sombre.",
+"heard": "La lumière tourne, lentement, au-dessus de l'eau sombre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.48
+},
+"1bf8d999": {
+"text": "Le train continue de rouler, dans la nuit silencieuse.",
+"heard": "Le train continue de rouler dans la nuit silencieuse.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.1
+},
+"1a35eb8d": {
+"text": "Sens le souffle entrer, et sens-le sortir.",
+"heard": "sens le souffle entrer et sens le sortir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.68
 }
 }

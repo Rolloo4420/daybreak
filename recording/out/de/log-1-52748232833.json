@@ -68,5 +68,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.54
+},
+"5e8648cc": {
+"text": "Spür jetzt alles auf einmal, wie eine einzige Form, die atmet.",
+"heard": "Spür jetzt alles auf einmal, wie eine einzige Form, die atmet.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.46
+},
+"be867fcf": {
+"text": "Lass diesen guten Moment den sein, den du von heute behältst.",
+"heard": "Lass diesen guten Moment den sein, den du von heute behältst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.54
+},
+"ec309c9d": {
+"text": "Jeder Seufzer darf ein bisschen sanfter sein als der davor.",
+"heard": "Jeder Seufzer darf ein bisschen sanfter sein als der davor.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.35
+},
+"a20996a5": {
+"text": "Lass jede Zahl sanft landen, genau am Ende des Ausatmens.",
+"heard": "Lass jede Zahl sanft landen, genau am Ende des Ausatmens.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.86
 }
 }

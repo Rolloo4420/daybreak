@@ -68,5 +68,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.8
+},
+"f2f70071": {
+"text": "Si tu en as suivi une très loin, ce n'est pas grave. Laisse-la continuer sans toi.",
+"heard": "Si tu en as suivi une très loin, ce n'est pas grave.  Laisse-la continuer sans toi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.92
+},
+"304bb2f1": {
+"text": "Imagine que ces mots se posent doucement, comme une main chaude sur ton épaule.",
+"heard": "Imagine que ces mots se posent doucement, comme une main chaude sur ton épaule.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.92
+},
+"521ab2b3": {
+"text": "Si tu as complètement perdu les chiffres, tant mieux. Tu n'en as plus besoin.",
+"heard": "Si tu as complètement perdu les chiffres, tant mieux, tu n'en as plus besoin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.57
+},
+"755b6e29": {
+"text": "La lumière atteint tes genoux, et tes jambes deviennent chaudes et lourdes.",
+"heard": "La lumière atteint tes genoux et tes jambes deviennent chaudes et lourdes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.06
+},
+"a6113609": {
+"text": "Certaines sont bruyantes, d'autres discrètes. Toutes finissent par passer.",
+"heard": "Certaines sont bruyantes, d'autres discrètes.  Toutes finissent par passer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.4
 }
 }

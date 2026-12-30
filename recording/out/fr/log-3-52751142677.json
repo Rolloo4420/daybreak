@@ -1,0 +1,30 @@
+{
+"448930f3": {
+"text": "Pas besoin de chercher des pensées. Attends, et regarde ce qui vient.",
+"heard": "Pas besoin de chercher des pensées.  Attends et regarde ce qui vient.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.19
+},
+"5e8648cc": {
+"text": "Maintenant, sens tout à la fois, comme une seule forme qui respire.",
+"heard": "Maintenant, sens tout à la fois, comme une seule forme qui respire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.44
+},
+"cca81030": {
+"text": "Si l'un de ces souhaits te parle aujourd'hui, reste avec celui-là.",
+"heard": "Si l'un de ses souhaits te parle aujourd'hui, reste avec celui-là.",
+"wrong": 0.02,
+"seed": 1,
+"sec": 6.28
+},
+"40fa9270": {
+"text": "Plus de chiffres maintenant. Seulement la sensation de respirer.",
+"heard": "Plus de chiffres maintenant, seulement la sensation de respirer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.73
+}
+}

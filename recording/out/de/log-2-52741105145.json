@@ -26,5 +26,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.13
+},
+"433d8d69": {
+"text": "Lass deine Schultern schwer sein, und dein Gesicht weich. Du wachst langsam auf, und das ist gut so.",
+"heard": "Lass deine Schultern schwer sein und dein Gesicht weich.  Du wachst langsam auf und das ist gut so.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.77
+},
+"abbc946d": {
+"text": "Vielleicht bist du schon ein paarmal bei zehn angekommen. Vielleicht auch nicht. Beides ist gut.",
+"heard": "Vielleicht bist du schon ein paar Mal bei 10 angekommen, vielleicht auch nicht, beides ist gut.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.27
+},
+"42416dfb": {
+"text": "Wenn du abschweifst, such dir eine Stelle, zum Beispiel deine Hände, und komm darüber zurück.",
+"heard": "Wenn du abschweifst, such dir eine Stelle, zum Beispiel deine Hände, und komm darüber zurück.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.09
+},
+"22e781b2": {
+"text": "Erinnere dich an eine Sache, die dieser Mensch für dich getan hat. Sie kann ganz klein sein.",
+"heard": "Erinnere dich an eine Sache, die dieser Mensch für dich getan hat.  Sie kann ganz klein sein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.12
+},
+"66e16015": {
+"text": "Erinnere dich an die kleinen Dinge. Das Licht, die Geräusche, die Menschen, die da waren.",
+"heard": "Erinnere dich an die kleinen Dinge, das Licht, die Geräusche, die Menschen, die da waren.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.8
 }
 }

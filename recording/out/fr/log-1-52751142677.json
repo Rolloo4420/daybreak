@@ -1,0 +1,30 @@
+{
+"d304c5ff": {
+"text": "Imagine un moment de ta journée où cette intention pourrait t'aider.",
+"heard": "Imagine un moment de ta journée où cette intention pourrait t'aider.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.02
+},
+"f60f19b0": {
+"text": "Quoi que tu aies trouvé aujourd'hui, tu l'as accueilli avec soin.",
+"heard": "Quoi que tu aies trouvé aujourd'hui, tu l'as accueilli avec soin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.63
+},
+"e5328d57": {
+"text": "Laisse ton front se détendre. Compter ne demande aucun effort.",
+"heard": "Laisse ton front se détendre.  Comté ne demande aucun effort.",
+"wrong": 0.039,
+"seed": 1,
+"sec": 6.8
+},
+"9f740748": {
+"text": "Si tu veux, dis-lui merci maintenant, tout bas, dans ta tête.",
+"heard": "Si tu veux, dis-lui merci maintenant, tout bas dans ta tête.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.22
+}
+}

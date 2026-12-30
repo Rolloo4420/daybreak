@@ -47,5 +47,19 @@
 "wrong": 0.021,
 "seed": 1,
 "sec": 3.89
+},
+"864f0deb": {
+"text": "Quédate cerca, con suavidad, unas cuantas respiraciones más.",
+"heard": "Quédate cerca, con suavidad, unas cuantas respiraciones más.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.31
+},
+"7f5d4ec4": {
+"text": "Quédate con la imagen que más te gustó. Recórrela despacio.",
+"heard": "Quédate con la imagen que más te gustó, recórrela despacio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.07
 }
 }

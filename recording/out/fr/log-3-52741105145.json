@@ -40,5 +40,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.35
+},
+"f1c854fe": {
+"text": "Dis-le encore, lentement, et sincèrement. Que tu connaisses la joie. Que tu ailles bien.",
+"heard": "Dis cela encore, lentement et sincèrement, que tu connaisses la joie, que tu ailles bien.",
+"wrong": 0.043,
+"seed": 1,
+"sec": 10.67
+},
+"7a77bdf3": {
+"text": "La personne au magasin. L'inconnu dans la rue. Quelqu'un que tu croiseras sans un mot.",
+"heard": "La personne au magasin, l'inconnu dans la rue, quelqu'un que tu croiseras sans un mot.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.75
+},
+"6e90a767": {
+"text": "Toi aussi, tu fais partie du monde. Laisse tous ces bons souhaits revenir vers toi.",
+"heard": "Toi aussi, tu fais partie du monde.  Laisse tous ces bons souhaits revenir vers toi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.44
+},
+"dae4765e": {
+"text": "Pas besoin de compter tout de suite. Sens juste une respiration, puis la suivante.",
+"heard": "Pas besoin de compter tout de suite, sans juste une respiration, puis la suivante.",
+"wrong": 0.015,
+"seed": 1,
+"sec": 8.56
 }
 }

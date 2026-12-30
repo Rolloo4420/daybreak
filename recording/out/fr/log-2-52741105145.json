@@ -12,5 +12,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.35
+},
+"47f9239f": {
+"text": "Choisis une de ces personnes, et pense à un geste gentil que tu pourrais faire. Un sourire suffit.",
+"heard": "Choisis une de ces personnes et pense à un geste gentil que tu pourrais faire.  Un sourire suffit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.6
+},
+"5d3493d1": {
+"text": "Laisse partir la lourdeur, et laisse rester la légèreté. Tu flottes, en silence, en sécurité.",
+"heard": "Laisse partir la lourdeur, et laisse rester la légèreté.  Tu flottes, en silence, en sécurité.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.2
 }
 }

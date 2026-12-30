@@ -68,5 +68,33 @@
 "wrong": 0.015,
 "seed": 1,
 "sec": 8.56
+},
+"c143ff05": {
+"text": "Que je connaisse la joie. Que j'aille bien. Laisse ces mots être doux, et lents.",
+"heard": "Que je connaisse la joie, que j'aille bien, laisse ces mots être doux et lents.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.58
+},
+"343bf87a": {
+"text": "Si aucune réponse ne vient, ce n'est pas grave. Demander avec douceur suffit.",
+"heard": "Si aucune réponse ne vient, ce n'est pas grave.  Demander avec douceur suffit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.83
+},
+"02d42797": {
+"text": "S'il y a plusieurs émotions, choisis celle qui demande le plus d'attention.",
+"heard": "S'il y a plusieurs émotions, choisis celle qui demande le plus d'attention.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.42
+},
+"fb7f3659": {
+"text": "Si les chiffres s'accélèrent, laisse-les ralentir au rythme de ton souffle.",
+"heard": "Si les chiffres s'accélèrent, laisse-les ralentir au rythme de ton souffle.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.31
 }
 }

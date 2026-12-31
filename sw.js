@@ -1,8 +1,8 @@
 /* Daybreak offline cache. Bump V when the app changes. */
-const V='daybreak-ac104e315a';
-/* release: 3.1.20 (the next build reads this line and adds one) */
-/* built: 2026-12-31T16:40:48.948Z (Settings reads this line to see if there is a newer version) */
-/* news: [{"v":"3.1.20","n":[{"i":"app","en":"An orange sticker tells you when there is an update","ar":"ملصق برتقالي يخبرك عند وجود تحديث","fr":"Une pastille orange te signale les mises à jour","es":"Una etiqueta naranja te avisa cuando hay una actualización","de":"Ein oranger Sticker zeigt, wenn es ein Update gibt"}]}] */
+const V='daybreak-e1bab016a3';
+/* release: 3.1.21 (the next build reads this line and adds one) */
+/* built: 2026-12-31T17:03:20.978Z (Settings reads this line to see if there is a newer version) */
+/* news: [{"v":"3.1.21","n":[{"i":"day","en":"Edit on Today: add a card for any feature, take cards out and put them in your order","ar":"زر تعديل في صفحة اليوم: أضف بطاقة لأي ميزة، وأزل البطاقات ورتّبها كما تحب","fr":"Modifier dans Aujourd'hui : ajoute une carte pour chaque fonction, retire des cartes et range-les à ta façon","es":"Editar en Hoy: añade una tarjeta de cualquier función, quita tarjetas y ponlas en tu orden","de":"Bearbeiten auf Heute: Füge Karten für Funktionen hinzu, nimm Karten heraus und ordne sie, wie du magst"}]},{"v":"3.1.20","n":[{"i":"app","en":"An orange sticker tells you when there is an update","ar":"ملصق برتقالي يخبرك عند وجود تحديث","fr":"Une pastille orange te signale les mises à jour","es":"Una etiqueta naranja te avisa cuando hay una actualización","de":"Ein oranger Sticker zeigt, wenn es ein Update gibt"}]}] */
 /* recordings keep their own cache so an app update does not download them all again; bump M if a recording changes */
 const M='daybreak-media-1',MEDIA=/\/(voices|bells|beds|lines|fonts)\//;
 /* saved recordings the app no longer plays: the first German voice (see VREV in index.html) and spoken Arabic (see NOVOICE) */

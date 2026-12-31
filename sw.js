@@ -1,7 +1,8 @@
 /* Daybreak offline cache. Bump V when the app changes. */
-const V='daybreak-c9c878c0b2';
-/* release: 3.1.19 (the next build reads this line and adds one) */
-/* built: 2026-12-31T16:18:21.259Z (Settings reads this line to see if there is a newer version) */
+const V='daybreak-ac104e315a';
+/* release: 3.1.20 (the next build reads this line and adds one) */
+/* built: 2026-12-31T16:40:48.948Z (Settings reads this line to see if there is a newer version) */
+/* news: [{"v":"3.1.20","n":[{"i":"app","en":"An orange sticker tells you when there is an update","ar":"ملصق برتقالي يخبرك عند وجود تحديث","fr":"Une pastille orange te signale les mises à jour","es":"Una etiqueta naranja te avisa cuando hay una actualización","de":"Ein oranger Sticker zeigt, wenn es ein Update gibt"}]}] */
 /* recordings keep their own cache so an app update does not download them all again; bump M if a recording changes */
 const M='daybreak-media-1',MEDIA=/\/(voices|bells|beds|lines|fonts)\//;
 /* saved recordings the app no longer plays: the first German voice (see VREV in index.html) and spoken Arabic (see NOVOICE) */

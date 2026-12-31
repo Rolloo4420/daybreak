@@ -1,7 +1,7 @@
 /* Daybreak offline cache. Bump V when the app changes. */
-const V='daybreak-30f62378b9';
-/* release: 3.1.12 (the next build reads this line and adds one) */
-/* built: 2026-12-31T00:28:54.137Z (Settings reads this line to see if there is a newer version) */
+const V='daybreak-1bbb14b808';
+/* release: 3.1.13 (the next build reads this line and adds one) */
+/* built: 2026-12-31T00:42:50.235Z (Settings reads this line to see if there is a newer version) */
 /* recordings keep their own cache so an app update does not download them all again; bump M if a recording changes */
 const M='daybreak-media-1',MEDIA=/\/(voices|bells|beds|lines|fonts)\//;
 /* saved recordings the app no longer plays: the first German voice (see VREV in index.html) and spoken Arabic (see NOVOICE) */

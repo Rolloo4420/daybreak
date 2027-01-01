@@ -264,5 +264,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.21
+},
+"48e2641e": {
+"text": "Wo ist die Hitze? Im Gesicht? In der Brust? Im Bauch? Lass sie heiß sein. Sie kann dir nichts tun. Es ist nur Hitze.",
+"heard": "Wo ist die Hitze? Im Gesicht? In der Brust? Im Bauch?  Lass sie heiß sein. Sie kann dir nichts tun. Es ist nur Hitze.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.48
+},
+"bd31cbaf": {
+"text": "Vielleicht möchtest du es wegwischen. Ach, das war doch nichts. Bleib noch ein bisschen dabei. Es war nicht nichts.",
+"heard": "Vielleicht möchtest du es wegwischen.  Ach, das war doch nichts.  Bleib noch ein bisschen dabei.  Es war nicht nichts.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.42
 }
 }

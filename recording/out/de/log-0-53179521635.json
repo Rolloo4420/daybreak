@@ -54,5 +54,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.51
+},
+"ccea3201": {
+"text": "Wenn dir die Worte fehlen, machst du Folgendes. Du hältst inne, atmest aus, und schaust in ein freundliches Gesicht. Dann machst du weiter. Stell dir das vor.",
+"heard": "Wenn dir die Worte fehlen, machst du folgendes.  Du hältst inne, atmest aus und schaust in ein freundliches Gesicht.  Dann machst du weiter.  Stell dir das vor.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.19
+},
+"d451a51c": {
+"text": "Stell dir ein Haus vor. Vielleicht eins, das du kennst, oder ein ausgedachtes. Es ist Nacht, und draußen regnet es leise. Alle anderen sind schon im Bett.",
+"heard": "Stell dir ein Haus vor, vielleicht eins, das du kennst, oder ein Ausgedachtes.  Es ist Nacht, und draußen regnet es leise.  Alle anderen sind schon im Bett.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.94
 }
 }

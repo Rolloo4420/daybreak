@@ -523,5 +523,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.13
+},
+"bbb1fd16": {
+"text": "Regarde encore, comme si tu n'en avais jamais vu, et que tu devais le décrire à un ami.",
+"heard": "Regarde encore comme si tu n'en avais jamais vu et que tu devais le décrire à un ami.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.5
+},
+"03b3131a": {
+"text": "Laisse doucement la plage s'effacer. Reviens dans ta chambre, et dans ton matin à toi.",
+"heard": "Laisse doucement la plage s'effacer.  Reviens dans ta chambre et dans ton matin à toi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.2
+},
+"e4772488": {
+"text": "Cette personne comptait. Elle compte toujours. Et tu peux la porter en toi, doucement.",
+"heard": "Cette personne comptait, elle compte toujours, et tu peux la porter en toi, doucement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.04
 }
 }

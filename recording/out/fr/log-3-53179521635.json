@@ -47,5 +47,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.68
+},
+"25c89ad7": {
+"text": "Continue jusqu'au salon. C'est là que sont les conversations d'aujourd'hui. Tu les entends encore un peu. Ce qu'ils ont dit. Ce que tu aurais aimé dire.",
+"heard": "Continue jusqu'au salon.  C'est là que sont les conversations d'aujourd'hui.  Tu les entends encore un peu, ce qu'ils ont dit, ce que tu aurais aimé dire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.15
+},
+"938a26ad": {
+"text": "Il y a donc trois histoires. Ça se passe mal. Ça se passe bien. Ça se passe mal, et tu y arrives. Tu ne sais pas laquelle ce sera. Personne ne le sait.",
+"heard": "Il y a donc trois histoires.  Ça se passe mal.  Ça se passe bien.  Ça se passe mal.  Et tu y arrives.  Tu ne sais pas laquelle ce sera.  Personne ne le sait.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 16.66
+},
+"f4520ca9": {
+"text": "Tout le ciel est clair maintenant. Et tout ce qui semblait étrange dans le noir n'est qu'une plage. Juste des pierres, de l'eau, et un jour nouveau.",
+"heard": "Tout le ciel est clair maintenant, et tout ce qui semblait étrange dans le noir n'est qu'une plage, juste des pierres, de l'eau et un jour nouveau.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.83
 }
 }

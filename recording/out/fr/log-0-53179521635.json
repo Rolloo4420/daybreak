@@ -383,5 +383,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.42
+},
+"dd16a6b7": {
+"text": "Tu montes le chemin. Quelqu'un l'a marqué avec de petites lanternes, pour que tu ne te perdes pas.",
+"heard": "Tu montes le chemin.  Quelqu'un l'a marqué avec de petites lanternes,  pour que tu ne te perdes pas.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 8.65
+},
+"60e60006": {
+"text": "Le feu est plus bas maintenant. Tu n'as pas à l'éteindre. Ne le laisse pas tout seul, c'est tout.",
+"heard": "Le feu est plus bas maintenant.  Tu n'as pas à l'éteindre.  Ne le laisse pas tout seul, c'est tout.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.85
 }
 }

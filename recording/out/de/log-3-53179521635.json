@@ -390,5 +390,19 @@
 "wrong": 0.012,
 "seed": 1,
 "sec": 7.71
+},
+"f96aab0b": {
+"text": "Ein Tipp. Versuch nicht, deine Hände warm zu machen. Sag nur die Worte, und warte. Anstrengung hält wach.",
+"heard": "Ein Tipp. Versuch nicht, deine Hände warm zu machen.  Sag nur die Worte und warte. Anstrengung hält wach.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.92
+},
+"a78de49b": {
+"text": "Das ist eine mögliche Geschichte. Die gruselige. Der Kopf erzählt sie zuerst, weil sie am lautesten ist.",
+"heard": "Das ist eine mögliche Geschichte, die gruselige.  Der Kopf erzählt sie zuerst, weil sie am lautesten ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.37
 }
 }

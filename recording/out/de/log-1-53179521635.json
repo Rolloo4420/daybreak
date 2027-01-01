@@ -33,5 +33,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.65
+},
+"d84a76bc": {
+"text": "Mach die Aufgabe jetzt kleiner. Was ist die allererste Bewegung? Nicht, den Bericht schreiben. Eher so etwas wie, die Datei öffnen, und einen schlechten Satz tippen.",
+"heard": "Mach die Aufgabe jetzt kleiner.  Was ist die allererste Bewegung?  Nicht den Bericht schreiben,  eher so etwas wie die Datei öffnen  und einen schlechten Satz tippen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.33
+},
+"a64051fc": {
+"text": "Denk jetzt an den Menschen, oder die Menschen, die dir zuhören werden. Schau in ihre Gesichter. Sie haben ihre eigene Nervosität, und ihre eigenen schlechten Tage.",
+"heard": "Denk jetzt an den Menschen oder die Menschen, die dir zuhören werden.  Schau in ihre Gesichter, sie haben ihre eigene Nervosität und ihre eigenen schlechten Tage.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.69
+},
+"84998cc2": {
+"text": "Zuerst der Mond. Du kannst die Schatten seiner Berge sehen. Er sieht so nah aus, als könntest du den Staub berühren. Niemand ist dort. Es ist vollkommen still.",
+"heard": "Zuerst der Mond.  Du kannst die Schatten seiner Berge sehen.  Er sieht so nah aus, als könntest du den Staub berühren.  Niemand ist dort.  Es ist vollkommen still.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.89
 }
 }

@@ -285,5 +285,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.96
+},
+"6989e2fa": {
+"text": "Et puis, de quelque part au loin, tu entends un son. Il est long, et grave, et il se courbe un peu à la fin.",
+"heard": "Et puis, de quelque part au loin, tu entends un son.  Il est long et grave, et il se courbe un peu à la fin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.24
+},
+"dd10c7e1": {
+"text": "Un petit conseil. Dis son prénom à voix haute, de temps en temps. Ça peut faire mal, et faire du bien aussi.",
+"heard": "Un petit conseil.  Dis son prénom à voix haute.  De temps en temps, ça peut faire mal et faire du bien aussi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.0
+},
+"78079bc4": {
+"text": "Les champs ne poussent pas toute l'année. L'hiver, ils se reposent, et personne ne les traite de paresseux.",
+"heard": "Les champs ne poussent pas toute l'année.  L'hiver, ils se reposent.  Et personne ne les traite de paresseux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.47
 }
 }

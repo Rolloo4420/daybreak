@@ -1153,5 +1153,117 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.15
+},
+"e44f5ff5": {
+"text": "Izquierda. Derecha. Izquierda. Derecha.",
+"heard": "Izquierda, derecha, izquierda, derecha.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.5
+},
+"48834b69": {
+"text": "No significa que haya nada malo en ti.",
+"heard": "No significa que haya nada malo en ti.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.63
+},
+"09aa9207": {
+"text": "Una piedra, todavía caliente del sol.",
+"heard": "Una piedra todavía caliente del sol.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.73
+},
+"42bbe1d2": {
+"text": "Ahora deja que entre un poco de aire.",
+"heard": "Ahora deja que entre un poco de aire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.48
+},
+"2cf14cdf": {
+"text": "Dite esto. Este puedo dejarlo pasar.",
+"heard": "Dite esto, este puedo dejarlo pasar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.06
+},
+"98bb82c8": {
+"text": "Gracias, corazón. Ahora ve despacio.",
+"heard": "Gracias corazón, ahora ve despacio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.87
+},
+"e6e7a8ad": {
+"text": "¿Qué parte se repite una y otra vez?",
+"heard": "¿Qué parte se repite una y otra vez?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.59
+},
+"530b32da": {
+"text": "Y el suspiro más largo de los tres.",
+"heard": "Y el suspiro más largo de los tres.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.36
+},
+"89465af5": {
+"text": "Pedirte perdón a ti también cuenta.",
+"heard": "Pedirte perdón a ti también cuenta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.81
+},
+"c8007c3f": {
+"text": "Inspira, como si hubiera más sitio.",
+"heard": "Inspira, como si hubiera más sitio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.7
+},
+"15f801b1": {
+"text": "Inspira, hasta ese lugar incómodo.",
+"heard": "¡Inspira hasta ese lugar incómodo!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.86
+},
+"5efcc20d": {
+"text": "Inspira por la nariz. Un poco más.",
+"heard": "Inspira por la nariz un poco más.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.7
+},
+"bae96bb2": {
+"text": "Luego un poco de rosa, por debajo.",
+"heard": "Luego un poco de rosa por debajo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.62
+},
+"13f00a7e": {
+"text": "Abre los ojos, y sigue. Por aquí.",
+"heard": "Abre los ojos y sigue por aquí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.71
+},
+"650b80f6": {
+"text": "Y la casa, quieta a tu alrededor.",
+"heard": "Y la casa quieta a tu alrededor.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.79
+},
+"d5e9ad1b": {
+"text": "Buenas noches. El río te llevará.",
+"heard": "Buenas noches, el río te llevará.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.57
 }
 }

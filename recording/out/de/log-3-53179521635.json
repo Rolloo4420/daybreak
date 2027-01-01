@@ -278,5 +278,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.12
+},
+"90e23bb2": {
+"text": "Alle drei, den ganzen Tag, das schaffst du nicht. Das schafft niemand. Aber zu einem Wort kommt man leicht zurück.",
+"heard": "Alle drei, den ganzen Tag, das schaffst du nicht, das schafft niemand, aber zu einem Wort kommt man leicht zurück.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.92
+},
+"78ce6d75": {
+"text": "Ein Tipp. Sag den Leuten um dich herum, wann du wieder da bist. Es ist leichter abzutauchen, wenn niemand wartet.",
+"heard": "Ein Tipp, sag den Leuten um dich herum, wann du wieder da bist.  Es ist leichter abzutauchen, wenn niemand wartet.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.25
 }
 }

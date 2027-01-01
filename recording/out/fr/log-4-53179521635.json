@@ -110,5 +110,19 @@
 "wrong": 0.01,
 "seed": 1,
 "sec": 15.41
+},
+"6ce5e1aa": {
+"text": "Le capitaine baisse la voile, et laisse le fleuve faire le travail. Il se met à fredonner une vieille chanson, sans début, et sans fin.",
+"heard": "Le capitaine baisse la voile et laisse le fleuve faire le travail.  Il se met à fredonner une vieille chanson, sans début et sans fin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.37
+},
+"8e57fe68": {
+"text": "C'est comme ça que dorment les baleines, tu sais. Elles ne s'arrêtent pas. Elles se laissent juste porter, et une moitié d'elles rêve.",
+"heard": "C'est comme ça que dorment les baleines, tu sais.  Elles ne s'arrêtent pas.  Elles se laissent juste porter.  Et une moitié d'elles rêvent.",
+"wrong": 0.019,
+"seed": 1,
+"sec": 12.07
 }
 }

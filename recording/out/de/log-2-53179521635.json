@@ -684,5 +684,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.06
+},
+"c69bf4d2": {
+"text": "Jetzt liegt es auf deiner Brust. Lass deinen Atem dort weit werden. Ein, ganz weit.",
+"heard": "Jetzt liegt es auf deiner Brust.  Lass dein Atem dort weit werden.  Ein, ganz weit.",
+"wrong": 0.031,
+"seed": 1,
+"sec": 8.84
+},
+"15ba6f7a": {
+"text": "Lass die Augen zufallen, und lass dein Gesicht eine Weile niemanden etwas angehen.",
+"heard": "Lass die Augen zufallen und lass dein Gesicht eine Weile niemanden etwas angehen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.5
+},
+"7481e632": {
+"text": "Du hast den ganzen Tag in diesem Körper gewohnt. Danken wir ihm, bevor er schläft.",
+"heard": "Du hast den ganzen Tag in diesem Körper gewohnt.  Danken wir ihm, bevor er schläft.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.92
+},
+"dbc3197d": {
+"text": "Schreib diesen Schritt außen auf die Kiste. Gut. Für die gibt es jetzt einen Plan.",
+"heard": "Schreib diesen Schritt außen auf die Kiste.  Gut, für die gibt es jetzt einen Plan.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.99
 }
 }

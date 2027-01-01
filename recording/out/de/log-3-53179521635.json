@@ -243,5 +243,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.84
+},
+"86b16619": {
+"text": "Er rollt ein dickes, weiches Bett für dich aus, nicht weit vom Feuer. Die Decke ist schwer. Sie riecht nach Zedernholz.",
+"heard": "Er rollt ein dickes, weiches Bett für dich aus, nicht weit vom Feuer.  Die Decke ist schwer, sie riecht nach Zedernholz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.98
+},
+"8b74f799": {
+"text": "Mach zuerst deinen Platz bereit. Wasser in Reichweite. Ein einziges Fenster offen auf dem Bildschirm. Alles andere zu.",
+"heard": "Mach zuerst deinen Platz bereit, Wasser in Reichweite, ein einziges Fenster offen auf dem Bildschirm, alles andere zu.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.87
 }
 }

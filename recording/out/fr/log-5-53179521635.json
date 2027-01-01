@@ -103,5 +103,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 14.59
+},
+"a1ae6d32": {
+"text": "On passe une si grande partie de la journée à mesurer. Est-ce que j'en ai fait assez ? De quoi ai-je l'air ? Est-ce que j'ai du retard ?",
+"heard": "On passe une si grande partie de la journée à mesurer.  Est-ce que j'en ai fait assez ?  De quoi ai-je l'air ?  Est-ce que j'ai du retard ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.05
+},
+"98af8669": {
+"text": "Et tout est là. Plus d'étoiles que tu ne pourrais en compter en cent ans. Des blanches, et des bleues, et une qui a la couleur du miel.",
+"heard": "Et tout est là, plus d'étoiles que tu ne pourrais en compter en cent ans,  des blanches et des bleues, et une qui a la couleur du miel.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.13
 }
 }

@@ -691,5 +691,47 @@
 "wrong": 0.015,
 "seed": 1,
 "sec": 6.8
+},
+"39b1ba70": {
+"text": "Setz dich vorn auf deinen Stuhl, oder auf die Bettkante, beide Füße auf dem Boden.",
+"heard": "Setz dich vorn auf deinen Stuhl oder auf die Bettkante, beide Füße auf dem Boden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.94
+},
+"aa8669ca": {
+"text": "Willkommen zu dieser geführten Meditation, in der du das Gute siehst, das du tust.",
+"heard": "Willkommen zu dieser geführten Meditation, in der du das Gute siehst, das du tust.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.12
+},
+"e4772488": {
+"text": "Dieser Mensch war wichtig. Er ist es noch. Und du kannst ihn sanft mit dir tragen.",
+"heard": "Dieser Mensch war wichtig.  Er ist es noch.  Und du kannst ihn sanft mit dir tragen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.69
+},
+"24f909cd": {
+"text": "Mach es dir warm, und mach es dir bequem. Bis morgen früh musst du nirgends sein.",
+"heard": "Mach es dir warm und mach es dir bequem.  Bis morgen früh musst du nirgends sein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.32
+},
+"713838f0": {
+"text": "Deine Ohren sind immer offen. Heute nutzen wir sie, um den Kopf leiser zu machen.",
+"heard": "Deine Ohren sind immer offen.  Heute nutzen wir sie, um den Kopf leiser zu machen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.95
+},
+"d3d40017": {
+"text": "Du hast noch niemandem geantwortet. Dieser Teil des Morgens gehört noch ganz dir.",
+"heard": "Du hast noch niemandem geantwortet. Dieser Teil des Morgens gehört noch ganz dir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.66
 }
 }

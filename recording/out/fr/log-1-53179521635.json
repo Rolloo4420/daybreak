@@ -467,5 +467,33 @@
 "wrong": 0.0,
 "seed": 3,
 "sec": 12.13
+},
+"9e27ed4f": {
+"text": "Tu ne vois qu'une petite partie de ce que les gens portent. Le reste, ils n'en parlent pas.",
+"heard": "Tu ne vois qu'une petite partie de ce que les gens portent, le reste, ils n'en parlent pas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.23
+},
+"4a03e247": {
+"text": "Personne ne dit rien. Le capitaine hoche la tête, comme si le soleil avait bien travaillé.",
+"heard": "Personne ne dit rien.  Le capitaine hoche la tête comme si le soleil avait bien travaillé.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.55
+},
+"d1db2c6f": {
+"text": "Pose les mains sur tes genoux. Inspire, ouvre la poitrine, et regarde un peu vers le haut.",
+"heard": "Pose les mains sur tes genoux.  Inspire, ouvre la poitrine et regarde un peu vers le haut.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.87
+},
+"0de0dc91": {
+"text": "Installe-toi sur le dos, et laisse ton corps s'étaler, prendre toute la place qu'il veut.",
+"heard": "Installe-toi sur le dos et laisse ton corps s'étaler, prendre toute la place qu'il veut.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.36
 }
 }

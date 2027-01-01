@@ -523,5 +523,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.02
+},
+"4960545f": {
+"text": "Puedes querer a la gente, y aun así tener un límite. Las dos cosas son verdad.",
+"heard": "Puedes querer a la gente y aún así tener un límite.  Las dos cosas son verdad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.98
+},
+"7a609b1a": {
+"text": "El buen trabajo suele ocurrir bajo la superficie, donde hay silencio. Bajemos.",
+"heard": "El buen trabajo suele ocurrir bajo la superficie donde hay silencio.  ¡Bajemos!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.39
+},
+"a6094310": {
+"text": "Hay alguien a quien echas de menos. Deja que te venga a la mente, como quiera.",
+"heard": "Hay alguien a quien echas de menos, deja que te venga la mente como quiera.",
+"wrong": 0.017,
+"seed": 1,
+"sec": 4.23
+},
+"eef16f93": {
+"text": "¿Qué le dirías a alguien más joven que tú, que acabara de recibir el mismo no?",
+"heard": "¿Qué le dirías a alguien más joven que tú que acabara de recibir el mismo no?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.51
 }
 }

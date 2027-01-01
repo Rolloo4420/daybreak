@@ -397,5 +397,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.85
+},
+"3533f56a": {
+"text": "Elle ne te gronde pas. Elle ne dit pas, tu aurais dû. Elle te regarde, simplement, avec chaleur.",
+"heard": "Elle ne te gronde pas, elle ne dit pas « tu aurais dû ».  Elle te regarde simplement avec chaleur.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.75
+},
+"a28da84e": {
+"text": "Laisse maintenant cette première porte se fermer. Tu l'entends peut-être même claquer doucement.",
+"heard": "Laisse maintenant cette première porte se fermer.  Tu l'entends peut-être même claquer doucement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.51
 }
 }

@@ -54,5 +54,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.89
+},
+"6c379ee1": {
+"text": "Dann ist da ein kleiner goldener Punkt. Du schaust noch einmal, und er hat Ringe. Der Saturn, sagt sie. Er hängt einfach da, wie etwas in einem Schaufenster.",
+"heard": "Dann ist da ein kleiner goldener Punkt.  Du schaust noch einmal und er hat Ringe.  Der Saturn, sagt sie, er hängt einfach da wie etwas in einem Schaufenster.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.24
+},
+"d6f424aa": {
+"text": "Du lässt deine Finger hindurchgleiten. Es ist kühl. Es hat so einen langen Weg hinter sich. Aus Seen, und Bergen, und Regen, der vor Monaten gefallen ist.",
+"heard": "Du lässt eine Finger hindurchgleiten, es ist kühl, es hat so einen langen Weg hinter sich,  aus Seen und Bergen und Regen, der vor Monaten gefallen ist.",
+"wrong": 0.008,
+"seed": 1,
+"sec": 13.52
+},
+"6b2c947f": {
+"text": "Ein paar kleine Fische werden vorbeiziehen. Eine Sorge. Eine Idee für später. Etwas Vergessenes. Lass sie schwimmen. Du musst nicht jedem Fisch folgen.",
+"heard": "Ein paar kleine Fische werden vorbeiziehen.  Eine Sorge.  Eine Idee für später.  Etwas Vergessenes.  Lass sie schwimmen.  Du musst nicht jedem Fisch folgen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.59
 }
 }

@@ -82,5 +82,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.69
+},
+"d41ceb39": {
+"text": "Estás en el desierto. Es la hora después del atardecer, y la arena devuelve el calor del día. Lo sientes a través de los zapatos.",
+"heard": "Estás en el desierto. Es la hora después del atardecer y la arena devuelve el calor del día.  Lo sientes a través de los zapatos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.74
+},
+"bbe473a9": {
+"text": "Buenas noches, dice. Todos los sistemas están en calma. El aire está limpio. El jardín está regado. Todo el mundo está a salvo.",
+"heard": "Buenas noches, dice, todos los sistemas están en calma, el aire está limpio, el jardín está regado, todo el mundo está a salvo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.23
+},
+"1fd45f58": {
+"text": "Es el final de un día caluroso en Asuán. Las piedras siguen calientes. El río es ancho, y liso, y del color del té con miel.",
+"heard": "Es el final de un día caluroso en Asuán, las piedras siguen calientes, el río es ancho y liso y del color del té con miel.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.22
 }
 }

@@ -418,5 +418,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.89
+},
+"4aef9b85": {
+"text": "Commencer, c'est souvent le plus dur. Une fois que c'est parti, ça devient souvent plus léger.",
+"heard": "Commencer, c'est souvent le plus dur.  Une fois que c'est parti, ça devient souvent plus léger.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.84
+},
+"1261b479": {
+"text": "Quand tu ouvriras les yeux, tu ne remonteras pas. Tu resteras ici, en bas, et tu commenceras.",
+"heard": "Quand tu ouvriras les yeux, tu ne remonteras pas.  Tu resteras ici, en bas, et tu commenceras.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.59
+},
+"76d389b8": {
+"text": "Trois cercles. Au loin, dans la pièce, et juste ici. Ton attention peut visiter chacun d'eux.",
+"heard": "Trois cercles, au loin, dans la pièce et juste ici.  Ton attention peut visiter chacun d'eux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.77
 }
 }

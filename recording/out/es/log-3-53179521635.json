@@ -992,5 +992,110 @@
 "wrong": 0.026,
 "seed": 1,
 "sec": 3.67
+},
+"b99c9486": {
+"text": "Tú no eres las hojas. Eres quien está en la orilla.",
+"heard": "Tú no eres las hojas, eres quien está en la orilla.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.99
+},
+"014ff1db": {
+"text": "Mueves la mano, y tus dedos van dejando estrellas.",
+"heard": "¡Mueves la mano y tus dedos van dejando estrellas!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.41
+},
+"1d3d6510": {
+"text": "Dite esto. Hago más cosas buenas de las que noto.",
+"heard": "Dite esto, hago más cosas buenas de las que noto.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.71
+},
+"ef69f071": {
+"text": "Inspira, y deja que la energía suba por los pies.",
+"heard": "Inspira y deja que la energía suba por los pies.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.45
+},
+"1a431b80": {
+"text": "Quédate bajo la nieve todo el tiempo que puedas.",
+"heard": "Quédate bajo la nieve todo el tiempo que puedas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.87
+},
+"913522d7": {
+"text": "Nada a su alrededor. ¿Cómo se ve cuando va bien?",
+"heard": "Nada a su alrededor. ¿Cómo se ve cuando va bien?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.02
+},
+"ba48bbd7": {
+"text": "Mañana tiene su propia luz. No necesita la tuya.",
+"heard": "Mañana tiene su propia luz, no necesita la tuya.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.74
+},
+"8944bb0a": {
+"text": "Dite esto. El ritmo de esta mañana lo marco yo.",
+"heard": "¡Dite esto! El ritmo de esta mañana lo marco yo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.86
+},
+"cd381b4d": {
+"text": "Buenas noches. Deja que se mueva el mar por ti.",
+"heard": "Buenas noches, deja que se mueva el mar por ti.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.18
+},
+"5832f051": {
+"text": "Mañana no sabe nada de hoy. No se ha enterado.",
+"heard": "Mañana no sabe nada de hoy, no se ha enterado.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.41
+},
+"ad370000": {
+"text": "Y cuando llegues otra vez al pulgar, para ahí.",
+"heard": "Y cuando llegues otra vez al pulgar para ahí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.27
+},
+"52626e8e": {
+"text": "Ponla en un estante alto. Y da un paso atrás.",
+"heard": "Ponla en un estante alto y da un paso atrás.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.19
+},
+"a3b78d5d": {
+"text": "¿Y qué haría que saliera bien? Solo una cosa.",
+"heard": "¿Y qué haría que saliera bien? ¡Sólo una cosa!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.17
+},
+"f1d65ea9": {
+"text": "Que el aire tarde más en salir que en entrar.",
+"heard": "Que el aire tarde más en salir que en entrar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.94
+},
+"6f584703": {
+"text": "Levanta la vista, y qué alegría le da verte.",
+"heard": "¡Levanta la vista y qué alegría le da verte!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.22
 }
 }

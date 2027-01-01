@@ -1041,5 +1041,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.8
+},
+"d36aa516": {
+"text": "Willkommen zu dieser geführten Meditation über schwerelose Ruhe.",
+"heard": "Willkommen zu dieser geführten Meditation über schwerelose Ruhe.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.66
+},
+"00a953a6": {
+"text": "Mach so weiter, und lass deinen Atem seinen eigenen Weg finden.",
+"heard": "Mach so weiter und lass dein Atem seinen eigenen Weg finden.",
+"wrong": 0.039,
+"seed": 1,
+"sec": 5.47
+},
+"80e2f795": {
+"text": "Du musst nicht steuern. Du musst nicht wissen, wo das Ufer ist.",
+"heard": "Du musst nicht steuern.  Du musst nicht wissen, wo das Ufer ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.51
+},
+"c799acf8": {
+"text": "Mach deine kleine Freundlichkeit früh, bevor der Tag voll wird.",
+"heard": "Mach deine kleine Freundlichkeit früh, bevor der Tag voll wird.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.44
+},
+"0650c9f2": {
+"text": "Es ist ein kleines Stück Ruhe. Es gehört dir. Öffne die Augen.",
+"heard": "Es ist ein kleines Stück Ruhe, es gehört dir.  Öffne die Augen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.31
+},
+"3d847903": {
+"text": "Sag dir das. Ich kann still sein, auch wenn sich alles bewegt.",
+"heard": "Sag dir das. Ich kann still sein, auch wenn sich alles bewegt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.01
+},
+"5ba18a6c": {
+"text": "Bleib jetzt erst einmal im Warmen. Ich lasse dir die Musik an.",
+"heard": "Bleib jetzt erst einmal im Warmen.  Ich lasse dir die Musik an.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.66
 }
 }

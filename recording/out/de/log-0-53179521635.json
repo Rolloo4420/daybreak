@@ -481,5 +481,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.84
+},
+"b334ed0c": {
+"text": "Deine Augen. Sie haben genug gesehen für einen Tag. Lass sie schwer werden, und dunkel, und still.",
+"heard": "Deine Augen, sie haben genug gesehen für einen Tag.  Lass sie schwer werden und dunkel und still.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.29
+},
+"387f0049": {
+"text": "Ein Tipp. Schreib jeden Abend eine Sache auf, die du richtig gemacht hast. Kleine zählen doppelt.",
+"heard": "Ein Tipp. Schreib jeden Abend eine Sache auf, die du richtig gemacht hast.  Kleine zählen doppelt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.84
+},
+"1148647a": {
+"text": "Wenn Aufstehen sich heute nach zu viel anfühlt, bleib, wo du bist. Das hier geht auch im Liegen.",
+"heard": "Wenn Aufstehen sich heute Nacht zu viel anfühlt, bleib wo du bist.  Das hier geht auch im Liegen.",
+"wrong": 0.013,
+"seed": 1,
+"sec": 8.18
 }
 }

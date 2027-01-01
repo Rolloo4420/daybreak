@@ -292,5 +292,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.15
+},
+"16b422f5": {
+"text": "No tienes que ponerle nombre. Solo escucha su forma. ¿Es agudo, o grave? ¿Se queda, o va y viene?",
+"heard": "No tienes que ponerle nombre, solo escucha su forma.  Es agudo o grave, se queda o va y viene.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.88
+},
+"fa011233": {
+"text": "Un consejo. No hace falta que te guste un sonido para escucharlo. Hasta una nevera ruidosa sirve.",
+"heard": "Un consejo, no hace falta que te guste un sonido para escucharlo, hasta una nevera ruidosa sirve.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.36
+},
+"4a03e247": {
+"text": "Nadie dice nada. El capitán asiente con la cabeza, como si el sol hubiera hecho un buen trabajo.",
+"heard": "Nadie dice nada, el capitán asiente con la cabeza como si el sol hubiera hecho un buen trabajo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.14
+},
+"73c81a03": {
+"text": "Un consejo. Si dar golpecitos te resulta raro, deja las manos ahí, sin más. Con el calor basta.",
+"heard": "Un consejo, si dar golpecitos te resulta raro, deja las manos ahí, sin más, con el calor basta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.89
+},
+"d094a1a4": {
+"text": "El valor crece después de usarlo, no antes. Por eso nunca podemos esperar al momento perfecto.",
+"heard": "El valor crece después de usarlo, no antes, por eso nunca podemos esperar al momento perfecto.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.06
 }
 }

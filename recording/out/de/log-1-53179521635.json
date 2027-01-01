@@ -390,5 +390,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.07
+},
+"a3339026": {
+"text": "Da kommt etwas auf dich zu, und dein Kopf läuft ständig voraus. Holen wir ihn erst einmal hierher zurück.",
+"heard": "Da kommt etwas auf dich zu und dein Kopf läuft ständig voraus.  Holen wir ihn erst einmal hierher zurück.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.32
+},
+"9e7e5fb7": {
+"text": "Heute Abend steht eine Lampe im Fenster. Du drückst die Tür auf, und ein Glöckchen klingelt. Nur einmal.",
+"heard": "Heute Abend steht eine Lampe im Fenster, du drückst die Tür auf und ein Glöckchen klingelt, nur einmal.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.39
+},
+"d460940f": {
+"text": "Fass das lose Ende in einen kurzen Satz. Ich muss sie noch zurückrufen. Ich muss noch die Zahlen prüfen.",
+"heard": "Fass das lose Ende in einen kurzen Satz.  Ich muss sie noch zurückrufen.  Ich muss noch die Zahlen prüfen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.55
+},
+"4da1afb5": {
+"text": "Du kannst jetzt aufhören, die Worte zu wiederholen. Lass sie von allein weitergehen, irgendwo weit weg.",
+"heard": "Du kannst jetzt aufhören, die Worte zu wiederholen.  Lass sie von allein weitergehen, irgendwo weit weg.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.92
 }
 }

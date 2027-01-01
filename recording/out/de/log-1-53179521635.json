@@ -103,5 +103,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.07
+},
+"9e1ada28": {
+"text": "Was dir heute Morgen Sorgen gemacht hat, ist noch irgendwo. Aber von hier aus ist es sehr, sehr klein. Ein Licht in einem Fenster, ganz weit weg.",
+"heard": "Was dir heute Morgen Sorgen gemacht hat, ist noch irgendwo.  Aber von hier aus ist es sehr, sehr klein.  Ein Licht in einem Fenster, ganz weit weg.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.43
+},
+"4d920fc8": {
+"text": "Merk, was in deinem Körper passiert, wenn du daran denkst. Vielleicht ein enger Bauch. Vielleicht plötzlich große Lust, die Küche aufzuräumen.",
+"heard": "Merk, was in deinem Körper passiert, wenn du daran denkst.  Vielleicht ein enger Bauch, vielleicht plötzlich große Lust, die Küche aufzuräumen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.7
+},
+"36bb70cf": {
+"text": "Verschränk die Arme vor der Brust, sodass jede Hand auf der anderen Schulter liegt, oder knapp darunter. Als würdest du dich selbst umarmen.",
+"heard": "Verschränk die Arme vor der Brust, sodass jede Hand auf der anderen Schulter liegt  oder knapp darunter, als würdest du dich selbst umarmen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.55
+},
+"30f69f6f": {
+"text": "Ein Tipp. Stell dich heute Morgen, wenn du kannst, ein paar Minuten ans Fenster. Tageslicht hilft deinem Körper zu merken, dass es Tag ist.",
+"heard": "Ein Tipp. Stell dich heute Morgen, wenn du kannst, ein paar Minuten ans Fenster.  Tageslicht hilft deinem Körper zu merken, dass es Tag ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.21
 }
 }

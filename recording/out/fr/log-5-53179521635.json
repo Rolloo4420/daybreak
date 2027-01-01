@@ -75,5 +75,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 16.94
+},
+"0a660779": {
+"text": "Pense à quelqu'un que tu admires. Derrière cette personne, il y a une longue file de portes fermées. Simplement, on ne le met pas sur l'affiche.",
+"heard": "Pense à quelqu'un que tu admires.  Derrière cette personne, il y a une longue file de porte fermée.  Simplement, on ne le met pas sur l'affiche.",
+"wrong": 0.018,
+"seed": 1,
+"sec": 12.51
+},
+"f3a4cdf2": {
+"text": "Un petit conseil. Si un compte te donne toujours l'impression de ne pas être à la hauteur, mets-le en sourdine un mois, et vois ce qui change.",
+"heard": "Un petit conseil, si un conte te donne toujours l'impression de ne pas être à la hauteur, mets-le en sourdine un mois et vois ce qui change.",
+"wrong": 0.018,
+"seed": 1,
+"sec": 12.11
 }
 }

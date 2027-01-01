@@ -810,5 +810,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.77
+},
+"6b285f47": {
+"text": "Komm zurück zum Sitz, zu deinen Füßen, und zu den Geräuschen um dich herum.",
+"heard": "Komm zurück zum Sitz, zu deinen Füßen und zu den Geräuschen um dich herum.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.42
+},
+"c7358d80": {
+"text": "Manche Morgen sind schwer. Du musst nicht so tun, als wäre dieser es nicht.",
+"heard": "Manche Morgen sind schwer.  Du musst nicht so tun, als wäre dieser es nicht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.2
+},
+"14d230b1": {
+"text": "Du nimmst dir eins davon. Es ist klein, und blau, und passt in deine Hand.",
+"heard": "Du nimmst dir eins davon.  Es ist klein und blau und passt in deine Hand.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.64
+},
+"7d7dbc5f": {
+"text": "Es gibt keinen Motor. Es gibt nur das Wasser, das am Boot entlangflüstert.",
+"heard": "Es gibt keinen Motor, es gibt nur das Wasser, das am Boot entlang flüstert.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.46
+},
+"bf34624b": {
+"text": "Folgen wir lieber dem Atem nach unten. Denk beim Ausatmen das Wort, hinab.",
+"heard": "Folgen wir lieber dem Atem nach unten.  Denk beim Ausatmen das Wort hinab.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.22
+},
+"edccdce5": {
+"text": "Stell beide Füße auf den Boden, und lass dein Gewicht in sie hineinsinken.",
+"heard": "Stell beide Füße auf den Boden und lass dein Gewicht in sie hineinsinken.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.23
 }
 }

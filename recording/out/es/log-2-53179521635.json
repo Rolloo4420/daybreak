@@ -355,5 +355,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.14
+},
+"ef278b0c": {
+"text": "Fíjate en que los sonidos se mueven mucho, pero la escucha no. La escucha está en silencio.",
+"heard": "Fíjate en que los sonidos se mueven mucho, pero la escucha no, la escucha está en silencio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.4
+},
+"74e1b8cb": {
+"text": "Ahora, ¿hay alguna ahí dentro con la que podrías hacer algo mañana? ¿Solo un pequeño paso?",
+"heard": "Ahora, ¿hay alguna ahí dentro con la que podrías hacer algo mañana?  Solo un pequeño paso.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.46
+},
+"dd10c7e1": {
+"text": "Un consejo. Di su nombre en voz alta de vez en cuando. Puede doler, y ser bonito a la vez.",
+"heard": "Un consejo, di su nombre en voz alta de vez en cuando, puede doler y ser bonito a la vez.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.75
+},
+"90e23bb2": {
+"text": "No vas a lograr las tres todo el día. Nadie lo logra. Pero a una palabra es fácil volver.",
+"heard": "No vas a lograr las tres todo el día, nadie lo logra, pero a una palabra es fácil volver.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.64
+},
+"18bc89cf": {
+"text": "Tu cuerpo ha trabajado mucho esta noche mientras dormías. Vamos a darle los buenos días.",
+"heard": "Tu cuerpo ha trabajado mucho esta noche mientras dormías.  Vamos a darle los buenos días.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.17
 }
 }

@@ -348,5 +348,12 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.72
+},
+"b332b423": {
+"text": "Ein Tipp. Wenn alles zu viel ist, frag dich, was es fünf Prozent leichter machen würde. Und dann tu nur das.",
+"heard": "Ein Tipp, wenn alles zu viel ist, frag dich, was es 5% leichter machen würde und dann tu nur das.",
+"wrong": 0.084,
+"seed": 1,
+"sec": 9.97
 }
 }

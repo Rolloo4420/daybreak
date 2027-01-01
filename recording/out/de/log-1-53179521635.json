@@ -810,5 +810,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.62
+},
+"025c30d4": {
+"text": "Noch einmal lang ausatmen. Und wann immer du so weit bist, öffne die Augen.",
+"heard": "Noch einmal lang ausatmen und wann immer du so weit bist, öffne die Augen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.36
+},
+"743b2bd5": {
+"text": "Sag dir das. Ich habe schwere Dinge geschafft, und ich werde es wieder tun.",
+"heard": "Sag dir das. Ich habe schwere Dinge geschafft und ich werde es wieder tun.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.81
+},
+"f8ee0f38": {
+"text": "Geh in Gedanken ein Stück weiter. Merk, wie dein Mantel jetzt anders fällt.",
+"heard": "Geh in Gedanken ein Stück weiter.  Merk, wie dein Mantel jetzt anders fällt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.92
+},
+"58f6c1f4": {
+"text": "Wo spürst du ihn? In den Fingern? In der Brust? Wie ein Nach-vorne-Lehnen?",
+"heard": "Wo spürst du ihn? In den Fingern? In der Brust? Wie ein nach vorne lehnen?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.84
+},
+"92586c3f": {
+"text": "Fünf Meter. Das Licht ist blau, und ruhig. Lass deine Hände locker werden.",
+"heard": "Fünf Meter. Das Licht ist blau und ruhig. Lass deine Hände locker werden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.29
+},
+"cede6a42": {
+"text": "Dieser Moment ist nicht das, wovor du Angst hast. Dieser Moment ist ruhig.",
+"heard": "Dieser Moment ist nicht das, wovor du Angst hast.  Dieser Moment ist ruhig.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.41
 }
 }

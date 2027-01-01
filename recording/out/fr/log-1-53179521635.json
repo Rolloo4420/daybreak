@@ -376,5 +376,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.12
+},
+"4bb25fbd": {
+"text": "Bienvenue dans l'histoire pour dormir de ce soir, à bord d'un vaisseau paisible parmi les étoiles.",
+"heard": "Bienvenue dans l'histoire, pour dormir de ce soir à bord d'un vaisseau paisible parmi les étoiles.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.97
+},
+"ebf18147": {
+"text": "Cherche le son le plus lointain que tu puisses entendre. Va au-delà de la pièce, au-delà des murs.",
+"heard": "Cherche le son le plus lointain que tu puisses entendre.  Va au-delà de la pièce, au-delà des murs.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.24
+},
+"72af7cb9": {
+"text": "Que savais-tu il y a trois ans ? Que sais-tu faire maintenant, que tu ne savais pas faire alors ?",
+"heard": "Que savais-tu il y a trois ans ?  Que sais-tu faire maintenant que tu ne savais pas faire alors ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.07
+},
+"49e63cbc": {
+"text": "Dehors, la rue brille. Un homme passe en courant, un journal sur la tête. Et puis plus personne.",
+"heard": "Dehors, la rue brille, un homme passe en courant, un journal sur la tête, et puis plus personne.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.69
 }
 }

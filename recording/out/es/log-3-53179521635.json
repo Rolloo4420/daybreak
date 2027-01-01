@@ -425,5 +425,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.23
+},
+"ec56eabe": {
+"text": "Un consejo. Dale la vuelta al reloj. Saber la hora no te ayudará, y no te hace falta.",
+"heard": "Un consejo, dale la vuelta al reloj, saber la hora no te ayudará y no te hace falta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.08
+},
+"9df42dab": {
+"text": "Comparas toda tu vida con una sola foto de la suya. No ves sus tres de la madrugada.",
+"heard": "Comparas toda tu vida con una sola foto de la suya, no ves sus tres de la madrugada.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.28
+},
+"c1d2f052": {
+"text": "Es tu caja. Puedes abrirla cuando quieras. No escondemos nada. Solo guardamos cosas.",
+"heard": "Es tu caja, puedes abrirla cuando quieras, no escondemos nada, solo guardamos cosas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.93
+},
+"0d6ac3a4": {
+"text": "Ahora vamos a hacer el día muy pequeño. Olvídate de la noche. Olvídate de la tarde.",
+"heard": "Ahora vamos a hacer el día muy pequeño, olvídate de la noche, olvídate de la tarde.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.43
+},
+"94c689cb": {
+"text": "Deja que todo se asiente. Los pies en el suelo, las manos en reposo, la cara suave.",
+"heard": "Deja que todo se asiente, los pies en el suelo, las manos en reposo, la cara suave.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.15
+},
+"cfddb969": {
+"text": "Empieza por las manos. Cierra los dos puños. Aprieta. Siente cuánto trabajo cuesta.",
+"heard": "Empieza por las manos, cierra los dos puños, aprieta, siente cuánto trabajo cuesta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.5
+},
+"466b9906": {
+"text": "Aquí no hay noche, ni mañana. Solo hay esto. Calor, y oscuridad, y dejarse llevar.",
+"heard": "Aquí no hay noche ni mañana, solo hay esto, calor y oscuridad y dejarse llevar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.75
+},
+"8a935425": {
+"text": "Piensa en la última vez. ¿Dónde sentiste ese no? ¿En el estómago? ¿En la garganta?",
+"heard": "Piensa en la última vez, ¿dónde sentiste ese no?  En el estómago, en la garganta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.6
 }
 }

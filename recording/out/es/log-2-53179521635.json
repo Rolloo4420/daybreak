@@ -992,5 +992,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.25
+},
+"b5ccb461": {
+"text": "Empieza con una sola cosa, y dale toda tu atención.",
+"heard": "Empieza con una sola cosa y dale toda tu atención.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.9
+},
+"fa4d1233": {
+"text": "No le dirías, ríndete. Así que no te lo digas a ti.",
+"heard": "No le dirías, ríndete, así que no te lo digas a ti.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.84
+},
+"b7f77a7b": {
+"text": "Como al sostener una taza de té en una noche fría.",
+"heard": "¿Cómo al sostener una taza de té en una noche fría?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.43
+},
+"e29c0a0f": {
+"text": "No se pueden ver. Pero lo están pasando a la vez.",
+"heard": "No se pueden ver, pero lo están pasando a la vez.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.19
+},
+"07fa050d": {
+"text": "Déjalo junto a la puerta. El jueves seguirá ahí.",
+"heard": "Déjalo junto a la puerta, el jueves seguirá ahí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.41
+},
+"87e8b7b0": {
+"text": "Y suelta el aire, y dale un poco más de espacio.",
+"heard": "Y suelta el aire y dale un poco más de espacio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.41
+},
+"b68ea179": {
+"text": "La boca. Tantas palabras. Ni una más esta noche.",
+"heard": "La boca, tantas palabras, ni una más esta noche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.87
 }
 }

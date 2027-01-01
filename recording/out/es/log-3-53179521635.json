@@ -537,5 +537,75 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.33
+},
+"b5927e7b": {
+"text": "La estrella color miel se desliza, muy despacio, hacia el borde de la ventana.",
+"heard": "La estrella color miel se desliza muy despacio hacia el borde de la ventana.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.01
+},
+"11554b06": {
+"text": "Eso pasó de verdad. Sigue siendo tuyo. Puedes volver ahí siempre que quieras.",
+"heard": "Eso pasó de verdad, sigue siendo tuyo, puedes volver ahí siempre que quieras.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.21
+},
+"972327d7": {
+"text": "No hay ningún incendio. Lo que esté esperando puede esperar unos minutos más.",
+"heard": "No hay ningún incendio, lo que esté esperando puede esperar unos minutos más.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.79
+},
+"2a27e070": {
+"text": "No tienes que recogerlas. Están bien ahí hasta mañana. Solo míralas una vez.",
+"heard": "No tienes que recogerlas, están bien ahí hasta mañana, solo míralas una vez.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.11
+},
+"795dd650": {
+"text": "Has estado ahí para mucha gente. Esta noche, alguien va a estar ahí para ti.",
+"heard": "Has estado ahí para mucha gente.  Esta noche alguien va a estar ahí para ti.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.23
+},
+"d72854cb": {
+"text": "Dejas las botas junto a la puerta. Te dan unas zapatillas, forradas de lana.",
+"heard": "Dejas las botas junto a la puerta, te dan unas zapatillas forradas de lana.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.7
+},
+"4324f957": {
+"text": "Te doy la bienvenida a esta meditación guiada para los momentos de soledad.",
+"heard": "Te doy la bienvenida a esta meditación guiada para los momentos de soledad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.39
+},
+"fd3bc60a": {
+"text": "No hace falta que tengas ganas. No hace falta que sientas nada en especial.",
+"heard": "No hace falta que tengas ganas, no hace falta que sientas nada en especial.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.68
+},
+"66a1706c": {
+"text": "No hay sonido. No hay arriba, ni abajo. Ninguna dirección que debas tomar.",
+"heard": "No hay sonido, no hay arriba, ni abajo, ninguna dirección que debas tomar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.03
+},
+"1a29fc4d": {
+"text": "Te doy la bienvenida a esta meditación guiada para escuchar con atención.",
+"heard": "Te doy la bienvenida a esta meditación guiada para escuchar con atención.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.37
 }
 }

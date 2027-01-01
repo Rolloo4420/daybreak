@@ -26,5 +26,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 16.33
+},
+"bb1edce5": {
+"text": "Vous passez devant une forêt d'algues, hautes, et vertes, qui se balancent. De petits poissons d'argent y sont suspendus, comme des feuilles. Ils dorment à moitié.",
+"heard": "Vous passez devant une forêt d'algues haute et verte qui se balance.  De petits poissons d'argent y sont suspendus comme des feuilles.  Ils dorment à moitié.",
+"wrong": 0.031,
+"seed": 1,
+"sec": 14.06
+},
+"8b511f14": {
+"text": "Laisse-le passer encore une fois. Mais cette fois, regarde-le depuis le dernier rang d'un cinéma. Te voilà, là-haut sur l'écran, en train de faire de ton mieux.",
+"heard": "Laisse-le passer encore une fois.  Mais cette fois, regarde-le depuis le dernier rang d'un cinéma.  Te voilà, là-haut sur l'écran, en train de faire de ton mieux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 16.51
 }
 }

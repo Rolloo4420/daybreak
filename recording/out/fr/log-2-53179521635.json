@@ -425,5 +425,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.6
+},
+"c5a3da91": {
+"text": "Bienvenue dans l'histoire pour dormir de ce soir, dans une petite librairie, un soir de pluie.",
+"heard": "Bienvenue dans l'histoire, pour dormir de ce soir, dans une petite librairie, un soir de pluie.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.92
+},
+"2afc42db": {
+"text": "Pas besoin que ce soit bien rangé. Ça peut être, j'en ai assez. Ça peut être, je ne sais pas.",
+"heard": "Pas besoin que ce soit bien rangé.  Ça peut être, j'en ai assez.  Ça peut être, je ne sais pas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.19
+},
+"9370e44a": {
+"text": "Plein de gens sont réveillés en ce moment, à regarder leur plafond. Tu es en bonne compagnie.",
+"heard": "Pleins de gens sont réveillés en ce moment à regarder leur plafond.  Tu es en bonne compagnie.",
+"wrong": 0.014,
+"seed": 2,
+"sec": 10.64
 }
 }

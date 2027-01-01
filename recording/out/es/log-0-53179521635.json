@@ -264,5 +264,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.1
+},
+"76d389b8": {
+"text": "Tres círculos. Lejos, en la habitación, y justo aquí. Tu atención puede visitar cualquiera de ellos.",
+"heard": "Tres círculos, lejos, en la habitación, y justo aquí, tu atención puede visitar cualquiera de ellos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.66
+},
+"9cc7075f": {
+"text": "Elige tu rato de preocuparte. Mañana, después de comer, quizá. Díselo a la caja. Nos vemos entonces.",
+"heard": "Elige tu rato de preocuparte, mañana, después de comer quizá, díselo a la caja, nos vemos entonces.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.82
+},
+"ecdefe6b": {
+"text": "Espera un pensamiento. Cualquiera. Puede ser una preocupación. Puede ser, no lo estoy haciendo bien.",
+"heard": "Espera un pensamiento, cualquiera, puede ser una preocupación, puede ser, no lo estoy haciendo bien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.01
+},
+"e665cdd0": {
+"text": "Un consejo. Si algo te duele esta noche, dale las buenas noches con más suavidad, y sigue adelante.",
+"heard": "Un consejo, si algo te duele esta noche, dale las buenas noches con más suavidad y sigue adelante.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.51
+},
+"85fdc489": {
+"text": "Y entonces, las estrellas. Más de las que has visto nunca. Aquí arriba no parpadean. Solo brillan.",
+"heard": "Y entonces, las estrellas, más de las que has visto nunca, aquí arriba no parpadean, solo brillan.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.72
+},
+"488fa5f9": {
+"text": "Dentro de un momento esto se acaba, e irás directamente ahí. No después de un café. Directamente.",
+"heard": "Dentro de un momento esto se acaba e irás directamente ahí, no después de un café, directamente.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.3
+},
+"fa91fc9d": {
+"text": "Así que déjame preguntarte otra cosa. ¿Cómo quieres sentirte hoy, a eso de las diez de la mañana?",
+"heard": "Así que déjame preguntarte otra cosa, ¿cómo quieres sentirte hoy a eso de las 10 de la mañana?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.07
+},
+"67d36c58": {
+"text": "Un consejo. Deja el teléfono boca abajo hasta que terminemos. Todo lo que hay en él seguirá ahí.",
+"heard": "Un consejo, deja el teléfono boca abajo hasta que terminemos.  Todo lo que hay en él seguirá ahí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.05
 }
 }

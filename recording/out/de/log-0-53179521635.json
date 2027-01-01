@@ -26,5 +26,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.89
+},
+"d09011be": {
+"text": "In der Mitte des Raums steht das Teleskop. Es ist alt, aus Messing, und so lang wie ein Ruderboot. Es dreht sich so leicht, dass du es mit einem Finger bewegen könntest.",
+"heard": "In der Mitte des Raums steht das Teleskop.  Es ist alt, aus Messing und so lang wie ein Ruderboot.  Es dreht sich so leicht, dass du es mit einem Finger bewegen könntest.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.68
+},
+"d5f8ffb6": {
+"text": "Das ist in Ordnung. Wir schieben Dinge nicht auf, weil wir faul sind. Wir schieben sie auf, weil sie sich schlecht anfühlen. Also kümmern wir uns zuerst um das Gefühl.",
+"heard": "Das ist in Ordnung.  Wir schieben Dinge nicht auf, weil wir faul sind.  Wir schieben sie auf, weil sie sich schlecht anfühlen.  Also kümmern wir uns zuerst um das Gefühl.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.14
 }
 }

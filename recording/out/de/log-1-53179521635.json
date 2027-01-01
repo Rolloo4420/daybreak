@@ -985,5 +985,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.57
+},
+"c3ea35e4": {
+"text": "Atme jetzt durch den Mund aus, als würdest du auf ein Feuer pusten.",
+"heard": "Atme jetzt durch den Mund aus, als würdest du auf ein Feuer pusten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.99
+},
+"3aaf2a9a": {
+"text": "Sag dir das. Ich kann langsamer werden, wann immer ich es brauche.",
+"heard": "Sag dir das. Ich kann langsamer werden, wann immer ich es brauche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.98
+},
+"fc5e9eea": {
+"text": "Du kannst diesen Menschen lieb haben, und es trotzdem zurückgeben.",
+"heard": "Du kannst diesen Menschen liebhaben und es trotzdem zurückgeben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.4
+},
+"68238702": {
+"text": "Und wenn du bis morgen warten würdest, was würdest du dann sagen?",
+"heard": "Und wenn du bis morgen warten würdest, was würdest du dann sagen?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.03
+},
+"8801dacb": {
+"text": "Heute Nacht gehst du nicht mehr weiter, sagt er. Der Weg schläft.",
+"heard": "Heute Nacht gehst du nicht mehr weiter, sagt er.  Der Weg schläft.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.84
+},
+"cac01d6a": {
+"text": "Mein rechter Arm ist schwer. Als wäre er mit warmem Sand gefüllt.",
+"heard": "Mein rechter Arm ist schwer, als wäre er mit warmem Sand gefüllt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.91
+},
+"0b9fcb7a": {
+"text": "Wie würdest du es sagen, wenn dieser Mensch direkt vor dir säße?",
+"heard": "Wie würdest du es sagen, wenn dieser Mensch direkt vor dir säße?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.17
 }
 }

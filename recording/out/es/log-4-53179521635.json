@@ -54,5 +54,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.13
+},
+"d5f8ffb6": {
+"text": "Está bien. No dejamos las cosas para luego por pereza. Las dejamos porque nos hacen sentir mal. Así que cuidemos primero lo que sientes.",
+"heard": "Está bien, no dejamos las cosas para luego por pereza.  Las dejamos porque nos hacen sentir mal.  Así que cuidemos primero lo que sientes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.33
+},
+"30f69f6f": {
+"text": "Un consejo. Si puedes, ponte unos minutos cerca de una ventana esta mañana. La luz del día ayuda a tu cuerpo a saber que ya es de día.",
+"heard": "Un consejo, si puedes, ponte unos minutos cerca de una ventana esta mañana.  La luz del día ayuda a tu cuerpo a saber que ya es de día.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.09
+},
+"4657b314": {
+"text": "Un consejo. Elige mañana un rato para preocuparte. Con diez minutos sobra. Cuando una preocupación llegue antes, dile cuándo volver.",
+"heard": "Un consejo, elige mañana un rato para preocuparte, con 10 minutos sobra, cuando una preocupación  llegue antes, dile cuándo volver.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.97
+},
+"46c81b51": {
+"text": "Puede que la mano se te quiera ir hacia la pantalla. Solo siéntelo. Es una costumbre, que llama a la puerta. No tienes que abrir.",
+"heard": "Puede que la mano se te quiera ir hacia la pantalla, solo siéntelo.  Es una costumbre que llama a la puerta, no tienes que abrir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.53
 }
 }

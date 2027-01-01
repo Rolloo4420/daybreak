@@ -810,5 +810,89 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.05
+},
+"e8e09bf6": {
+"text": "¿En qué parte del cuerpo sientes ahora un poco más de espacio?",
+"heard": "¿En qué parte del cuerpo sientes ahora un poco más de espacio?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.14
+},
+"6b285f47": {
+"text": "Vuelve al asiento, a los pies, y a los sonidos que te rodean.",
+"heard": "Vuelve al asiento, a los pies y a los sonidos que te rodean.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.97
+},
+"d8a0f7d0": {
+"text": "Si ya duele, ve más despacio. Suelta el aire. Tenemos tiempo.",
+"heard": "Si ya duele, ve más despacio, suelta el aire, tenemos tiempo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.05
+},
+"64e93d66": {
+"text": "Inspira, y sube los hombros hasta las orejas. Mantenlos ahí.",
+"heard": "Inspira y sube los hombros hasta las orejas. Mántenlos ahí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.24
+},
+"9c6a063b": {
+"text": "Cuando tomes el teléfono, que sea porque tú lo has decidido.",
+"heard": "Cuando tomes el teléfono, que sea porque tú lo has decidido.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.87
+},
+"176caa9b": {
+"text": "Más alto. Las luces se juntan, como un puñado de purpurina.",
+"heard": "Más alto, las luces se juntan como un puñado de purpurina.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.3
+},
+"76900be1": {
+"text": "Cuando te llegue una palabra, sostenla mientras tomas aire.",
+"heard": "Cuando te llegue una palabra, sóstenla mientras tomas aire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.71
+},
+"215a10da": {
+"text": "Aquello que te tenía en un atasco es más pequeño que esto.",
+"heard": "Aquello que te tenía en un atasco es más pequeño que esto.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.83
+},
+"8bbf9469": {
+"text": "Deséale lo mismo. Espero que hoy sea un día fácil para ti.",
+"heard": "Deseale lo mismo. Espero que hoy sea un día fácil para ti.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.16
+},
+"d18e09c6": {
+"text": "Y cuando te apetezca, deja que los ojos se abran a la luz.",
+"heard": "Y cuando te apetezca, deja que los ojos se abran a la luz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.86
+},
+"2702d9b2": {
+"text": "Empieza por lo pequeño. ¿Te levantaste cuando no querías?",
+"heard": "Empieza por lo pequeño, te levantaste cuando no querías.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.86
+},
+"58ec0b71": {
+"text": "¿Cuándo lo harás? No, algún día. Dale un día, y una hora.",
+"heard": "¿Cuándo lo harás? No algún día. Dale un día y una hora.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.04
 }
 }

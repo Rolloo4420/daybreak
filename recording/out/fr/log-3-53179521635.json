@@ -187,5 +187,26 @@
 "wrong": 0.021,
 "seed": 1,
 "sec": 13.03
+},
+"d8c6c074": {
+"text": "Cette personne aussi s'est réveillée ce matin. Elle aimerait que tout se passe bien. J'espère que ta journée sera facile.",
+"heard": "Cette personne aussi s'est réveillée ce matin.  Elle aimerait que tout se passe bien.  J'espère que ta journée sera facile.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.16
+},
+"8aefa142": {
+"text": "Imagine le milieu de la journée. Un peu de fatigue, un peu trop à faire. Et tu te souviens d'eux. Qu'est-ce qui change ?",
+"heard": "Imagine le milieu de la journée, un peu de fatigue, un peu trop à faire, et tu te souviens d'eux ? Qu'est-ce qui change ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.9
+},
+"9cc7075f": {
+"text": "Choisis ton moment pour les soucis. Demain, après le déjeuner, peut-être. Dis-le à la boîte. On se voit à ce moment-là.",
+"heard": "Choisis ton moment pour les soucis.  Demain, après le déjeuner, peut-être.  Dis-le à la boîte.  On se voit à ce moment-là.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.49
 }
 }

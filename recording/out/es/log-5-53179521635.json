@@ -180,5 +180,40 @@
 "wrong": 0.105,
 "seed": 1,
 "sec": 7.69
+},
+"5df80aed": {
+"text": "Si te preguntara qué hiciste mal esta semana, seguramente me lo dirías enseguida. Casi todo el mundo podría.",
+"heard": "Si te preguntara qué hiciste mal esta semana, seguramente me lo dirías enseguida.  Casi todo el mundo podría.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.93
+},
+"890209f0": {
+"text": "Tal vez en calma. Tal vez con energía. Tal vez solo con un poco menos de prisa que ayer. Elige una palabra.",
+"heard": "Tal vez en calma, tal vez con energía, tal vez solo con un poco menos de prisa que ayer, elige una palabra.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.58
+},
+"79bb3e81": {
+"text": "Fíjate en lo que hace el miedo en tu cuerpo. Tira de ti hacia atrás, un poco. Lo hace con buena intención.",
+"heard": "Fíjate en lo que hace el miedo en tu cuerpo, tira de ti hacia atrás, un poco, lo hace con buena intención.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.57
+},
+"8e57fe68": {
+"text": "Así duermen las ballenas, ¿sabes? No se paran. Solo se dejan llevar, y dejan que sueñe la mitad de ellas.",
+"heard": "Así duermen las ballenas, ¿sabes? No se paran, solo se dejan llevar y dejan que sueñe la mitad de ellas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.84
+},
+"f7731132": {
+"text": "Deja ahora que se enciendan las luces. La película ha terminado. Puedes dejarla puesta en una sala vacía.",
+"heard": "Deja ahora que se enciendan las luces, la película ha terminado, puedes dejarla puesta en una sala vacía.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.63
 }
 }

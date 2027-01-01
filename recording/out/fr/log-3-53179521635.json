@@ -5,5 +5,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 18.31
+},
+"c67357f8": {
+"text": "C'est une maison de thé. Elle est là depuis trois cents ans, pour toute personne qui passe. Le toit est couvert de neige épaisse, et la fumée monte tout droit de la cheminée.",
+"heard": "C'est une maison de thé.  Elle est là depuis trois cents ans, pour toute personne qui passe.  Le toit est couvert de neige épaisse, et la fumée monte tout droit de la cheminée.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.95
+},
+"140ddf74": {
+"text": "Tu suffisais avant d'avoir accompli quoi que ce soit. Quand tu étais bébé, endormi dans les bras de quelqu'un, personne ne demandait ce que tu avais fait de ta journée.",
+"heard": "Tu suffisais avant d'avoir accompli quoi que ce soit.  Quand tu étais bébé, endormi dans les bras de quelqu'un,  personne ne demandait ce que tu avais fait de ta journée.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.31
 }
 }

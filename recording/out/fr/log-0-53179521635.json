@@ -348,5 +348,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.66
+},
+"fe8c6508": {
+"text": "Il y a un peu de cette lumière en toi maintenant. Tu peux en offrir aujourd'hui. Elle ne s'épuise pas.",
+"heard": "Il y a un peu de cette lumière en toi maintenant.  Tu peux en offrir aujourd'hui.  Elle ne s'épuise pas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.98
+},
+"e9b518c6": {
+"text": "Quoi que ce soit, ça a du sens. Tu peux être en colère, et choisir quand même ce que tu fais ensuite.",
+"heard": "Quoi que ce soit, ça a du sens.  Tu peux être en colère et choisir quand même ce que tu fais ensuite.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.64
+},
+"691fb1d5": {
+"text": "Quel est le premier souci qui arrive ? Donne-lui un nom court. L'argent. L'examen. Ce qu'elle a dit.",
+"heard": "Quel est le premier souci qui arrive ?  Donne-lui un nom court.  L'argent.  L'examen.  Ce qu'elle a dit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.4
 }
 }

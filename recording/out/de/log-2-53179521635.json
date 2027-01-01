@@ -236,5 +236,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.17
+},
+"3da5e7bb": {
+"text": "Vielleicht versuchst du es noch einmal an dieser Tür. Vielleicht an einer anderen. Das musst du nicht heute entscheiden.",
+"heard": "Vielleicht versuchst du es noch einmal an dieser Tür, vielleicht an einer anderen, das musst du nicht heute entscheiden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.63
+},
+"7a29112f": {
+"text": "Ein schwerer Morgen heißt nicht, dass du faul bist. Körper und Kopf haben ihr eigenes Wetter, und das hier gehört dazu.",
+"heard": "Ein schwerer Morgen heißt nicht, dass du faul bist.  Körper und Kopf haben ihr eigenes Wetter.  Und das hier gehört dazu.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.71
+},
+"583d7628": {
+"text": "Denn du bist schon früher klargekommen. Denk an etwas, vor dem dir einmal gegraut hat, und das jetzt hinter dir liegt.",
+"heard": "Denn du bist schon früher klargekommen, denk an etwas, vor dem dir einmal gegraut hat und das jetzt hinter dir liegt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.17
+},
+"5af3e323": {
+"text": "Die Stimme des Schiffs meldet sich, ganz leise. Es ist eine schöne Stimme, wie von jemandem, der einem Kind vorliest.",
+"heard": "Die Stimme des Schiffs meldet sich, ganz leise.  Es ist eine schöne Stimme, wie von jemandem, der einem Kind vorliest.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.97
 }
 }

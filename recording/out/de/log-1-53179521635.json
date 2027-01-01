@@ -516,5 +516,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.69
+},
+"ab23da70": {
+"text": "Du siehst die besten Momente der anderen, und alles, was bei dir hinter den Kulissen passiert.",
+"heard": "Du siehst die besten Momente der anderen und alles, was bei dir hinter den Kulissen passiert.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.68
+},
+"53c1cfb9": {
+"text": "Jetzt halten die Sterne Wache. Das können sie gut. Sie machen es schon seit sehr langer Zeit.",
+"heard": "Jetzt halten die Sterne Wache.  Das können sie gut.  Sie machen es schon seit sehr langer Zeit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.69
+},
+"a16bbd99": {
+"text": "Leg eine Hand auf deine Brust. Spür, wie da drin etwas schlägt, und dir Gesellschaft leistet.",
+"heard": "Leg eine Hand auf deine Brust, spür, wie da drin etwas schlägt und dir Gesellschaft leistet.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.22
+},
+"f7731132": {
+"text": "Lass jetzt die Lichter angehen. Der Film ist aus. Er darf vor einem leeren Saal weiterlaufen.",
+"heard": "Lass jetzt die Lichter angehen.  Der Film ist aus.  Er darf vor einem leeren Saal weiterlaufen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.83
+},
+"9085f94e": {
+"text": "Dein Kopf führt genau Buch über deine Fehler. Machen wir uns ein paar Notizen über den Rest.",
+"heard": "Dein Kopf führt genau Buch über deine Fehler.  Machen wir uns ein paar Notizen über den Rest.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.93
 }
 }

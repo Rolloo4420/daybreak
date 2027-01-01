@@ -327,5 +327,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.12
+},
+"3bc915ed": {
+"text": "Un consejo. Aprieta más o menos a la mitad de tu fuerza. Y sáltate cualquier parte que duela.",
+"heard": "Un consejo, aprieta más o menos a la mitad de tu fuerza y sáltate cualquier parte que duela.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.93
+},
+"fdce68d4": {
+"text": "Llevas algo encima desde hace una hora. Vamos a sacudirlo, como un perro se sacude la lluvia.",
+"heard": "Llevas algo encima desde hace una hora, vamos a sacudirlo, como un perro se sacude la lluvia.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.81
+},
+"3da5e7bb": {
+"text": "Quizá pruebes otra vez esa puerta. Quizá pruebes otra distinta. No tienes que decidirlo hoy.",
+"heard": "Quizá pruebes otra vez esa puerta, quizá pruebes otra distinta.  No tienes que decidirlo hoy.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.76
+},
+"3c794e41": {
+"text": "El sol toca el borde del desierto. Y se desliza por detrás, como una moneda en un bolsillo.",
+"heard": "El sol toca el borde del desierto y se desliza por detrás como una moneda en un bolsillo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.14
 }
 }

@@ -47,5 +47,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.05
+},
+"0bacb085": {
+"text": "¿Cómo sería un centímetro? No, cambiar de profesión. Quizá, mirar un curso. No, arreglarlo todo con mi hermano. Quizá, mandarle una foto.",
+"heard": "¿Cómo sería un centímetro?  No, cambiar de profesión.  Quizá mirar un curso.  No, arreglarlo todo con mi hermano.  Quizá mandarle una foto.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.11
+},
+"4ac8b32e": {
+"text": "Es casi la misma sensación que en lo alto de una montaña rusa. O que el minuto antes de que alguien a quien quieres entre por la puerta.",
+"heard": "Es casi la misma sensación que en lo alto de una montaña rusa  o que el minuto antes de que alguien a quien quieres entre por la puerta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.5
+},
+"5614386b": {
+"text": "No es un camino difícil. Tus botas son buenas, y tu abrigo es grueso. Lo único que se oye es la nieve, que cruje un poco bajo tus pies.",
+"heard": "No es un camino difícil, tus botas son buenas y tu abrigo es grueso.  Lo único que se oye es la nieve que cruje un poco bajo tus pies.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.51
 }
 }

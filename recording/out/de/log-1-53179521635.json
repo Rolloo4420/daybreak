@@ -208,5 +208,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.75
+},
+"1b15c2cc": {
+"text": "Jetzt sieht man Lampen, in den Dörfern. Klein und gelb. Jemand brät Zwiebeln. Jemand lacht. Alles zieht vorbei, ganz sanft.",
+"heard": "Jetzt sieht man Lampen in den Dörfern, klein und gelb.  Jemand britt Zwiebeln, jemand lacht.  Alles zieht vorbei, ganz sanft.",
+"wrong": 0.021,
+"seed": 1,
+"sec": 14.73
+},
+"07fbee11": {
+"text": "Dafür gibt es keinen richtigen Weg. An manchen Tagen ist es eine Welle, und an manchen nur die Ebbe, die sich zurückzieht.",
+"heard": "Dafür gibt es keinen richtigen Weg.  An manchen Tagen ist es eine Welle und an manchen nur die Ebbe, die sich zurückzieht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.49
+},
+"207dc1a7": {
+"text": "Vielleicht zählst du die Stunden, die dir noch bleiben. Legen wir diese Rechnung weg. Du musst sie nicht zu Ende rechnen.",
+"heard": "Vielleicht zählst du die Stunden, die dir noch bleiben.  Legen wir diese Rechnung weg.  Du musst sie nicht zu Ende rechnen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.43
+},
+"6f6578a7": {
+"text": "Hast du etwas gegessen? Hast du eine Tasse abgewaschen? So etwas hält ein Leben am Laufen, und niemand klatscht je dafür.",
+"heard": "Hast du etwas gegessen? Hast du eine Tasse abgewaschen?  So etwas hält ein Leben am Laufen und niemand klatscht je dafür.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.19
 }
 }

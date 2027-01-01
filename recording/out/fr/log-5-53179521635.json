@@ -460,5 +460,12 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.64
+},
+"488fa5f9": {
+"text": "Dans un instant, ce sera fini, et tu iras tout droit là-bas. Pas après un café. Tout droit.",
+"heard": "Dans un instant, ce sera fini.  Et tu iras tout droit là-bas.  Pas après un café.  Tout droit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.66
 }
 }

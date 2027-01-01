@@ -320,5 +320,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.05
+},
+"bfbee5f6": {
+"text": "Con el trabajo puede ser igual. Una cosa en el centro. Lo demás puede estar ahí, en los bordes.",
+"heard": "Con el trabajo puede ser igual, una cosa en el centro, lo demás puede estar ahí, en los bordes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.92
+},
+"e605d630": {
+"text": "Abajo, la dueña echa otro leño a la estufa. Oyes la puertecita de hierro chirriar, y cerrarse.",
+"heard": "¡Abajo! La dueña echa otro leño a la estufa.  ¡Oyes la puertecita de hierro chirriar y cerrarse!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.39
+},
+"d2d8d732": {
+"text": "Ponte una manta por encima, si tienes una cerca. Abraza un cojín. No es cosa de niños. Ayuda.",
+"heard": "Ponte una manta por encima, si tienes una cerca, abraza un cojín, no es cosa de niños, ¡ayuda!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.7
+},
+"350b413e": {
+"text": "Fíjate en lo que se ha calmado, aunque sea un poco. Quizá los hombros. Quizá la respiración.",
+"heard": "Fíjate en lo que sea calmado, aunque sea un poco, quizá los hombros, quizá la respiración.",
+"wrong": 0.014,
+"seed": 1,
+"sec": 5.76
+},
+"207dc1a7": {
+"text": "Quizá estés contando las horas que te quedan. Dejemos esa cuenta. No tienes que terminarla.",
+"heard": "Quizá estés contando las horas que te quedan.  Dejemos esa cuenta, no tienes que terminarla.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.61
+},
+"afec389e": {
+"text": "Delante hay un sillón viejo. Nadie recuerda quién lo puso ahí. Te sientas, y toma tu forma.",
+"heard": "Delante hay un sillón viejo, nadie recuerda quién lo puso ahí.  Te sientas y toma tu forma.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.21
+},
+"3b12bb0b": {
+"text": "Su luz cruza el agua en línea recta, y te toca los pies. Siente cómo se calientan un poco.",
+"heard": "Su luz cruza el agua en línea recta y te toca los pies.  Siente cómo se calientan un poco.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.65
+},
+"b2d24da8": {
+"text": "Ahora mírate haciéndolo. Los nervios siguen ahí. Lo haces igual. Tarda menos de un minuto.",
+"heard": "Ahora mírate haciéndolo, los nervios siguen ahí, lo haces igual, tarda menos de un minuto.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.91
 }
 }

@@ -341,5 +341,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.68
+},
+"c3082eb4": {
+"text": "Et qu'est-ce qui n'en dépendait pas ? Leur budget. Leur humeur. Leur calendrier. Pose cette partie-là.",
+"heard": "Et qu'est-ce qui n'en dépendait pas ?  Leur budget, leur humeur, leur calendrier.  Pause cette partie-là.",
+"wrong": 0.026,
+"seed": 1,
+"sec": 11.36
+},
+"c452dab4": {
+"text": "Tes mains. Pense à tout ce qu'elles ont fait aujourd'hui. Elles ont porté, tapé, lavé, et fait signe.",
+"heard": "Tes mains, pensent à tout ce qu'elles ont fait aujourd'hui.  Elles ont porté, tapé, lavé et fait signe.",
+"wrong": 0.026,
+"seed": 1,
+"sec": 12.46
+},
+"4fb08f5e": {
+"text": "Un petit conseil. Tu n'as pas à finir maintenant. Tu as juste à commencer, et à rester cinq minutes.",
+"heard": "Un petit conseil, tu n'as pas à finir maintenant, tu as juste à commencer et à rester cinq minutes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.89
 }
 }

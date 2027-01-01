@@ -33,5 +33,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.95
+},
+"5e0f78b9": {
+"text": "La tienda es mucho más grande de lo que parece desde la calle. Las estanterías siguen, y siguen, y se apoyan unas en otras como viejas amigas.",
+"heard": "La tienda es mucho más grande de lo que parece desde la calle.  Las estanterías siguen y siguen y se apoyan unas en otras como viejas amigas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.56
+},
+"9b246598": {
+"text": "Hay un zorro ahí fuera. Cruza el jardín, con mucho cuidado. Se para, y mira la ventana. Y luego sigue, dejando huellas pequeñas y redondas.",
+"heard": "Hay un zorro ahí fuera, cruza el jardín con mucho cuidado, se para y mira la ventana y luego sigue dejando huellas pequeñas y redondas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.09
+},
+"84998cc2": {
+"text": "Primero, la luna. Ves la sombra de sus montañas. Parece tan cerca que podrías tocar el polvo. Allí no hay nadie. El silencio es perfecto.",
+"heard": "Primero, la luna, ves la sombra de sus montañas, parece tan cerca que podrías tocar el polvo, allí no hay nadie, el silencio es perfecto.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.29
+},
+"a64051fc": {
+"text": "Piensa ahora en la persona, o las personas, que te van a escuchar. Mira sus caras. Tienen sus propios nervios, y sus propios días malos.",
+"heard": "Piensa ahora en la persona o las personas que te van a escuchar.  Mira sus caras, tienen sus propios nervios y sus propios días malos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.07
+},
+"0a606409": {
+"text": "No hay una ciudad en cien kilómetros. No hay coches. No hay teléfonos. El silencio es tan grande, que puedes oír tus propias pestañas.",
+"heard": "No hay una ciudad en 100 kilómetros, no hay coches, no hay teléfonos.  El silencio es tan grande que puedes oír tus propias pestañas.",
+"wrong": 0.038,
+"seed": 1,
+"sec": 8.26
 }
 }

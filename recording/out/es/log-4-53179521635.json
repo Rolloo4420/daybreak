@@ -467,5 +467,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.71
+},
+"50d50579": {
+"text": "Te doy la bienvenida a esta meditación guiada para los pensamientos que preocupan.",
+"heard": "Te doy la bienvenida a esta meditación guiada para los pensamientos que preocupan.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.71
+},
+"a354fd96": {
+"text": "No tienes que creértelo del todo. Solo pruébatelo, como una chaqueta. Qué emoción.",
+"heard": "No tienes que creértelo del todo, solo pruébatelo como una chaqueta. ¡Qué emoción!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.51
+},
+"65713ec2": {
+"text": "Pasas otra página. La colina, al anochecer. Hay una luz encendida, en una granja.",
+"heard": "Pasas otra página, la colina, al anochecer, hay una luz encendida en una granja.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.22
+},
+"d4d6e1c9": {
+"text": "Elige una de esas cosas. Vamos a mirarla de verdad. ¿Dónde estabas? ¿Qué hiciste?",
+"heard": "Elige una de esas cosas. Vamos a mirarla de verdad. ¿Dónde estabas? ¿Qué hiciste?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.42
+},
+"53079c05": {
+"text": "Vierte el agua. Bate el té, despacio, con un sonido como de cepillar terciopelo.",
+"heard": "Vierte el agua, bate el té, despacio, con un sonido como de cepillar terciopelo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.6
+},
+"d899357c": {
+"text": "Te doy la bienvenida a esta meditación guiada sobre la amabilidad por la mañana.",
+"heard": "Te doy la bienvenida a esta meditación guiada sobre la amabilidad por la mañana.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.67
+},
+"2f007077": {
+"text": "Te doy la bienvenida a esta meditación guiada sobre pasos pequeños y valientes.",
+"heard": "Te doy la bienvenida a esta meditación guiada sobre pasos pequeños y valientes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.87
 }
 }

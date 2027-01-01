@@ -586,5 +586,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.96
+},
+"a28da84e": {
+"text": "Lass jetzt diese erste Tür zugehen. Vielleicht hörst du sogar, wie sie ins Schloss fällt.",
+"heard": "Lass jetzt diese erste Tür zugehen.  Vielleicht hörst du sogar, wie sie ins Schloss fällt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.25
+},
+"278425a6": {
+"text": "Wenn du jetzt sofort sprechen würdest, was würdest du sagen? Hör es, nur in deinem Kopf.",
+"heard": "Wenn du jetzt sofort sprechen würdest, was würdest du sagen?  Hör es nur in deinem Kopf.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.91
+},
+"7e1436bd": {
+"text": "Mach so weiter. Wenn dich ein Gedanke ein bisschen weckt, fang einfach wieder an. Hinab.",
+"heard": "Mach so weiter.  Wenn dich ein Gedanke ein bisschen weckt, fang einfach wieder an.  Hinab.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.64
+},
+"2084123d": {
+"text": "Diese Hand hat viel für dich getan. Streich mit dem Daumen langsam über den Handrücken.",
+"heard": "Diese Hand hat viel für dich getan.  Streich mit dem Daumen langsam über den Handrücken.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.97
+},
+"b96af710": {
+"text": "Jetzt die Arme. Beug die Ellbogen, und spann alles an, bis hinauf zur Schulter. Halten.",
+"heard": "Jetzt die Arme.  Beug die Ellbogen und spann alles an bis hinauf zur Schulter.  Halten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.61
 }
 }

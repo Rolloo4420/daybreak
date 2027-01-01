@@ -1503,5 +1503,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.27
+},
+"5a3fb938": {
+"text": "Estrellas.",
+"heard": "¡Estrellas!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.2
+},
+"30d189db": {
+"text": "Silencio.",
+"heard": "¡Silencio!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.17
+},
+"c2d73b4a": {
+"text": "Un botón.",
+"heard": "Un botón.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.24
+},
+"9536b18b": {
+"text": "Aprieta.",
+"heard": "¡Aprieta!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.27
+},
+"590b994a": {
+"text": "Pesado.",
+"heard": "¡Pesado!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.08
+},
+"38591a81": {
+"text": "Abajo.",
+"heard": "¡Abajo!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.08
+},
+"f26a0ebd": {
+"text": "Y ahh.",
+"heard": "¡Ya!",
+"wrong": 0.5,
+"seed": 1,
+"sec": 0.9
 }
 }

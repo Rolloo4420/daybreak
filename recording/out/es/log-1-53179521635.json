@@ -180,5 +180,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.05
+},
+"d271fdbc": {
+"text": "Dite la verdad sobre ello. Es aburrido. O, es difícil. O, me da miedo hacerlo mal. Lo que sea verdad para ti.",
+"heard": "Dite la verdad sobre ello.  ¿Es aburrido o es difícil o me da miedo hacerlo mal?  Lo que sea verdad para ti.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.73
+},
+"7b241fb2": {
+"text": "Dentro de un momento, pondremos tus pensamientos encima. No para tirarlos. Solo para verlos desde la orilla.",
+"heard": "Dentro de un momento pondremos tus pensamientos encima, no para tirarlos, solo para verlos desde la orilla.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.93
+},
+"c1cf7426": {
+"text": "Un consejo. No tienes que discutir con una preocupación. Puedes dejar que pase flotando, aunque haga ruido.",
+"heard": "Un consejo, no tienes que discutir con una preocupación, puedes dejar que pase flotando, aunque haga ruido.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.05
 }
 }

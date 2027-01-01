@@ -19,5 +19,12 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.09
+},
+"c67357f8": {
+"text": "Es una casa de té. Lleva aquí trescientos años, para quien pase por el camino. El tejado está cubierto de nieve, y de la chimenea sale humo, muy recto.",
+"heard": "Es una casa de té, lleva aquí 300 años para quien pase por el camino.  El tejado está cubierto de nieve y de la chimenea sale humo muy recto.",
+"wrong": 0.094,
+"seed": 1,
+"sec": 10.04
 }
 }

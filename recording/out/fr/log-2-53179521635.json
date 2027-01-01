@@ -558,5 +558,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.57
+},
+"0d6ac3a4": {
+"text": "Maintenant, rendons la journée toute petite. Oublie ce soir. Oublie cet après-midi.",
+"heard": "Maintenant, rendons la journée toute petite, oublie ce soir, oublie cet après-midi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.72
+},
+"c5dcc5bf": {
+"text": "Bienvenue dans l'histoire pour dormir de ce soir, sur un petit voilier, sur le Nil.",
+"heard": "Bienvenue dans l'histoire pour dormir de ce soir sur un petit voilier sur le Nil.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.91
+},
+"8a935425": {
+"text": "Pense à la dernière fois. Où as-tu senti ce non ? Dans le ventre ? Dans la gorge ?",
+"heard": "Pense à la dernière fois.  Où as-tu senti ce nom ?  Dans le ventre ?  Dans la gorge ?",
+"wrong": 0.017,
+"seed": 1,
+"sec": 9.3
+},
+"109850d3": {
+"text": "Dis-le encore une fois, avec un peu moins d'excuses dans la voix. Pas cette fois.",
+"heard": "Dislai encore une fois, avec un peu moins d'excuses dans la voix, pas cette fois.",
+"wrong": 0.032,
+"seed": 1,
+"sec": 8.55
+},
+"6eaf2d66": {
+"text": "De quoi as-tu besoin ce soir ? De manger, de calme, de compagnie, ou de ton lit ?",
+"heard": "De quoi as-tu besoin ce soir?  De manger, de calme, de compagnie ou de ton lit?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.01
 }
 }

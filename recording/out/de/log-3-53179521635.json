@@ -530,5 +530,12 @@
 "wrong": 0.027,
 "seed": 1,
 "sec": 9.93
+},
+"c5dd9eaa": {
+"text": "Ein Tipp. Du brauchst keine lange Ausrede. Das passt für mich nicht, das ist ein ganzer Satz.",
+"heard": "Ein Tipp. Du brauchst keine lange Ausrede.  Das passt für mich nicht.  Das ist ein ganzer Satz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.48
 }
 }

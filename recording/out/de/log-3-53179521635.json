@@ -194,5 +194,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.85
+},
+"0a660779": {
+"text": "Denk an jemanden, den du bewunderst. Dahinter liegt eine lange Reihe geschlossener Türen. Sie steht nur nicht auf dem Plakat.",
+"heard": "Denk an jemanden, den du bewunderst.  Dahinter liegt eine lange Reihe geschlossener Türen.  Sie steht nur nicht auf dem Plakat.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.04
+},
+"c369dd5a": {
+"text": "Hör dir jetzt die Geschichte an, die dein Kopf erzählt. Heißt sie, das hat nicht geklappt? Oder heißt sie, ich tauge nichts?",
+"heard": "Hör dir jetzt die Geschichte an, die dein Kopf erzählt.  Heißt sie, das hat nicht geklappt?  Oder heißt sie, ich tauge nichts?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.79
 }
 }

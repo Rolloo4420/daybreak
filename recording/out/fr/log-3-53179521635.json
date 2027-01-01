@@ -19,5 +19,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 14.31
+},
+"8b529d5e": {
+"text": "La libraire monte, et baisse la lampe, jusqu'à ce qu'il ne reste qu'un petit cercle doré. Elle prend le livre de tes mains, et y glisse un ruban, pour garder ta page.",
+"heard": "La libraire monte et baisse la lampe jusqu'à ce qu'il ne reste qu'un petit cercle doré.  Elle prend le livre de tes mains et y glisse un ruban pour garder ta page.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 17.84
+},
+"a4c58fb9": {
+"text": "Et quand vient la nuit, la mer se met à briller. De minuscules lumières. Vertes, et bleues. À chaque mouvement de sa queue, elle laisse une traînée d'étincelles.",
+"heard": "Et quand vient la nuit, la mer se met à prier, de minuscules lumières, vertes et bleues.  À chaque mouvement de sa queue, elle laisse une traînée d'étincelles.",
+"wrong": 0.024,
+"seed": 1,
+"sec": 15.76
 }
 }

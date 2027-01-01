@@ -327,5 +327,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.77
+},
+"315c8c89": {
+"text": "Piensas un poco en casa. Sin tristeza. Solo su forma. Una calle. Un árbol. Una luz encendida.",
+"heard": "Piensas un poco en casa, sin tristeza, solo su forma, una calle, un árbol, una luz encendida.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.94
+},
+"f3a4cdf2": {
+"text": "Un consejo. Si una cuenta siempre te hace sentir menos, silénciala un mes, y mira qué cambia.",
+"heard": "Un consejo, si una cuenta siempre te hace sentir menos, silénciala un mes y mira que cambia.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.3
+},
+"39b1ba70": {
+"text": "Siéntate hacia el borde de la silla, o en el borde de la cama, con los dos pies en el suelo.",
+"heard": "Siéntate hacia el borde de la silla o en el borde de la cama con los dos pies en el suelo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.33
 }
 }

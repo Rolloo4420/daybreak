@@ -12,5 +12,19 @@
 "wrong": 0.015,
 "seed": 1,
 "sec": 15.11
+},
+"5e0f78b9": {
+"text": "La librairie est bien plus grande qu'on ne croit de la rue. Les étagères s'enfoncent, loin, très loin, et elles s'appuient les unes sur les autres comme de vieilles amies.",
+"heard": "La librairie est bien plus grande qu'on ne croit de la rue.  Les étagères s'enfoncent, loin, très loin,  et elles s'appuient les unes sur les autres comme de vieilles amies.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 17.64
+},
+"52239513": {
+"text": "Le capitaine prépare du thé, sur un tout petit réchaud, entre ses pieds. Du thé noir, avec beaucoup de sucre, et un brin de menthe. Il te le tend, dans un petit verre.",
+"heard": "Le capitaine prépare du thé sur un tout petit réchaud, entre ses pieds, du thé noir avec beaucoup de sucre et un brin de menthe, il te le tend dans un petit verre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 16.33
 }
 }

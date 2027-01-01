@@ -341,5 +341,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.51
+},
+"ae959809": {
+"text": "Un petit conseil. Dis ta première phrase à voix haute avant d'entrer. Après ça, le reste suit souvent.",
+"heard": "Un petit conseil, dis ta première phrase à voix haute avant d'entrer.  Après ça, le reste suit souvent.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.56
+},
+"89deead0": {
+"text": "Pense à un moment ordinaire ensemble. Pas un anniversaire, pas l'hôpital. Juste un mardi tout simple.",
+"heard": "Pensant à un moment ordinaire ensemble.  Pas un anniversaire, pas l'hôpital.  Juste un mardi tout simple.",
+"wrong": 0.037,
+"seed": 1,
+"sec": 10.95
+},
+"423c28a2": {
+"text": "Reste sans bouger, ou assieds-toi contre quelque chose de doux. Comme ton corps préfère aujourd'hui.",
+"heard": "Reste sans bouger, ou assieds-toi contre quelque chose de doux, comme ton corps préfère aujourd'hui.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.16
 }
 }

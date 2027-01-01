@@ -33,5 +33,19 @@
 "wrong": 0.024,
 "seed": 1,
 "sec": 15.76
+},
+"9b246598": {
+"text": "Il y a un renard dehors. Il traverse le jardin, très proprement. Il s'arrête, et regarde la fenêtre. Et puis il repart, en laissant de petites traces rondes.",
+"heard": "Il y a un renard dehors.  Il traverse le jardin, très proprement.  Il s'arrête et regarde la fenêtre.  Et puis il repart, en laissant de petites traces rondes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 16.88
+},
+"d5f8ffb6": {
+"text": "C'est normal. On ne repousse pas les choses par paresse. On les repousse parce qu'elles sont désagréables. Alors occupons-nous d'abord de ce que tu ressens.",
+"heard": "C'est normal, on ne repousse pas les choses par paresse, on les repousse parce qu'elles sont désagréables.  Alors occupons-nous d'abord de ce que tu ressens.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.68
 }
 }

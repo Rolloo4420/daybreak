@@ -33,5 +33,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 15.66
+},
+"a8148cbf": {
+"text": "Quelque chose était peut-être injuste. Quelqu'un a peut-être dépassé une limite. Il y a peut-être une blessure dessous, et la colère est arrivée la première.",
+"heard": "Quelque chose était peut-être injuste.  Quelqu'un a peut-être dépassé une limite.  Il y a peut-être une blessure dessous.  Et la colère est arrivée la première.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.59
+},
+"3cbb88c7": {
+"text": "La plupart du temps, ce n'est pas vrai. Presque tous les soucis peuvent attendre demain, et avoir exactement la même taille. Souvent, ils ont même rétréci.",
+"heard": "La plupart du temps, ce n'est pas vrai.  Presque tous les soucis peuvent attendre demain et avoir exactement la même taille.  Souvent, ils ont même rétréci.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.93
 }
 }

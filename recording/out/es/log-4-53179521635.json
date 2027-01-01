@@ -292,5 +292,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.41
+},
+"e75be9ea": {
+"text": "Ya está casi a oscuras. Solo la escalera tiene luz. Pon la mano en la barandilla, y sube despacio.",
+"heard": "Ya está casi a oscuras, solo la escalera tiene luz, pon la mano en la barandilla y sube despacio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.25
+},
+"cb526802": {
+"text": "Un consejo. Un impulso es como una ola. Sube, llega a lo más alto, y se va, aunque no hagas nada.",
+"heard": "Un consejo, un impulso es como una ola, sube, llega a lo más alto y se va, aunque no hagas nada.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.57
+},
+"48d642bf": {
+"text": "¿Cuándo fue la última vez que alguien te preguntó cómo estabas de verdad, y esperó la respuesta?",
+"heard": "¿Cuándo fue la última vez que alguien te preguntó cómo estabas de verdad y esperó la respuesta?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.6
+},
+"ae959809": {
+"text": "Un consejo. Di tu primera frase en voz alta antes de entrar. Después, lo demás suele venir solo.",
+"heard": "Un consejo, di tu primera frase en voz alta antes de entrar, después lo demás suele venir solo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.57
+},
+"b334ed0c": {
+"text": "Los ojos. Ya han visto bastante por un día. Deja que se vuelvan pesados, y oscuros, y quietos.",
+"heard": "Los ojos, ya han visto bastante por un día, deja que se vuelvan pesados y oscuros y quietos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.47
 }
 }

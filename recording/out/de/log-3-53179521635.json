@@ -19,5 +19,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 14.0
+},
+"140ddf74": {
+"text": "Du warst genug, bevor du irgendetwas geleistet hast. Als du ein Baby warst, und in jemandes Armen geschlafen hast, hat niemand gefragt, was du an dem Tag geschafft hast.",
+"heard": "Du warst genug, bevor du irgendetwas geleistet hast.  Als du ein Baby warst und in jemandes Armen geschlafen hast,  hat niemand gefragt, was du an dem Tag geschafft hast.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.01
+},
+"c85a3393": {
+"text": "Denk jetzt an die eine Sache, an der du als Nächstes arbeiten willst. Lass alles andere in den fernen Kreis wandern. Du kannst es noch hören. Es ist nur nicht mehr nah.",
+"heard": "Denk jetzt an die eine Sache, an der du als nächstes arbeiten willst.  Lass alles andere in den fernen Kreis wandern.  Du kannst es noch hören.  Es ist nur nicht mehr nah.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.49
+},
+"7d020f12": {
+"text": "Das zweite Wort ist für die anderen. Denk an die Menschen, denen du heute begegnest. Zu Hause, bei der Arbeit, auf der Straße. Was sollen sie in deiner Nähe fühlen?",
+"heard": "Das zweite Wort ist für die anderen.  Denk an die Menschen, denen du heute begegnest.  Zu Hause, bei der Arbeit, auf der Straße.  Was sollen sie in deiner Nähe fühlen?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.44
 }
 }

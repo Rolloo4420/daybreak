@@ -621,5 +621,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.16
+},
+"581987d7": {
+"text": "Te doy la bienvenida a esta meditación guiada para la mitad de la noche.",
+"heard": "Te doy la bienvenida a esta meditación guiada para la mitad de la noche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.06
+},
+"83e4d652": {
+"text": "Te echas. Sientes el calor de las brasas, a lo largo de todo un costado.",
+"heard": "Te echas, sientes el calor de las brasas a lo largo de todo un costado.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.55
+},
+"ee046f43": {
+"text": "Mi respiración es tranquila. Respira por mí. Yo no tengo que hacer nada.",
+"heard": "Mi respiración es tranquila, respira por mí, yo no tengo que hacer nada.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.68
+},
+"1bafce60": {
+"text": "Cada vez que lo sientes, y no te mueves, aprende que no es quien manda.",
+"heard": "Cada vez que lo sientes y no te mueves, aprende que no es quien manda.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.29
+},
+"5fec3509": {
+"text": "De acuerdo. Esa emoción puede estar aquí. Solo que no le toca escribir.",
+"heard": "De acuerdo, esa emoción puede estar aquí, solo que no le toca escribir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.85
+},
+"7690bbf8": {
+"text": "Conoces las palabras. Las conoces mejor que nadie. Prueba a decírtelas.",
+"heard": "Conoces las palabras, las conoces mejor que nadie, prueba decírtelas.",
+"wrong": 0.017,
+"seed": 1,
+"sec": 4.44
 }
 }

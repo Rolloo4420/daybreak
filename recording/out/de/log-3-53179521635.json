@@ -208,5 +208,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.79
+},
+"810cd642": {
+"text": "Du steigst langsam auf, wie ein Ballon, den jemand in einem stillen Zimmer losgelassen hat. Die Decke öffnet sich für dich.",
+"heard": "Du steigst langsam auf wie ein Ballon, den jemand in einem stillen Zimmer losgelassen hat.  Die Decke öffnet sich für dich.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.01
+},
+"39434700": {
+"text": "Wie hast du das gemacht? Was hast du dafür gebraucht? Warst du stur? Warst du geduldig? Hast du jemanden um Hilfe gebeten?",
+"heard": "Wie hast du das gemacht? Was hast du dafür gebraucht?  Warst du stur? Warst du geduldig?  Hast du jemanden um Hilfe gebeten?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.57
 }
 }

@@ -47,5 +47,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 15.11
+},
+"5614386b": {
+"text": "Es ist kein schwerer Weg. Deine Stiefel sind gut, und dein Mantel ist dick. Das einzige Geräusch ist der Schnee, der ein bisschen unter deinen Füßen knirscht.",
+"heard": "Es ist kein schwerer Weg. Deine Stiefel sind gut und dein Mantel ist dick.  Das einzige Geräusch ist der Schnee, der ein bisschen unter deinen Füßen knirscht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.23
+},
+"9b5abc87": {
+"text": "Seit dem Nachmittag gehst du einen Bergpfad hinauf. Vor etwa einer Stunde hat es angefangen zu schneien. Große, langsame Flocken, die gerade herunterfallen.",
+"heard": "Seit dem Nachmittag gehst du einen Bergpfad hinauf.  Vor etwa einer Stunde hat es angefangen zu schneien.  Große, langsame Flocken, die gerade herunterfallen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.32
 }
 }

@@ -698,5 +698,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.31
+},
+"9543bbae": {
+"text": "Dilo conmigo, por dentro. Puedo tener miedo, y avanzar un centímetro.",
+"heard": "Dilo conmigo por dentro, puedo tener miedo y avanzar un centímetro.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.71
+},
+"f8be606e": {
+"text": "Dentro hace calor. Huele a papel, y a madera, y a un bollo de canela.",
+"heard": "Dentro hace calor, huele a papel y a madera y a un bollo de canela.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.83
+},
+"32ead3af": {
+"text": "Mira el río ahora. Lleva hojas todo este tiempo, y no se ha llenado.",
+"heard": "Mira el río ahora, lleva hojas todo este tiempo y no se ha llenado.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.65
+},
+"d6d5b43f": {
+"text": "¿Qué dependía de ti? Eso puedes quedártelo. Puedes aprender de ello.",
+"heard": "¿Qué dependía de ti? Eso puedes quedártelo, puedes aprender de ello.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.63
+},
+"0d4737cf": {
+"text": "Antes de contestar a nadie, suelta el aire una vez más, bien largo.",
+"heard": "Antes de contestar a nadie, suelta el aire una vez más, bien largo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.73
+},
+"57df771e": {
+"text": "Cubre la carretera. Nadie puede ir a ningún sitio. Nadie te espera.",
+"heard": "¡Cubre la carretera! ¡Nadie puede ir a ningún sitio! ¡Nadie te espera!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.48
+},
+"28b33ae7": {
+"text": "Así que vamos a cambiarle el nombre. Dilo por dentro. Qué emoción.",
+"heard": "Así que vamos a cambiarle el nombre.  Dilo por dentro. ¡Qué emoción!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.76
 }
 }

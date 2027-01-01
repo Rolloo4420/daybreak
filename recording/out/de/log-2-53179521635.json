@@ -425,5 +425,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.37
+},
+"4ebb4764": {
+"text": "Beweg die Finger. Beweg die Zehen. Streck dich, so richtig, dass man dabei ein Geräusch machen möchte.",
+"heard": "Beweg die Finger, beweg die Zehen, streck dich so richtig, dass man dabei ein Geräusch machen möchte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.67
+},
+"c5a3da91": {
+"text": "Willkommen zur Einschlafgeschichte von heute Abend, in einer kleinen Buchhandlung in einer Regennacht.",
+"heard": "Willkommen zur Einschlafgeschichte von heute Abend in einer kleinen Buchhandlung in einer Regennacht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.63
+},
+"2aa704e8": {
+"text": "Leg dich auf den Rücken, wenn das bequem ist. Stell dir vor, da ist keine Decke über dir. Nur Himmel.",
+"heard": "Leg dich auf den Rücken, wenn das bequem ist.  Stell dir vor, da ist keine Decke über dir, nur Himmel.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.29
+},
+"748e04d1": {
+"text": "Setz dich bequem hin, und lass die Lippen aufeinander ruhen, die Zähne ein kleines Stück auseinander.",
+"heard": "Setz dich bequem hin und lass die Lippen aufeinander ruhen,  die Zähne ein kleines Stück auseinander.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.33
 }
 }

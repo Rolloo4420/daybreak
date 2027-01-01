@@ -208,5 +208,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.47
+},
+"c8998633": {
+"text": "Un petit conseil. Écris tes trois mots quelque part où tu les verras. Sur un bout de papier, ou sur le dos de ta main.",
+"heard": "Un petit conseil, écris tes trois mots quelque part ou tu les verras, sur un bout de papier ou sur le dos de ta main.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.63
+},
+"bbe473a9": {
+"text": "Bonsoir, dit-elle. Tous les systèmes sont calmes. L'air est pur. Le jardin est arrosé. Tout le monde est en sécurité.",
+"heard": "Bonsoir, dit-elle. Tous les systèmes sont calmes. L'air est pur. Le jardin est arrosé. Tout le monde est en sécurité.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.22
+},
+"8298c559": {
+"text": "Si quelqu'un a été blessé, tu peux t'en soucier, et garder quand même de la douceur pour toi. Tu n'as pas à choisir.",
+"heard": "Si quelqu'un a été blessé, tu peux t'en soucier et garder quand même de la douceur pour toi.  Tu n'as pas à choisir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.55
 }
 }

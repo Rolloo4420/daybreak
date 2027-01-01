@@ -68,5 +68,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.71
+},
+"d8c6c074": {
+"text": "Esa persona también se ha despertado esta mañana. También quiere que las cosas le vayan bien. Espero que hoy sea un día fácil para ti.",
+"heard": "Esa persona también se ha despertado esta mañana.  También quiere que las cosas le vayan bien.  Espero que hoy sea un día fácil para ti.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.98
+},
+"71e6df22": {
+"text": "Aquí vive una pareja de ancianos. Ella barre. Él alimenta el fuego. Levantan la mirada, y sonríen, como si te estuvieran esperando.",
+"heard": "Aquí vive una pareja de ancianos, ella barre, él alimenta el fuego, levantan la mirada y sonríen como si te estuvieran esperando.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.68
+},
+"a8bd7649": {
+"text": "Piensa en algo pequeño a lo que no dejas de volver. Algo que dijiste, u olvidaste, o hiciste mal. No lo más grande. Algo pequeño.",
+"heard": "Piensa en algo pequeño a lo que no dejas de volver, algo que dijiste o olvidaste o hiciste mal, no lo más grande, algo pequeño.",
+"wrong": 0.01,
+"seed": 1,
+"sec": 8.64
+},
+"6c379ee1": {
+"text": "Luego hay un puntito dorado. Miras otra vez, y tiene anillos. Saturno, dice ella. Está ahí colgado, como algo en un escaparate.",
+"heard": "Luego hay un puntito dorado, miras otra vez y tiene anillos.  Saturno, dice ella, está ahí colgado, como algo en un escaparate.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.99
+},
+"160b9e60": {
+"text": "Imagina que aún es de noche. Estás en una playa tranquila, con una manta calentita, y el mar respira despacio delante de ti.",
+"heard": "Imagina que aún es de noche, estás en una playa tranquila, con una manta calentita y el mar respira despacio delante de ti.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.96
+},
+"e666ff95": {
+"text": "Casi todas las mañanas empiezan con una lista de tareas. Empecemos con otra cosa. ¿Cómo te gustaría ser, mientras las haces?",
+"heard": "Casi todas las mañanas empiezan con una lista de tareas.  Empecemos con otra cosa,  ¿cómo te gustaría hacer mientras las haces?",
+"wrong": 0.03,
+"seed": 1,
+"sec": 8.11
+},
+"9a78c88a": {
+"text": "Alguien pasa, con zapatillas blandas, y te pone una manta sobre las rodillas. No dice nada. Te remete una esquina, y se va.",
+"heard": "Alguien pasa con zapatillas blandas y te pone una manta sobre las rodillas, no dice nada, te remete a una esquina y se va.",
+"wrong": 0.011,
+"seed": 1,
+"sec": 8.28
 }
 }

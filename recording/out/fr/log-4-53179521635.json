@@ -292,5 +292,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.36
+},
+"0393098c": {
+"text": "Ton dos. Il t'a tenu droit pendant que tu pensais à autre chose. Laisse-le s'enfoncer, un os après l'autre.",
+"heard": "En dos, il t'a tenu droit pendant que tu pensais à autre chose.  Laisse-le s'enfoncer, un os après l'autre.",
+"wrong": 0.025,
+"seed": 1,
+"sec": 12.03
+},
+"afec389e": {
+"text": "Devant, il y a un vieux fauteuil. Personne ne sait plus qui l'a mis là. Tu t'assieds, et il prend ta forme.",
+"heard": "Devant, il y a un vieux fauteuil.  Personne ne sait plus qui l'a mis là.  Tu t'assieds et il prend ta forme.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.5
 }
 }

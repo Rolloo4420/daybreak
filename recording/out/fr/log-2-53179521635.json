@@ -145,5 +145,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 14.0
+},
+"682c3f4e": {
+"text": "Imagine cette petite chose comme un caillou dans ta poche. Tu le portes depuis une éternité. Il a fait un trou dans la doublure.",
+"heard": "Imagine cette petite chose comme un caillou dans ta poche.  Tu le portes depuis une éternité.  Il a fait un trou dans la doublure.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.64
+},
+"e49e1e32": {
+"text": "Tu marches lentement, et tu laisses courir tes doigts sur le dos des livres. De la toile. Du cuir. Du papier, adouci par l'âge.",
+"heard": "Tu marches lentement, et tu laisses courir tes doigts sur le dos des livres,  de la toile, du cuir, du papier adouci par l'âge.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 16.39
+},
+"414ee23c": {
+"text": "Imagine maintenant que tu l'emportes avec toi. Dans la cuisine. Dans l'escalier. Dans la première conversation de la journée.",
+"heard": "Imagine maintenant que tu l'emportes avec toi,  dans la cuisine, dans l'escalier,  dans la première conversation de la journée.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.77
 }
 }

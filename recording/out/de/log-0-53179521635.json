@@ -208,5 +208,26 @@
 "wrong": 0.01,
 "seed": 1,
 "sec": 12.02
+},
+"0f703767": {
+"text": "Das ist mehr Blut, das in deine Muskeln fließt. Mehr Luft. Mehr Aufmerksamkeit. So fühlt es sich an, sich bereit zu machen.",
+"heard": "Das ist mehr Blut, das in deine Muskeln fließt.  Mehr Luft, mehr Aufmerksamkeit.  So fühlt es sich an, sich bereit zu machen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.25
+},
+"ee3199cb": {
+"text": "Ganz am Ende des Gangs ist ein Fenster. Es ist das größte Fenster auf dem Schiff. Es reicht vom Boden bis hinauf zur Decke.",
+"heard": "Ganz am Ende des Gangs ist ein Fenster.  Es ist das größte Fenster auf dem Schiff.  Es reicht vom Boden bis hinauf zur Decke.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.21
+},
+"118415e0": {
+"text": "Er wird langsamer, damit du neben ihn kommen kannst. Du legst die Hand auf seinen Rücken. Seine Haut ist glatt, und kühl.",
+"heard": "Er wird langsamer, damit du neben ihn kommen kannst.  Du legst die Hand auf seinen Rücken, seine Haut ist glatt und kühl.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.12
 }
 }

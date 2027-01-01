@@ -173,5 +173,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.75
+},
+"d0fb5a53": {
+"text": "Y a-t-il dans ce sac quelque chose qui n'est pas à toi ? L'humeur de quelqu'un d'autre ? Le problème de quelqu'un d'autre ?",
+"heard": "Y a-t-il dans ce sac quelque chose qui n'est pas à toi, l'humeur de quelqu'un d'autre, le problème de quelqu'un d'autre ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.93
+},
+"1c0d5c50": {
+"text": "Un petit conseil. Change de vêtements, ou passe-toi de l'eau sur le visage. Ça dit à ton corps que la journée est passée.",
+"heard": "Un petit conseil, change de vêtements ou passe-toi de l'eau sur le visage, ça dit à ton corps que la journée est passée.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.79
+},
+"de9aa74e": {
+"text": "Dis-toi quelque chose de gentil, comme tu le dirais à un enfant encore endormi. Allez, mon cœur. On va y aller doucement.",
+"heard": "Dis-toi quelque chose de gentil, comme tu le dirais à un enfant encore endormi.  Allez mon cœur, on va y aller doucement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.24
 }
 }

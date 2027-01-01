@@ -306,5 +306,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.47
+},
+"466b9906": {
+"text": "Il n'y a pas de nuit ici, et pas de matin. Il y a juste ça. La chaleur, et le noir, et cette dérive douce.",
+"heard": "Il n'y a pas de nuit ici, et pas de matin, il y a juste ça, la chaleur et le noir, et cette dérive douce.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 12.84
+},
+"44f43b3e": {
+"text": "Ton esprit s'est mis à raconter des histoires sur les sons ? Il fait ça. Reviens à l'écoute toute simple.",
+"heard": "Ton esprit s'est mis à raconter des histoires sur les sons.  Il fait ça.  Reviens à l'écoute toute simple.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.15
+},
+"59b0ebfa": {
+"text": "Un petit conseil. Remarque combien de fois tu dis, je devrais. Aujourd'hui, essaie de dire, je pourrais.",
+"heard": "Un petit conseil.  Remarque combien de fois tu dis « je devrais ».  Aujourd'hui, essaye de dire « je pourrais ».",
+"wrong": 0.012,
+"seed": 1,
+"sec": 13.08
 }
 }

@@ -985,5 +985,89 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.59
+},
+"82c910ac": {
+"text": "Deja caer los hombros. Deja que la cara se ablande.",
+"heard": "Deja caer los hombros, deja que la cara se ablande.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.53
+},
+"c85eccdd": {
+"text": "Volver a ser feliz no es dejar atrás a esa persona.",
+"heard": "Volver a ser feliz no es dejar atrás a esa persona.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.63
+},
+"4728fac9": {
+"text": "¿Sube, o baja? No tienes que empujarlo. Solo mira.",
+"heard": "Sube o baja, no tienes que empujarlo, solo mira.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.73
+},
+"494769e9": {
+"text": "Antes de irte, ¿hay algo que te gustaría decirle?",
+"heard": "Antes de irte, hay algo que te gustaría decirle.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.35
+},
+"f6568e3c": {
+"text": "Asiente. Tiene tiempo para ti. Siempre lo tendrá.",
+"heard": "Asiente, tiene tiempo para ti, siempre lo tendrá.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.67
+},
+"63b9158a": {
+"text": "Siente su peso. Siente si está caliente, o fría.",
+"heard": "Siente su peso, siente si está caliente o fría.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.73
+},
+"9f076788": {
+"text": "Abre los ojos, y deja descansar ahí tu atención.",
+"heard": "Abre los ojos y deja descansar ahí tu atención.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.49
+},
+"0650c9f2": {
+"text": "Es un poquito de calma. Es tuya. Abre los ojos.",
+"heard": "Es un poquito de calma, es tuya, abre los ojos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.85
+},
+"bfda7450": {
+"text": "Quédate ahí un rato. Nadie te va a meter prisa.",
+"heard": "Quédate ahí un rato, nadie te va a meter prisa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.34
+},
+"0b3c5972": {
+"text": "Dos minutos. Tus hombros lo estaban esperando.",
+"heard": "Dos minutos, tus hombros lo estaban esperando.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.05
+},
+"6c08e65d": {
+"text": "Tienes las manos calientes. Te pesan los ojos.",
+"heard": "Tienes las manos calientes, te pesan los ojos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.37
+},
+"eafd9ac0": {
+"text": "Y el tarareo más largo y más suave que tengas.",
+"heard": "Y el tarareo más largo y más suave que tengas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.32
 }
 }

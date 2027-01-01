@@ -670,5 +670,75 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.39
+},
+"6e4424bd": {
+"text": "Deja que bajen hasta tus piernas. Y cuando quieras, levanta la mirada.",
+"heard": "Deja que bajen hasta tus piernas y cuando quieras, levanta la mirada.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.71
+},
+"b10674df": {
+"text": "Mañana, saluda a una persona, aunque sea al otro lado de un mostrador.",
+"heard": "Mañana saluda a una persona, aunque sea al otro lado de un mostrador.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.79
+},
+"ea3e84d6": {
+"text": "Te doy la bienvenida a esta meditación guiada sobre los límites sanos.",
+"heard": "Te doy la bienvenida a esta meditación guiada sobre los límites sanos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.14
+},
+"2c57b2b6": {
+"text": "No vamos a fingir que no está. Y tampoco se lo vamos a tirar a nadie.",
+"heard": "No vamos a fingir que no está y tampoco se lo vamos a tirar a nadie.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.39
+},
+"8bfdc686": {
+"text": "Te doy la bienvenida a esta meditación guiada para ponerse en marcha.",
+"heard": "Te doy la bienvenida a esta meditación guiada para ponerse en marcha.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.07
+},
+"b877f2b5": {
+"text": "Te doy la bienvenida a esta meditación guiada para soltar la tensión.",
+"heard": "Te doy la bienvenida a esta meditación guiada para soltar la tensión.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.23
+},
+"2d3d4d8b": {
+"text": "Así que te haré la otra pregunta. Es más difícil. ¿Qué hiciste bien?",
+"heard": "Así que te haré la otra pregunta, es más difícil, ¿qué hiciste bien?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.79
+},
+"6e643015": {
+"text": "Piensa en eso que llevas tiempo dejando para luego. Ya sabes qué es.",
+"heard": "Piensa en eso que llevas tiempo dejando para luego.  Ya sabes qué es.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.32
+},
+"025c30d4": {
+"text": "Suelta el aire una vez más, largo. Y cuando quieras, abre los ojos.",
+"heard": "Suelta el aire una vez más, largo, y cuando quieras, abre los ojos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.95
+},
+"40f31b7d": {
+"text": "El enfado suele aparecer para proteger algo. Vamos a averiguar qué.",
+"heard": "El enfado suele aparecer para proteger algo.  Vamos a averiguar qué.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.46
 }
 }

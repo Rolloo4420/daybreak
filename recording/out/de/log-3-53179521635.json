@@ -404,5 +404,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.37
+},
+"eb39c504": {
+"text": "Schau auf deine hinunter. Da sind deine eigenen Fußspuren. Schau zurück, und sieh, wie weit sie reichen.",
+"heard": "Schau auf deine hinunter, da sind deine eigenen Fußspuren.  Schau zurück und sieh, wie weit sie reichen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.73
+},
+"6a90a249": {
+"text": "Er singt wieder. Du spürst es mehr, als du es hörst. Es geht dir mitten durch die Brust, wie ein Cello.",
+"heard": "Er singt wieder. Du spürst es mehr, als du es hörst.  Es geht dir mitten durch die Brust wie ein Cello.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.61
+},
+"ae959809": {
+"text": "Ein Tipp. Sag deinen ersten Satz laut, bevor du hineingehst. Danach kommt der Rest meistens von selbst.",
+"heard": "Ein Tipp, sag deinen ersten Satz laut, bevor du hineingehst.  Danach kommt der Rest meistens von selbst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.52
 }
 }

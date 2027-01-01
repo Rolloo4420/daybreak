@@ -369,5 +369,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.4
+},
+"17d48147": {
+"text": "Un petit conseil. Une main chaude et un souffle lent peuvent apaiser, même quand ce sont les tiens.",
+"heard": "Un petit conseil, une main chaude et un souffle lent peuvent apaiser, même quand ce sont les tiens.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.43
+},
+"30b679f3": {
+"text": "Regarde sa couleur. Est-ce vraiment une seule couleur ? Ou y en a-t-il plusieurs, cachées dedans ?",
+"heard": "Regarde sa couleur.  Est-ce vraiment une seule couleur?  Ou y en a-t-il plusieurs cachées dedans?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.42
 }
 }

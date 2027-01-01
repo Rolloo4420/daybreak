@@ -1342,5 +1342,166 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.43
+},
+"8ed2f74e": {
+"text": "Sí. Suena duro, de verdad.",
+"heard": "Sí, suena duro, de verdad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.22
+},
+"103d5150": {
+"text": "Pon una mano en el pecho.",
+"heard": "Pon una mano en el pecho.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.92
+},
+"757d3b27": {
+"text": "Y suelta, con el zumbido.",
+"heard": "¡Y suelta con el zumbido!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.22
+},
+"135e2a81": {
+"text": "Y un poco hacia el otro.",
+"heard": "Y un poco hacia el otro.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.74
+},
+"b529d68b": {
+"text": "Y suelta. Abre los ojos.",
+"heard": "Y suelta, abre los ojos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.15
+},
+"348b54cb": {
+"text": "Y ahora a la izquierda.",
+"heard": "Y ahora a la izquierda.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.66
+},
+"1c22664e": {
+"text": "Suelta el aire, largo.",
+"heard": "Suelta el aire largo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.93
+},
+"8774158e": {
+"text": "Y mientras lo sueltas.",
+"heard": "Y mientras lo sueltas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.73
+},
+"eb085c58": {
+"text": "Hasta el robot duerme.",
+"heard": "¡Hasta el robot duerme!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.75
+},
+"7092474e": {
+"text": "Dale una inspiración.",
+"heard": "¡Dale una inspiración!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.67
+},
+"d0ae65c2": {
+"text": "Un paraguas amarillo.",
+"heard": "Un paraguas amarillo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.87
+},
+"8367b8b9": {
+"text": "Inspira algo fresco.",
+"heard": "Inspira algo fresco.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.83
+},
+"f2ee281d": {
+"text": "Una inspiración más.",
+"heard": "Una inspiración más.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.75
+},
+"911cab1e": {
+"text": "Suelta, y redondea.",
+"heard": "¡Suelta y redondea!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.64
+},
+"0550f9ee": {
+"text": "Apaga la pantalla.",
+"heard": "Apaga la pantalla.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.75
+},
+"378f95c3": {
+"text": "¿Dónde lo sientes?",
+"heard": "¿Dónde lo sientes?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.49
+},
+"f5654eab": {
+"text": "Esperas. Respiras.",
+"heard": "Esperas, respiras.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.98
+},
+"519dd29e": {
+"text": "Suelta la frente.",
+"heard": "¡Suelta la frente!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.57
+},
+"3133440d": {
+"text": "Arriba, un poco.",
+"heard": "Arriba, un poco.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.59
+},
+"1f366a7c": {
+"text": "Inspira, suave.",
+"heard": "Inspira, suave.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.74
+},
+"c0dbbf40": {
+"text": "Y a la derecha.",
+"heard": "Y a la derecha.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.33
+},
+"94316279": {
+"text": "Descansa ahí.",
+"heard": "¡Descansa ahí!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.81
+},
+"b86df5eb": {
+"text": "Agua lenta.",
+"heard": "¡Agua lenta!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.27
 }
 }

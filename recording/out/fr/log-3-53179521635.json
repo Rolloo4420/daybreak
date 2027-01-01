@@ -292,5 +292,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.36
+},
+"e75be9ea": {
+"text": "Il fait presque noir maintenant. Seul l'escalier est éclairé. Pose la main sur la rampe, et monte lentement.",
+"heard": "Il fait presque noir maintenant.  Seul l'escalier est éclairé.  Pose la main sur la rampe et monte lentement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.07
+},
+"9af3e4df": {
+"text": "Où que tu sois, le soleil se lève pour quelqu'un en ce moment même. Empruntons-lui un peu de cette lumière.",
+"heard": "Où que tu sois, le soleil se lève pour quelqu'un en ce moment même, empruntons-lui un peu de cette lumière.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.09
+},
+"48d642bf": {
+"text": "Quand est-ce qu'on t'a demandé pour la dernière fois comment tu allais vraiment, en attendant la réponse ?",
+"heard": "Quand est-ce qu'on t'a demandé pour la dernière fois comment tu allais vraiment ?  En attendant la réponse ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.15
+},
+"6237b6b0": {
+"text": "Où est-ce que ça pétille le plus ? Dans le ventre ? Dans les jambes ? Dis-lui bonjour. Tu viens avec moi.",
+"heard": "Où est-ce que ça pétille le plus ?  Dans le ventre ? Dans les jambes ?  Dis-lui bonjour.  Tu viens avec moi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.83
 }
 }

@@ -19,5 +19,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.18
+},
+"93fb99e3": {
+"text": "En el centro de la sala hay un hogar en el suelo, lleno de brasas rojas. Encima cuelga una tetera de hierro, de un gancho largo. Está empezando a cantar.",
+"heard": "En el centro de la sala hay un hogar en el suelo, lleno de brasas rojas.  Encima cuelga una tetera de hierro, de un gancho largo.  Está empezando a cantar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.34
+},
+"ddd365ce": {
+"text": "A una mente ocupada le gusta seguir un hilo. Esto, y luego esto, y luego qué pasa con aquello. Esta noche no le daremos ningún hilo. Solo imágenes.",
+"heard": "A una mente ocupada le gusta seguir un hilo, esto, y luego esto, y luego qué pasa con aquello.  Esta noche no le daremos ningún hilo, solo imágenes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.41
+},
+"0c7baa44": {
+"text": "Puede que por dentro estén pasando muchas cosas. El pecho apretado. La mente acelerada. Deja que esté ahí, mientras tus manos llevan el ritmo.",
+"heard": "Puede que por dentro estén pasando muchas cosas.  El pecho apretado, la mente acelerada, deja que esté ahí mientras tus manos llevan el ritmo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.82
+},
+"35c43dd9": {
+"text": "Ahora deja de elegir. Deja que todos los sonidos vengan a ti, cercanos y lejanos, a la vez. Como en el centro de una habitación muy amplia.",
+"heard": "Ahora deja de elegir, deja que todos los sonidos vengan a ti, cercanos y lejanos, a la vez, como en el centro de una habitación muy amplia.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.35
 }
 }

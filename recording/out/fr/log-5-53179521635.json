@@ -19,5 +19,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 17.48
+},
+"84998cc2": {
+"text": "D'abord, la lune. Tu vois l'ombre de ses montagnes. Elle semble si proche que tu pourrais toucher la poussière. Il n'y a personne là-bas. C'est parfaitement calme.",
+"heard": "D'abord, la lune.  Tu vois l'ombre de ces montagnes.  Elle semble si proche que tu pourrais toucher la poussière.  Il n'y a personne là-bas.  C'est parfaitement calme.",
+"wrong": 0.008,
+"seed": 1,
+"sec": 17.64
+},
+"4d1288ce": {
+"text": "Va d'abord dans la cuisine. C'est là que sont les tâches d'aujourd'hui. Celles que tu as faites, et celles qui attendent encore. Il y en a partout sur la table.",
+"heard": "Va d'abord dans la cuisine.  C'est là que sont les tâches d'aujourd'hui,  celles que tu as faites et celles qui attendent encore.  Il y en a partout sur la table.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.91
 }
 }

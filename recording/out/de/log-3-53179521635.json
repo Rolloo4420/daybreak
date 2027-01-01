@@ -68,5 +68,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 14.05
+},
+"03ab98d9": {
+"text": "Es gibt ein Regal für das Meer. Es gibt ein Regal für Gärten. Und eins mit einem kleinen handgeschriebenen Schild, darauf steht, Bücher für Regentage.",
+"heard": "Es gibt ein Regal für das Meer, es gibt ein Regal für Gärten  und eins mit einem kleinen handgeschriebenen Schild,  darauf steht Bücher für Regentage.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.98
+},
+"d241baf3": {
+"text": "Ein paar schiefe Stufen hinauf ist eine Ecke mit einem Fensterplatz. Da liegt ein Kissen, und eine Decke, und da steht eine Lampe mit schiefem Schirm.",
+"heard": "Ein paar schiefe Stufen hinauf ist eine Ecke mit einem Fensterplatz.  Da liegt ein Kissen und eine Decke und da steht eine Lampe mit schiefem Schirm.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.2
 }
 }

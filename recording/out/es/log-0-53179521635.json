@@ -159,5 +159,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.33
+},
+"2a868a29": {
+"text": "El corazón te va rápido. Quizá tengas las manos un poco frías. Está a punto de pasar algo, y tu cuerpo lo sabe.",
+"heard": "El corazón te va rápido, quizá tengas las manos un poco frías,  está a punto de pasar algo y tu cuerpo lo sabe.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.65
+},
+"cc5e98f7": {
+"text": "Usaremos unas frases sencillas. Las diré despacio. Puedes repetirlas por dentro, y dejar que tu cuerpo escuche.",
+"heard": "Usaremos unas frases sencillas, las diré despacio, puedes repetirlas por dentro y dejar que tu cuerpo escuche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.84
+},
+"ab8571b5": {
+"text": "Empieza ahora a dar golpecitos, muy suaves. Una mano, y luego la otra. Izquierda. Derecha. Izquierda. Derecha.",
+"heard": "Empieza ahora a dar golpecitos muy suaves, una mano y luego la otra, izquierda, derecha, izquierda, derecha.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.98
+},
+"d2238098": {
+"text": "Mañana alguien volverá a adelantarte. Cuando pase, puedes desearle suerte, y volver a mirar tu propio camino.",
+"heard": "Mañana alguien volverá a adelantarte, cuando pase puedes desearle suerte y volver a mirar tu propio camino.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.02
+},
+"78e551d2": {
+"text": "Ahora imagina una puerta. No un muro. Una puerta, con el pomo de tu lado. Puedes abrirla, y puedes cerrarla.",
+"heard": "Ahora imagina una puerta, no un muro, una puerta con el pomo de tu lado, puedes abrirla y puedes cerrarla.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.35
+},
+"b5a4a61b": {
+"text": "Piensa ahora en el trabajo al que quieres volver. Cuando llegue el tirón, que llegará, ¿qué le vas a decir?",
+"heard": "Piensa ahora en el trabajo al que quieres volver.  Cuando llegue el tirón, que llegará, ¿qué le vas a decir?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.92
+},
+"ffca54a1": {
+"text": "Un consejo. Mándale un mensaje corto a alguien. No tiene que decir que sientes soledad. Con un hola basta.",
+"heard": "Un consejo, mándale un mensaje corto a alguien, no tiene que decir que siente soledad, con un hola basta.",
+"wrong": 0.012,
+"seed": 1,
+"sec": 6.89
 }
 }

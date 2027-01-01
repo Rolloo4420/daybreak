@@ -369,5 +369,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.28
+},
+"3b12bb0b": {
+"text": "Ihr Licht kommt geradewegs übers Wasser, und berührt deine Füße. Spür, wie sie ein bisschen wärmer werden.",
+"heard": "Ihr Licht kommt geradewegs übers Wasser und berührt deine Füße.  Spür, wie sie ein bisschen wärmer werden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.05
+},
+"c40e2881": {
+"text": "Hast du jemandem geholfen? Eine Tür aufgehalten, eine Frage beantwortet, einer langen Geschichte zugehört?",
+"heard": "Hast du jemandem geholfen, eine Tür aufgehalten, eine Frage beantwortet, einer langen Geschichte zugehört?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.53
+},
+"73de74c1": {
+"text": "Wenn es langweilig wird, bleib noch ein bisschen. Gleich hinter der Langeweile wird oft vieles ganz klar.",
+"heard": "Wenn es langweilig wird, bleibt noch ein bisschen.  Gleich hinter der Langeweile wird oft vieles ganz klar.",
+"wrong": 0.012,
+"seed": 1,
+"sec": 7.71
 }
 }

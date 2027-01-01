@@ -257,5 +257,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.07
+},
+"e72a2781": {
+"text": "Quelqu'un est là, et demande quelque chose. Tu tiens à cette personne. Et aujourd'hui, tu n'as pas ça à donner.",
+"heard": "Quelqu'un est là, et demande quelque chose.  Tu tiens à cette personne, et aujourd'hui, tu n'as pas ça à donner.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.88
+},
+"8b74f799": {
+"text": "Prépare d'abord ta place. De l'eau à portée de main. Une seule fenêtre ouverte à l'écran. Tout le reste fermé.",
+"heard": "Prépare d'abord ta place, de l'eau à portée de main, une seule fenêtre ouverte à l'écran, tout le reste fermé.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.82
 }
 }

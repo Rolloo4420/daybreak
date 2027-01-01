@@ -159,5 +159,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.42
+},
+"78e551d2": {
+"text": "Stell dir jetzt ein Tor vor. Keine Mauer. Ein Tor, mit der Klinke auf deiner Seite. Du kannst es öffnen, und du kannst es schließen.",
+"heard": "Stell dir jetzt ein Tor vor, keine Mauer, ein Tor mit der Klinke auf deiner Seite.  Du kannst es öffnen und du kannst es schließen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.82
+},
+"98af8669": {
+"text": "Und da ist alles. Mehr Sterne, als du in hundert Jahren zählen könntest. Weiße, und blaue, und einer, der die Farbe von Honig hat.",
+"heard": "Und da ist alles, mehr Sterne als du in hundert Jahren zählen könntest,  weiße und blaue und einer, der die Farbe von Honig hat.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.89
+},
+"0c7baa44": {
+"text": "Vielleicht ist innen gerade viel los. Eine enge Brust. Ein schneller Kopf. Lass es da sein, während deine Hände den Takt halten.",
+"heard": "Vielleicht ist innen gerade viel los, eine enge Brust, ein schneller Kopf.  Lass es da sein, während deine Hände den Takt halten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.68
 }
 }

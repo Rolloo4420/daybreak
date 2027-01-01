@@ -446,5 +446,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.65
+},
+"786e959b": {
+"text": "Du hängst deinen nassen Mantel auf. Du ziehst die Schuhe aus, weil es sich nach so einem Ort anfühlt.",
+"heard": "Du hängst deinen nassen Mantel auf, du ziehst die Schuhe aus, weil es sich nach so einem Ort anfühlt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.31
+},
+"fa91fc9d": {
+"text": "Dann frage ich dich lieber etwas anderes. Wie möchtest du dich heute Vormittag fühlen, so gegen zehn?",
+"heard": "Dann frage ich dich lieber etwas anderes.  Wie möchtest du dich heute Vormittag fühlen, so gegen zehn?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.21
+},
+"a71bd397": {
+"text": "Da draußen ist es kalt, und hier drinnen ist es warm. Das ist eigentlich schon die ganze Geschichte.",
+"heard": "Da draußen ist es kalt und hier drinnen ist es warm.  Das ist eigentlich schon die ganze Geschichte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.36
 }
 }

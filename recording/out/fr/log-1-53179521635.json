@@ -54,5 +54,19 @@
 "wrong": 0.009,
 "seed": 1,
 "sec": 14.96
+},
+"0c7baa44": {
+"text": "Il se passe peut-être beaucoup de choses à l'intérieur. La poitrine serrée. La tête qui va vite. Laisse faire, pendant que tes mains gardent le rythme.",
+"heard": "Il se passe peut-être beaucoup de choses à l'intérieur.  La poitrine serrée.  La tête qui va vite.  Laisse faire pendant que tes mains gardent le rythme.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.28
+},
+"48e2641e": {
+"text": "Où est la chaleur ? Dans ton visage ? Ta poitrine ? Ton ventre ? Laisse-la être chaude. Elle ne peut pas te faire de mal. Ce n'est que de la chaleur.",
+"heard": "Où est la chaleur?  Dans ton visage?  Ta poitrine?  Ton ventre?  Laisse-la être chaude.  Elle ne peut pas te faire de mal.  Ce n'est que de la chaleur.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 17.51
 }
 }

@@ -733,5 +733,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.66
+},
+"4c0484e1": {
+"text": "Und lass deine Hände still werden. Bleib noch ein paar Atemzüge in der Umarmung.",
+"heard": "Und lass deine Hände still werden.  Bleib noch ein paar Atemzüge in der Umarmung.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.31
+},
+"e245e8ee": {
+"text": "Zehn Meter. Es ist sehr still. Das Einzige, was du hörst, ist dein eigener Atem.",
+"heard": "Zehn Meter. Es ist sehr still.  Das Einzige, was du hörst, ist dein eigener Atem.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.04
+},
+"31f797b0": {
+"text": "Merk, was das mit dir macht. Du wirst ein bisschen kleiner. Die Brust wird eng.",
+"heard": "Merk, was das mit dir macht.  Du wirst ein bisschen kleiner, die Brust wird eng.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.31
+},
+"907a6078": {
+"text": "Du bist dazwischen. Nichts hinter dir. Nichts vor dir. Bleib ein Weilchen hier.",
+"heard": "Du bist dazwischen, nichts hinter dir, nichts vor dir, bleib ein Weilchen hier.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.08
+},
+"60e22dbb": {
+"text": "Dann sind da Schritte, ganz weiche, auf der schiefen Treppe. Es ist die Katze.",
+"heard": "Dann sind da Schritte, ganz weiche, auf der schiefen Treppe.  Es ist die Katze.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.73
 }
 }

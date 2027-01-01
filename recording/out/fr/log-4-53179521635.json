@@ -68,5 +68,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 14.7
+},
+"046d6ff2": {
+"text": "Choisis une petite chose à regarder. Une tasse. Une feuille. Une marque sur le mur. Quelque chose qui ne bouge pas, et sur quoi rien n'est écrit.",
+"heard": "Choisis une petite chose à regarder, une tasse, une feuille, une marque sur le mur, quelque chose qui ne bouge pas et sur quoi rien n'est écrit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 16.38
+},
+"ccea3201": {
+"text": "Si tu perds tes mots, voilà ce que tu feras. Tu t'arrêteras, tu expireras, et tu regarderas un visage amical. Et puis tu continueras. Imagine-le.",
+"heard": "Si tu perds tes mots, voilà ce que tu feras.  Tu t'arrêteras, tu expireras, et tu regarderas un visage amical.  Et puis, tu continueras.  Imagine-le.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 17.51
 }
 }

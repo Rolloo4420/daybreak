@@ -446,5 +446,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.82
+},
+"eb39c504": {
+"text": "Mira el tuyo. Tiene tus propias huellas. Mira hacia atrás, y ve lo lejos que llegan.",
+"heard": "Mira el tuyo, tiene tus propias huellas, mira hacia atrás y ve lo lejos que llegan.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.29
+},
+"5d20aa7a": {
+"text": "¿Es lo bastante pequeño? Si todavía se te encoge el estómago, córtalo por la mitad.",
+"heard": "Es lo bastante pequeño, si todavía se te encoge el estómago, córtalo por la mitad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.5
+},
+"cdf1219a": {
+"text": "Aparta la mirada de la pantalla. Busca una ventana, o lo más lejano que puedas ver.",
+"heard": "Aparta la mirada de la pantalla, busca una ventana o lo más lejano que puedas ver.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.27
+},
+"24f909cd": {
+"text": "Busca el calor, y ponte a gusto. No tienes que estar en ningún sitio hasta mañana.",
+"heard": "Busca el calor y ponte a gusto. No tienes que estar en ningún sitio hasta mañana.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.17
 }
 }

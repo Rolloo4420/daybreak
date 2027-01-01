@@ -712,5 +712,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.99
+},
+"03e652b2": {
+"text": "Schau, ob diese Stelle um fünf Prozent weicher werden kann. Nicht ganz. Nur fünf.",
+"heard": "Schau, ob diese Stelle um 5% weicher werden kann.  Nicht ganz, nur 5.",
+"wrong": 0.109,
+"seed": 1,
+"sec": 7.6
+},
+"60e60006": {
+"text": "Das Feuer ist jetzt kleiner. Du musst es nicht löschen. Lass es nur nicht allein.",
+"heard": "Das Feuer ist jetzt kleiner.  Du musst es nicht löschen.  Lass es nur nicht allein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.07
 }
 }

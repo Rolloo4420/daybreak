@@ -670,5 +670,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.09
+},
+"4e38f4db": {
+"text": "Aquí abajo todo es lento, y azul. No hay que seguirle el ritmo a nada.",
+"heard": "Aquí abajo todo es lento y azul, no hay que seguirle el ritmo a nada.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.08
+},
+"9a4778c3": {
+"text": "Cierra los ojos un momento. A ver si todavía puedes imaginar la forma.",
+"heard": "Cierra los ojos un momento, a ver si todavía puedes imaginar la forma.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.53
+},
+"c77ebf35": {
+"text": "Un día va mejor cuando tiene un rumbo. No hace falta un plan perfecto.",
+"heard": "Un día va mejor cuando tiene un rumbo. No hace falta un plan perfecto.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.52
+},
+"057c48e1": {
+"text": "Tu vista se acaba de ensanchar. Muchas veces, la mente hace lo mismo.",
+"heard": "Tu vista se acaba de ensanchar. Muchas veces la mente hace lo mismo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.81
 }
 }

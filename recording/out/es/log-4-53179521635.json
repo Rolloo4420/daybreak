@@ -677,5 +677,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.23
+},
+"b66f9f2d": {
+"text": "La cama está caliente donde has estado. Húndete en ese lugar caliente.",
+"heard": "La cama está caliente donde has estado, húndete en ese lugar caliente.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.51
+},
+"eda3fbb7": {
+"text": "Si hay algo que arreglar, haz una parte pequeña. Y luego déjalo estar.",
+"heard": "Si hay algo que arreglar, haz una parte pequeña y luego déjalo estar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.69
+},
+"3ac7a91b": {
+"text": "Mírate escribiéndola en un papel. Dóblalo una vez. Mételo en la caja.",
+"heard": "Mírate escribiéndola en un papel, dóblalo una vez, mételo en la caja.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.65
+},
+"92bc71fb": {
+"text": "No tienes que hacer nada para que ocurra. La mañana sabe llegar sola.",
+"heard": "No tienes que hacer nada para que ocurra, la mañana sabe llegar sola.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.37
+},
+"eb86cb0a": {
+"text": "La pantalla puede esperar dos minutos. Hay un cielo entero ahí fuera.",
+"heard": "La pantalla puede esperar dos minutos, hay un cielo entero ahí fuera.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.85
+},
+"2dbae479": {
+"text": "Un ojo oscuro te mira. Es viejo, y tranquilo. Ha visto muchas lunas.",
+"heard": "Un ojo oscuro te mira, es viejo y tranquilo, ha visto muchas lunas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.97
+},
+"92586c3f": {
+"text": "Cinco metros. La luz es azul, y no se mueve. Deja las manos sueltas.",
+"heard": "Cinco metros, la luz es azul y no se mueve, deja las manos sueltas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.22
 }
 }

@@ -117,5 +117,47 @@
 "wrong": 0.011,
 "seed": 1,
 "sec": 8.28
+},
+"c1f10498": {
+"text": "Después mueve el telescopio solo un poco, hacia una zona donde no hay nada de nada. Espera, dice. Dales tiempo a los ojos.",
+"heard": "Después mueve el telescopio solo un poco, hacia una zona donde no hay nada de nada.  Espera, dice. Dales tiempo a los ojos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.12
+},
+"ccea3201": {
+"text": "Si te quedas sin palabras, harás esto. Pararás, soltarás el aire, y mirarás una cara amable. Y luego seguirás. Imagínalo.",
+"heard": "Si te quedas sin palabras, harás esto. Pararás, soltarás el aire y mirarás una cara amable.  Y luego seguirás. ¡Imagínalo!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.01
+},
+"63441af0": {
+"text": "Piensa ahora en alguien que te trató con cariño. Pudo ser hace años. Una maestra, un vecino, o una persona en un tren.",
+"heard": "Piensa ahora en alguien que te trató con cariño, pudo ser hace años, una maestra, un vecino o una persona en un tren.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.15
+},
+"0a660779": {
+"text": "Piensa en alguien a quien admiras. Detrás hay una larga fila de puertas cerradas. Solo que no lo ponen en el cartel.",
+"heard": "Piensa en alguien a quien admiras, detrás hay una larga fila de puertas cerradas, solo que no lo ponen en el cartel.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.72
+},
+"65d3cfa7": {
+"text": "Ahora recorre otra vez tu cuerpo, y busca lo que se haya vuelto a tensar sin avisar. Solo díselo. Ya puedes parar.",
+"heard": "Ahora recorre otra vez tu cuerpo y busca lo que se haya vuelto a tensar sin avisar.  Solo díselo, ya puedes parar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.15
+},
+"0dbf766b": {
+"text": "Puede que la misma preocupación haya vuelto tres o cuatro veces. Salúdala. Ah, otra vez tú. Y ponla en una hoja.",
+"heard": "Puede que la misma preocupación haya vuelto tres o cuatro veces.  Salúdala, ¡ah! ¡Otra vez! ¡Tú! ¡Y ponla en una hoja!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.33
 }
 }

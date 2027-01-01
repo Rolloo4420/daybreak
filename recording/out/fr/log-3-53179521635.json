@@ -649,5 +649,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.96
+},
+"afc6265e": {
+"text": "Trouve un endroit où personne n'aura besoin de toi pendant quelques minutes.",
+"heard": "Trouve un endroit où personne n'aura besoin de toi pendant quelques minutes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.31
+},
+"dbc3197d": {
+"text": "Écris ce pas sur le dessus de la boîte. Bien. Celui-là a un plan maintenant.",
+"heard": "Écrit ce pas sur le dessus de la boîte.  Bien, celui-là a un plan maintenant.",
+"wrong": 0.017,
+"seed": 1,
+"sec": 9.51
+},
+"66a1706c": {
+"text": "Il n'y a aucun bruit. Il n'y a ni haut, ni bas. Aucune direction à prendre.",
+"heard": "Il n'y a aucun bruit.  Il n'y a ni haut, ni bas, aucune direction à prendre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.24
+},
+"8222f823": {
+"text": "Ton corps ne se prépare comme ça que pour les choses qui comptent pour toi.",
+"heard": "Ton corps ne se prépare comme ça que pour les choses qui comptent pour toi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.63
 }
 }

@@ -47,5 +47,12 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.93
+},
+"a64051fc": {
+"text": "Pense maintenant à la personne, ou aux personnes, qui vont t'écouter. Regarde leurs visages. Elles ont leur propre trac, et leurs propres mauvais jours.",
+"heard": "Pense maintenant à la personne ou aux personnes qui vont t'écouter.  Regarde leur visage.  Elles ont leur propre traque et leur propre mauvais jour.",
+"wrong": 0.066,
+"seed": 1,
+"sec": 15.12
 }
 }

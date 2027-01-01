@@ -208,5 +208,61 @@
 "wrong": 0.012,
 "seed": 1,
 "sec": 6.89
+},
+"a8148cbf": {
+"text": "Quizá algo no fue justo. Quizá alguien pasó un límite. Quizá debajo hay dolor, y el enfado llegó primero.",
+"heard": "Quizá algo no fue justo, quizá alguien pasó un límite, quizá debajo hay dolor y el enfado llegó primero.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.62
+},
+"f96aab0b": {
+"text": "Un consejo. No intentes calentarte las manos. Solo di las palabras, y espera. El esfuerzo quita el sueño.",
+"heard": "Un consejo, no intentes calentarte las manos, solo di las palabras y espera, el esfuerzo quita el sueño.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.21
+},
+"a9045a8c": {
+"text": "Hay alguien en uno de ellos, que va rápido. Me alegro. No está en tu camino. No puede quitarte el sitio.",
+"heard": "Hay alguien en uno de ellos que va rápido, me alegro, no está en tu camino, no puede quitarte el sitio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.67
+},
+"7dfd3a1a": {
+"text": "Un consejo. Espera un día antes de decidir qué significa. Las cosas se ven distintas después de dormir.",
+"heard": "Un consejo, espera un día antes de decidir qué significa.  Las cosas se ven distintas después de dormir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.65
+},
+"d9fc787a": {
+"text": "Cuéntame lo que ha pasado. En tu cabeza, en tres frases, como si se lo contaras a alguien por teléfono.",
+"heard": "Cuéntame lo que ha pasado en tu cabeza en tres frases como si se lo contaras a alguien por teléfono.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.43
+},
+"573c3408": {
+"text": "Un consejo. Espera a que baje el calor antes de contestar. Dentro de una hora seguirás teniendo razón.",
+"heard": "Un consejo, espera que baje el calor antes de contestar, dentro de una hora seguirás teniendo razón.",
+"wrong": 0.012,
+"seed": 1,
+"sec": 6.7
+},
+"414ee23c": {
+"text": "Ahora imagina que la llevas contigo. A la cocina. Por la escalera. A la primera conversación del día.",
+"heard": "Ahora imagina que la llevas contigo a la cocina, por la escalera, a la primera conversación del día.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.23
+},
+"cf99aa3d": {
+"text": "Descansar a oscuras, con los ojos cerrados, también le da reposo a tu cuerpo. Así que ya tienes algo.",
+"heard": "Descansar a oscuras con los ojos cerrados también le da reposo a tu cuerpo, así que ya tienes algo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.1
 }
 }

@@ -299,5 +299,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.43
+},
+"3bfe78b6": {
+"text": "Lass den Kopf ins Kissen sinken. Lass die Beine lang werden. Heute Nacht reisen wir sehr weit, und sehr langsam.",
+"heard": "Lass den Kopf ins Kissen sinken, lass die Beine lang werden.  Heute Nacht reisen wir sehr weit und sehr langsam.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.25
+},
+"c8998633": {
+"text": "Ein Tipp. Schreib deine drei Wörter irgendwohin, wo du sie siehst. Auf einen Zettel, oder auf deinen Handrücken.",
+"heard": "Ein Tipp, schreib deine drei Wörter irgendwo hin, wo du sie siehst, auf einen Zettel oder auf deinen Handrücken.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.72
 }
 }

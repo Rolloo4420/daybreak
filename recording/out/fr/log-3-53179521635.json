@@ -250,5 +250,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.02
+},
+"53964c83": {
+"text": "Le soleil descend. Il est gros maintenant, et très orange, et il pose un long chemin sur l'eau, jusqu'au bateau.",
+"heard": "Le soleil descend, il est gros maintenant et très orange et il pose un long chemin sur l'eau jusqu'au bateau.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.24
+},
+"d2d8d732": {
+"text": "Enveloppe-toi dans une couverture, s'il y en a une tout près. Serre un coussin. Ce n'est pas enfantin. Ça aide.",
+"heard": "Enveloppe-toi dans une couverture, s'il y en a une tout près.  Serre un coussin.  Ce n'est pas enfantin, ça aide.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.95
+},
+"27acd906": {
+"text": "Si tu te remets à réfléchir, ce n'est pas grave. Prends juste une autre image. Une tasse. Un nuage. Une porte.",
+"heard": "Si tu te remets à réfléchir, ce n'est pas grave.  Prends juste une autre image.  Une tasse.  Un nuage.  Une porte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.97
 }
 }

@@ -488,5 +488,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.77
+},
+"9f506f71": {
+"text": "Willkommen zur Einschlafgeschichte von heute Abend, tief unter dem Meer, an der Seite eines Wals.",
+"heard": "Willkommen zur Einschlafgeschichte von heute Abend, tief unter dem Meer, an der Seite eines Walls.",
+"wrong": 0.013,
+"seed": 1,
+"sec": 8.8
+},
+"99e3b910": {
+"text": "Nimm eine deiner Hände in die andere. Halt sie einfach, als gehörte sie jemandem, den du liebst.",
+"heard": "Nimm eine deiner Hände in die andere.  Halt sie einfach, als gehörte sie jemandem, den du liebst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.14
+},
+"65713ec2": {
+"text": "Du blätterst noch einmal um. Der Hügel, in der Dämmerung. In einem Bauernhaus brennt ein Licht.",
+"heard": "Du blätterst noch einmal um, der Hügel in der Dämmerung.  In einem Bauernhaus brennt ein Licht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.05
 }
 }

@@ -663,5 +663,47 @@
 "wrong": 0.017,
 "seed": 1,
 "sec": 4.44
+},
+"0cf084ce": {
+"text": "Esta es un poco juguetona. Es difícil tararear y tener prisa a la vez.",
+"heard": "Esta es un poco juguetona, es difícil tararear y tener prisa a la vez.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.95
+},
+"55caae79": {
+"text": "Te doy la bienvenida a esta pausa rápida para el cuello y los hombros.",
+"heard": "Te doy la bienvenida a esta pausa rápida para el cuello y los hombros.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.92
+},
+"adfd745e": {
+"text": "Empieza por las manos. Sacúdelas, sueltas, como si estuvieran mojadas.",
+"heard": "Empieza por las manos, sacúdelas sueltas como si estuvieran mojadas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.96
+},
+"d36aa516": {
+"text": "Te doy la bienvenida a esta meditación guiada para descansar sin peso.",
+"heard": "Te doy la bienvenida a esta meditación guiada para descansar sin peso.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.32
+},
+"10a0afe5": {
+"text": "El silencio no es un error. Eres tú, dándoles tiempo para escucharte.",
+"heard": "El silencio no es un error, eres tú, dándoles tiempo para escucharte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.7
+},
+"86c5ec35": {
+"text": "Puedes mirar al suelo, o cerrar los ojos. Lo que te dé más seguridad.",
+"heard": "Puedes mirar al suelo o cerrar los ojos, lo que te dé más seguridad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.49
 }
 }

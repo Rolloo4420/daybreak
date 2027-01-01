@@ -173,5 +173,19 @@
 "wrong": 0.082,
 "seed": 1,
 "sec": 10.07
+},
+"c1cf7426": {
+"text": "Un petit conseil. Tu n'as pas à discuter avec une inquiétude. Tu peux la laisser flotter et passer, même si elle parle fort.",
+"heard": "Un petit conseil, tu n'as pas à discuter avec une inquiétude, tu peux la laisser flotter et passer, même si elle parle fort.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.03
+},
+"ee9b61de": {
+"text": "Remarque si quelque chose en toi proteste. Oui, mais. C'est juste la règle, qui parle depuis le sol. Tu peux la laisser là.",
+"heard": "Remarque si quelque chose en toi proteste.  Oui, mais c'est juste la règle qui parle depuis le sol.  Tu peux la laisser là.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.56
 }
 }

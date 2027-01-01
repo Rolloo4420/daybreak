@@ -82,5 +82,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.71
+},
+"b3830eb8": {
+"text": "Denk zurück an etwas, das du einmal nicht konntest, und jetzt tust, ohne nachzudenken. Lesen. Auto fahren. Eine andere Sprache sprechen. Reis kochen.",
+"heard": "Denk zurück an etwas, das du einmal nicht konntest  und jetzt tust, ohne nachzudenken.  Lesen, Auto fahren, eine andere Sprache sprechen, Reis kochen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.09
+},
+"8b511f14": {
+"text": "Lass ihn noch einmal laufen. Aber schau ihn dir diesmal aus der letzten Reihe im Kino an. Da bist du, oben auf der Leinwand, und gibst dein Bestes.",
+"heard": "Lass ihn noch einmal laufen, aber schau ihn dir diesmal aus der letzten Reihe im Kino an.  Da bist du oben auf der Leinwand und gibst dein Bestes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.43
 }
 }

@@ -229,5 +229,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.12
+},
+"571b3c79": {
+"text": "Such dir jetzt eine kleine, freundliche Sache aus, die du bis zum Abend tust. Etwas, das weniger als fünf Minuten dauert.",
+"heard": "Such dir jetzt eine kleine, freundliche Sache aus, die du bis zum Abend tust, etwas, das weniger als fünf Minuten dauert.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.16
+},
+"dce12775": {
+"text": "Stell es dir vor. Derselbe Tag, derselbe Ort. Und es ist in Ordnung. Ein bisschen unbeholfen vielleicht. Aber in Ordnung.",
+"heard": "Stell es dir vor, derselbe Tag, derselbe Ort und es ist in Ordnung.  Ein bisschen unbeholfen vielleicht, aber in Ordnung.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.36
 }
 }

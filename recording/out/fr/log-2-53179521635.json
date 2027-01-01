@@ -215,5 +215,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.99
+},
+"75f096f3": {
+"text": "Ce soir, tu peux respirer sous l'eau. C'est facile. L'eau est chaude comme un bain, et ta présence ne la dérange pas.",
+"heard": "Ce soir, tu peux respirer sous l'eau.  C'est facile.  L'eau est chaude comme un bain, et ta présence ne la dérange pas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.2
+},
+"583d7628": {
+"text": "Parce que tu t'en es déjà sorti dans la vie. Pense à une chose que tu redoutais, et qui est derrière toi maintenant.",
+"heard": "parce que tu t'en es déjà sorti dans la vie.  Pense à une chose que tu redoutais et qui est derrière toi maintenant.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.01
+},
+"d460940f": {
+"text": "Dis ce qui reste en suspens, en une phrase courte. Je dois encore la rappeler. Je dois encore vérifier les chiffres.",
+"heard": "De ce qui reste en suspens, en une phrase courte, je dois encore la rappeler, je dois encore vérifier les chiffres.",
+"wrong": 0.022,
+"seed": 2,
+"sec": 9.63
+},
+"bd31cbaf": {
+"text": "Tu as peut-être envie de balayer ça d'un geste. Oh, ce n'était rien. Reste avec encore un peu. Ce n'était pas rien.",
+"heard": "Tu as peut-être envie de balayer ça d'un geste.  Oh, ce n'était rien.  Reste avec encore un peu.  Ce n'était pas rien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.76
 }
 }

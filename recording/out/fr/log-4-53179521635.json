@@ -1,0 +1,23 @@
+{
+"c85a3393": {
+"text": "Pense maintenant à la seule chose sur laquelle tu veux travailler ensuite. Laisse tout le reste partir dans le cercle lointain. Tu l'entends encore. Ce n'est juste plus tout près.",
+"heard": "Pense maintenant à la seule chose sur laquelle tu veux travailler ensuite.  Laisse tout le reste partir dans le cercle lointain.  Tu l'entends encore.  Ce n'est juste plus tout près.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 18.32
+},
+"41e579a5": {
+"text": "Tu passes d'abord devant le jardin. Quelqu'un a pensé à emporter un jardin. Derrière la vitre, il y a des fougères, et un petit citronnier, et une brume qui se lève la nuit.",
+"heard": "Tu passes d'abord devant le jardin.  Quelqu'un a pensé à emporter un jardin.  Derrière la vitre, il y a des fougères  et un petit citronnier  et une brume qui se lève la nuit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 16.86
+},
+"69035244": {
+"text": "Un peu plus loin, il y a la cuisine. Quelqu'un a laissé une théière au chaud, et une assiette avec un seul biscuit. Il y a un mot, qui dit, pour qui ne dort pas encore.",
+"heard": "Un peu plus loin, il y a la cuisine.  Quelqu'un a laissé une théière au chaud et une assiette avec un seul biscuit.  Il y a un mot qui dit, pour qui ne dort pas encore.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 18.86
+}
+}

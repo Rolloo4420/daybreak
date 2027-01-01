@@ -103,5 +103,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.22
+},
+"2b1e4225": {
+"text": "Imagina ahora un lugar solo para esa persona. Un banco bajo un árbol. Un estante, con una lámpara. Un rincón de una cocina.",
+"heard": "Imagina ahora un lugar solo para esa persona, un banco bajo un árbol, un estante con una lámpara, un rincón de una cocina.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.37
+},
+"c70157cc": {
+"text": "La soledad duele. Es un dolor de verdad, un poco como el hambre. Significa que necesitas compañía, igual que todo el mundo.",
+"heard": "La soledad duele, es un dolor de verdad, un poco como el hambre, significa que necesitas  compañía igual que todo el mundo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.2
 }
 }

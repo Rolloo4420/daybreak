@@ -453,5 +453,33 @@
 "wrong": 0.074,
 "seed": 4,
 "sec": 11.92
+},
+"56a6e6f8": {
+"text": "C'est comme ça qu'elle vient avec toi. Dans tes mains. Dans tes habitudes. Dans tes blagues.",
+"heard": "C'est comme ça qu'elle vient avec toi, dans tes mains, dans tes habitudes, dans tes blagues.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.04
+},
+"bbcd900c": {
+"text": "Si une inquiétude entre, ce n'est pas grave. Laisse-la debout dans un coin. Garde le rythme.",
+"heard": "Si une inquiétude entre, ce n'est pas grave.  Laisse-la debout dans un coin.  Garde le rythme.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.24
+},
+"c40e2881": {
+"text": "As-tu aidé quelqu'un ? Tenu une porte, répondu à une question, écouté une longue histoire ?",
+"heard": "As-tu aidé quelqu'un ?  Tenu une porte, répondu à une question,  écouté une longue histoire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.72
+},
+"4b7df20f": {
+"text": "Voilà. Ton corps montait la garde. Il a fait du bon travail. Il peut s'asseoir maintenant.",
+"heard": "Voilà, ton corps montait la garde, il a fait du bon travail, il peut s'asseoir maintenant.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.75
 }
 }

@@ -1,0 +1,16 @@
+{
+"13802ccc": {
+"text": "Vous passez devant un vieux navire, couché sur le côté. Il ne fait pas peur. Il est là depuis si longtemps que c'est devenu un jardin. Du corail sur les rambardes. Une pieuvre timide, dans la baignoire du capitaine.",
+"heard": "Vous passez devant un vieux navire,  couché sur le côté.  Il ne fait pas peur.  Il est là depuis si longtemps  que c'est devenu un jardin.  Du corail sur les rambardes,  une pieuvre timide  dans la baignoire du capitaine.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 20.67
+},
+"93fb99e3": {
+"text": "Au milieu de la pièce, il y a un foyer creusé dans le sol, plein de braises rouges. Une bouilloire en fer pend au-dessus, à un long crochet. Elle commence tout juste à chanter.",
+"heard": "Au milieu de la pièce, il y a un foyer creusé dans le sol, plein de braises rouges,  une bouilloire en fer pende au-dessus, un long crochet.  Elle commence tout juste à chanter.",
+"wrong": 0.015,
+"seed": 1,
+"sec": 15.11
+}
+}

@@ -68,5 +68,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 17.51
+},
+"9a1ac77f": {
+"text": "Le troisième mot est pour le moment difficile. Il y en a presque toujours un. La file d'attente, le mail, la chose qui tourne mal à quatre heures.",
+"heard": "Le troisième mot est pour le moment difficile.  Il y en a presque toujours un.  La file d'attente, le mail, la chose qui tourne mal à quatre heures.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.52
+},
+"75b2c83f": {
+"text": "Le premier mot est pour toi. Pour la façon dont tu aimerais te traiter aujourd'hui. Avec patience, peut-être. Ou avec douceur. Ou avec honnêteté.",
+"heard": "Le premier mot est pour toi, pour la façon dont tu aimerais te traiter aujourd'hui, avec patience peut-être, ou avec douceur, ou avec honnêteté.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.64
+},
+"d5e6ea22": {
+"text": "Fais venir maintenant quelqu'un que tu verras vraiment aujourd'hui. Tu vis peut-être avec cette personne. Tu travailles peut-être à côté d'elle.",
+"heard": "Fais venir maintenant quelqu'un que tu verras vraiment aujourd'hui.  Tu vis peut-être avec cette personne.  Tu travailles peut-être à côté d'elle.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.64
 }
 }

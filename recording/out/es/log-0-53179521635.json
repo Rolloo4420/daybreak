@@ -488,5 +488,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.59
+},
+"add05043": {
+"text": "Échate boca arriba, si te resulta cómodo, con los brazos descansando a los lados.",
+"heard": "Échate boca arriba si te resulta cómodo, con los brazos descansando a los lados.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.17
+},
+"e32050ad": {
+"text": "Ahora vuelve por donde has venido, a tu ritmo. Inspira al subir. Suelta al bajar.",
+"heard": "Ahora vuelve por donde has venido, a tu ritmo, inspira al subir, suelta al bajar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.4
+},
+"7e1436bd": {
+"text": "Sigue así. Si un pensamiento te despierta un poco, solo vuelve a empezar. Abajo.",
+"heard": "Sigue así, si un pensamiento te despierta un poco, solo vuelve a empezar, abajo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.57
+},
+"15280443": {
+"text": "Hoy no tienes que sentirte bien. Un cinco por ciento más ligero ya sería mucho.",
+"heard": "Hoy no tienes que sentirte bien, un 5% más ligero ya sería mucho.",
+"wrong": 0.143,
+"seed": 1,
+"sec": 5.24
+},
+"59b0ebfa": {
+"text": "Un consejo. Fíjate en cuántas veces dices, debería. Hoy prueba a decir, podría.",
+"heard": "Un consejo, fíjate en cuántas veces dices, debería, hoy prueba decir, podría...",
+"wrong": 0.016,
+"seed": 1,
+"sec": 5.77
+},
+"418af9e4": {
+"text": "Y una más. Puede ser diminuta. Algo de este mes que necesitó un poco de valor.",
+"heard": "Y una más, puede ser diminuta, algo de este mes que necesitó un poco de valor.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.26
 }
 }

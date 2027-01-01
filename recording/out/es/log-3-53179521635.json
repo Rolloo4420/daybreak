@@ -320,5 +320,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.41
+},
+"90d0bbe1": {
+"text": "Así que ahora no resolveremos nada. Está demasiado oscuro para ver bien. Esperaremos a la luz.",
+"heard": "Así que ahora no resolveremos nada. Está demasiado oscuro para ver bien. Esperaremos a la luz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.47
+},
+"53286d79": {
+"text": "Quizá es más corta de lo que pensabas. Quizá es una pregunta. Quizá no es nada, hasta mañana.",
+"heard": "Quizá es más corta de lo que pensabas, quizá es una pregunta, quizá no es nada.  ¡Hasta mañana!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.82
+},
+"0cb4e7e3": {
+"text": "¿Cómo se siente? Quizá solo te creas una décima parte. Una décima parte es un buen comienzo.",
+"heard": "¿Cómo se siente? Quizás solo te creas una décima parte.  Una décima parte es un buen comienzo.",
+"wrong": 0.014,
+"seed": 1,
+"sec": 5.92
+},
+"82a0f87e": {
+"text": "La próxima vez que tu mente haga ruido, puedes volver a este sitio. El río siempre se mueve.",
+"heard": "La próxima vez que tu mente haga ruido, puedes volver a este sitio.  El río siempre se mueve.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.93
+},
+"5fd6266c": {
+"text": "El cielo gira. No lo ves, pero lo sientes. Toda la gran rueda, dando vueltas, sin un ruido.",
+"heard": "El cielo gira, no lo ves, pero lo sientes, toda la gran rueda, dando vueltas, sin un ruido.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.49
+},
+"0393098c": {
+"text": "La espalda. Te sostuvo mientras pensabas en otras cosas. Deja que se hunda, hueso a hueso.",
+"heard": "La espalda te sostuvo mientras pensabas en otras cosas, deja que se hunda hueso a hueso.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.4
+},
+"79f1c4fd": {
+"text": "Un consejo. No pienses todavía en el día entero. Piensa solo en los próximos diez minutos.",
+"heard": "Un consejo, no pienses todavía en el día entero, piensa solo en los próximos 10 minutos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.07
 }
 }

@@ -523,5 +523,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.04
+},
+"48d642bf": {
+"text": "Wann hat dich zuletzt jemand gefragt, wie es dir wirklich geht, und auf die Antwort gewartet?",
+"heard": "Wann hat dich zuletzt jemand gefragt, wie es dir wirklich geht, und auf die Antwort gewartet?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.69
+},
+"78818606": {
+"text": "Lass deine Augen dort landen, und ausruhen. Sie haben den ganzen Tag aus der Nähe gearbeitet.",
+"heard": "Lass deine Augen dort landen und ausruhen.  Sie haben den ganzen Tag aus der Nähe gearbeitet.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.18
+},
+"eda3fbb7": {
+"text": "Wenn es etwas wiedergutzumachen gibt, tu einen kleinen Teil davon. Und dann lass es gut sein.",
+"heard": "Wenn es etwas wieder gut zu machen gibt, tu einen kleinen Teil davon und dann lass es gut sein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.02
 }
 }

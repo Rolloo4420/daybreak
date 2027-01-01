@@ -68,5 +68,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.83
+},
+"d8e9a0fd": {
+"text": "Alors servons-nous de ces quelques minutes comme de l'espace entre deux portes. L'une se ferme derrière toi. La suivante n'est pas encore ouverte.",
+"heard": "Alors servons-nous de ces quelques minutes comme de l'espace entre deux portes.  L'une se ferme derrière toi.  La suivante n'est pas encore ouverte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.51
+},
+"a8bd7649": {
+"text": "Pense à une petite chose sur laquelle tu reviens sans cesse. Quelque chose que tu as dit, ou oublié, ou mal fait. Pas la plus grosse. Une petite.",
+"heard": "Pense à une petite chose sur laquelle tu reviens sans cesse, quelque chose que tu as dit ou oublié ou mal fait, pas la plus grosse, une petite.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.11
 }
 }

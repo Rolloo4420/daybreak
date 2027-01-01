@@ -1027,5 +1027,82 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.67
+},
+"9c3f569c": {
+"text": "Ahora vuelve. Pero quédate con un poco de cielo.",
+"heard": "Ahora vuelve, pero quédate con un poco de cielo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.35
+},
+"02d13b31": {
+"text": "Eso no hace que esté bien. Hace que sea humano.",
+"heard": "Eso no hace que esté bien, hace que sea humano.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.19
+},
+"bc13d6f5": {
+"text": "Esa persona vio algo en ti. ¿Qué crees que era?",
+"heard": "Esa persona vio algo en ti, ¿qué crees que era?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.19
+},
+"034f5304": {
+"text": "Y deja salir el aire con un sonido suave. Ahh.",
+"heard": "Y deja salir el aire con un sonido suave.  ¡Ah!",
+"wrong": 0.029,
+"seed": 1,
+"sec": 4.14
+},
+"68238702": {
+"text": "Y si esperaras a mañana, ¿qué dirías entonces?",
+"heard": "Y si esperaras a mañana, ¿qué dirías entonces?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.3
+},
+"b41da1b6": {
+"text": "Dite esto. Voy por mi propio camino, y avanzo.",
+"heard": "Dite esto, voy por mi propio camino y avanzo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.9
+},
+"662e656e": {
+"text": "Ya no estás leyendo. Solo sostienes el libro.",
+"heard": "Ya no estás leyendo, solo sostienes el libro.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.21
+},
+"c1d2b4aa": {
+"text": "Y las manos. Un cinco por ciento más sueltas.",
+"heard": "Y las manos, un 5% más sueltas.",
+"wrong": 0.257,
+"seed": 1,
+"sec": 3.34
+},
+"22040374": {
+"text": "Acomódate en la almohada, y cierra los ojos.",
+"heard": "Acomódate en la almohada y cierra los ojos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.01
+},
+"72def6ef": {
+"text": "El Cisne baja despacio, detrás de la colina.",
+"heard": "El cisne baja despacio detrás de la colina.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.18
+},
+"de8c2b7f": {
+"text": "Quédate en esa parte silenciosa un poco más.",
+"heard": "Quédate en esa parte silenciosa un poco más.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.96
 }
 }

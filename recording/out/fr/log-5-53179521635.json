@@ -264,5 +264,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.98
+},
+"22eb73ec": {
+"text": "Un petit conseil. Fredonne aussi doucement que tu veux. Même un son que personne d'autre n'entend, ça marche.",
+"heard": "Un petit conseil, fredonne aussi doucement que tu veux, même un son que personne d'autre n'entend, ça marche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.84
+},
+"9d8c7125": {
+"text": "Le stress aime se cacher dans les muscles. Alors on va le trouver, le grossir un peu, puis le laisser partir.",
+"heard": "Le stress aime se cacher dans les muscles.  Alors on va le trouver, le grossir un peu, puis le laisser partir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.57
+},
+"f7731132": {
+"text": "Laisse maintenant les lumières se rallumer. Le film est fini. Tu peux le laisser tourner dans une salle vide.",
+"heard": "Laisse maintenant les lumières se rallumer.  Le film est fini.  Tu peux le laisser tourner dans une salle vide.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.26
 }
 }

@@ -306,5 +306,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.45
+},
+"02318537": {
+"text": "En la otra orilla solo hay arena. Baja hasta el agua, dorada por arriba, y azul en los pliegues.",
+"heard": "En la otra orilla solo hay arena, baja hasta el agua, dorada por arriba y azul en los pliegues.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.81
+},
+"717b90ad": {
+"text": "Aquí abajo, una sola cosa brilla suavemente delante de ti. Es el trabajo que has venido a hacer.",
+"heard": "Aquí abajo, una sola cosa brilla suavemente delante de ti, es el trabajo que has venido a hacer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.55
+},
+"474b5463": {
+"text": "Siente los dedos después. Más calientes, quizá. Más pesados. Así se siente soltar. Recuérdalo.",
+"heard": "Siente los dedos después, más calientes quizá, más pesados, así se siente soltar, recuérdalo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.77
 }
 }

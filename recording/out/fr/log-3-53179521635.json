@@ -152,5 +152,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.88
+},
+"152024d4": {
+"text": "Au bout d'un moment, tu vas t'allonger dehors. Elle a sorti deux lits de camp, et une pile de couvertures. Le sable a fraîchi.",
+"heard": "Au bout d'un moment, tu vas t'allonger dehors.  Elle a sorti deux lits de camp et une pile de couverture.  Le sable a fraîchi.",
+"wrong": 0.01,
+"seed": 1,
+"sec": 13.82
+},
+"4ac8b32e": {
+"text": "C'est presque la même sensation qu'en haut d'une montagne russe. Ou que la minute avant qu'une personne aimée passe la porte.",
+"heard": "C'est presque la même sensation qu'en haut d'une montagne russe,  ou que la minute avant qu'une personne aimée passe la porte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.74
+},
+"78f41180": {
+"text": "Les épaules. Monte-les vers les oreilles. Plus haut, plus haut. C'est là que beaucoup d'entre nous rangent toute la semaine.",
+"heard": "les épaules.  Montez-les  vers les oreilles.  Plus haut,  plus haut.  C'est là  que beaucoup d'entre nous  rangent toute la semaine.",
+"wrong": 0.01,
+"seed": 1,
+"sec": 14.48
 }
 }

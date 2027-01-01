@@ -369,5 +369,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.51
+},
+"c5dcc5bf": {
+"text": "Te doy la bienvenida al cuento para dormir de esta noche, en un pequeño velero en el Nilo.",
+"heard": "Te doy la bienvenida al cuento para dormir de esta noche en un pequeño velero en el Nilo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.02
+},
+"6b7296f7": {
+"text": "Toma aire, e imagina a alguien fácil de querer. Un niño, una amiga, una abuela, un perro.",
+"heard": "Toma aire e imagina a alguien fácil de querer, un niño, una amiga, una abuela, un perro.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.82
+},
+"14777b2e": {
+"text": "Cuando quieras, abre los ojos. Y si alguien te pregunta qué tal, tienes buenas noticias.",
+"heard": "Cuando quieras, abre los ojos y si alguien te pregunta qué tal, tienes buenas noticias.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.27
+},
+"808c80fb": {
+"text": "Todo el mundo se cae. Solo vuelve a subir a la orilla, y siéntate otra vez en la hierba.",
+"heard": "Todo el mundo se cae, solo vuelve a subir a la orilla y siéntate otra vez en la hierba.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.47
 }
 }

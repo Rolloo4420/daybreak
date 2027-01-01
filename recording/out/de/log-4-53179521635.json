@@ -271,5 +271,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.46
+},
+"6989e2fa": {
+"text": "Und dann hörst du, von irgendwo weit her, einen Klang. Er ist lang, und tief, und am Ende biegt er sich ein wenig.",
+"heard": "Und dann hörst du von irgendwo weit her einen Klang.  Er ist lang und tief und am Ende biegt er sich ein wenig.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.83
+},
+"bed00ff7": {
+"text": "Deine Beine. Sie haben dich hochgebracht. Sie haben dich wieder hinuntergebracht. Sie haben in Schlangen gewartet.",
+"heard": "Deine Beine, sie haben dich hochgebracht, sie haben dich wieder hinuntergebracht, sie haben in Schlangen gewartet.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.01
+},
+"82a0f87e": {
+"text": "Wenn es in deinem Kopf wieder laut wird, kannst du an diese Stelle zurückkommen. Der Fluss ist immer in Bewegung.",
+"heard": "Wenn es in deinem Kopf wieder laut wird, kannst du an diese Stelle zurückkommen.  Der Fluss ist immer in Bewegung.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.07
+},
+"2a868a29": {
+"text": "Dein Herz klopft. Deine Hände sind vielleicht ein bisschen kalt. Gleich passiert etwas, und dein Körper weiß es.",
+"heard": "Dein Herz klopft, deine Hände sind vielleicht ein bisschen kalt,  gleich passiert etwas und dein Körper weiß es.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.94
 }
 }

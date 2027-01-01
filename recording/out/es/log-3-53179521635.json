@@ -607,5 +607,68 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.37
+},
+"72356e01": {
+"text": "Las piernas. Empuja los talones hacia abajo, y tensa los muslos. Aguanta.",
+"heard": "Las piernas, empuja los talones hacia abajo y tensa los muslos, aguanta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.98
+},
+"1785e8d5": {
+"text": "No necesitas que nadie te dé las gracias. Hacerlo ya es la parte bonita.",
+"heard": "No necesitas que nadie te dé las gracias, hacerlo ya es la parte bonita.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.71
+},
+"58543846": {
+"text": "Mi vientre está blando y caliente. Como una piedra que ha estado al sol.",
+"heard": "Mi vientre está blando y caliente como una piedra que ha estado al sol.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.39
+},
+"a59c1e36": {
+"text": "Quizá que había mucho cansancio. Quizá que duró menos de lo que parecía.",
+"heard": "Quizá que había mucho cansancio, quizá que duró menos de lo que parecía.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.22
+},
+"ee537131": {
+"text": "Cada mensaje te pide que pienses en algo. Por ahora, nadie te pide nada.",
+"heard": "Cada mensaje te pide que pienses en algo.  Por ahora nadie te pide nada.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.8
+},
+"37e0a1b8": {
+"text": "No hace falta que le metas prisa. Las hojas van a la velocidad del río.",
+"heard": "No hace falta que le metas prisa, las hojas van a la velocidad del río.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.55
+},
+"60e60006": {
+"text": "El fuego ya es más bajo. No tienes que apagarlo. Solo no lo dejes solo.",
+"heard": "El fuego ya es más bajo, no tienes que apagarlo, solo no lo dejes solo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.94
+},
+"8b96513d": {
+"text": "Durante los próximos minutos, la gravedad puede tomarse la noche libre.",
+"heard": "Durante los próximos minutos, la gravedad puede tomarse la noche libre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.47
+},
+"16887117": {
+"text": "No hay culpa en eso. Quizá dejaste la puerta abierta, por generosidad.",
+"heard": "No hay culpa en eso, quizá dejaste la puerta abierta por generosidad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.39
 }
 }

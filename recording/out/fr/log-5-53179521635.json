@@ -194,5 +194,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.84
+},
+"a9045a8c": {
+"text": "Il y a quelqu'un sur l'une d'elles, qui va vite. Tant mieux. Ce n'est pas ta route. Personne ne peut y prendre ta place.",
+"heard": "Il y a quelqu'un sur l'une d'elles.  Qui va vite, tant mieux, ce n'est pas ta route.  Personne ne peut y prendre ta place.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.04
+},
+"c2b9a609": {
+"text": "Un petit conseil. Les petites gentillesses comptent. Un message, un compliment, ou laisser passer quelqu'un devant toi.",
+"heard": "Un petit conseil, les petites gentillesses comptent, un message, un compliment, ou laisser passer quelqu'un devant toi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.47
 }
 }

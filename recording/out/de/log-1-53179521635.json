@@ -621,5 +621,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.61
+},
+"e8d83610": {
+"text": "Deine Beine beginnen sich zu heben, ganz leicht. Sie haben überhaupt kein Gewicht mehr.",
+"heard": "Deine Beine beginnen sich zu heben, ganz leicht.  Sie haben überhaupt kein Gewicht mehr.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.89
+},
+"40fdf974": {
+"text": "Du machst etwas Schweres, und bist trotzdem sanft. Ich finde, das ist ganz schön viel.",
+"heard": "Du machst etwas Schweres und bist trotzdem sanft.  Ich finde, das ist ganz schön viel.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.09
+},
+"786ac578": {
+"text": "Ein Tipp. Mach den Schritt so klein, dass es dir fast peinlich wäre, ihn nicht zu tun.",
+"heard": "Ein Tipp, mach den Schritt so klein, dass es dir fast peinlich wäre, ihn nicht zu tun.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.43
+},
+"2e4fbd19": {
+"text": "Lass es eine Minute wehtun. Du musst noch nicht positiv sein. Wo ist der blaue Fleck?",
+"heard": "Lass es eine Minute wehtun.  Du musst noch nicht positiv sein.  Wo ist der blaue Fleck?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.55
+},
+"86c5ec35": {
+"text": "Du kannst auf den Boden schauen, oder die Augen schließen. Was sich sicherer anfühlt.",
+"heard": "Du kannst auf den Boden schauen oder die Augen schließen, was sich sicherer anfühlt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.27
+},
+"0a3b7cd8": {
+"text": "Spür, dass deine Hände warm sind. Spür, dass dich jemand hält, und dass du das bist.",
+"heard": "Spür, dass deine Hände warm sind.  Spür, dass dich jemand hält und dass du das bist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.41
 }
 }

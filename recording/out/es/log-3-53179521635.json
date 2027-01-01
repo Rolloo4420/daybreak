@@ -1209,5 +1209,145 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.54
+},
+"b94fef60": {
+"text": "Suelta el aire, y baja los hombros.",
+"heard": "¡Suelta el aire y baja los hombros!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.53
+},
+"ef3e3744": {
+"text": "Ábrela. ¿Qué dice la primera línea?",
+"heard": "¡Ábrela! ¿Qué dice la primera línea?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.56
+},
+"27c708dc": {
+"text": "Dite esto. Sé cómo quiero ser hoy.",
+"heard": "Dite esto, sé como quiero ser hoy.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.21
+},
+"8d693521": {
+"text": "Inspira esa idea. Un árbol entero.",
+"heard": "¡Inspira esa idea! ¡Un árbol entero!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.99
+},
+"eef4b6d1": {
+"text": "Esa es la única comparación justa.",
+"heard": "Esa es la única comparación justa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.65
+},
+"4259dc18": {
+"text": "Eso no caducó. Nadie te lo quitó.",
+"heard": "Eso no caducó, nadie te lo quitó.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.84
+},
+"89ffac43": {
+"text": "No se dio prisa. Y aun así llegó.",
+"heard": "No se dio prisa y aún así llegó.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.63
+},
+"f2b11699": {
+"text": "Inspira. Tienes las manos vacías.",
+"heard": "Inspira, tienes las manos vacías.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.6
+},
+"6ed941a4": {
+"text": "Inspira, subiendo por el índice.",
+"heard": "Inspira, subiendo por el índice.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.65
+},
+"4af88cf8": {
+"text": "Y deja que el aire vuelva solo.",
+"heard": "Y deja que el aire vuelva solo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.06
+},
+"b70875fb": {
+"text": "Tu ritmo es un ritmo de verdad.",
+"heard": "Tu ritmo es un ritmo de verdad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.09
+},
+"6a46ab38": {
+"text": "Ya puedes dejar de escucharme.",
+"heard": "¡Ya puedes dejar de escucharme!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.09
+},
+"cc8d7dcc": {
+"text": "Un escalón. Las piernas pesan.",
+"heard": "Un escalón, las piernas pesan.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.55
+},
+"62aaf2c4": {
+"text": "Es la misma persona en todas.",
+"heard": "Es la misma persona en todas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.31
+},
+"ea89c478": {
+"text": "Toma mucho aire por la nariz.",
+"heard": "Toma mucho aire por la nariz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.06
+},
+"3c3bd226": {
+"text": "Mira algo lejano un momento.",
+"heard": "Mira algo lejano, un momento.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.12
+},
+"c1ac008f": {
+"text": "Déjale la lámpara encendida.",
+"heard": "¡Déjale la lámpara encendida!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.15
+},
+"3f239f99": {
+"text": "Respiras con ella. Inspira.",
+"heard": "Respiras con ella, inspira.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.29
+},
+"d5378774": {
+"text": "Ahí está. Ese es el tamaño.",
+"heard": "Ahí está, ese es el tamaño.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.5
+},
+"4b688312": {
+"text": "Inspira, un poco de valor.",
+"heard": "Inspira un poco de valor.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.48
 }
 }

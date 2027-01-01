@@ -229,5 +229,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.31
+},
+"af7bd952": {
+"text": "Te doy la bienvenida al cuento para dormir de esta noche, bajo el cielo más grande que has visto nunca.",
+"heard": "Te doy la bienvenida al cuento para dormir de esta noche,  bajo el cielo más grande que has visto nunca.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.99
+},
+"ebf18147": {
+"text": "Busca el sonido más lejano que puedas encontrar. Ve más allá de la habitación, más allá de las paredes.",
+"heard": "Busca el sonido más lejano que puedas encontrar, ve más allá de la habitación, más allá de las paredes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.23
+},
+"cce8ce60": {
+"text": "Cierra los ojos, e imagina que estás junto a un río lento, al final de la tarde. La hierba está tibia.",
+"heard": "Cierra los ojos e imagina que estás junto a un río lento al final de la tarde.  La hierba está tibia.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.88
+},
+"9990cb6f": {
+"text": "Un consejo. Guarda en el teléfono una lista de cosas que te dan orgullo. Léela antes de algo difícil.",
+"heard": "Un consejo, guarda en el teléfono una lista de cosas que te dan orgullo.  Léela antes de algo difícil.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.87
+},
+"53964c83": {
+"text": "El sol baja. Ahora es grande, y muy naranja, y tiende un largo camino sobre el agua, hasta la barca.",
+"heard": "El sol baja, ahora es grande y muy naranja y tiende un largo camino sobre el agua hasta la barca.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.54
+},
+"89fa5913": {
+"text": "En una orilla hay palmeras, y campos verdes, y un niño que vuelve a casa detrás de dos vacas lentas.",
+"heard": "En una orilla hay palmeras y campos verdes y un niño que vuelve a casa detrás de dos vacas lentas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.51
 }
 }

@@ -229,5 +229,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.05
+},
+"dd7f2af8": {
+"text": "Regarde ce qui se passe. Cette personne sera peut-être déçue. Elle peut l'être, et toi, tu restes quelqu'un de bien.",
+"heard": "Regarde ce qui se passe.  Cette personne sera peut-être déçue.  Elle peut l'être.  Et toi, tu restes quelqu'un de bien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.21
+},
+"21f28643": {
+"text": "Continue comme ça quelques tours, à ta vitesse. Si la tête te tourne, arrête de fredonner, et respire normalement.",
+"heard": "Continue comme ça quelques tours, à ta vitesse.  Si la tête te tourne, arrête de fredonner et respire normalement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.74
+},
+"c0dc1205": {
+"text": "Et ne t'oublions pas. Pose une main sur ta poitrine, et dis-le à l'intérieur. J'espère que ma journée sera facile.",
+"heard": "Et ne t'oublions pas, pose une main sur ta poitrine et dis-le à l'intérieur.  J'espère que ma journée sera facile.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.02
 }
 }

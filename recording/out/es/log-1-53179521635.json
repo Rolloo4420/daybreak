@@ -635,5 +635,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.3
+},
+"d9ea8558": {
+"text": "Y de la oscuridad sale una manchita. Como el aliento en un cristal frío.",
+"heard": "Y de la oscuridad sale una manchita, como el aliento en un cristal frío.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.53
+},
+"0c67a49e": {
+"text": "Te doy la bienvenida a esta meditación guiada para despertar el cuerpo.",
+"heard": "Te doy la bienvenida a esta meditación guiada para despertar el cuerpo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.06
+},
+"58a28b5b": {
+"text": "Te doy la bienvenida a esta meditación guiada para volver a levantarte.",
+"heard": "Te doy la bienvenida a esta meditación guiada para volver a levantarte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.14
+},
+"74a42cce": {
+"text": "Un consejo. Si no llegan las palabras, imagina la expresión de su cara.",
+"heard": "Un consejo, si no llegan las palabras, imagina la expresión de su cara.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.71
+},
+"c2271d45": {
+"text": "Te doy la bienvenida a esta meditación guiada para las mañanas pesadas.",
+"heard": "Te doy la bienvenida a esta meditación guiada para las mañanas pesadas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.09
 }
 }

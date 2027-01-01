@@ -698,5 +698,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.81
+},
+"61dc1211": {
+"text": "Esa sensación no es egoísmo. Es el jardín, que te dice que tiene sed.",
+"heard": "Esa sensación no es egoísmo, es el jardín que te dice que tienes sed.",
+"wrong": 0.019,
+"seed": 1,
+"sec": 4.84
+},
+"b12a814b": {
+"text": "Escúchalo. El silencio después de un tarareo es un silencio especial.",
+"heard": "¡Escúchalo! El silencio después de un tarareo es un silencio especial.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.86
+},
+"165f1451": {
+"text": "Pero antes, piensa en una cosa que podrías tachar. No hacer. Tachar.",
+"heard": "Pero antes piensa en una cosa que podrías tachar, no hacer, tachar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.51
+},
+"42a149c6": {
+"text": "Ahora apóyalas sobre los ojos, y respira en la oscuridad un momento.",
+"heard": "Ahora apóyala sobre los ojos y respira en la oscuridad un momento.",
+"wrong": 0.018,
+"seed": 1,
+"sec": 4.37
 }
 }

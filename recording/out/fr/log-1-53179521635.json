@@ -33,5 +33,12 @@
 "wrong": 0.016,
 "seed": 1,
 "sec": 15.12
+},
+"3a2d725a": {
+"text": "Maintenant, qu'est-ce qui aiderait de cinq pour cent ? Un verre d'eau. Une fenêtre ouverte. Dix minutes sur le lit. Un message qui dit, c'est dur en ce moment.",
+"heard": "Maintenant, qu'est-ce qui aiderait de 5% ?  Un verre d'eau.  Une fenêtre ouverte.  Dix minutes sur le lit.  Un message qui dit, c'est dur en ce moment.",
+"wrong": 0.067,
+"seed": 1,
+"sec": 16.99
 }
 }

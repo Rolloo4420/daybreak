@@ -432,5 +432,33 @@
 "wrong": 0.04,
 "seed": 1,
 "sec": 9.36
+},
+"2a27e070": {
+"text": "Tu n'as pas à les ranger. Elles sont très bien là jusqu'à demain. Regarde-les juste une fois.",
+"heard": "Tu n'as pas à les ranger.  Elles sont très bien là jusqu'à demain.  Regarde-les juste une fois.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.82
+},
+"82c72dea": {
+"text": "Un petit conseil. Si tu perds le fil dans la maison, reste simplement dans la pièce où tu es.",
+"heard": "Un petit conseil, si tu perds le fil dans la maison, reste simplement dans la pièce où tu es.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.44
+},
+"d1343661": {
+"text": "Maintenant, invente les tiennes. N'importe quelle petite chose. Vois-la, et laisse-la partir.",
+"heard": "Maintenant, invente les tiennes, n'importe quelle petite chose, voilà, et laisse-la partir.",
+"wrong": 0.014,
+"seed": 1,
+"sec": 11.44
+},
+"4728fac9": {
+"text": "Est-ce qu'il monte, ou est-ce qu'il descend ? Pas besoin de le pousser. Regarde, c'est tout.",
+"heard": "Est-ce qu'il monte ou est-ce qu'il descend?  Pas besoin de le pousser.  Regarde, c'est tout.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.83
 }
 }

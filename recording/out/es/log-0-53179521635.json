@@ -810,5 +810,82 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.93
+},
+"a18a9558": {
+"text": "No tienes que ganarte estos minutos. Puedes tenerlos, sin más.",
+"heard": "No tienes que ganarte estos minutos, puedes tenerlos sin más.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.05
+},
+"3d75d8b6": {
+"text": "Toma aire más hondo, y abre los ojos. Son tuyas. Ve y úsalas.",
+"heard": "Toma aire más hondo y abre los ojos, son tuyas, ve y úsalas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.75
+},
+"9a67dc2f": {
+"text": "Bien. Es una promesa, y es pequeña. Las pequeñas las cumples.",
+"heard": "Bien, es una promesa y es pequeña. Las pequeñas las cumples.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.61
+},
+"2807bc83": {
+"text": "Quítate los zapatos, si aún los llevas. Siéntate, de verdad.",
+"heard": "Quítate los zapatos, si aún los llevas, siéntate de verdad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.62
+},
+"8194a77f": {
+"text": "Ya están todos en casa. Los pies, y las manos, y el corazón.",
+"heard": "Ya están todos en casa, los pies y las manos y el corazón.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.6
+},
+"c3039c13": {
+"text": "Siéntate, o échate, y suelta ese aire que estabas guardando.",
+"heard": "Siéntate o échate y suelta ese aire que estabas guardando.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.21
+},
+"39268cdb": {
+"text": "Sigue inventando imágenes pequeñas, hasta que se te olvide.",
+"heard": "Sigue inventando imágenes pequeñas hasta que se te olvide.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.73
+},
+"cf3203cf": {
+"text": "Deja que se abran. No tienen que sujetar nada hasta mañana.",
+"heard": "Deja que se abran, no tienen que sujetar nada hasta mañana.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.85
+},
+"743b2bd5": {
+"text": "Dite esto. He hecho cosas difíciles, y volveré a hacerlas.",
+"heard": "Dite esto, he hecho cosas difíciles y volveré a hacerlas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.44
+},
+"c1e8f278": {
+"text": "Y suelta el aire, como si dejaras las bolsas de la compra.",
+"heard": "Y suelta el aire, como si dejaras las bolsas de la compra.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.72
+},
+"ef20dee3": {
+"text": "Lleva la atención al brazo derecho. Mi brazo derecho pesa.",
+"heard": "¡Lleva la atención al brazo derecho! ¡Mi brazo derecho pesa!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.96
 }
 }

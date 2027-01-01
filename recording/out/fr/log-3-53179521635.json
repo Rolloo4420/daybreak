@@ -320,5 +320,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.83
+},
+"6a90a249": {
+"text": "Elle chante encore. Tu le sens, plus que tu ne l'entends. Ça traverse ta poitrine, comme un violoncelle.",
+"heard": "Elle chante encore.  Tu le sens, plus que tu ne l'entends.  Ça traverse ta poitrine comme un violoncelle.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.91
+},
+"043ebc14": {
+"text": "Quelque part devant toi, il y a quelqu'un qui est fier que tu aies continué. Cette personne, c'est toi.",
+"heard": "Quelque part devant toi, il y a quelqu'un qui est fier que tu aies continué.  Cette personne, c'est toi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.99
+},
+"e32050ad": {
+"text": "Maintenant, refais le chemin dans l'autre sens, à ton rythme. Inspire en montant. Expire en descendant.",
+"heard": "Maintenant, refais le chemin dans l'autre sens, à ton rythme, inspire en montant, expire en descendant.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.51
 }
 }

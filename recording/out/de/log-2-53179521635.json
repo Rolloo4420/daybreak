@@ -383,5 +383,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.64
+},
+"631c4125": {
+"text": "Es ist ein Wal, der singt. Er singt für niemand Bestimmtes. Er lässt das Meer nur wissen, dass er da ist.",
+"heard": "Es ist ein Wal, der singt.  Er singt für niemand Bestimmtes.  Er lässt das Meer nur wissen, dass er da ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.78
+},
+"e72a2781": {
+"text": "Da steht jemand, und bittet um etwas. Dieser Mensch ist dir wichtig. Und heute hast du es nicht zu geben.",
+"heard": "Da steht jemand und bittet um etwas.  Dieser Mensch ist dir wichtig und heute hast du es nicht zu geben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.26
+},
+"a2b22e04": {
+"text": "Ein Tipp. Wenn du dich sagen hörst, was, wenn es schiefgeht, häng noch eins dran. Was, wenn es gut geht?",
+"heard": "Ein Tipp, wenn du dich sagen hörst, was, wenn es schief geht, häng noch eins dran, was, wenn es gut geht?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.94
 }
 }

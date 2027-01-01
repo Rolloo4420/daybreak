@@ -271,5 +271,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.51
+},
+"cc998af1": {
+"text": "El corazón. No ha parado ni una vez. Ni con las prisas, ni con los enfados. Ha seguido, todo el día.",
+"heard": "El corazón no ha parado ni una vez, ni con las prisas, ni con los enfados, ha seguido todo el día.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.32
+},
+"270d4024": {
+"text": "Miras cómo la nieve las va llenando. Una. Y otra. Hasta que ya no hay zorro, ni camino, ni huellas.",
+"heard": "Miras como la nieve las va llenando, una y otra, hasta que ya no hay zorro, ni camino, ni huellas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.84
+},
+"49e63cbc": {
+"text": "Fuera, la calle brilla. Un hombre pasa deprisa, con un periódico en la cabeza. Luego no hay nadie.",
+"heard": "Fuera, la calle brilla, un hombre pasa deprisa con un periódico en la cabeza, luego no hay nadie.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.53
+},
+"de9aa74e": {
+"text": "Dite algo bonito, como se lo dirías a una criatura medio dormida. Venga, mi vida. Vamos despacito.",
+"heard": "Dite algo bonito, como se lo dirías a una criatura medio dormida.  Venga mi vida, vamos despacito.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.55
+},
+"c369dd5a": {
+"text": "Escucha ahora la historia que cuenta tu mente. ¿Es, esto no ha funcionado? ¿O es, yo no funciono?",
+"heard": "Escucha ahora la historia que cuenta tu mente.  ¿Es esto no ha funcionado o es yo no funciono?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.7
+},
+"25e67cb9": {
+"text": "Mira ahora lo que tienes por delante. ¿De verdad es más difícil que todo lo que hay en esa mesa?",
+"heard": "Mira ahora lo que tienes por delante, de verdad es más difícil que todo lo que hay en esa mesa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.29
+},
+"82c22c4d": {
+"text": "Un consejo. Cuando pares a la mitad, apunta por dónde vas a seguir. Ayuda a tu mente a soltarlo.",
+"heard": "Un consejo, cuando pares a la mitad, apunta por dónde vas a seguir.  Ayuda a tu mente a soltarlo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.41
 }
 }

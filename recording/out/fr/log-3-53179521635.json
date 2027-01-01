@@ -502,5 +502,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.91
+},
+"3d75d8b6": {
+"text": "Prends une respiration plus profonde, et ouvre les yeux. Ils sont à toi. Va t'en servir.",
+"heard": "Prends une respiration plus profonde et ouvre les yeux.  Ils sont à toi.  Va t'en servir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.43
+},
+"9085f94e": {
+"text": "Ton esprit prend des notes très précises sur tes erreurs. Prenons-en aussi sur le reste.",
+"heard": "Ton esprit prend des notes très précises sur tes erreurs.  Prenons-en aussi sur le reste.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.19
+},
+"3cd1e32d": {
+"text": "Bienvenue dans cette méditation guidée, pour laisser une mauvaise journée derrière toi.",
+"heard": "Bienvenue dans cette méditation guidée pour laisser une mauvaise journée derrière toi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.0
+},
+"c1d2f052": {
+"text": "C'est ta boîte. Tu peux l'ouvrir quand tu veux. On ne cache rien. On range, c'est tout.",
+"heard": "C'est ta boîte.  Tu peux l'ouvrir quand tu veux.  On ne cache rien.  On range.  C'est tout.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.31
 }
 }

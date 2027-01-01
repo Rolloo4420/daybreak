@@ -1349,5 +1349,208 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.48
+},
+"eb587930": {
+"text": "He aprendido algo de ello.",
+"heard": "He aprendido algo de ello.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.9
+},
+"6e31b3a6": {
+"text": "El viejo capitán tararea.",
+"heard": "El viejo Capitán Tararea.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.16
+},
+"d6fef0d0": {
+"text": "Ya está. Lo has superado.",
+"heard": "¡Ya está! ¡Lo has superado!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.09
+},
+"a223ce7f": {
+"text": "Encuentra tu centímetro.",
+"heard": "Encuentra tu centímetro.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.9
+},
+"2a8e0af4": {
+"text": "Y sóplalo todo. Y abre.",
+"heard": "¡Y sóplalo todo! ¡Y abre!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.22
+},
+"fe7d839c": {
+"text": "Y más despacio todavía.",
+"heard": "Y más despacio todavía.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.06
+},
+"7e355a01": {
+"text": "Nieve, sobre un buzón.",
+"heard": "¡Nieve sobre un buzón!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.9
+},
+"e6ffb25b": {
+"text": "Te enseña dónde mirar.",
+"heard": "Te enseña dónde mirar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.82
+},
+"4808501a": {
+"text": "Hasta abajo del todo.",
+"heard": "¡Hasta abajo del todo!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.75
+},
+"cb2c5293": {
+"text": "Suelta el aire. Todo.",
+"heard": "Suelta el aire, todo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.81
+},
+"4179582c": {
+"text": "Y la siguiente hoja.",
+"heard": "Y la siguiente hoja.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.73
+},
+"f1b400cc": {
+"text": "Afloja la mandíbula.",
+"heard": "Afloja la mandíbula.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.85
+},
+"497c8c56": {
+"text": "Un caballo dormido.",
+"heard": "Un caballo dormido.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.72
+},
+"ecd3d12b": {
+"text": "Y apaga la lámpara.",
+"heard": "Y apaga la lámpara.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.76
+},
+"23ceecbe": {
+"text": "Y te vas con ella.",
+"heard": "¡Y te vas con ella!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.58
+},
+"ebae7492": {
+"text": "Otra vez, inspira.",
+"heard": "¡Otra vez, inspira!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.75
+},
+"1cdb1d37": {
+"text": "Y abre las manos.",
+"heard": "¡Y abre las manos!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.54
+},
+"30193891": {
+"text": "Inspira, y abre.",
+"heard": "Inspira y abre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.74
+},
+"151a82b6": {
+"text": "Y déjalos caer.",
+"heard": "Y déjalos caer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.57
+},
+"b0df52e7": {
+"text": "Inspira. Mucho.",
+"heard": "¡Inspira mucho!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.83
+},
+"d5d52462": {
+"text": "Todo en calma.",
+"heard": "Todo en calma.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.4
+},
+"35c14a59": {
+"text": "Más grande.",
+"heard": "¡Más grande!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.26
+},
+"47e9a4fd": {
+"text": "¿Hay otra?",
+"heard": "¡Hay otra!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.11
+},
+"f05335b2": {
+"text": "Y ábrelos.",
+"heard": "Y ábrelo.",
+"wrong": 0.125,
+"seed": 1,
+"sec": 1.11
+},
+"bf9e3ac2": {
+"text": "Caliente.",
+"heard": "¡Caliente!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.12
+},
+"8d46ac69": {
+"text": "Inspira.",
+"heard": "¡Inspira!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.1
+},
+"4f72eee7": {
+"text": "Lluvia.",
+"heard": "¡Lluvia!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.05
+},
+"375889de": {
+"text": "Flota.",
+"heard": "Flota.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 0.96
+},
+"da2582bd": {
+"text": "Sopla.",
+"heard": "¡Sopla!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.01
 }
 }

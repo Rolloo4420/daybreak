@@ -313,5 +313,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.29
+},
+"e81221de": {
+"text": "Legen wir den Maßstab eine Weile weg. Stell ihn dir vor. Er ist lang, und er ist schwer. Leg ihn auf den Boden.",
+"heard": "Legen wir den Maßstab eine Weile weg.  Stell ihn dir vor.  Er ist lang und er ist schwer.  Leg ihn auf den Boden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.33
+},
+"34fe7ae9": {
+"text": "Dein Kopf will dich schützen, indem er sich das Schlimmste ausmalt. Geben wir ihm auch ein paar andere Bilder.",
+"heard": "Dein Kopf will dich schützen, indem er sich das Schlimmste ausmalt.  Geben wir ihm auch ein paar andere Bilder.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.73
+},
+"4de6314d": {
+"text": "Ein dunkelblauer Strich. Dann wird er breiter. Dann kommen die Sterne herein, eine Handvoll nach der anderen.",
+"heard": "Ein dunkelblauer Strich, dann wird er breiter,  dann kommen die Sterne herein, eine Handvoll nach der anderen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.16
 }
 }

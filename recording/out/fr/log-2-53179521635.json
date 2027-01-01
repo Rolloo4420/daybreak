@@ -446,5 +446,12 @@
 "wrong": 0.014,
 "seed": 2,
 "sec": 10.64
+},
+"d1438474": {
+"text": "Tout est encore là-bas, et tourne. Et toi, tu es ici, et tu flottes. Les deux sont très bien.",
+"heard": "Tout est encore là-bas.  Et tourne.  Et toi, tu es ici.  Et tu flottes.  Les deux sont très bien.  Merci.",
+"wrong": 0.074,
+"seed": 4,
+"sec": 11.92
 }
 }

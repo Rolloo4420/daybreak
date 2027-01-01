@@ -481,5 +481,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.6
+},
+"4d3bfba8": {
+"text": "Busca una postura donde nada haga esfuerzo. Deja que algo te sostenga la espalda.",
+"heard": "Busca una postura donde nada haga esfuerzo. Deja que algo te sostenga la espalda.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.13
+},
+"bf3307b9": {
+"text": "Un consejo. Las imágenes no tienen que tener sentido. Cuanto menos tengan, mejor.",
+"heard": "Un consejo, las imágenes no tienen que tener sentido, cuanto menos tengan, mejor.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.77
+},
+"4de6314d": {
+"text": "Una línea azul oscura. Luego se ensancha. Luego entran las estrellas, a puñados.",
+"heard": "Una línea azul oscura, luego se ensancha, luego entran las estrellas, apuñados.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.45
+},
+"9085f94e": {
+"text": "Tu mente toma buena nota de tus errores. Vamos a tomar nota también de lo demás.",
+"heard": "Tu mente toma buena nota de tus errores, vamos a tomar nota también de lo demás.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.1
+},
+"2afc42db": {
+"text": "No hace falta que quede ordenado. Puede ser, no puedo más. Puede ser, no lo sé.",
+"heard": "No hace falta que quede ordenado, puede ser, no puedo más, puede ser, no lo sé.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.65
+},
+"d1c93a0b": {
+"text": "Siéntate en un lugar tranquilo. Deja que la respiración se calme cuando quiera.",
+"heard": "Siéntate en un lugar tranquilo, deja que la respiración se calme cuando quiera.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.78
+},
+"59d41f2f": {
+"text": "Puedes echar de menos a la gente. Puedes desear que esta noche fuera distinta.",
+"heard": "Puedes echar de menos a la gente, puedes desear que esta noche fuera distinta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.97
+},
+"94f695d6": {
+"text": "Si vienen lágrimas, déjalas. Es amor, que durante un minuto no sabe adónde ir.",
+"heard": "Si vienen lágrimas, déjalas. Es amor que durante un minuto no sabe a dónde ir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.33
 }
 }

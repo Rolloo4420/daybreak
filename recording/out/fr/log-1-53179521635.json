@@ -138,5 +138,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.64
+},
+"78ce6d75": {
+"text": "Un petit conseil. Dis aux gens autour de toi quand tu reviendras. C'est plus facile d'aller en profondeur quand personne n'attend.",
+"heard": "Un petit conseil.  Dis aux gens autour de toi quand tu reviendras.  C'est plus facile d'aller en profondeur quand personne n'attend.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.88
+},
+"65d3cfa7": {
+"text": "Maintenant, refais le tour de ton corps, et cherche ce qui s'est resserré en douce. Fais-lui savoir. Tu peux arrêter maintenant.",
+"heard": "Maintenant, refais le tour de ton corps et cherche ce qui s'est resserré en douce.  Fais-lui savoir, tu peux arrêter maintenant.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.52
+},
+"9e1ada28": {
+"text": "Ce qui t'inquiétait ce matin est encore quelque part. Mais d'ici, c'est très, très petit. Une lumière à une fenêtre, très loin.",
+"heard": "Ce qui t'inquiétait ce matin est encore quelque part, mais d'ici c'est très très petit, une lumière à une fenêtre très loin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.78
 }
 }

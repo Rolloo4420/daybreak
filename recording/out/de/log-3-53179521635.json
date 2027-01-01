@@ -292,5 +292,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.25
+},
+"ffca54a1": {
+"text": "Ein Tipp. Schick jemandem eine kleine Nachricht. Du musst nicht schreiben, dass du einsam bist. Ein Hallo reicht.",
+"heard": "Ein Tipp, schick jemandem eine kleine Nachricht.  Du musst nicht schreiben, dass du einsam bist.  Ein Hallo reicht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.8
+},
+"c1d2f052": {
+"text": "Es ist deine Kiste. Du kannst sie öffnen, wann immer du willst. Wir verstecken nichts. Wir räumen nur etwas weg.",
+"heard": "Es ist deine Kiste.  Du kannst sie öffnen, wann immer du willst.  Wir verstecken nichts.  Wir räumen nur etwas weg.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.75
+},
+"53964c83": {
+"text": "Die Sonne sinkt. Sie ist jetzt groß, und ganz orange, und sie legt einen langen Weg übers Wasser, bis zum Boot.",
+"heard": "Die Sonne sinkt, sie ist jetzt groß und ganz orange und sie legt einen langen Weg übers Wasser bis zum Boot.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.29
 }
 }

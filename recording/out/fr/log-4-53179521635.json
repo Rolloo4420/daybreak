@@ -229,5 +229,12 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.32
+},
+"07822758": {
+"text": "Dehors, il n'y a que le noir, et les étoiles. À l'intérieur, les lumières sont devenues ambrées, comme chaque soir.",
+"heard": "Dehors, il n'y a que le noir et les étoiles.  À l'intérieur, les lumières sont devenues ambrées, comme chaque soir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.84
 }
 }

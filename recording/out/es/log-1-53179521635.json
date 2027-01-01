@@ -257,5 +257,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.91
+},
+"f501b2f9": {
+"text": "Vamos a tomar aire por la nariz, y a tararear al soltarlo. Como si acabaras de probar algo riquísimo.",
+"heard": "Vamos a tomar aire por la nariz y a tararear al soltarlo, como si acabaras de probar algo riquísimo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.09
+},
+"782ea95e": {
+"text": "Seguramente una parte de ti sigue en lo que estabas haciendo. Es normal. La atención viaja despacio.",
+"heard": "Seguramente una parte de ti sigue en lo que estabas haciendo.  Es normal, la atención viaja despacio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.35
+},
+"bd31cbaf": {
+"text": "Quizá quieras quitarle importancia. Bah, no fue nada. Quédate con ello un poco más. Sí que fue algo.",
+"heard": "Quizá quieras quitarle importancia.  Va, no fue nada.  Quédate con ella un poco más.  Sí que fue algo.",
+"wrong": 0.038,
+"seed": 1,
+"sec": 6.86
 }
 }

@@ -89,5 +89,19 @@
 "wrong": 0.018,
 "seed": 1,
 "sec": 12.11
+},
+"85ccd8a1": {
+"text": "Tu viens de ralentir ta respiration, sans rien forcer. Tu peux le faire en voiture. Sous la douche. Dans l'escalier, juste avant d'entrer.",
+"heard": "Tu viens de ralentir ta respiration sans rien forcer.  Tu te peux le faire en voiture, sous la douche, dans l'escalier, juste avant d'entrer.",
+"wrong": 0.019,
+"seed": 1,
+"sec": 14.44
+},
+"a32dbbfb": {
+"text": "Trois mètres. Les vagues sont au-dessus de toi maintenant. Tu les vois, mais elles ne peuvent plus te bouger. Laisse flotter tes épaules.",
+"heard": "Trois mètres.  Les vagues sont au-dessus de toi maintenant.  Tu les vois, mais elles ne peuvent plus te bouger.  Laisse flotter tes épaules.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.59
 }
 }

@@ -54,5 +54,12 @@
 "wrong": 0.043,
 "seed": 1,
 "sec": 17.49
+},
+"748f809e": {
+"text": "Dans une rue étroite, dans une vieille ville, il y a une librairie à la porte verte. Tu connais cette rue, mais tu ne l'as jamais vue ouverte si tard.",
+"heard": "Dans une rue étroite, dans une vieille ville, il y a une librairie à la porte verte.  Tu connais cette rue, mais tu ne l'as jamais vue ouverte si tard.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.0
 }
 }

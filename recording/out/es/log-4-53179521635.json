@@ -117,5 +117,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.3
+},
+"9d8c7125": {
+"text": "Al estrés le gusta esconderse en los músculos. Así que vamos a encontrarlo, hacerlo un poco más grande, y luego soltarlo.",
+"heard": "Al estrés le gusta esconderse en los músculos, así que vamos a encontrarlo, hacerlo un poco más grande y luego soltarlo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.19
+},
+"75f096f3": {
+"text": "Esta noche puedes respirar bajo el agua. Es fácil. El agua está tibia como la de un baño, y no le molesta que estés ahí.",
+"heard": "Esta noche puedes respirar bajo el agua, es fácil, el agua está tibia como la de un baño y no le molesta que estés ahí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.82
+},
+"08e7a76c": {
+"text": "Recuéstate, y deja que los hombros se extiendan. Deja que la respiración vaya y venga, como el agua contra la madera.",
+"heard": "Recuéstate y deja que los hombros se extiendan, deja que la respiración vaya y venga, como el agua contra la madera.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.1
+},
+"36bb70cf": {
+"text": "Cruza los brazos sobre el pecho, con cada mano en el hombro contrario, o justo debajo. Como si te dieras un abrazo.",
+"heard": "Cruza los brazos sobre el pecho con cada mano en el hombro contrario o justo debajo, como si te dieras un abrazo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.69
 }
 }

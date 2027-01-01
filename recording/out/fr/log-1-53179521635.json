@@ -495,5 +495,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.36
+},
+"6b3a8dc5": {
+"text": "Mets ton téléphone près de toi, là où tu sens qu'il est là. Et puis laisse-le tranquille.",
+"heard": "Mets ton téléphone près de toi, là où tu sens qu'il est là, et puis laisse-le tranquille.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.36
+},
+"16887117": {
+"text": "Ce n'est la faute de personne. Tu as peut-être laissé le portail ouvert, par générosité.",
+"heard": "Ce n'est la faute de personne.  Tu as peut-être laissé le portail ouvert par générosité.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.4
+},
+"6269c633": {
+"text": "La mâchoire maintenant. Ne la serre pas. Laisse juste tes dents s'écarter un peu. Voilà.",
+"heard": "La mâchoire maintenant, ne la serre pas, laisse juste tes dents s'écarter un peu.  Voilà.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.44
+},
+"b7549b33": {
+"text": "Elle tourne le bol, et te le donne à deux mains. Et tu le prends, avec les deux tiennes.",
+"heard": "Elle tourne le bol et te le donne à deux mains et tu le prends avec les deux tiennes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.13
 }
 }

@@ -327,5 +327,26 @@
 "wrong": 0.024,
 "seed": 1,
 "sec": 10.25
+},
+"9990cb6f": {
+"text": "Un petit conseil. Garde dans ton téléphone une liste de tes fiertés. Relis-la avant un moment difficile.",
+"heard": "Un petit conseil.  Garde dans ton téléphone une liste de tes fiertés.  Relis-la avant un moment difficile.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.04
+},
+"ac08d169": {
+"text": "Tu es juste sous la surface. Là-haut, les derniers rayons du soleil bougent, en filets d'or, lentement.",
+"heard": "Tu es juste sous la surface.  Là-haut, les derniers rayons du soleil bougent.  En filet d'or, lentement.",
+"wrong": 0.013,
+"seed": 1,
+"sec": 11.59
+},
+"53c1cfb9": {
+"text": "Les étoiles vont veiller, maintenant. Elles savent bien le faire. Elles le font depuis très longtemps.",
+"heard": "Les étoiles vont veiller.  Maintenant, elles savent bien le faire.  Elles le font depuis très longtemps.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.43
 }
 }

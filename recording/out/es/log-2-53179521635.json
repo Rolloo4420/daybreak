@@ -754,5 +754,47 @@
 "wrong": 0.039,
 "seed": 1,
 "sec": 4.53
+},
+"b0e81d23": {
+"text": "Deja el teléfono donde está. Abre los ojos, y quédate con lo tuyo.",
+"heard": "Deja el teléfono donde está, abre los ojos y quédate con lo tuyo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.52
+},
+"eb71695b": {
+"text": "Suelta el aire. Te ha sostenido toda la noche, y no se ha cansado.",
+"heard": "¡Suelta el aire! ¡Te has sostenido toda la noche y no sea cansado!",
+"wrong": 0.04,
+"seed": 1,
+"sec": 4.37
+},
+"75035f95": {
+"text": "Ahora júntalas. Dite tus tres palabras, despacio. Una. Dos. Tres.",
+"heard": "Ahora júntalas, dite tus tres palabras despacio.  Una, dos, tres.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.04
+},
+"daf8d244": {
+"text": "Te doy la bienvenida a esta meditación guiada para elegir tu día.",
+"heard": "Te doy la bienvenida a esta meditación guiada para elegir tu día.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.74
+},
+"60e22dbb": {
+"text": "Luego se oyen pasos, suaves, en la escalera torcida. Es el gato.",
+"heard": "Luego se oyen pasos suaves en la escalera torcida. ¡Es el gato!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.81
+},
+"d38abc8f": {
+"text": "Esta noche todo está muy lejos. Hasta lo que te ronda la cabeza.",
+"heard": "Esta noche todo está muy lejos, hasta lo que te ronda la cabeza.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.86
 }
 }

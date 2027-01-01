@@ -943,5 +943,89 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.74
+},
+"8016df68": {
+"text": "Tienes las piernas calientes. Tienes las manos vacías.",
+"heard": "Tienes las piernas calientes, tienes las manos vacías.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.8
+},
+"d10ffe29": {
+"text": "Ahí está el tirón. Y aquí estás tú, en el mismo sitio.",
+"heard": "Ahí está el tirón y aquí estás tú, en el mismo sitio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.94
+},
+"69344459": {
+"text": "Deja la cabeza suelta. Deja que tiemble la mandíbula.",
+"heard": "Deja la cabeza suelta, deja que tiemble la mandíbula.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.59
+},
+"c773875a": {
+"text": "Primero suelta el aire. Largo, y que se oiga un poco.",
+"heard": "Primero suelta el aire, largo, y que se oiga un poco.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.9
+},
+"1b2551fc": {
+"text": "Son frases muy distintas. Solo la primera es verdad.",
+"heard": "Son frases muy distintas, solo la primera es verdad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.66
+},
+"fc5e9eea": {
+"text": "Puedes querer a esa persona, y aun así devolvérselo.",
+"heard": "Puedes querer a esa persona y aún así devolvérselo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.53
+},
+"6f37b7c5": {
+"text": "No hay prisa por dormir. El sueño sabe dónde vives.",
+"heard": "No hay prisa por dormir, el sueño sabe dónde vives.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.55
+},
+"bd637326": {
+"text": "Dite esto. Aún no lo sé, y puedo vivir sin saberlo.",
+"heard": "Dite esto, aún no lo sé y puedo vivir sin saberlo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.23
+},
+"255d4c8d": {
+"text": "Dilo bajito, y mira cómo cae. Soy suficiente, hoy.",
+"heard": "Dilo bajito y mira cómo cae.  Soy suficiente hoy.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.16
+},
+"37e07a7c": {
+"text": "No hay orden. No tiene que llevar a ningún sitio.",
+"heard": "No hay orden, no tiene que llevar a ningún sitio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.25
+},
+"ef7a2439": {
+"text": "Tienes permiso para parar. Siempre lo has tenido.",
+"heard": "Tienes permiso para parar, siempre lo has tenido.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.49
+},
+"1cd9a8e0": {
+"text": "Siente todo ese cosquilleo. Es vida, ahí dentro.",
+"heard": "Siente todo ese cosquilleo, es vida ahí dentro.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.67
 }
 }

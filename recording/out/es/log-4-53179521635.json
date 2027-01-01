@@ -26,5 +26,33 @@
 "wrong": 0.094,
 "seed": 1,
 "sec": 10.04
+},
+"bc3ced15": {
+"text": "En la puerta hay una astrónoma. Lleva treinta años trabajando aquí. Tiene puesto un jersey grande de lana, y trae dos tazas de chocolate caliente.",
+"heard": "En la puerta hay una astrónoma, lleva 30 años trabajando aquí,  tiene puesto un jersey grande de lana y trae dos tazas de chocolate caliente.",
+"wrong": 0.059,
+"seed": 1,
+"sec": 9.42
+},
+"0c6da3ad": {
+"text": "Si las noches siguen siendo así de largas, cuéntaselo a alguien. Una amistad, un médico, una línea de ayuda. Hay gente que quiere descolgar.",
+"heard": "Si las noches siguen siendo así de largas, cuéntaselo a alguien, una amistad, un médico, una línea de ayuda, hay gente que quiere descolgar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.53
+},
+"30c88f69": {
+"text": "Sube a tomar aire. Subes con ella. Hay un soplido grande y suave, y una nube de bruma, y la luna, muy redonda, sobre el agua negra y lisa.",
+"heard": "Sube a tomar aire, subes con ella, hay un soplido grande y suave y una nube de bruma y la luna muy redonda sobre el agua negra y lisa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.01
+},
+"9b5abc87": {
+"text": "Llevas desde la tarde subiendo por un sendero de montaña. Hace como una hora que empezó a nevar. Copos grandes y lentos, que caen rectos.",
+"heard": "Llevas desde la tarde subiendo por un sendero de montaña, hace como una hora que empezó a nevar, copos grandes y lentos, que caen rectos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.13
 }
 }

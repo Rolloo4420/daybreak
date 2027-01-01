@@ -369,5 +369,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.81
+},
+"6269c633": {
+"text": "Ahora la mandíbula. No la aprietes. Solo deja que los dientes se separen un poco. Eso es.",
+"heard": "Ahora la mandíbula, no la aprietes, solo deja que los dientes se separen un poco, ¡eso es!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.39
+},
+"bbcd900c": {
+"text": "Si entra una preocupación, no pasa nada. Deja que se quede en un rincón. Mantén el ritmo.",
+"heard": "Si entra una preocupación, no pasa nada. Deja que se quede en un rincón. Mantén el ritmo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.27
+},
+"6ee60926": {
+"text": "A lo lejos, justo donde acaba el agua, el cielo empieza a cambiar. Una línea fina, azul.",
+"heard": "A lo lejos, justo donde acaba el agua, el cielo empieza a cambiar, una línea fina, azul.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.23
+},
+"090232f0": {
+"text": "Ya sabe todo lo que estás pasando. Recuerda esta misma semana. Recuerda cómo se sentía.",
+"heard": "Ya sabe todo lo que estás pasando, recuerda esta misma semana, recuerda cómo se sentía.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.77
+},
+"ff7e478d": {
+"text": "Si te sientes en ridículo, estupendo. A la preocupación le cuesta mucho hacer el tonto.",
+"heard": "Si te sientes en ridículo, estupendo.  A la preocupación le cuesta mucho hacer el tonto.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.97
+},
+"bf34624b": {
+"text": "Mejor sigamos la respiración hacia abajo. Al soltar el aire, piensa la palabra, abajo.",
+"heard": "Mejor sigamos la respiración hacia abajo, al soltar el aire, piensa la palabra abajo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.99
 }
 }

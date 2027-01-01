@@ -236,5 +236,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.84
+},
+"3da5e7bb": {
+"text": "Tu essaieras peut-être encore cette porte. Tu en essaieras peut-être une autre. Tu n'as pas à décider aujourd'hui.",
+"heard": "Tu essayeras peut-être encore cette porte.  Tu en essayeras peut-être une autre.  Tu n'as pas à décider aujourd'hui.",
+"wrong": 0.022,
+"seed": 2,
+"sec": 10.7
+},
+"540947ce": {
+"text": "Un petit conseil. Laisse l'expiration être plus longue que l'inspiration. C'est toute la technique qu'il te faut.",
+"heard": "Un petit conseil, laisse l'expiration être plus longue que l'inspiration.  C'est toute la technique qu'il te faut.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.51
+},
+"573c3408": {
+"text": "Un petit conseil. Attends que la chaleur soit retombée avant de répondre. Tu auras encore raison dans une heure.",
+"heard": "Un petit conseil, attends que la chaleur soit retombée avant de répondre.  Tu auras encore raison dans une heure.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.07
 }
 }

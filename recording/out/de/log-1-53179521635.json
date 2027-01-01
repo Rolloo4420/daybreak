@@ -1,0 +1,16 @@
+{
+"fe6c9ed0": {
+"text": "Ein kleiner runder Roboter rollt gemächlich zwischen den Reihen hindurch, und gießt die Pflanzen. Auf dem Kopf trägt er eine Lampe, ganz schwach gestellt. Er gibt ein winziges, höfliches Piepsen von sich, und rollt weiter.",
+"heard": "Ein kleiner, runder Roboter rollt gemächlich zwischen den Reihen hindurch und gießt die Pflanzen.  Auf dem Kopf trägt er eine Lampe, ganz schwachgestellt.  Er gibt ein winziges, höfliches Piepsen von sich und rollt weiter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 17.11
+},
+"41e579a5": {
+"text": "Zuerst kommst du am Garten vorbei. Jemand hat daran gedacht, einen Garten mitzunehmen. Hinter dem Glas wachsen Farne, und ein kleiner Zitronenbaum, und nachts steigt dort ein feiner Nebel auf.",
+"heard": "Zuerst kommst du am Garten vorbei.  Jemand hat daran gedacht, einen Garten mitzunehmen.  Hinter dem Glas wachsen Fahne und ein kleiner Zitronenbaum  und nachts steigt dort ein feiner Nebel auf.",
+"wrong": 0.006,
+"seed": 1,
+"sec": 15.17
+}
+}

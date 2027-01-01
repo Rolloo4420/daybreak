@@ -425,5 +425,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.2
+},
+"ee537131": {
+"text": "Chaque message te demande de penser à quelque chose. Pour l'instant, personne ne demande rien.",
+"heard": "Chaque message te demande de penser à quelque chose.  Pour l'instant, personne ne demande rien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.46
+},
+"4ccb5e9d": {
+"text": "Ça pique parce que ça compte pour toi. Les gens qui s'en fichent n'en perdent pas le sommeil.",
+"heard": "Ça pique parce que ça compte pour toi.  Les gens qui s'en fichent n'en perdent pas le sommeil.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.72
+},
+"9f506f71": {
+"text": "Bienvenue dans l'histoire pour dormir de ce soir, au fond de la mer, aux côtés d'une baleine.",
+"heard": "Bienvenue dans l'histoire, pour dormir de ce soir, au fond de la mer, aux côtés d'une baleine.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.1
+},
+"d331e973": {
+"text": "Tu t'arrêtes un instant, et tu respires tout ça. Les feuilles mouillées. Le citron. La terre.",
+"heard": "Tu t'arrêtes un instant, et tu respires tout ça.  Les feuilles mouillées, le citron, la terre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.27
 }
 }

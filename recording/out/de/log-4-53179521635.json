@@ -551,5 +551,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.4
+},
+"2fbe2d00": {
+"text": "Hinter manchen dieser Fenster sitzt jemand genau wie du. Dieselbe Stille. Derselbe Schmerz.",
+"heard": "Hinter manchen dieser Fenster sitzt jemand genau wie du.  Diesel bestille, derselbe Schmerz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.72
+},
+"a6094310": {
+"text": "Da ist jemand, den du vermisst. Lass diesen Menschen in deine Gedanken kommen, wie er will.",
+"heard": "Da ist jemand, den du vermisst.  Lass diesen Menschen in deine Gedanken kommen, wie er will.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.5
+},
+"eee7b603": {
+"text": "In einer kleinen Weile stehst du vielleicht auf. Vielleicht auch nicht. Beides ist erlaubt.",
+"heard": "In einer kleinen Weile stehst du vielleicht auf, vielleicht auch nicht.  Beides ist erlaubt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.57
+},
+"4aef9b85": {
+"text": "Anfangen ist meistens das Schwerste. Wenn du erst einmal dabei bist, wird es oft leichter.",
+"heard": "Anfangen ist meistens das Schwerste.  Wenn du erst einmal dabei bist, wird es oft leichter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.43
+},
+"540947ce": {
+"text": "Ein Tipp. Lass das Ausatmen länger sein als das Einatmen. Mehr Technik brauchst du nicht.",
+"heard": "Ein Tipp, lass das Ausatmen länger sein als das Einatmen.  Mehr Technik brauchst du nicht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.39
 }
 }

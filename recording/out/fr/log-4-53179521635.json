@@ -145,5 +145,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.04
+},
+"e31e3cd8": {
+"text": "Regarde ce que tu viens de faire. Une réunion, un message, une heure de travail. Est-ce qu'il y reste quelque chose d'inachevé ?",
+"heard": "Regarde ce que tu viens de faire.  Une réunion, un message, une heure de travail.  Est-ce qu'il y reste quelque chose d'inachevé ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.19
+},
+"67127232": {
+"text": "Laisse ta tête pencher lentement vers la droite, comme si ton oreille était très lourde. Respire dans le long côté de ton cou.",
+"heard": "Laisse ta tête pencher lentement vers la droite,  comme si ton oreille était très lourde.  Respire dans le long côté de ton cou.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.45
 }
 }

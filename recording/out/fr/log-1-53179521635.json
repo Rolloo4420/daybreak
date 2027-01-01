@@ -12,5 +12,26 @@
 "wrong": 0.023,
 "seed": 1,
 "sec": 15.15
+},
+"d6f424aa": {
+"text": "Tu y laisses traîner tes doigts. Elle est fraîche. Elle a fait un si long chemin pour arriver ici. Depuis des lacs, et des montagnes, et une pluie tombée il y a des mois.",
+"heard": "Tu y laisses traîner tes doigts.  Elle est fraîche.  Elle a fait un si long chemin pour arriver ici.  Depuis des lacs et des montagnes  et une pluie tombée il y a des mois.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 17.14
+},
+"03ab98d9": {
+"text": "Il y a une étagère pour la mer. Il y a une étagère pour les jardins. Il y en a une avec une petite pancarte écrite à la main, qui dit, des livres pour quand il pleut.",
+"heard": "Il y a une étagère pour la mer.  Il y a une étagère pour les jardins.  Il y en a une avec une petite pancarte écrite à la main  qui dit  « Des livres pour quand il pleut ».",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.48
+},
+"d241baf3": {
+"text": "En haut de quelques marches de travers, il y a un coin avec une banquette sous la fenêtre. Il y a un coussin, et une couverture, et une lampe à l'abat-jour penché.",
+"heard": "En haut de quelques marches de travers, il y a un coin avec une banquette sous la fenêtre.  Il y a un coussin et une couverture et une lampe à la bajour penchée.",
+"wrong": 0.016,
+"seed": 1,
+"sec": 15.12
 }
 }

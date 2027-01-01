@@ -362,5 +362,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.59
+},
+"8cab3ce1": {
+"text": "Tes yeux ont sauté d'une chose à l'autre toute la journée. Offrons-leur un seul endroit où se poser.",
+"heard": "Tes yeux ont sauté d'une chose à l'autre toute la journée.  Offrons-leur un seul endroit où se poser.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.02
+},
+"79bb3e81": {
+"text": "Remarque ce que fait la peur dans ton corps. Elle te tire en arrière, un peu. Elle veut bien faire.",
+"heard": "Remarque ce que fait la peur dans ton corps, elle te tire en arrière un peu, elle veut bien faire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.16
+},
+"65713ec2": {
+"text": "Tu tournes encore une page. La colline, au crépuscule. Il y a une lumière allumée, dans une ferme.",
+"heard": "Tu tournes encore une page.  La colline, au crépuscule.  Il y a une lumière allumée dans une ferme.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.34
+},
+"fa011233": {
+"text": "Un petit conseil. Tu n'as pas à aimer un son pour l'écouter. Même un frigo bruyant fait l'affaire.",
+"heard": "Un petit conseil, tu n'as pas à aimer un son pour l'écouter, même un frigo bruyant fait l'affaire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.55
 }
 }

@@ -572,5 +572,54 @@
 "wrong": 0.018,
 "seed": 1,
 "sec": 5.32
+},
+"def97eae": {
+"text": "Detrás de ti, la Tierra es azul, y respira. Todos los océanos van, y vienen.",
+"heard": "Detrás de ti la tierra es azul y respira, todos los océanos van y vienen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.72
+},
+"4babb8da": {
+"text": "Mis piernas pesan. La derecha, y la izquierda. El colchón lo sostiene todo.",
+"heard": "Mis piernas pesan, la derecha y la izquierda, el colchón lo sostiene todo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.35
+},
+"1c362285": {
+"text": "Te doy la bienvenida a esta meditación guiada para aprovechar los nervios.",
+"heard": "Te doy la bienvenida a esta meditación guiada para aprovechar los nervios.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.22
+},
+"72af7cb9": {
+"text": "¿Qué sabías hace tres años? ¿Qué sabes hacer ahora que entonces no sabías?",
+"heard": "¿Qué sabías hace tres años? ¿Qué sabes hacer ahora que entonces no sabías?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.62
+},
+"30b679f3": {
+"text": "Mira su color. ¿Es de verdad un solo color? ¿O hay varios escondidos ahí?",
+"heard": "Mira su color, ¿es de verdad un solo color o hay varios escondidos ahí?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.87
+},
+"83e9f630": {
+"text": "Mira sus bordes. ¿Dónde termina, y dónde empieza el espacio que lo rodea?",
+"heard": "Mira sus bordes, ¿dónde termina y dónde empieza el espacio que lo rodea?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.71
+},
+"29ab0515": {
+"text": "Te doy la bienvenida a esta meditación guiada para hablar con seguridad.",
+"heard": "Te doy la bienvenida a esta meditación guiada para hablar con seguridad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.17
 }
 }

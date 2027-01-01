@@ -362,5 +362,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.89
+},
+"b334ed0c": {
+"text": "Tes yeux. Ils en ont assez vu pour une journée. Laisse-les devenir lourds, et sombres, et immobiles.",
+"heard": "Tes yeux, ils en ont assez vu pour une journée.  Laisse-les devenir lourds et sombres et immobiles.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.12
+},
+"bf986012": {
+"text": "Bien. Ça a un nom maintenant, tu n'as plus besoin de le retenir. Pose-le de ce côté-ci de la porte.",
+"heard": "Bien, ça a un nom maintenant, tu n'as plus besoin de le retenir, pose-le de ce côté-ci de la porte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.0
 }
 }

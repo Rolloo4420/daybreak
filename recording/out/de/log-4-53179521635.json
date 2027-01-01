@@ -47,5 +47,12 @@
 "wrong": 0.008,
 "seed": 1,
 "sec": 13.65
+},
+"a8bd7649": {
+"text": "Denk an etwas Kleines, zu dem du immer wieder zurückkehrst. Etwas, das du gesagt hast, oder vergessen, oder schlecht gemacht. Nicht das Größte. Etwas Kleines.",
+"heard": "Denk an etwas Kleines, zu dem du immer wieder zurückkehrst.  Etwas, das du gesagt hast oder vergessen oder schlecht gemacht.  Nicht das Größte, etwas Kleines.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.29
 }
 }

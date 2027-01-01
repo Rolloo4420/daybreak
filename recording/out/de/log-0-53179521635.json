@@ -418,5 +418,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.0
+},
+"7bf83c7d": {
+"text": "So schafft man schwere Tage. Nicht mit einem großen Ruck. In kleinen Stücken, mit Atemzügen dazwischen.",
+"heard": "So schafft man schwere Tage, nicht mit einem großen Ruck,  in kleinen Stücken, mit Atemzügen dazwischen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.34
+},
+"1194471e": {
+"text": "Spür nach, wie du geschlafen hast. Du musst keine Note vergeben. Schau nur, was für eine Nacht es war.",
+"heard": "Spür nach, wie du geschlafen hast.  Du musst keine Note vergeben.  Schau nur, was für eine Nacht es war.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.48
+},
+"9370e44a": {
+"text": "Viele Menschen sind jetzt gerade wach, und schauen an ihre Zimmerdecke. Du bist in guter Gesellschaft.",
+"heard": "Viele Menschen sind jetzt gerade wach und schauen an ihre Zimmerdecke.  Du bist in guter Gesellschaft.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.7
 }
 }

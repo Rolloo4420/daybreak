@@ -397,5 +397,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.03
+},
+"786e959b": {
+"text": "Tu accroches ton manteau mouillé. Tu enlèves tes chaussures, parce que c'est ce genre d'endroit.",
+"heard": "Tu accroches ton manteau mouillé, tu enlèves tes chaussures, parce que c'est ce genre d'endroit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.51
+},
+"14777b2e": {
+"text": "Quand tu le sens, ouvre les yeux. Et si on te demande comment ça va, tu as de bonnes nouvelles.",
+"heard": "Quand tu le sens, ouvre les yeux.  Et si on te demande comment ça va, tu as de bonnes nouvelles.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.08
+},
+"bf3307b9": {
+"text": "Un petit conseil. Les images n'ont pas besoin d'avoir du sens. Moins elles en ont, mieux c'est.",
+"heard": "Un petit conseil, les images n'ont pas besoin d'avoir du sens, moins elles en ont, mieux c'est.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.88
+},
+"450ea1b7": {
+"text": "Tourne-toi maintenant vers la prochaine porte. Quelle est la seule chose qui t'attend là-bas ?",
+"heard": "Tourne-toi maintenant vers la prochaine porte.  Quelle est la seule chose qui t'attend là-bas?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.99
 }
 }

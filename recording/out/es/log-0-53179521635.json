@@ -26,5 +26,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.15
+},
+"3b89bab7": {
+"text": "Y sigues andando, despacio, por delante de los dormitorios. Todas las puertas están cerradas. Detrás de cada una, alguien sueña con un lugar verde.",
+"heard": "Y sigues andando, despacio, por delante de los dormitorios.  Todas las puertas están cerradas.  Detrás de cada una, alguien sueña con un lugar verde.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.5
+},
+"52239513": {
+"text": "El capitán prepara té, en un hornillo diminuto, entre los pies. Té negro, con mucho azúcar, y una ramita de menta. Te lo da, en un vaso pequeño.",
+"heard": "El Capitán prepárate en un hornillo diminuto entre los pies,  de negro, con mucho azúcar y una ramita de menta,  te lo da en un vaso pequeño.",
+"wrong": 0.009,
+"seed": 1,
+"sec": 10.06
+},
+"27859339": {
+"text": "Fuera, seguramente el mundo ya ha empezado. Coches, pájaros, la ducha de otra persona. Deja que empiece sin ti. Lo alcanzarás sin problema.",
+"heard": "Fuera, seguramente el mundo ya ha empezado.  Coches, pájaros, la ducha de otra persona.  Deja que empiece sin ti, lo alcanzará sin problema.",
+"wrong": 0.009,
+"seed": 1,
+"sec": 9.23
+},
+"bb1edce5": {
+"text": "Pasas junto a un bosque de algas, altas, y verdes, que se mecen. Hay pececitos plateados colgando en él, como hojas. Están medio dormidos.",
+"heard": "Pasas junto a un bosque de algas, altas y verdes que se mecen.  Hay pececitos plateados colgando en él, como hojas.  Están medio dormidos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.33
+},
+"48c14263": {
+"text": "Busca una parte de ti que se sienta bien. Pueden ser las manos. Puede ser la punta de la nariz. Descansa ahí unas cuantas respiraciones.",
+"heard": "Busca una parte de ti que se sienta bien, pueden ser las manos, puede ser la punta de la nariz, descansa ahí unas cuantas respiraciones.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.4
+},
+"19f53bfb": {
+"text": "Miremos otra vez ese día, pero con ojos más justos. ¿Cuánto cansancio llevabas encima? ¿Qué más estaba pasando? ¿Qué no sabías todavía?",
+"heard": "Miremos otra vez ese día, pero con ojos más justos.  ¿Cuánto cansancio llevabas encima?  ¿Qué más estaba pasando?  ¿Qué no sabías todavía?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.71
 }
 }

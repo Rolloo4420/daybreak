@@ -397,5 +397,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.01
+},
+"9df42dab": {
+"text": "Du vergleichst dein ganzes Leben mit einem einzigen Bild von ihrem. Ihre Nächte um drei siehst du nicht.",
+"heard": "Du vergleichst dein ganzes Leben mit einem einzigen Bild von ihrem.  Ihre Nächte um drei siehst du nicht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.89
+},
+"d094a1a4": {
+"text": "Mut wächst, nachdem man ihn benutzt hat, nicht vorher. Wir können also nie warten, bis wir so weit sind.",
+"heard": "Mut wächst, nachdem man ihn benutzt hat, nicht vorher.  Wir können also nie warten, bis wir so weit sind.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.2
+},
+"4bb25fbd": {
+"text": "Willkommen zur Einschlafgeschichte von heute Abend, an Bord eines stillen Schiffs zwischen den Sternen.",
+"heard": "Willkommen zur Einschlafgeschichte von heute Abend an Bord eines stillen Schiffs zwischen den Sternen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.0
 }
 }

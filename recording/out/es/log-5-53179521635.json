@@ -138,5 +138,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.2
+},
+"7db742f0": {
+"text": "Ahora hay tantas estrellas, que el río también está lleno de ellas. Flotas con estrellas arriba, y estrellas abajo.",
+"heard": "Ahora hay tantas estrellas, que el río también está lleno de ellas, flotas con estrellas arriba y estrellas abajo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.27
+},
+"c67e8543": {
+"text": "Cierra la puerta con suavidad. Y mira lo que hay detrás de ti. El silencio. El verde. Las cosas que te necesitan.",
+"heard": "Cierra la puerta con suavidad y mira lo que hay detrás de ti, el silencio, el verde, las cosas que te necesitan.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.57
+},
+"fdb409c6": {
+"text": "Siéntate con comodidad, y deja que se cierren los ojos. Esta vez no usaremos la respiración. Usaremos los oídos.",
+"heard": "Siéntate con comodidad y deja que se cierren los ojos.  Esta vez no usaremos la respiración, usaremos los oídos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.18
+},
+"ca75c716": {
+"text": "Imagina que hubieras visto a alguien a quien quieres hacer exactamente lo mismo. ¿Qué pensarías de esa persona?",
+"heard": "Imagina que hubieras visto a alguien a quien quieres hacer exactamente lo mismo.  ¿Qué pensarías de esa persona?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.17
 }
 }

@@ -1174,5 +1174,124 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.79
+},
+"17fe5d46": {
+"text": "Inspira, y crece un poco por dentro.",
+"heard": "Inspira y crece un poco por dentro.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.01
+},
+"75c4de43": {
+"text": "Poco a poco, todos se van durmiendo.",
+"heard": "Poco a poco todos se van durmiendo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.65
+},
+"da897b60": {
+"text": "Todo en ti puede ir ya más despacio.",
+"heard": "Todo en ti puede ir ya más despacio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.69
+},
+"4a0b0e69": {
+"text": "Bien. Dítelo una vez, con claridad.",
+"heard": "Bien, dítelo una vez con claridad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.85
+},
+"874510d7": {
+"text": "Otra vez. Puños. Todo, a los puños.",
+"heard": "Otra vez, puños, todo a los puños.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.61
+},
+"c28419b9": {
+"text": "Inspira, y deja que eso esté cerca.",
+"heard": "Inspira y deja que eso esté cerca.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.82
+},
+"06537fcd": {
+"text": "Mueve ahora los dedos. Y los pies.",
+"heard": "Mueve ahora los dedos y los pies.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.47
+},
+"3fb9912d": {
+"text": "Dite esto. Solo tengo que empezar.",
+"heard": "Dite esto, solo tengo que empezar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.95
+},
+"a1f647f8": {
+"text": "Suficiente, con la ropa sin lavar.",
+"heard": "suficiente con la ropa sin lavar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.56
+},
+"f7cb5eb8": {
+"text": "Una última vez. Tus tres palabras.",
+"heard": "Una última vez, tus tres palabras.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.53
+},
+"582503cb": {
+"text": "¿Hay algo ahí que no es para hoy?",
+"heard": "Hay algo ahí que no es para hoy.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.06
+},
+"abc40cc1": {
+"text": "Sigue mirando el número. Inspira.",
+"heard": "¡Sigue mirando el número! ¡Inspira!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.45
+},
+"41225eff": {
+"text": "Inspira, subiendo por el anular.",
+"heard": "Inspira, subiendo por el anular.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.53
+},
+"cb911c39": {
+"text": "Ya está. El mundo sigue girando.",
+"heard": "¡Ya está! ¡El mundo sigue girando!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.41
+},
+"69279d45": {
+"text": "Solo tres respiraciones. Vamos.",
+"heard": "¡Solo tres respiraciones! ¡Vamos!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.45
+},
+"29c6fb83": {
+"text": "Sigue por tu cuenta un ratito.",
+"heard": "Sigue por tu cuenta un ratito.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.07
+},
+"743cf5ac": {
+"text": "Cuando quieras, abre los ojos.",
+"heard": "Cuando quieras, abre los ojos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.2
 }
 }

@@ -194,5 +194,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.93
+},
+"c82544d1": {
+"text": "Siente lo oscuro que está detrás de los ojos. Es una oscuridad suave. No está vacía. Solo está en silencio.",
+"heard": "Siente lo oscuro que está detrás de los ojos, es una oscuridad suave, no está vacía, solo está en silencio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.89
+},
+"4cef43a2": {
+"text": "El sol sube un poco más. La luz te llega a la barriga, y a las manos. Los dedos se despiertan, uno a uno.",
+"heard": "El sol sube un poco más, la luz te llega a la barriga y a las manos, los dedos se despiertan uno a uno.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.23
+},
+"c0dc1205": {
+"text": "Y que no faltes tú. Pon una mano en el pecho, y dilo por dentro. Espero que hoy sea un día fácil para mí.",
+"heard": "Y que no faltes tú, pon una mano en el pecho y dilo por dentro.  Espero que hoy sea un día fácil para mí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.25
+},
+"571b3c79": {
+"text": "Ahora elige un pequeño gesto amable para hacer antes de la noche. Algo que lleve menos de cinco minutos.",
+"heard": "Ahora elige un pequeño gesto amable para hacer antes de la noche, algo que lleve menos de cinco minutos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.31
+},
+"bb2724de": {
+"text": "Un viento pequeño pasa sobre las dunas. Mueve unos granos de arena de aquí, para allá. No hace nada más.",
+"heard": "Un viento pequeño pasa sobre las dunas, mueve unos granos de arena de aquí, para allá, no hace nada más.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.47
 }
 }

@@ -145,5 +145,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.7
+},
+"85ccd8a1": {
+"text": "Du hast gerade deinen Atem verlangsamt, ganz ohne Zwang. Das geht auch im Auto. Unter der Dusche. Auf der Treppe, bevor du hineingehst.",
+"heard": "Du hast gerade deinen Atem verlangsamt, ganz ohne Zwang.  Das geht auch im Auto, unter der Dusche, auf der Treppe, bevor du hineingehst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.01
+},
+"ddd365ce": {
+"text": "Ein voller Kopf folgt gern einem Faden. Dies, und dann das, und was ist mit jenem. Heute Abend geben wir ihm keinen Faden. Nur Bilder.",
+"heard": "Ein voller Kopf folgt gern einem Faden. Dies, und dann das, und was ist mit jenem?  Heute Abend geben wir ihm keinen Faden, nur Bilder.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.32
+},
+"d8e9a0fd": {
+"text": "Nutzen wir also diese paar Minuten wie den Raum zwischen zwei Türen. Eine schließt sich hinter dir. Die nächste ist noch nicht offen.",
+"heard": "Nutzen wir also diese paar Minuten wie den Raum zwischen zwei Türen.  Eine schließt sich hinter dir, die nächste ist noch nicht offen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.32
 }
 }

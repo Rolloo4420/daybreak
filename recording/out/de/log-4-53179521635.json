@@ -943,5 +943,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.97
+},
+"d8a0f7d0": {
+"text": "Wenn es jetzt schon wehtut, mach langsamer. Atme aus. Wir haben Zeit.",
+"heard": "Wenn es jetzt schon weh tut, mach langsamer.  Atme aus.  Wir haben Zeit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.11
+},
+"5e5e96a6": {
+"text": "Du bist wütend. Gut. Ich meine, gut, dass du damit hergekommen bist.",
+"heard": "Du bist wütend. Gut. Ich meine, gut, dass du damit hergekommen bist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.23
+},
+"fca3fdd2": {
+"text": "Willkommen zu dieser geführten Meditation, die dir wieder Halt gibt.",
+"heard": "Willkommen zu dieser geführten Meditation, die dir wieder Halt gibt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.18
+},
+"65debc24": {
+"text": "Merk, was dein Gesicht macht, wenn du daran denkst. Lass es machen.",
+"heard": "Merk, was dein Gesicht macht, wenn du daran denkst.  Lass es machen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.72
+},
+"7d6fd48e": {
+"text": "Lass die Schultern fallen. Deine Stimme braucht ein bisschen Platz.",
+"heard": "Lass die Schultern fallen. Deine Stimme braucht ein bisschen Platz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.2
+},
+"b0dbc2ac": {
+"text": "Deine Augen wandern über das Bild. Sie wandern noch einmal darüber.",
+"heard": "Deine Augen wandern über das Bild, sie wandern noch einmal darüber.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.09
+},
+"1a29fc4d": {
+"text": "Willkommen zu dieser geführten Meditation über aufmerksames Hören.",
+"heard": "Willkommen zu dieser geführten Meditation über aufmerksames Hören.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.01
 }
 }

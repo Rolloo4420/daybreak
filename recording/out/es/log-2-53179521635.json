@@ -1230,5 +1230,75 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.29
+},
+"82ab1a0c": {
+"text": "¿Qué te enseñó, que todavía haces?",
+"heard": "¿Qué te enseñó? ¿Qué todavía haces?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.39
+},
+"ecc57510": {
+"text": "Recuéstate. Deja las manos vacías.",
+"heard": "Recuéstate, deja las manos vacías.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.84
+},
+"3f795dd5": {
+"text": "Las brasas crujen, y se asientan.",
+"heard": "Las brasas crujen y se asientan.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.74
+},
+"77fc29c2": {
+"text": "Todo es oscuro, y tibio, y ancho.",
+"heard": "Todo es oscuro y tibio y ancho.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.78
+},
+"e6a597f1": {
+"text": "Y suelta. Deja que caigan flojos.",
+"heard": "¡Y suelta! ¡Deja que caigan flojos!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.75
+},
+"6a502a3e": {
+"text": "Mi mano izquierda está caliente.",
+"heard": "Mi mano izquierda está caliente.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.15
+},
+"4ad69d53": {
+"text": "Y dilo con cariño. Esta vez no.",
+"heard": "Y dilo con cariño, esta vez no.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.45
+},
+"a31d14ef": {
+"text": "Quédate completamente en calma.",
+"heard": "Quédate completamente en calma.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.11
+},
+"5322d42d": {
+"text": "La barriga. Métela, y aguanta.",
+"heard": "La barriga, métela y aguanta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.77
+},
+"adb16ed2": {
+"text": "Suelta el aire, lento y largo.",
+"heard": "Suelta el aire, lento y largo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.4
 }
 }

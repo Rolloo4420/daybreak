@@ -922,5 +922,68 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.32
+},
+"b72e46cb": {
+"text": "Pon las manos planas sobre las piernas. Siente su peso.",
+"heard": "Pon las manos planas sobre las piernas, siente su peso.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.69
+},
+"13845bcc": {
+"text": "Tienes una respuesta lista. Vamos a darle dos minutos.",
+"heard": "Tienes una respuesta lista, vamos a darle dos minutos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.7
+},
+"4f443dd3": {
+"text": "Y los pies. Encoge los dedos, como si agarraras arena.",
+"heard": "Y los pies, encoge los dedos como si agarraras arena.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.13
+},
+"8769cef0": {
+"text": "Pesa mucho, y está muy calentito. Empieza a ronronear.",
+"heard": "Pesa mucho y está muy calentito, empieza a ronronear.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.17
+},
+"dd4f80bc": {
+"text": "Ven tal como estás. No hace falta que te sientes bien.",
+"heard": "Ven tal como estás, no hace falta que te sientes bien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.53
+},
+"6b732b72": {
+"text": "Una más, si la hay. Hasta las tontas son bienvenidas.",
+"heard": "Una más, si la hay, hasta las tontas son bienvenidas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.77
+},
+"e352a406": {
+"text": "Inspira, y deja que el calor suba hasta las rodillas.",
+"heard": "Inspira y deja que el calor suba hasta las rodillas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.44
+},
+"21b55d84": {
+"text": "Has venido, y me alegro. Hagámonos compañía un rato.",
+"heard": "Has venido y me alegro, hagámonos compañía un rato.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.79
+},
+"138296e8": {
+"text": "Te sirves una taza. La sostienes con las dos manos.",
+"heard": "Te sirves una taza, la sostienes con las dos manos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.59
 }
 }

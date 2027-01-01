@@ -194,5 +194,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 14.77
+},
+"891dd5b8": {
+"text": "Imagine maintenant les dix premières secondes. Juste celles-là. Tu entres. Tu lèves les yeux. Tu dis la première phrase.",
+"heard": "Imagine maintenant les dix premières secondes.  Juste celle-là.  Tu entres.  Tu lèves les yeux.  Tu dis la première phrase.",
+"wrong": 0.01,
+"seed": 1,
+"sec": 11.76
+},
+"782ea95e": {
+"text": "Une partie de toi est sans doute encore dans ce que tu faisais juste avant. C'est normal. L'attention voyage lentement.",
+"heard": "Une partie de toi est sans doute encore dans ce que tu faisais juste avant.  C'est normal.  L'attention voyage lentement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.33
+},
+"1a8f1a6f": {
+"text": "Par une fenêtre ronde, tu peux regarder la neige. La nuit tombe, mais la neige a sa propre lumière. Une sorte de bleu.",
+"heard": "Par une fenêtre ronde, tu peux regarder la neige.  La nuit tombe, mais la neige a sa propre lumière,  une sorte de bleu.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.99
 }
 }

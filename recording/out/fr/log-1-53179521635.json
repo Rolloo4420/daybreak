@@ -257,5 +257,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.52
+},
+"a7facf3e": {
+"text": "Je vais dire un mot. Vois-le un instant, comme tu veux. Et quand le suivant arrive, laisse partir le précédent.",
+"heard": "Je vais dire un mot, vois-le un instant comme tu veux.  Et quand le suivant arrive, laisse partir le précédent.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.71
+},
+"f501b2f9": {
+"text": "On va inspirer par le nez, et fredonner en expirant. Comme quand tu viens de goûter quelque chose de délicieux.",
+"heard": "On va inspirer par le nez et fredonner en expirant, comme quand tu viens de goûter quelque chose de délicieux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.91
+},
+"32f138cc": {
+"text": "Maintenant, adoucis ton regard. Garde l'objet au milieu, mais laisse-toi voir aussi tout ce qu'il y a autour.",
+"heard": "Maintenant, adoucis ton regard, garde l'objet au milieu, mais laisse-toi voir aussi tout ce qu'il y a autour.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.6
 }
 }

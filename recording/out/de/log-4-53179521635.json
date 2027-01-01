@@ -383,5 +383,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.27
+},
+"89fa5913": {
+"text": "Am einen Ufer stehen Palmen, und grüne Felder, und ein Junge geht hinter zwei langsamen Kühen nach Hause.",
+"heard": "Am einen Ufer stehen Palmen und grüne Felder  und ein Junge geht hinter zwei langsamen Kühen nach Hause.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.63
+},
+"350b413e": {
+"text": "Merk, was ruhiger geworden ist, und sei es nur ein wenig. Vielleicht die Schultern. Vielleicht der Atem.",
+"heard": "Merk, was ruhiger geworden ist und sei es nur ein wenig, vielleicht die Schultern, vielleicht der Atem.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.23
+},
+"cce8ce60": {
+"text": "Schließ die Augen, und stell dir vor, du sitzt an einem langsamen Fluss, spät am Tag. Das Gras ist warm.",
+"heard": "Schließ die Augen und stell dir vor, du sitzt an einem langsamen Fluss, spät am Tag.  Das Gras ist warm.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.08
+},
+"f501b2f9": {
+"text": "Wir atmen durch die Nase ein, und summen beim Ausatmen. Als hättest du gerade etwas Köstliches probiert.",
+"heard": "Wir atmen durch die Nase ein und summen beim Ausatmen, als hättest du gerade etwas Köstliches probiert.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.53
+},
+"78f41180": {
+"text": "Die Schultern. Zieh sie hoch zu den Ohren. Hoch, hoch. Hier bewahren viele von uns die ganze Woche auf.",
+"heard": "Die Schultern, zieh sie hoch zu den Ohren.  Hoch, hoch, hier bewahren viele von uns die ganze Woche auf.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.14
 }
 }

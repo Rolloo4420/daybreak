@@ -348,5 +348,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.33
+},
+"39291307": {
+"text": "Tal vez tu palabra sea cariño. Tal vez sea calma, o humor, o escuchar. Deja que llegue una.",
+"heard": "Tal vez tu palabra sea cariño, tal vez sea calma, o humor, o escuchar, deja que llegue una.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.3
+},
+"e9b518c6": {
+"text": "Sea lo que sea, tiene sentido. Puedes sentir enfado, y aun así elegir lo que haces después.",
+"heard": "Sea lo que sea, tiene sentido, puedes sentir enfado y aún así elegir lo que haces después.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.83
+},
+"7481e632": {
+"text": "Has vivido en este cuerpo el día entero. Vamos a darle las gracias antes de que se duerma.",
+"heard": "Has vivido en este cuerpo el día entero.  Vamos a darle las gracias antes de que se duerma.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.51
 }
 }

@@ -33,5 +33,12 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.91
+},
+"bf59ece4": {
+"text": "La libraire lève les yeux derrière son bureau. Elle a les cheveux argentés, des lunettes au bout d'un cordon, et un énorme chat gris endormi sur ses comptes.",
+"heard": "La libraire lève les yeux derrière son bureau.  Elle a les cheveux argentés,  des lunettes au bout d'un cordon  et un énorme chat gris endormi sur ses comptes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.07
 }
 }

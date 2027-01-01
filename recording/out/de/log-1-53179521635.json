@@ -936,5 +936,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.15
+},
+"424c2f3e": {
+"text": "Noch einmal. Ein, als würde es aus der Küche nach etwas Gutem duften.",
+"heard": "Noch einmal, ein, als würde es aus der Küche nach etwas Gutem duften.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.2
+},
+"c85eccdd": {
+"text": "Wieder glücklich zu sein heißt nicht, diesen Menschen zurückzulassen.",
+"heard": "Wieder glücklich zu sein, heißt nicht, diesen Menschen zurückzulassen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.38
+},
+"37e0a1b8": {
+"text": "Du musst ihn nicht antreiben. Blätter sind so schnell wie der Fluss.",
+"heard": "Du musst ihn nicht antreiben.  Blätter sind so schnell wie der Fluss.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.24
+},
+"772966a0": {
+"text": "Dein Atem hat angefangen, dem Motor zu folgen. Ein, mit dem Brummen.",
+"heard": "Dein Atem hat angefangen, dem Motor zu folgen, ein mit dem Brummen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.25
+},
+"1954b308": {
+"text": "Er legt eine Wolldecke über dich. Sie riecht nach Rauch, und Sonne.",
+"heard": "Er legt eine Wolldecke über dich, sie riecht nach Rauch und Sonne.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.98
+},
+"6f584703": {
+"text": "Dein älteres Ich schaut auf, und freut sich so sehr, dich zu sehen.",
+"heard": "Dein älteres Ich schaut auf und freut sich so sehr, dich zu sehen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.13
+},
+"89a92961": {
+"text": "Lockere deinen Kiefer. Beweg ihn hin und her. Lass die Zunge ruhen.",
+"heard": "Lockere deinen Kiefer, beweg ihn hin und her, lass die Zunge ruhen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.57
 }
 }

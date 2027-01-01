@@ -96,5 +96,33 @@
 "wrong": 0.019,
 "seed": 1,
 "sec": 15.11
+},
+"ffca54a1": {
+"text": "Un petit conseil. Envoie un petit message à quelqu'un. Pas besoin de dire que tu te sens en manque de compagnie. Un simple bonjour suffit.",
+"heard": "Un petit conseil.  Envoie un petit message à quelqu'un.  Pas besoin de dire que tu te sens en manque de compagnie.  Un simple bonjour suffit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.22
+},
+"160b9e60": {
+"text": "Imagine qu'il fait encore nuit. Tu es sur une plage tranquille, dans une couverture bien chaude, et la mer respire lentement devant toi.",
+"heard": "Imagine qu'il fait encore nuit.  Tu es sur une plage tranquille,  dans une couverture bien chaude,  et la mer respire lentement devant toi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.44
+},
+"270d4024": {
+"text": "Tu regardes la neige les remplir. Une. Et une autre. Jusqu'à ce qu'il n'y ait plus de renard, et plus de sentier, et plus aucune trace.",
+"heard": "Tu regardes la neige les remplir, une et une autre, jusqu'à ce qu'il n'y ait plus de renards et plus de sentiers et plus aucune trace.",
+"wrong": 0.02,
+"seed": 1,
+"sec": 14.26
+},
+"3ec1977f": {
+"text": "Si quelque chose te ramène à la surface, ce n'est pas grave. Tu connais le chemin maintenant. Une respiration lente, et tu redescends.",
+"heard": "Si quelque chose te ramène à la surface, ce n'est pas grave, tu connais le chemin maintenant.  Une respiration lente et tu redescends.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.19
 }
 }

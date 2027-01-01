@@ -803,5 +803,68 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.05
+},
+"9a0275ba": {
+"text": "Despertarse por la noche es muy normal. No ha salido nada mal.",
+"heard": "Despertarse por la noche es muy normal, no ha salido nada mal.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.22
+},
+"f9178c6f": {
+"text": "Sacude las manos. Gira los hombros. Deja que se mueva un poco.",
+"heard": "Sacude las manos, gira los hombros, deja que se mueva un poco.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.21
+},
+"864880aa": {
+"text": "Sea lo que sea lo que te espera hoy, estas manos van contigo.",
+"heard": "Sea lo que sea lo que te espera hoy, estas manos van contigo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.89
+},
+"00728263": {
+"text": "Quizá te dice, lo estabas haciendo mejor de lo que pensabas.",
+"heard": "Quizá te dice, lo estabas haciendo mejor de lo que pensabas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.56
+},
+"75ea7acb": {
+"text": "Mira ahora el final. Lo has dicho. Te sientas. ¿Qué sientes?",
+"heard": "Mira ahora el final, lo has dicho, te sientas, ¿qué sientes?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.13
+},
+"afc6265e": {
+"text": "Busca un sitio donde nadie te necesite durante unos minutos.",
+"heard": "Busca un sitio donde nadie te necesite durante unos minutos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.79
+},
+"265171f2": {
+"text": "No vamos a subir la montaña. Vamos a avanzar un centímetro.",
+"heard": "No vamos a subir la montaña, vamos a avanzar un centímetro.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.75
+},
+"b7a78468": {
+"text": "Una vez más, hacia arriba. Y esta vez, abre bien los dedos.",
+"heard": "Una vez más hacia arriba y esta vez abre bien los dedos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.17
+},
+"6d14dc2c": {
+"text": "Atraviesas una capa fina de nubes. Por encima es de plata.",
+"heard": "Atraviesas una capa fina de nubes, por encima es de plata.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.25
 }
 }

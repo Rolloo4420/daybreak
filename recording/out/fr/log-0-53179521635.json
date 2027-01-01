@@ -96,5 +96,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 15.02
+},
+"b56411e3": {
+"text": "Le capitaine est un vieil homme, en galabeya bleu pâle. Il est sur ce fleuve depuis ses sept ans. Il te tend la main, et tu montes à bord.",
+"heard": "Le capitaine est un vieil homme, en galabéa bleu pâle.  Il est sur ce fleuve depuis ses sept ans.  Il te tend la main et tu montes à bord.",
+"wrong": 0.01,
+"seed": 1,
+"sec": 14.41
+},
+"d41ceb39": {
+"text": "Tu es dans le désert. C'est l'heure après le coucher du soleil, et le sable rend la chaleur du jour. Tu la sens à travers tes chaussures.",
+"heard": "Tu es dans le désert, c'est l'heure après le coucher du soleil,  et le sable rend la chaleur du jour.  Tu la sens à travers tes chaussures.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.56
 }
 }

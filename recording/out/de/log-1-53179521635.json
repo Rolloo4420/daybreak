@@ -1034,5 +1034,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.17
+},
+"42a149c6": {
+"text": "Leg sie jetzt auf deine Augen, und atme einen Moment im Dunkeln.",
+"heard": "Leck sie jetzt auf deine Augen und atme einen Moment im Dunkeln.",
+"wrong": 0.039,
+"seed": 1,
+"sec": 5.49
+},
+"7d6661ae": {
+"text": "Sag dir das. Ich bin auf meiner eigenen Seite, jetzt und später.",
+"heard": "Sag dir das. Ich bin auf meiner eigenen Seite, jetzt und später.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.97
+},
+"dcf4795e": {
+"text": "Spür den Sitz unter dir. Spür deine Füße. Hier bist du wirklich.",
+"heard": "Spür den Sitz unter dir.  Spür deine Füße.  Hier bist du wirklich.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.4
+},
+"390185ab": {
+"text": "Drück die Füße in den Boden. Spür, wie deine Beine wach werden.",
+"heard": "Drück die Füße in den Boden.  Spür, wie deine Beine wach werden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.69
+},
+"b5df5e7b": {
+"text": "Geh und tu dir etwas Gutes. Und morgen versuchen wir es wieder.",
+"heard": "Geh und tu dir etwas Gutes.  Und morgen versuchen wir es wieder.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.8
+},
+"ea3e84d6": {
+"text": "Willkommen zu dieser geführten Meditation über gesunde Grenzen.",
+"heard": "Willkommen zu dieser geführten Meditation über gesunde Grenzen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.68
+},
+"1b2551fc": {
+"text": "Das sind zwei sehr verschiedene Sätze. Nur der erste ist wahr.",
+"heard": "Das sind zwei sehr verschiedene Sätze. Nur der erste ist wahr.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.95
 }
 }

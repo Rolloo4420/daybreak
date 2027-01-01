@@ -1293,5 +1293,159 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.2
+},
+"da054d5f": {
+"text": "Las dos manos están calientes.",
+"heard": "Las dos manos están calientes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.3
+},
+"7acdcf5b": {
+"text": "¿Qué notas, desde aquí atrás?",
+"heard": "¿Qué notas desde aquí atrás?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.23
+},
+"f2bc147e": {
+"text": "Un centímetro. Abre los ojos.",
+"heard": "¡Un centímetro! ¡Abre los ojos!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.47
+},
+"6400f973": {
+"text": "¿Tu respuesta ayudará a eso?",
+"heard": "Tu respuesta ayudará a eso.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.04
+},
+"da4c387c": {
+"text": "Deja que el aire entre solo.",
+"heard": "Deja que el aire entre solo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.99
+},
+"50645d7b": {
+"text": "Un par de calcetines rojos.",
+"heard": "Un par de calcetines rojos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.05
+},
+"f8716be9": {
+"text": "Y suelta el aire, despacio.",
+"heard": "Y suelta el aire, despacio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.2
+},
+"94943d6b": {
+"text": "No hay que hacer nada más.",
+"heard": "No hay que hacer nada más.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.79
+},
+"12e881f7": {
+"text": "Otro. Los párpados pesan.",
+"heard": "Otro, los párpados pesan.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.39
+},
+"a2ac72b6": {
+"text": "Mis pies están calientes.",
+"heard": "Mis pies están calientes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.1
+},
+"16b18a55": {
+"text": "Tu página está guardada.",
+"heard": "Tu página está guardada.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.92
+},
+"d92794e9": {
+"text": "Inspira, a su alrededor.",
+"heard": "Inspira a su alrededor.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.22
+},
+"4a762d15": {
+"text": "Y suéltalo, bien largo.",
+"heard": "Y suéltalo, bien largo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.06
+},
+"3a950847": {
+"text": "Una cuchara de madera.",
+"heard": "Una cuchara de madera.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.75
+},
+"92c9b4bc": {
+"text": "Un cuenco de naranjas.",
+"heard": "¡Un cuenco de naranjas!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.74
+},
+"f5c8167b": {
+"text": "Y deja que salga solo.",
+"heard": "Y deja que salga solo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.84
+},
+"78c2969c": {
+"text": "El gato, que respira.",
+"heard": "El gato que respira...",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.9
+},
+"d42e3d78": {
+"text": "Una pierna. Sacúdela.",
+"heard": "¡Una pierna! ¡Sacúdela!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.25
+},
+"a61fe95e": {
+"text": "Me perdono por esto.",
+"heard": "Me perdono por esto.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.83
+},
+"f774fd78": {
+"text": "Y suéltalo despacio.",
+"heard": "Y suéltalo despacio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.73
+},
+"9ff0a255": {
+"text": "Un faro, muy lejos.",
+"heard": "Un faro muy lejos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.08
+},
+"097115ba": {
+"text": "Un barco de papel.",
+"heard": "Un barco de papel.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.61
 }
 }

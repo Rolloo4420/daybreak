@@ -180,5 +180,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.77
+},
+"afec389e": {
+"text": "Davor steht ein alter Sessel. Niemand weiß mehr, wer ihn dort hingestellt hat. Du setzt dich hinein, und er nimmt deine Form an.",
+"heard": "Davor steht ein alter Sessel, niemand weiß mehr, wer ihn dorthin gestellt hat.  Du setzt dich hinein und er nimmt deine Form an.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.13
+},
+"27acd906": {
+"text": "Wenn du merkst, dass du wieder nachdenkst, ist das in Ordnung. Nimm einfach ein anderes Bild. Eine Tasse. Eine Wolke. Eine Tür.",
+"heard": "Wenn du merkst, dass du wieder nachdenkst, ist das in Ordnung.  Nimm einfach ein anderes Bild.  Eine Tasse.  Eine Wolke.  Eine Tür.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.82
 }
 }

@@ -677,5 +677,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.63
+},
+"b6c43dd5": {
+"text": "Y a-t-il quelque chose que tu aimerais lui dire ? Vas-y. Dis-le maintenant.",
+"heard": "Y a-t-il quelque chose que tu aimerais lui dire ?  Vas-y, dis-le maintenant.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.74
+},
+"39a72946": {
+"text": "Bienvenue dans cette méditation guidée, pour se réveiller avec la lumière.",
+"heard": "Bienvenue dans cette méditation guidée pour se réveiller avec la lumière.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.97
 }
 }

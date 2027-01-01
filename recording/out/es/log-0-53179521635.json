@@ -593,5 +593,75 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.63
+},
+"4119ad3e": {
+"text": "La casa duerme. La calle duerme. Los pájaros tienen la cabeza bajo el ala.",
+"heard": "La casa duerme, la calle duerme, los pájaros tienen la cabeza bajo el ala.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.02
+},
+"d4401f2b": {
+"text": "Cuando los ojos dejan de saltar, la mente suele ir más despacio con ellos.",
+"heard": "Cuando los ojos dejan de saltar, la mente suele ir más despacio con ellos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.55
+},
+"450ea1b7": {
+"text": "Gira ahora hacia la siguiente puerta. ¿Qué es lo único que te espera ahí?",
+"heard": "Gira ahora hacia la siguiente puerta, ¿qué es lo único que te espera ahí?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.98
+},
+"a832879a": {
+"text": "¿Dónde se te clava la correa? ¿En el cuello? ¿En el pecho? ¿En la frente?",
+"heard": "¿Dónde se te clava la correa?  En el cuello, en el pecho, en la frente.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.82
+},
+"39a72946": {
+"text": "Te doy la bienvenida a esta meditación guiada para despertar con la luz.",
+"heard": "Te doy la bienvenida a esta meditación guiada para despertar con la luz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.35
+},
+"60be3c3c": {
+"text": "Sigue con los golpecitos, y deja que ese lugar se vea un poco más claro.",
+"heard": "Sigue con los golpecitos y deja que ese lugar se vea un poco más claro.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.37
+},
+"d3c641f4": {
+"text": "No tienes que vaciarla. Solo vamos a cambiar la manera en que la llevas.",
+"heard": "No tienes que vaciarla, solo vamos a cambiar la manera en que la llevas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.16
+},
+"0ac3e313": {
+"text": "Ponte de pie, si lo prefieres. Empuja los pies contra el suelo, fuerte.",
+"heard": "Ponte de pie si lo prefieres, empuja los pies contra el suelo, ¡fuerte!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.8
+},
+"56a6e6f8": {
+"text": "Así es como va contigo. En tus manos. En tus costumbres. En tus bromas.",
+"heard": "Así es como va contigo, en tus manos, en tus costumbres, en tus bromas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.13
+},
+"6c9a18d2": {
+"text": "Sea lo que sea lo que ha salido, apriétate un poco la mano. Te he oído.",
+"heard": "Sea lo que sea lo que ha salido, apriétate un poco la mano, te he oído.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.53
 }
 }

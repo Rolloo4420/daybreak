@@ -243,5 +243,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.56
+},
+"0393098c": {
+"text": "Dein Rücken. Er hat dich aufrecht gehalten, während du an anderes gedacht hast. Lass ihn einsinken, Wirbel für Wirbel.",
+"heard": "Dein Rücken, er hat dich aufrecht gehalten, während du an anderes gedacht hast.  Lass ihn einsinken, Wirbel für Wirbel.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.77
+},
+"bbe473a9": {
+"text": "Guten Abend, sagt sie. Alle Systeme sind ruhig. Die Luft ist sauber. Der Garten ist gegossen. Alle sind in Sicherheit.",
+"heard": "Guten Abend, sagt sie.  Alle Systeme sind ruhig.  Die Luft ist sauber.  Der Garten ist gegossen.  Alle sind in Sicherheit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.84
+},
+"c7031e69": {
+"text": "Ein Tipp. Beweg dich nur so weit, wie es angenehm ist. Wenn etwas wehtut, mach es kleiner, oder stell es dir nur vor.",
+"heard": "Ein Tipp, beweg dich nur so weit, wie es angenehm ist.  Wenn etwas weh tut, mach es kleiner oder stell es dir nur vor.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.74
+},
+"b140adae": {
+"text": "Du bist nicht schlecht darin, dich zu konzentrieren. Viele Dinge um dich herum sind dafür gebaut, dich wegzuziehen.",
+"heard": "Du bist nicht schlecht darin, dich zu konzentrieren.  Viele Dinge um dich herum sind dafür gebaut, dich wegzuziehen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.46
 }
 }

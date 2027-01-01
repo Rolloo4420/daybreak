@@ -138,5 +138,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.61
+},
+"ce8f77b6": {
+"text": "Cada vez que te lo he pedido, has movido la atención, y ha ido. Es una habilidad de verdad, y acabas de practicarla.",
+"heard": "Cada vez que te lo he pedido, has movido la atención y ha ido.  Es una habilidad de verdad y acabas de practicarla.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.1
+},
+"07458466": {
+"text": "Estás en el recibidor, con calcetines gruesos. Las lámparas siguen encendidas. Ha sido un día largo en esta casa.",
+"heard": "Estás en el recibidor con calcetines gruesos, las lámparas siguen encendidas, ha sido un día largo en esta casa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.61
+},
+"938a26ad": {
+"text": "Así que hay tres historias. Sale mal. Sale bien. Sale mal, y te las arreglas. No sabes cuál será. Nadie lo sabe.",
+"heard": "Así que hay tres historias, sale mal, sale bien, sale mal y te las arreglas, no sabes cuál será, nadie lo sabe.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.95
+},
+"b140adae": {
+"text": "No es que se te dé mal concentrarte. Muchas de las cosas que te rodean están hechas para llevarte a otra parte.",
+"heard": "No es que se te dé mal concentrarte, muchas de las cosas que te rodean están hechas para llevarte a otra parte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.24
+},
+"fd3523f2": {
+"text": "Si un pensamiento no quiere irse, no pasa nada. Deja que dé vueltas en el agua un rato. Puedes mirar cómo gira.",
+"heard": "Si un pensamiento no quiere irse, no pasa nada, deja que dé vueltas en el agua un rato, puedes mirar cómo gira.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.09
+},
+"943461bc": {
+"text": "Puedes visitarlo cuando quieras. También puedes irte, y vivir tu día, y hasta reírte. Ese lugar seguirá aquí.",
+"heard": "Puedes visitarlo cuando quieras. También puedes irte y vivir tu día y hasta reírte.  Ese lugar seguirá aquí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.67
 }
 }

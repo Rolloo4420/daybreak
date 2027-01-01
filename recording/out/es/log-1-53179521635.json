@@ -117,5 +117,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.2
+},
+"d451a51c": {
+"text": "Imagina una casa. Puede ser una que conoces, o una inventada. Es de noche, y fuera llueve suave. Ya solo quedas tú en pie.",
+"heard": "Imagina una casa, puede ser una que conoces o una inventada.  Es de noche y fuera llueve suave, ya solo quedas tú en pie.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.53
+},
+"ec098f72": {
+"text": "¿Hay algo que podrías hacer que ayudaría? Si lo hay, elige cuándo lo harás. Si no lo hay, entonces ya has hecho tu parte.",
+"heard": "Hay algo que podrías hacer que ayudaría.  Si lo hay, elige cuándo lo harás.  Si no lo hay, entonces ya has hecho tu parte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.49
+},
+"682c3f4e": {
+"text": "Imagina esa cosa pequeña como una piedra en tu bolsillo. La llevas desde hace siglos. Ha hecho un agujero en el forro.",
+"heard": "Imagina esa cosa pequeña como una piedra en tu bolsillo, la llevas desde hace siglos, ha hecho un agujero en el forro.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.35
 }
 }

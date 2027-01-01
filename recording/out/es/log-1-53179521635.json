@@ -138,5 +138,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.35
+},
+"1f036546": {
+"text": "Te mira un rato, como si lo estuviera pensando. Luego se sube, da una vuelta, y otra, y se tumba contra tus piernas.",
+"heard": "Te mira un rato, como si lo estuviera pensando.  Luego se sube, da una vuelta y otra y se tumba contra tus piernas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.78
+},
+"7a29112f": {
+"text": "Una mañana pesada no quiere decir que sea pereza. Los cuerpos y las mentes tienen su clima, y esto es parte de él.",
+"heard": "Una mañana pesada no quiere decir que sea pereza.  Los cuerpos y las mentes tienen su clima y esto es parte de él.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.11
 }
 }

@@ -481,5 +481,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.77
+},
+"04c86e70": {
+"text": "C'est peut-être un visage. Peut-être un rire, ou un pull, ou sa façon de dire ton prénom.",
+"heard": "C'est peut-être un visage, peut-être un rire, ou un pull, ou sa façon de dire ton prénom.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.35
+},
+"3b12bb0b": {
+"text": "Sa lumière traverse l'eau tout droit, et touche tes pieds. Sens-les se réchauffer un peu.",
+"heard": "Sa lumière traverse l'eau tout droit et touche tes pieds, sens-les se réchauffer un peu.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.1
 }
 }

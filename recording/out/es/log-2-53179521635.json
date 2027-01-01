@@ -530,5 +530,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.32
+},
+"907a6078": {
+"text": "Estás en medio. Nada detrás de ti. Nada delante de ti. Quédate aquí un ratito.",
+"heard": "Estás en medio, nada detrás de ti, nada delante de ti, quédate aquí un ratito.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.5
+},
+"ae765934": {
+"text": "Te doy la bienvenida a esta meditación guiada para sentir que eres suficiente.",
+"heard": "Te doy la bienvenida a esta meditación guiada para sentir que eres suficiente.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.49
+},
+"0de0dc91": {
+"text": "Échate, y deja que el cuerpo se extienda, y ocupe todo el espacio que quiera.",
+"heard": "Échate y deja que el cuerpo se extienda y ocupe todo el espacio que quiera.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.11
+},
+"920bcae6": {
+"text": "Puede que al mediodía la hayas perdido. No pasa nada. Sabes dónde la dejaste.",
+"heard": "Puede que al mediodía la hayas perdido, no pasa nada, ¿sabes dónde la dejaste?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.17
 }
 }

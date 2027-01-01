@@ -166,5 +166,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.17
+},
+"a32dbbfb": {
+"text": "Tres metros. Las olas ya están por encima de ti. Las ves, pero no pueden moverte. Deja que los hombros floten.",
+"heard": "Tres metros, las olas ya están por encima de ti, las ves, pero no pueden moverte, deja que los hombros floten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.27
+},
+"b332b423": {
+"text": "Un consejo. Cuando todo sea demasiado, pregúntate qué lo haría un cinco por ciento más fácil. Y haz solo eso.",
+"heard": "Un consejo, cuando todo sea demasiado, pregúntate qué lo haría un 5% más fácil.  Y haz solo eso.",
+"wrong": 0.105,
+"seed": 1,
+"sec": 7.69
 }
 }

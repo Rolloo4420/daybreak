@@ -89,5 +89,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.91
+},
+"ec098f72": {
+"text": "Gibt es eine Sache, die du tun könntest, und die helfen würde? Wenn ja, such dir aus, wann du sie tust. Wenn nicht, dann hast du deinen Teil getan.",
+"heard": "Gibt es eine Sache, die du tun könntest und dir helfen würde?  Wenn ja, such dir aus, wann du sie tust.  Wenn nicht, dann hast du deinen Teil getan.",
+"wrong": 0.009,
+"seed": 1,
+"sec": 13.2
+},
+"65d3cfa7": {
+"text": "Geh jetzt noch einmal durch deinen Körper, und such, was sich heimlich wieder angespannt hat. Sag ihm einfach Bescheid. Du darfst jetzt aufhören.",
+"heard": "Geh jetzt noch einmal durch deinen Körper und such, was sich heimlich wieder angespannt hat.  Sag ihm einfach Bescheid. Du darfst jetzt aufhören.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.16
+},
+"25c89ad7": {
+"text": "Geh weiter ins Wohnzimmer. Hier sind die Gespräche von heute. Du hörst sie noch ein bisschen. Was sie gesagt haben. Was du gern gesagt hättest.",
+"heard": "Geh weiter ins Wohnzimmer.  Hier sind die Gespräche von heute.  Du hörst sie noch ein bisschen.  Was sie gesagt haben.  Was du gern gesagt hättest.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.9
+},
+"d41ceb39": {
+"text": "Du bist in der Wüste. Es ist die Stunde nach Sonnenuntergang, und der Sand gibt die Hitze des Tages zurück. Du spürst sie durch deine Schuhe.",
+"heard": "Du bist in der Wüste. Es ist die Stunde nach Sonnenuntergang und der Sand gibt die Hitze des Tages zurück.  Du spürst sie durch deine Schuhe.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.6
+},
+"c70157cc": {
+"text": "Einsamkeit tut weh. Es ist ein echter Schmerz, ein bisschen wie Hunger. Er bedeutet, dass du für Gesellschaft gemacht bist, so wie wir alle.",
+"heard": "Einsamkeit tut weh, es ist ein echter Schmerz, ein bisschen wie Hunger.  Er bedeutet, dass du für Gesellschaft gemacht bist, so wie wir alle.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.26
 }
 }

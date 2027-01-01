@@ -166,5 +166,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.77
+},
+"e09bb500": {
+"text": "Un petit conseil. Commence par quelque chose de petit. Les grandes choses peuvent attendre que tu aies un peu d'entraînement.",
+"heard": "Un petit conseil.  Commence par quelque chose de petit.  Les grandes choses peuvent attendre que tu aies un peu d'entraînement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.49
+},
+"524808da": {
+"text": "Un petit conseil. Garde les yeux ouverts cette fois, et laisse-les paresser. Tu te reposes sur l'objet, tu ne le fixes pas.",
+"heard": "Un petit conseil, garde les yeux ouverts cette fois et laisse-les paresser.  Tu te reposes sur l'objet, tu ne le fixes pas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.61
+},
+"455daa72": {
+"text": "Imagine une pièce calme, avec un fauteuil près de la fenêtre. Quelqu'un est assis là. Quelqu'un qui te ressemble beaucoup.",
+"heard": "Imagine une pièce calme, avec un fauteuil près de la fenêtre, quelqu'un est assis là, quelqu'un qui te ressemble beaucoup.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.28
+},
+"cc998af1": {
+"text": "Ton cœur. Il ne s'est pas arrêté une seule fois. Ni dans l'agitation, ni dans la colère. Il a continué, toute la journée.",
+"heard": "Ton cœur, il ne s'est pas arrêté une seule fois, ni dans l'agitation, ni dans la colère.  Il a continué toute la journée.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.77
 }
 }

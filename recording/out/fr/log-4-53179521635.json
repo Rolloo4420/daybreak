@@ -54,5 +54,19 @@
 "wrong": 0.066,
 "seed": 1,
 "sec": 15.12
+},
+"47c3c11d": {
+"text": "Assez vite, quelque chose en toi voudra faire quelque chose. Vérifier. Faire défiler. Se lever. Chercher un truc. C'est ça qu'on est venus rencontrer.",
+"heard": "Assez vite, quelque chose en toi voudra faire quelque chose.  Vérifier, faire défiler, se lever, chercher un truc.  C'est ça qu'on est venu rencontrer.",
+"wrong": 0.008,
+"seed": 1,
+"sec": 14.52
+},
+"3a18b3ba": {
+"text": "Tout paraît plus grand la nuit. À cette heure-ci, chaque souci a une longue ombre. Demain matin, la plupart auront retrouvé leur taille habituelle.",
+"heard": "Tout paraît plus grand la nuit.  À cette heure-ci, chaque souci a une longue ombre.  Demain matin, la plupart auront retrouvé leur taille habituelle.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.7
 }
 }

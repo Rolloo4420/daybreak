@@ -1,0 +1,23 @@
+{
+"fe6c9ed0": {
+"text": "Un robot pequeño y redondo va despacito entre las hileras, regando. Lleva una lámpara en la cabeza, con la luz muy baja. Da un pitido diminuto, muy educado, y sigue.",
+"heard": "Un robot pequeño y redondo va despacito entre las hileras, regando, lleva una lámpara en la cabeza, con la luz muy baja, da un pitido diminuto, muy educado y sigue.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.66
+},
+"47f48a7f": {
+"text": "Delante de ti, sobre una colina baja, hay una cúpula blanca. Es redonda y lisa, como un huevo. Es un observatorio, y esta noche te toca a ti hacerle compañía.",
+"heard": "Delante de ti, sobre una colina baja, hay una cúpula blanca, es redonda y lisa, como un huevo, es un observatorio, y esta noche te toca a ti hacerle compañía.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.2
+},
+"c85a3393": {
+"text": "Piensa ahora en lo único en lo que quieres trabajar después. Deja que todo lo demás se vaya al círculo lejano. Todavía lo oyes. Solo que ya no está cerca.",
+"heard": "Piensa ahora en lo único en lo que quieres trabajar después.  Deja que todo lo demás se vaya al círculo lejano.  Todavía lo oyes, solo que ya no estás cerca.",
+"wrong": 0.008,
+"seed": 1,
+"sec": 9.12
+}
+}

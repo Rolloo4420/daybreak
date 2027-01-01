@@ -82,5 +82,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 15.11
+},
+"b3830eb8": {
+"text": "Repense à une chose que tu ne savais pas faire, et que tu fais maintenant sans y penser. Lire. Conduire. Parler une autre langue. Cuire du riz.",
+"heard": "Repense à une chose que tu ne savais pas faire et que tu fais maintenant sans y penser.  Lire, conduire, parler une autre langue, cuire du riz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 17.93
+},
+"ce8f77b6": {
+"text": "Chaque fois que je te l'ai demandé, tu as déplacé ton attention, et elle a suivi. C'est une vraie compétence, et tu viens de la travailler.",
+"heard": "Chaque fois que je te l'ai demandé, tu as déplacé ton attention et elle a suivi.  C'est une vraie compétence et tu viens de la travailler.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.6
 }
 }

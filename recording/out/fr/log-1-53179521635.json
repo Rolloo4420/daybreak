@@ -460,5 +460,12 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.83
+},
+"ab8571b5": {
+"text": "Commence à tapoter, tout légèrement. Une main, puis l'autre. Gauche. Droite. Gauche. Droite.",
+"heard": "Commence à tapoter, tout légèrement, une main puis l'autre, gauche-droite, gauche-droite.",
+"wrong": 0.0,
+"seed": 3,
+"sec": 12.13
 }
 }

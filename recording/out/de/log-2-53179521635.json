@@ -117,5 +117,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.15
+},
+"46c81b51": {
+"text": "Vielleicht zieht es deine Hand zum Bildschirm. Spür das einfach. Es ist nur eine Gewohnheit, die anklopft. Du musst die Tür nicht aufmachen.",
+"heard": "Vielleicht zieht es deine Hand zum Bildschirm.  Spür das einfach.  Es ist nur eine Gewohnheit, die ankloppt.  Du musst die Tür nicht aufmachen.",
+"wrong": 0.009,
+"seed": 1,
+"sec": 11.51
+},
+"32589d32": {
+"text": "Vielleicht fühlt es sich an, als würde es von dir nicht zählen. Doch, das tut es. Du bist der einzige Mensch, der die ganze Zeit dabei war.",
+"heard": "Vielleicht fühlt es sich an, als würde es von dir nicht zählen.  Doch, das tut es.  Du bist der einzige Mensch, der die ganze Zeit dabei war.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.91
+},
+"63441af0": {
+"text": "Denk jetzt an jemanden, der freundlich zu dir war. Es kann Jahre her sein. Eine Lehrerin vielleicht, ein Nachbar, oder ein Mensch im Zug.",
+"heard": "Denk jetzt an jemanden, der freundlich zu dir war.  Es kann Jahre her sein.  Eine Lehrerin vielleicht, ein Nachbar oder ein Mensch im Zug.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.57
 }
 }

@@ -453,5 +453,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.08
+},
+"af7bd952": {
+"text": "Willkommen zur Einschlafgeschichte von heute Abend, unter dem größten Himmel, den du je gesehen hast.",
+"heard": "Willkommen zur Einschlafgeschichte von heute Abend unter dem größten Himmel, den du je gesehen hast.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.73
+},
+"78976d1e": {
+"text": "Und noch näher. Dein eigener Atem. Deine Kleidung, wenn du dich bewegst. Vielleicht sogar dein Puls.",
+"heard": "Und noch näher, dein eigener Atem, deine Kleidung, wenn du dich bewegst, vielleicht sogar dein Puls.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.09
+},
+"ca75c716": {
+"text": "Stell dir vor, du hättest gesehen, wie ein Freund genau dasselbe tut. Was würdest du von ihm denken?",
+"heard": "Stell dir vor, du hättest gesehen, wie ein Freund genau dasselbe tut.  Was würdest du von ihm denken?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.44
+},
+"76d389b8": {
+"text": "Drei Kreise. Weit weg, im Raum, und genau hier. Deine Aufmerksamkeit kann jeden von ihnen besuchen.",
+"heard": "Drei Kreise, weit weg, im Raum.  Und genau hier, deine Aufmerksamkeit kann jeden von ihnen besuchen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.73
 }
 }

@@ -40,5 +40,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.44
+},
+"3a2d725a": {
+"text": "Was würde jetzt um fünf Prozent helfen? Ein Glas Wasser. Ein offenes Fenster. Zehn Minuten hinlegen. Eine Nachricht, in der steht, mir geht es gerade nicht gut.",
+"heard": "Was würde jetzt um 5% helfen?  Ein Glas Wasser.  Ein offenes Fenster.  10 Minuten hinlegen.  Eine Nachricht, in der steht,  mir geht es gerade nicht gut.",
+"wrong": 0.055,
+"seed": 1,
+"sec": 14.48
+},
+"93fb99e3": {
+"text": "In der Mitte des Raums ist eine Feuerstelle im Boden, voll roter Glut. Darüber hängt ein eiserner Kessel, an einem langen Haken. Er fängt gerade an zu singen.",
+"heard": "In der Mitte des Raums ist eine Feuerstelle im Boden, voll roter Glut.  Darüber hängt ein eiserner Kessel, an einem langen Haken.  Er fängt gerade an zu singen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.89
 }
 }

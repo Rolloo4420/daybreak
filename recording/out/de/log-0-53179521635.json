@@ -376,5 +376,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.04
+},
+"49e63cbc": {
+"text": "Draußen glänzt die Straße. Ein Mann eilt vorbei, mit einer Zeitung auf dem Kopf. Dann ist da niemand mehr.",
+"heard": "Draußen glänzt die Straße, ein Mann eilt vorbei, mit einer Zeitung auf dem Kopf, dann ist da niemand mehr.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.49
+},
+"0b16a0c9": {
+"text": "Du musst dich nicht wunderbar fühlen. Du gibst deinem Körper nur etwas Gleichmäßiges, dem er folgen kann.",
+"heard": "Du musst dich nicht wunderbar fühlen.  Du gibst deinem Körper nur etwas Gleichmäßiges, dem er folgen kann.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.89
+},
+"8cd7f176": {
+"text": "Du kletterst hinein, und ziehst die Knie an. Der Regen läuft am Glas hinunter, gleich neben deiner Wange.",
+"heard": "Du kletterst hinein und ziehst die Knie an.  Der Regen läuft am Glas hinunter, gleich neben deiner Wange.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.01
 }
 }

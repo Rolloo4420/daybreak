@@ -180,5 +180,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.09
+},
+"1a8f1a6f": {
+"text": "Durch ein rundes Fenster kannst du dem Schnee zuschauen. Es wird dunkel, aber der Schnee hat sein eigenes Licht. Eine Art Blau.",
+"heard": "Durch ein rundes Fenster kannst du dem Schnee zuschauen.  Es wird dunkel, aber der Schnee hat sein eigenes Licht, eine Art Blau.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.79
+},
+"3c580af4": {
+"text": "Was würde dir genau dann helfen? Standfest. Mutig. Langsam. Nimm das Wort, das sich anfühlt wie eine Hand auf deiner Schulter.",
+"heard": "Was würde dir genau dann helfen?  Stand fest, mutig, langsam.  Nimm das Wort, das sich anfühlt, wie eine Hand auf deiner Schulter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.87
+},
+"a32dbbfb": {
+"text": "Drei Meter. Die Wellen sind jetzt über dir. Du siehst sie, aber sie können dich nicht bewegen. Lass deine Schultern schweben.",
+"heard": "Drei Meter. Die Wellen sind jetzt über dir. Du siehst sie, aber sie können dich nicht bewegen. Lass deine Schultern schweben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.25
+},
+"d5e6ea22": {
+"text": "Hol jetzt jemanden dazu, den du heute wirklich siehst. Vielleicht wohnt ihr zusammen. Vielleicht arbeitet ihr nebeneinander.",
+"heard": "Hol jetzt jemanden dazu, den du heute wirklich siehst.  Vielleicht wohnt ihr zusammen.  Vielleicht arbeitet ihr nebeneinander.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.36
 }
 }

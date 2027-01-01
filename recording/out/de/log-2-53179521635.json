@@ -152,5 +152,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.49
+},
+"4ac8b32e": {
+"text": "Es ist fast dasselbe Gefühl wie ganz oben auf der Achterbahn. Oder wie in der Minute, bevor ein geliebter Mensch zur Tür hereinkommt.",
+"heard": "Es ist fast dasselbe Gefühl wie ganz oben auf der Achterbahn  oder wie in der Minute, bevor ein geliebter Mensch zur Tür hereinkommt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.1
+},
+"4cef43a2": {
+"text": "Die Sonne steigt ein Stück höher. Das Licht erreicht deinen Bauch, und deine Hände. Deine Finger wachen auf, einer nach dem anderen.",
+"heard": "Die Sonne steigt ein Stück höher, das Licht erreicht deinen Bauch und deine Hände,  deine Finger wachen auf, einer nach dem anderen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.36
+},
+"5fd6266c": {
+"text": "Der Himmel dreht sich. Du kannst es nicht sehen, aber du kannst es spüren. Das ganze große Rad, das sich dreht, ohne ein Geräusch.",
+"heard": "Der Himmel dreht sich. Du kannst es nicht sehen, aber du kannst es spüren.  Das ganze große Rad, das sich dreht, ohne ein Geräusch.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.89
 }
 }

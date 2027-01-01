@@ -19,5 +19,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 15.44
+},
+"52239513": {
+"text": "Der Kapitän kocht Tee, auf einem winzigen Kocher, zwischen seinen Füßen. Schwarzen Tee, mit viel Zucker, und einem Zweig Minze. Er reicht ihn dir, in einem kleinen Glas.",
+"heard": "Der Kapitän kocht Tee auf einem winzigen Kocher zwischen seinen Füßen.  Schwarzen Tee mit viel Zucker und einem Zweigminze.  Er reicht ihn dir in einem kleinen Glas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 16.85
+},
+"5e22b149": {
+"text": "Denk an einen Ort, an dem du dich wohlgefühlt hast. Er kann echt sein, oder ausgedacht. Eine Küche. Ein Strand. Der Rücksitz eines Autos bei Nacht, als du klein warst.",
+"heard": "Denk an einen Ort, an dem du dich wohlgefühlt hast.  Er kann echt sein oder ausgedacht.  Eine Küche, ein Strand, der Rücksitz eines Autos bei Nacht, als du klein warst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.45
+},
+"39a40e9a": {
+"text": "Unten an ein paar alten Stufen wartet ein Boot auf dich. Eine Feluke. Sie ist weiß und blau gestrichen, und ihr Segel ist an einem hohen, schrägen Mast aufgerollt.",
+"heard": "Unten an ein paar alten Stufen wartet ein Boot auf dich, eine Feluke, sie ist weiß und blau gestrichen und ihr Segel ist an einem hohen, schrägen Mast aufgerollt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.93
+},
+"b56411e3": {
+"text": "Der Kapitän ist ein alter Mann, in einer hellblauen Galabija. Er ist auf diesem Fluss, seit er sieben war. Er streckt dir eine Hand hin, und du steigst an Bord.",
+"heard": "Der Kapitän ist ein alter Mann in einer hellblauen Galabia.  Er ist auf diesem Fluss, seit er sieben war.  Er streckt dir eine Hand hin und du steigst an Bord.",
+"wrong": 0.008,
+"seed": 1,
+"sec": 13.65
 }
 }

@@ -649,5 +649,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.19
+},
+"a71bd397": {
+"text": "Il fait froid dehors, et il fait chaud ici. C'est toute l'histoire, en fait.",
+"heard": "Il fait froid dehors, et il fait chaud ici.  C'est toute l'histoire, en fait.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.88
+},
+"bf34624b": {
+"text": "Suivons plutôt le souffle qui descend. En expirant, pense le mot, descendre.",
+"heard": "Suivons-ce plutôt le souffle qui descend.  En expirant, pense le mot « descendre ».",
+"wrong": 0.033,
+"seed": 1,
+"sec": 8.56
+},
+"40f31b7d": {
+"text": "La colère arrive souvent pour protéger quelque chose. On va découvrir quoi.",
+"heard": "La colère arrive souvent pour protéger quelque chose.  On va découvrir quoi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.09
+},
+"7d7dbc5f": {
+"text": "Il n'y a pas de moteur. Il n'y a que l'eau, qui chuchote le long du bateau.",
+"heard": "Il n'y a pas de moteur, il n'y a que l'eau qui chouchote le long du bateau.",
+"wrong": 0.019,
+"seed": 1,
+"sec": 7.37
+},
+"a354fd96": {
+"text": "Tu n'as pas à y croire complètement. Essaie-le, comme une veste. J'ai hâte.",
+"heard": "Tu n'as pas à y croire complètement.  Essaye-le comme une veste.  J'ai hâte.",
+"wrong": 0.018,
+"seed": 1,
+"sec": 9.18
 }
 }

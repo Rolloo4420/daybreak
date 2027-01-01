@@ -1,0 +1,30 @@
+{
+"da3b5424": {
+"text": "A la izquierda hay una nube, más fina que el humo. Rosa por un lado, y verde por el otro. Ahí dentro nacen estrellas nuevas. Tardan millones de años, y nadie les dice que se den prisa.",
+"heard": "A la izquierda hay una nube más fina que el humo, rosa por un lado y verde por el otro.  Ahí dentro nacen estrellas nuevas, tardan millones de años y nadie les dice que se den prisa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.51
+},
+"5e22b149": {
+"text": "Piensa en un lugar donde hayas sentido tranquilidad. Puede ser real, o inventado. Una cocina. Una playa. El asiento de atrás de un coche, de noche, en tu infancia.",
+"heard": "Piensa en un lugar donde hayas sentido tranquilidad,  puedes ser real o inventado, una cocina, una playa,  el asiento de atrás de un coche de noche en tu infancia.",
+"wrong": 0.008,
+"seed": 1,
+"sec": 10.88
+},
+"bf59ece4": {
+"text": "La dueña levanta la vista detrás de un escritorio. Tiene el pelo plateado, unas gafas colgadas de un cordón, y un enorme gato gris dormido sobre las cuentas.",
+"heard": "La dueña levanta la vista detrás de un escritorio, tiene el pelo plateado, unas gafas colgadas de un cordón y un enorme gato gris dormido sobre las cuentas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.53
+},
+"0572df19": {
+"text": "No parecen moverse. La nave va más rápido que nada que haya existido nunca, y aun así, ahí fuera no se mueve nada. Solo es grande, y tranquilo, y amable.",
+"heard": "No parecen moverse, la nave va más rápido que nada que haya existido nunca  y aún así, ahí fuera no se mueve nada, solo es grande y tranquilo y amable.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.15
+}
+}

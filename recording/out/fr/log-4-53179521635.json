@@ -376,5 +376,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.0
+},
+"94f695d6": {
+"text": "Si des larmes viennent, laisse-les. C'est de l'amour, qui ne sait pas où aller pendant une minute.",
+"heard": "Si des larmes viennent, laisse-les.  C'est de l'amour qui ne sait pas où aller pendant une minute.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.78
+},
+"32ead3af": {
+"text": "Regarde la rivière maintenant. Elle porte des feuilles depuis le début, et elle n'est pas pleine.",
+"heard": "Regarde la rivière maintenant.  Elle porte des feuilles depuis le début, et elle n'est pas pleine.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.45
+},
+"0cb4e7e3": {
+"text": "Qu'est-ce que ça fait ? Tu n'y crois peut-être qu'à un dixième. Un dixième, c'est un beau début.",
+"heard": "Qu'est-ce que ça fait ?  Tu n'y crois peut-être qu'à un dixième.  Un dixième, c'est un beau début.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.03
 }
 }

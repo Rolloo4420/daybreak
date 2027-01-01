@@ -26,5 +26,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 18.25
+},
+"bc6f1ca5": {
+"text": "C'est une autre galaxie. Cette lumière est partie il y a deux millions et demi d'années. Elle a traversé tout ce noir, et elle vient d'arriver, ici, dans ton œil.",
+"heard": "C'est une autre galaxie.  Cette lumière est partie il y a deux millions et demi d'années.  Elle a traversé tout ce noir.  Et elle vient d'arriver ici dans ton œil.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.76
+},
+"0bacb085": {
+"text": "À quoi ressemblerait un centimètre ? Pas, changer de métier. Plutôt, regarder une formation. Pas, tout réparer avec mon frère. Plutôt, lui envoyer une photo.",
+"heard": "À quoi ressemblerait un centimètre ?  Pas changer de métier.  Plutôt regarder une formation.  Pas tout réparer avec mon frère.  Plutôt lui envoyer une photo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 18.8
 }
 }

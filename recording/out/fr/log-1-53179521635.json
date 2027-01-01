@@ -278,5 +278,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.6
+},
+"be9aaa6c": {
+"text": "Quand on doute de soi, on oublie des choses. On oublie tout ce qu'on a déjà fait. Alors allons le rechercher.",
+"heard": "Quand on doute de soi, on oublie des choses, on oublie tout ce qu'on a déjà fait.  Alors allons le rechercher.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.9
+},
+"4cef43a2": {
+"text": "Le soleil monte un peu. La lumière arrive à ton ventre, et à tes mains. Tes doigts se réveillent, un par un.",
+"heard": "Le soleil monte un peu.  La lumière arrive à ton ventre et à tes mains.  Tes doigts se réveillent, un par un.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.89
+},
+"bfbee5f6": {
+"text": "Ça peut être pareil avec le travail. Une chose au milieu. Tout le reste a le droit d'être là, sur les bords.",
+"heard": "Ça peut être pareil avec le travail.  Une chose au milieu, tout le reste a le droit d'être là, sur les bords.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.32
+},
+"6b52a3e3": {
+"text": "Des feuilles passent sur l'eau. Il y en a des grandes, et des petites. Elles vont toutes dans le même sens.",
+"heard": "Des feuilles passent sur l'eau.  Il y en a des grandes et des petites.  Elles vont toutes dans le même sens.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.09
 }
 }

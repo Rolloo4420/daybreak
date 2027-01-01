@@ -530,5 +530,68 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.26
+},
+"786ac578": {
+"text": "Un consejo. Haz que el paso sea tan pequeño que casi te dé vergüenza no darlo.",
+"heard": "Un consejo, haz que el paso sea tan pequeño que casi te dé vergüenza no darlo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.21
+},
+"a4d35ea2": {
+"text": "Tus preocupaciones no tienen que desaparecer. Solo tienen que esperar un rato.",
+"heard": "Tus preocupaciones no tienen que desaparecer, solo tienen que esperar un rato.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.09
+},
+"d1438474": {
+"text": "Todo sigue allí, girando. Y tú estás aquí, flotando. Las dos cosas están bien.",
+"heard": "Todo sigue allí, girando, y tú estás aquí, flotando.  Las dos cosas están bien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.73
+},
+"83dfe273": {
+"text": "Te doy la bienvenida a esta meditación guiada para una mente que no se apaga.",
+"heard": "Te doy la bienvenida a esta meditación guiada para una mente que no se apaga.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.65
+},
+"ac4265a5": {
+"text": "Te doy la bienvenida a esta meditación guiada con la respiración que tararea.",
+"heard": "Te doy la bienvenida a esta meditación guiada con la respiración que tararea.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.55
+},
+"47392219": {
+"text": "No tienes que nadar. No tienes que agarrarte. El agua sostiene todo el peso.",
+"heard": "No tienes que nadar, no tienes que agarrarte, el agua sostiene todo el peso.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.03
+},
+"b4d5bd20": {
+"text": "Y aquí va una tercera historia. ¿Y si de verdad sale mal, y te las arreglas?",
+"heard": "Y aquí va una tercera historia, y si de verdad sale mal y te las arreglas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.87
+},
+"ed2b4413": {
+"text": "Buenos días. Antes de alargar la mano hacia nada, quedémonos aquí un ratito.",
+"heard": "Buenos días. Antes de alargar la mano hacia nada, quedémonos aquí un ratito.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.81
+},
+"9ea77fc8": {
+"text": "Esto no es presumir. Es solo contar la historia entera, en vez de la mitad.",
+"heard": "Esto no es presumir, es sólo contar la historia entera en vez de la mitad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.63
 }
 }

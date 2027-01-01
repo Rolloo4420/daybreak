@@ -124,5 +124,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 16.07
+},
+"1fd45f58": {
+"text": "C'est la fin d'une journée chaude à Assouan. Les pierres sont encore tièdes. Le fleuve est large, et plat, et couleur de thé au miel.",
+"heard": "C'est la fin d'une journée chaude à Aswan.  Les pierres sont encore tièdes.  Le fleuve est large et plat et couleur de thé au miel.",
+"wrong": 0.029,
+"seed": 1,
+"sec": 11.92
+},
+"9a78c88a": {
+"text": "Quelqu'un passe, en chaussons, et pose une couverture sur tes genoux. Sans un mot. Un coin bien bordé, et puis les pas s'éloignent.",
+"heard": "Quelqu'un passe, en chaussons, et pose une couverture sur tes genoux, sans un mot, un coin bien bordé, et puis les pas s'éloignent.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.05
 }
 }

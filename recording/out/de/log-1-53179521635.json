@@ -551,5 +551,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.93
+},
+"e42f33e9": {
+"text": "All die Geschichten, in all den Regalen, für die Nacht geschlossen. Auch sie ruhen sich aus.",
+"heard": "All die Geschichten, in all den Regalen, für die Nacht geschlossen, auch sie ruhen sich aus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.5
+},
+"49e6bcc3": {
+"text": "Du kniest dich auf ein Kissen. Die Wärme berührt zuerst dein Gesicht. Und dann deine Hände.",
+"heard": "Du kniest dich auf ein Kissen.  Die Wärme berührt zuerst dein Gesicht und dann deine Hände.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.08
+},
+"bd68901a": {
+"text": "Schnee, auf den Kiefern, und auf dem Fuchs, zusammengerollt, mit dem Schwanz über der Nase.",
+"heard": "Schnee auf den Kiefern und auf dem Fuchs, zusammengerollt mit dem Schwanz über der Nase.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.52
+},
+"3ac7a91b": {
+"text": "Sieh dich, wie du sie auf ein Stück Papier schreibst. Falt es einmal. Leg es in die Kiste.",
+"heard": "Sieh dich, wie du sie auf ein Stück Papier schreibst.  Falt es einmal, leg es in die Kiste.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.21
+},
+"6ee60926": {
+"text": "Weit weg, ganz am Rand des Wassers, verändert sich der Himmel. Ein schmaler Streifen Blau.",
+"heard": "Weit weg, ganz am Rand des Wassers, verändert sich der Himmel, ein schmaler Streifen blau.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.96
 }
 }

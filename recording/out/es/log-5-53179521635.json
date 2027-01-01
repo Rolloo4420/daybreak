@@ -411,5 +411,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.99
+},
+"4da1afb5": {
+"text": "Ya puedes dejar de repetir las palabras. Deja que sigan solas, en algún lugar lejano.",
+"heard": "Ya puedes dejar de repetir las palabras, deja que sigan solas, en algún lugar lejano.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.74
+},
+"ccc5b127": {
+"text": "Lo que queda todavía pesa, lo sé. Pero esa parte es tuya, y puedes sentarte con ella.",
+"heard": "Lo que queda todavía pesa lo sé, pero esa parte es tuya y puedes sentarte con ella.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.92
+},
+"4aef9b85": {
+"text": "Empezar suele ser lo más difícil. Una vez que has empezado, muchas veces pesa menos.",
+"heard": "Empezar suele ser lo más difícil.  Una vez que has empezado, muchas veces pesa menos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.06
+},
+"a71bd397": {
+"text": "Ahí fuera hace frío, y aquí dentro hace calor. En realidad, esa es toda la historia.",
+"heard": "Ahí fuera hace frío y aquí dentro hace calor.  En realidad, esa es toda la historia.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.85
+},
+"ddf1da44": {
+"text": "Y déjala al borde del camino. Sabrás dónde está. Solo que ya no tienes que cargarla.",
+"heard": "Y déjala al borde del camino, sabrás dónde está, solo que ya no tienes que cargarla.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.51
+},
+"3ec52e98": {
+"text": "Te doy la bienvenida a esta meditación guiada para cuando te preocupa lo que viene.",
+"heard": "Te doy la bienvenida a esta meditación guiada para cuando te preocupa lo que viene.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.71
 }
 }

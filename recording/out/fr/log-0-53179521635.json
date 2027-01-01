@@ -138,5 +138,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 15.05
+},
+"4d920fc8": {
+"text": "Remarque ce qui se passe dans ton corps quand tu y penses. Le ventre serré, peut-être. Ou une envie soudaine de ranger la cuisine.",
+"heard": "Remarque ce qui se passe dans ton corps quand tu y penses.  Le ventre serré peut-être,  ou une envie soudaine de ranger la cuisine.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.56
+},
+"32589d32": {
+"text": "Tu as peut-être l'impression que ça ne compte pas, venant de toi. Ça compte. Tu es la seule personne qui a été là tout le temps.",
+"heard": "Tu as peut-être l'impression que ça ne compte pas, venant de toi.  Ça compte.  Tu es la seule personne qui a été là tout le temps.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.98
 }
 }

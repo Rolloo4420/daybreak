@@ -649,5 +649,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.93
+},
+"c0b7838c": {
+"text": "Wenn du dich wieder bewegst, beweg dich langsam. Nimm etwas von dieser Weichheit mit.",
+"heard": "Wenn du dich wieder bewegst, beweg dich langsam.  Nimm etwas von dieser Weichheit mit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.44
+},
+"21b8e19d": {
+"text": "Du schiebst die Holztür auf. Ein bisschen Schnee kommt mit dir herein, und schmilzt.",
+"heard": "Du schiebst die Holztür auf, ein bisschen Schnee kommt mit dir herein und schmilzt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.09
+},
+"61dc1211": {
+"text": "Dieses Gefühl ist kein Egoismus. Es ist der Garten, der dir sagt, dass er Durst hat.",
+"heard": "Dieses Gefühl ist kein Egoismus.  Es ist der Garten, der dir sagt, dass er Durst hat.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.72
+},
+"ed2b4413": {
+"text": "Guten Morgen. Bevor du nach irgendetwas greifst, bleiben wir noch ein Weilchen hier.",
+"heard": "Guten Morgen. Bevor du nach irgendetwas greifst, bleiben wir noch ein Weilchen hier.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.16
+},
+"71720111": {
+"text": "Der Tag von irgendjemandem wird heute ein bisschen besser, weil du darin vorkommst.",
+"heard": "Der Tag von irgendjemandem wird heute ein bisschen besser, weil du darin vorkommst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.06
 }
 }

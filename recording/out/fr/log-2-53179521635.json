@@ -5,5 +5,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 19.12
+},
+"7d020f12": {
+"text": "Le deuxième mot est pour les autres. Pense aux personnes que tu croiseras aujourd'hui. À la maison, au travail, dans la rue. Qu'aimerais-tu qu'elles ressentent, près de toi ?",
+"heard": "Le deuxième mot est pour les autres.  Pense aux personnes que tu croiseras aujourd'hui,  à la maison, au travail, dans la rue.  Qu'aimerais-tu qu'elles ressentent près de toi ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.92
+},
+"07ad9890": {
+"text": "Tu marches dans un long couloir courbe. Le sol est souple, et à peine tiède. Tu sens le moteur sous tes pieds. Un ronronnement grave et lent, comme un gros chat endormi.",
+"heard": "Tu marches dans un long couloir courbe.  Le sol est souple et à peine tiède.  Tu sens le moteur sous tes pieds, un ronronnement grave et lent,  comme un gros chat endormi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 18.42
+},
+"5f906cb0": {
+"text": "Et ton esprit. Il travaille si dur pour toi. Il croit qu'il doit monter la garde. Dis-lui que tout va bien. La porte est fermée à clé. Tu peux venir te coucher aussi.",
+"heard": "Et ton esprit, il travaille si dur pour toi.  Il croit qu'il doit monter la garde.  Dis-lui que tout va bien.  La porte est fermée à clé.  Tu peux venir te coucher aussi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 18.25
 }
 }

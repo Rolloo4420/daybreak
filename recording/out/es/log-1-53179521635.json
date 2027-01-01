@@ -19,5 +19,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.49
+},
+"39a40e9a": {
+"text": "Al pie de unos escalones viejos, te espera una barca. Una faluca. Está pintada de blanco y azul, y lleva la vela enrollada en un mástil alto e inclinado.",
+"heard": "Al pie de unos escalones viejos te espera una barca, una faluca, está pintada de blanco y azul y lleva la vela enrollada en un mástil alto e inclinado.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.63
+},
+"d84a76bc": {
+"text": "Ahora haz la tarea más pequeña. ¿Cuál es el primerísimo movimiento? No, escribir el informe. Algo como, abrir el archivo, y teclear una frase mala.",
+"heard": "Ahora haz la tarea más pequeña, ¿cuál es el primerísimo movimiento?  No, escribir el informe, algo como abrir el archivo y teclear una frase mala.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.83
 }
 }

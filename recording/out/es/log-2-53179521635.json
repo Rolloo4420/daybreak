@@ -47,5 +47,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.35
+},
+"56bee6ad": {
+"text": "Y esto es lo interesante. Debajo del tirón suele haber otra cosa. Puede ser cansancio. Puede ser un atasco. Puede ser un poco de soledad.",
+"heard": "Y esto es lo interesante, debajo del tirón suele haber otra cosa, puede ser cansancio, puede ser un atasco, puede ser un poco de soledad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.84
+},
+"8d26276d": {
+"text": "En algún lugar de la orilla, una voz llama a la oración. Y luego otra, desde más lejos. Se mezclan, y flotan, y se apagan sobre el agua.",
+"heard": "En algún lugar de la orilla una voz llama a la oración y luego otra, desde más lejos, se mezclan y flotan y se apagan sobre el agua.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.14
+},
+"b56411e3": {
+"text": "El capitán es un hombre mayor, con una galabiya azul claro. Lleva en este río desde los siete años. Te tiende la mano, y subes a bordo.",
+"heard": "El capitán es un hombre mayor con una galavía azul claro.  Lleva en este río desde los 7 años.  Te tiende la mano y subes a bordo.",
+"wrong": 0.019,
+"seed": 1,
+"sec": 8.22
+},
+"6b2c947f": {
+"text": "Pasarán algunos pececitos. Una preocupación. Una idea para luego. Algo que olvidaste. Déjalos nadar. No tienes que seguir a cada pez.",
+"heard": "Pasarán algunos pececitos, una preocupación, una idea para luego, algo que olvidaste, déjalos nadar, no tienes que seguir a cada pez.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.37
+},
+"0bc3df70": {
+"text": "El robot pequeño pasa rodando, de vuelta del jardín. Se para junto a tu sillón. Su lámpara se va apagando. Y apagando. Y se apaga.",
+"heard": "El robot pequeño pasa rodando, de vuelta del jardín, se para junto a tu sillón, su lámpara se va apagando y apagando y se apaga.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.77
 }
 }

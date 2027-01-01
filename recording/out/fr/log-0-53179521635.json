@@ -299,5 +299,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.02
+},
+"124af57e": {
+"text": "Ce n'est pas vraiment une histoire. C'est juste la colline. La lumière change, et les moutons se déplacent.",
+"heard": "Ce n'est pas vraiment une histoire, c'est juste la colline, la lumière change et les moutons se déplacent.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.41
+},
+"0f21230a": {
+"text": "Regarde maintenant devant toi. Qu'est-ce que tu veux vraiment ? Pas ce qui fait bien. Ce que toi, tu veux.",
+"heard": "Regarde maintenant devant toi, qu'est-ce que tu veux vraiment, pas ce qui fait bien, ce que toi tu veux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.76
 }
 }

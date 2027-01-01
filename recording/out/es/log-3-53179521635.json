@@ -369,5 +369,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.07
+},
+"eec2a217": {
+"text": "Dentro de un momento volverás a tu día. A ver si puedes dejar la vara de medir donde está.",
+"heard": "Dentro de un momento volverás a tu día, a ver si puedes dejar la vara de medir dónde está.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.78
+},
+"9370e44a": {
+"text": "Ahora mismo hay mucha gente despierta, mirando su propio techo. No eres la única persona.",
+"heard": "Ahora mismo hay mucha gente despierta, mirando su propio techo.  No eres la única persona.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.85
+},
+"2a772366": {
+"text": "¿Ha habido hoy algo que no fuera malo? Un buen café cuenta. Un semáforo en verde cuenta.",
+"heard": "Ha habido hoy algo que no fuera malo, un buen café cuenta, un semáforo en verde cuenta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.59
+},
+"bbb1fd16": {
+"text": "Mira otra vez, como si nunca hubieras visto uno, y tuvieras que describírselo a alguien.",
+"heard": "Mira otra vez, como si nunca hubieras visto uno y tuvieras que describírselo a alguien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.51
+},
+"6f6578a7": {
+"text": "¿Comiste algo? ¿Lavaste una taza? Esas cosas sostienen una vida, y nadie aplaude nunca.",
+"heard": "Comiste algo, lavaste una taza, esas cosas sostienen una vida y nadie aplaude nunca.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.24
+},
+"6d519b98": {
+"text": "Esta noche no tienes que vaciar la mente. Solo le daremos algo suave con lo que jugar.",
+"heard": "Esta noche no tienes que vaciar la mente, solo le daremos algo suave con lo que jugar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.24
+},
+"34fe7ae9": {
+"text": "Tu mente intenta protegerte imaginando lo peor. Vamos a darle también otras imágenes.",
+"heard": "Tu mente intenta protegerte imaginando lo peor.  Vamos a darle también otras imágenes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.33
+},
+"8e5968de": {
+"text": "Ponlas delante de ti, como fotos sobre una mesa. Mira a la persona que sale en todas.",
+"heard": "Ponlas delante de ti, como fotos sobre una mesa.  Mira a la persona que sale en todas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.23
 }
 }

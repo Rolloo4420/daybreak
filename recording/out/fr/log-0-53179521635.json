@@ -411,5 +411,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.51
+},
+"4ebb4764": {
+"text": "Remue les doigts. Remue les orteils. Étire-toi, comme quand on a envie de faire un petit bruit.",
+"heard": "Remue les doigts, remue les orteils, étire-toi comme quand on a envie de faire un petit bruit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.92
+},
+"d9fc787a": {
+"text": "Raconte-moi ce qui s'est passé. Dans ta tête, en trois phrases, comme au téléphone avec un ami.",
+"heard": "Raconte-moi ce qui s'est passé, dans ta tête, en trois phrases, comme au téléphone avec un ami.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.19
+},
+"4da1afb5": {
+"text": "Tu peux arrêter de répéter les mots. Laisse-les continuer tout seuls, quelque part, très loin.",
+"heard": "Tu peux arrêter de répéter les mots.  Laisse-les continuer tout seul, quelque part très loin.",
+"wrong": 0.013,
+"seed": 1,
+"sec": 9.06
 }
 }

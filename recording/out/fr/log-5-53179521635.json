@@ -285,5 +285,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.26
+},
+"87169d23": {
+"text": "Ton ventre. Il a transformé le repas d'aujourd'hui en toi, sans jamais demander d'aide. Laisse-le être doux.",
+"heard": "ton ventre.  Il a transformé le repas d'aujourd'hui en toi,  sans jamais demander d'aide.  Laisse-le être doux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.54
+},
+"08e7a76c": {
+"text": "Allonge-toi, et laisse tes épaules s'étaler. Laisse ton souffle aller et venir, comme l'eau contre le bois.",
+"heard": "Allonge-toi et laisse tes épaules s'étaler.  Laisse ton souffle aller et venir comme l'eau contre le bois.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.73
 }
 }

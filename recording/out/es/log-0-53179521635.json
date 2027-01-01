@@ -733,5 +733,82 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.5
+},
+"1dab4f3c": {
+"text": "Busca la postura, y que la manta pese justo lo que tiene que pesar.",
+"heard": "Busca la postura y que la manta pese justo lo que tiene que pesar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.39
+},
+"66ec1721": {
+"text": "Estás dentro. Estás al calor. No hay nada que debas estar haciendo.",
+"heard": "Estás dentro, estás al calor, no hay nada que debas estar haciendo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.57
+},
+"31f797b0": {
+"text": "Fíjate en lo que te hace. Te encoges un poco. El pecho se aprieta.",
+"heard": "Fíjate en lo que te hace, te encoges un poco, el pecho se aprieta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.14
+},
+"77979007": {
+"text": "¿Quién te ayudó? ¿Qué hiciste? Encontraste la manera, hora a hora.",
+"heard": "¿Quién te ayudó? ¿Qué hiciste?  Encontraste la manera. ¡Hora, hora!",
+"wrong": 0.02,
+"seed": 1,
+"sec": 4.7
+},
+"d48d64cb": {
+"text": "Tu cuerpo estaba en guardia por algo. Vamos a enseñarle a bajarla.",
+"heard": "Tu cuerpo estaba en guardia por algo, vamos a enseñarle a bajarla.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.84
+},
+"4dd714f2": {
+"text": "Deja que las manos bajen por la cara, y caigan sobre las piernas.",
+"heard": "Deja que las manos bajen por la cara y caigan sobre las piernas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.07
+},
+"cac01d6a": {
+"text": "Mi brazo derecho pesa. Como si estuviera lleno de arena caliente.",
+"heard": "Mi brazo derecho pesa como si estuviera lleno de arena caliente.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.07
+},
+"00a953a6": {
+"text": "Sigue así, y deja que la respiración encuentre su propio camino.",
+"heard": "Sigue así y deja que la respiración encuentre su propio camino.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.31
+},
+"a9f9583f": {
+"text": "Revisa los hombros dentro de una hora. Les gusta volver a subir.",
+"heard": "Revisa los hombros dentro de una hora, les gusta volver a subir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.39
+},
+"4863b8df": {
+"text": "Parpadea varias veces. Cierra los ojos durante una respiración.",
+"heard": "Parpadea varias veces, cierra los ojos durante una respiración.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.31
+},
+"b33740ab": {
+"text": "En este minuto no hay nada que resolver. Solo está este minuto.",
+"heard": "En este minuto no hay nada que resolver, solo está este minuto.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.93
 }
 }

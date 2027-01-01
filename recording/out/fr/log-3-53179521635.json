@@ -390,5 +390,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.71
+},
+"ca75c716": {
+"text": "Imagine que tu aies vu un ami faire exactement la même chose. Qu'est-ce que tu penserais de lui ?",
+"heard": "Imagine que tu aies vu un ami faire exactement la même chose.  Qu'est-ce que tu penserais de lui ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.12
+},
+"73c81a03": {
+"text": "Un petit conseil. Si tapoter te semble bizarre, pose simplement tes mains là. La chaleur suffit.",
+"heard": "Un petit conseil, si ta potée te semble bizarre, pose simplement tes mains là, la chaleur suffit.",
+"wrong": 0.013,
+"seed": 3,
+"sec": 10.65
 }
 }

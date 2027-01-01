@@ -264,5 +264,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.95
+},
+"520e590a": {
+"text": "Ein weißer Vogel steht auf einem Bein im Schilf. Ein Reiher. Er schaut dir nach. Er macht sich um gar nichts Sorgen.",
+"heard": "Ein weißer Vogel steht auf einem Bein im Schilf, ein Reihar.  Er schaut dir nach, er macht sich um gar nichts Sorgen.",
+"wrong": 0.011,
+"seed": 1,
+"sec": 9.51
+},
+"ccc5b127": {
+"text": "Was übrig bleibt, ist immer noch schwer, ich weiß. Aber dieser Teil gehört dir, und du kannst dich damit hinsetzen.",
+"heard": "Was übrig bleibt, ist immer noch schwer, ich weiß.  Aber dieser Teil gehört dir und du kannst dich damit hinsetzen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.13
+},
+"890209f0": {
+"text": "Vielleicht ruhig. Vielleicht wach. Vielleicht nur ein bisschen weniger gehetzt als gestern. Such dir ein Wort aus.",
+"heard": "Vielleicht ruhig, vielleicht wach, vielleicht nur ein bisschen weniger gehetzt als gestern.  Such dir ein Wort aus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.87
+},
+"ebf18147": {
+"text": "Lausch nach dem entferntesten Geräusch, das du finden kannst. Geh hinaus aus dem Zimmer, durch die Wände hindurch.",
+"heard": "Lausch nach dem entferntesten Geräusch, das du finden kannst.  Geh hinaus aus dem Zimmer, durch die Wände hindurch.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.37
 }
 }

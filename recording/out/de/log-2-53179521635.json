@@ -306,5 +306,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.15
+},
+"16b422f5": {
+"text": "Du musst ihm keinen Namen geben. Hör nur seine Form. Ist es hoch, oder tief? Bleibt es, oder kommt und geht es?",
+"heard": "Du musst ihm keinen Namen geben, hör nur seine Form, ist es hoch oder tief, bleibt es oder kommt und geht es.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.92
+},
+"d0fb5a53": {
+"text": "Ist in dieser Tasche etwas, das dir nicht gehört? Die Laune von jemand anderem? Das Problem von jemand anderem?",
+"heard": "Ist in dieser Tasche etwas, das dir nicht gehört?  Die Laune von jemand anderem?  Das Problem von jemand anderem?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.35
+},
+"14777b2e": {
+"text": "Wenn du so weit bist, öffne die Augen. Und falls dich jemand fragt, wie es dir geht, hast du gute Neuigkeiten.",
+"heard": "Wenn du so weit bist, öffne die Augen.  Und falls dich jemand fragt, wie es dir geht, hast du gute Neuigkeiten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.43
+},
+"414ee23c": {
+"text": "Stell dir jetzt vor, wie du es mitnimmst. In die Küche. Die Treppe hinunter. In das erste Gespräch des Tages.",
+"heard": "Stell dir jetzt vor, wie du es mitnimmst.  In die Küche.  Die Treppe hinunter.  In das erste Gespräch des Tages.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.84
 }
 }

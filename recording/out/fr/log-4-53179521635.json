@@ -124,5 +124,26 @@
 "wrong": 0.019,
 "seed": 1,
 "sec": 12.07
+},
+"eb17f0d3": {
+"text": "Ça n'a pas besoin d'être bon. Ça a besoin d'être commencé. On peut corriger une mauvaise page. On ne peut pas corriger une page vide.",
+"heard": "Ça n'a pas besoin d'être bon.  Ça a besoin d'être commencé.  On peut corriger une mauvaise page.  On ne peut pas corriger une page vide.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.89
+},
+"16b422f5": {
+"text": "Pas besoin de lui donner un nom. Entends juste sa forme. Est-il aigu, ou grave ? Est-ce qu'il reste, ou est-ce qu'il va et vient ?",
+"heard": "Pas besoin de lui donner un nom, entend juste sa forme.  Est-il aigu ou grave ? Est-ce qu'il reste ou est-ce qu'il va et vient ?",
+"wrong": 0.011,
+"seed": 1,
+"sec": 13.97
+},
+"c369dd5a": {
+"text": "Écoute maintenant l'histoire que ton esprit raconte. Est-ce que c'est, ça n'a pas marché ? Ou est-ce que c'est, je ne vaux rien ?",
+"heard": "Écoute maintenant l'histoire que ton esprit raconte.  Est-ce que c'est « ça n'a pas marché » ou est-ce que c'est « je ne vaux rien » ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.04
 }
 }

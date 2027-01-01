@@ -726,5 +726,12 @@
 "wrong": 0.018,
 "seed": 1,
 "sec": 4.37
+},
+"fcbb2129": {
+"text": "Más despacio de lo que crees. Más o menos como un corazón con sueño.",
+"heard": "Más despacio de lo que crees, más o menos como un corazón con sueño.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.54
 }
 }

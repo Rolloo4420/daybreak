@@ -75,5 +75,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 18.59
+},
+"7db742f0": {
+"text": "Il y a tant d'étoiles maintenant, que le fleuve en est plein, lui aussi. Tu flottes avec des étoiles au-dessus de toi, et des étoiles en dessous.",
+"heard": "Il y a tant d'étoiles maintenant, que le fleuve en est plein, lui aussi.  Tu flottes avec des étoiles au-dessus de toi, et des étoiles en dessous.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.36
+},
+"317feec3": {
+"text": "Alors donnons-leur un endroit où attendre. Imagine une boîte. Elle est en quoi ? En bois, en métal, ou en carton avec un couvercle de travers ?",
+"heard": "Alors donnons-leur un endroit où attendre.  Imagine une boîte.  Elle est en quoi ?  En bois, en métal ou en carton avec un couvercle de travers.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 16.07
+},
+"bc3ced15": {
+"text": "À la porte, il y a une astronome. Elle travaille ici depuis trente ans. Elle porte un gros pull en laine, et deux tasses de chocolat chaud.",
+"heard": "À la porte, il y a une astronome.  Elle travaille ici depuis trente ans.  Elle porte un gros poule en laine et deux tasses de chocolat chaud.",
+"wrong": 0.019,
+"seed": 1,
+"sec": 15.11
 }
 }

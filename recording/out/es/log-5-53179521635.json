@@ -250,5 +250,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.04
+},
+"a78de49b": {
+"text": "Es una historia posible. Es la que da miedo. La mente cuenta esa primero, porque es la que más grita.",
+"heard": "Es una historia posible, es la que da miedo, la mente cuenta esa primero, porque es la que más grita.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.67
+},
+"5af3e323": {
+"text": "Se oye la voz de la nave, muy bajito. Tiene una voz bonita, como la de alguien que le lee a un niño.",
+"heard": "Se oye la voz de la nave, muy bajito, tiene una voz bonita, como la de alguien que le lea a un niño.",
+"wrong": 0.014,
+"seed": 1,
+"sec": 6.13
+},
+"8cab3ce1": {
+"text": "Tus ojos llevan todo el día saltando de una cosa a otra. Vamos a darles un solo lugar donde posarse.",
+"heard": "Tus ojos llevan todo el día saltando de una cosa a otra.  Vamos a darles un solo lugar donde posarse.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.11
+},
+"eb17f0d3": {
+"text": "No tiene que estar bien. Tiene que estar empezado. Una página mala se puede arreglar. Una vacía, no.",
+"heard": "No tiene que estar bien, tiene que estar empezado.  Una página mala se puede arreglar, una vacía no.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.31
+},
+"a9781e5c": {
+"text": "Por este río bajaron reyes, y campesinos, y niños, y lunas. Los llevó a todos. Ahora te lleva a ti.",
+"heard": "Por este río bajaron reyes y campesinos y niños y lunas.  Los llevó a todos, ahora te lleva a ti.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.71
+},
+"631c4125": {
+"text": "Es una ballena, que canta. No le canta a nadie en particular. Solo le cuenta al mar que está aquí.",
+"heard": "Es una ballena que canta, no le canta a nadie en particular, solo le cuenta al mar que está aquí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.15
 }
 }

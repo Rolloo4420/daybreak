@@ -145,5 +145,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.69
+},
+"524808da": {
+"text": "Un consejo. Esta vez deja los ojos abiertos, y que sean perezosos. Descansas en el objeto, no lo miras fijamente.",
+"heard": "Un consejo, esta vez deja los ojos abiertos y que sean perezosos, descansas en el objeto, no lo miras fijamente.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.11
+},
+"a62e9f53": {
+"text": "Arriba hay un dormitorio con la puerta abierta. La cama está preparada. La lluvia golpea muy suave en el tejado.",
+"heard": "Arriba hay un dormitorio con la puerta abierta, la cama está preparada, la lluvia golpea muy suave en el tejado.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.01
+},
+"ca0a03be": {
+"text": "Abres el libro. En la primera página hay un dibujo de una colina. En la segunda, la misma colina, al atardecer.",
+"heard": "¡Abre ese libro! En la primera página hay un dibujo de una colina, en la segunda, la misma colina, al atardecer.",
+"wrong": 0.023,
+"seed": 1,
+"sec": 7.51
+},
+"3c580af4": {
+"text": "¿Qué te ayudaría, justo entonces? Firmeza. Valor. Despacio. Elige la que se sienta como una mano en el hombro.",
+"heard": "¿Qué te ayudaría justo entonces?  Firmeza, valor, despacio, elige la que se sienta como una mano en el hombro.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.78
+},
+"9addc985": {
+"text": "Hay un pequeño despacho, lleno de planes. La semana que viene. El año que viene. La pantalla sigue brillando.",
+"heard": "Hay un pequeño despacho lleno de planes.  La semana que viene, el año que viene, la pantalla sigue brillando.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.35
 }
 }

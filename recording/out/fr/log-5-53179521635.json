@@ -152,5 +152,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.33
+},
+"a23c1746": {
+"text": "Elle prend un bol. Il est sombre, et un peu irrégulier, et il a été réparé une fois, il y a longtemps, avec un fin trait d'or.",
+"heard": "Elle prend un bowl, il est sombre et un peu irrégulier, et il a été réparé une fois, il y a longtemps, avec un fin trait d'or.",
+"wrong": 0.011,
+"seed": 1,
+"sec": 13.16
+},
+"aa0f2bb6": {
+"text": "À un moment, tu vas remarquer que tu as glissé dans l'eau. Tu ne regardes plus l'inquiétude. Tu es dedans, et elle t'emporte.",
+"heard": "À un moment, tu vas remarquer que tu as glissé dans l'eau.  Tu ne regardes plus l'inquiétude.  Tu es dedans et elle t'emporte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.85
 }
 }

@@ -215,5 +215,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.49
+},
+"71e6df22": {
+"text": "Un vieux couple vit ici. Elle balaie. Il nourrit le feu. Ils lèvent les yeux, et sourient, comme s'ils t'attendaient.",
+"heard": "Un vieux couple vit ici.  Elle balaie.  Il nourrit le feu.  Il lève les yeux et sourit comme s'il t'attendait.",
+"wrong": 0.089,
+"seed": 1,
+"sec": 13.81
+},
+"118415e0": {
+"text": "Elle ralentit, pour que tu puisses venir à côté d'elle. Tu poses la main sur son dos. Sa peau est lisse, et fraîche.",
+"heard": "Elle ralentit pour que tu puisses venir à côté d'elle.  Tu poses la main sur son dos.  Sa peau est lisse et fraîche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.68
+},
+"ca0a03be": {
+"text": "Tu ouvres le livre. La première page, c'est l'image d'une colline. La deuxième page, c'est la même colline, le soir.",
+"heard": "Tu ouvres le livre.  La première page, c'est l'image d'une colline.  La deuxième page, c'est la même colline.  Le soir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.55
 }
 }

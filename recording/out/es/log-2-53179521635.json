@@ -166,5 +166,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.77
+},
+"ee9b61de": {
+"text": "Fíjate si algo en ti protesta. Sí, pero. Es solo la vara de medir, hablando desde el suelo. Puedes dejarla ahí.",
+"heard": "Fíjate si algo en ti protesta, sí, pero es sólo la vara de medir hablando desde el suelo, puedes dejarla ahí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.14
+},
+"78ce6d75": {
+"text": "Un consejo. Dile a la gente que te rodea cuándo vas a volver. Es más fácil ir a lo hondo cuando nadie espera.",
+"heard": "Un consejo, dile a la gente que te rodea cuándo vas a volver, es más fácil ir a lo hondo cuando nadie espera.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.79
+},
+"ee3199cb": {
+"text": "Al final del todo del pasillo hay una ventana. Es la más grande de la nave. Va desde el suelo hasta el techo.",
+"heard": "Al final del todo del pasillo hay una ventana, es la más grande de la nave, va desde el suelo hasta el techo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.91
+},
+"89deead0": {
+"text": "Piensa en un momento corriente con esa persona. No un cumpleaños, no el hospital. Solo un martes cualquiera.",
+"heard": "Piensa en un momento corriente con esa persona, no un cumpleaños, no el hospital, solo un martes cualquiera.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.93
 }
 }

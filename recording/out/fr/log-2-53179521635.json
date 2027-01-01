@@ -607,5 +607,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.42
+},
+"75ea7acb": {
+"text": "Vois maintenant la fin. Tu l'as dit. Tu te rassieds. Qu'est-ce que tu ressens ?",
+"heard": "Voyez maintenant la fin.  Tu l'as dit, tu te rassiais, qu'est-ce que tu ressens ?",
+"wrong": 0.086,
+"seed": 1,
+"sec": 8.21
+},
+"1785e8d5": {
+"text": "Tu n'as pas besoin qu'on te remercie. Le faire, c'est déjà la partie agréable.",
+"heard": "Tu n'as pas besoin qu'on te remercie.  Le faire, c'est déjà la partie agréable.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.43
+},
+"9f15cd6a": {
+"text": "Et puis tu la vois, entre les arbres. Une lumière. Basse, et jaune, et carrée.",
+"heard": "Et puis tu la vois entre les arbres, une lumière basse et jaune et carré.",
+"wrong": 0.017,
+"seed": 1,
+"sec": 9.0
+},
+"2084123d": {
+"text": "Cette main a fait beaucoup pour toi. Passe lentement ton pouce sur le dessus.",
+"heard": "Cette main a fait beaucoup pour toi.  Passe lentement ton pouce sur le dessus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.37
+},
+"71a3013e": {
+"text": "Bienvenue dans cette méditation guidée, pour poser tes inquiétudes un moment.",
+"heard": "Bienvenue dans cette meditation guidée pour poser tes inquiétudes un moment.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.67
+},
+"4d79b1ff": {
+"text": "Les pins se penchent, du blanc plein les bras. Tout est rond. Tout est doux.",
+"heard": "Les pins se penchent, du blanc plein les bras, tout est rond, tout est doux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.19
 }
 }

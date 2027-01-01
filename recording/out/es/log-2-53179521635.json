@@ -936,5 +936,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.58
+},
+"3c71aca3": {
+"text": "Siéntate con la espalda larga, y los pies en el suelo.",
+"heard": "Siéntate con la espalda larga y los pies en el suelo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.52
+},
+"6d74d854": {
+"text": "La duda pide pruebas. Por suerte, tienes unas cuantas.",
+"heard": "La duda pide pruebas. Por suerte, tienes unas cuantas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.05
+},
+"abc193f6": {
+"text": "Buenas noches. La nieve lo mantendrá todo en silencio.",
+"heard": "Buenas noches, la nieve lo mantendrá todo en silencio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.59
+},
+"472d0a3a": {
+"text": "La luz dorada se apaga. El azul se hace más profundo.",
+"heard": "La luz dorada se apaga, el azul se hace más profundo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.73
+},
+"8a131792": {
+"text": "Deja que se cierren los ojos. Deja las manos quietas.",
+"heard": "Deja que se cierren los ojos, deja las manos quietas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.57
+},
+"016c1c6c": {
+"text": "Ahora acércate. ¿Qué oyes dentro de esta habitación?",
+"heard": "Ahora acércate, ¿qué oyes dentro de esta habitación?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.42
+},
+"7fe9f5a0": {
+"text": "Dite esto. El mundo es más grande que esta pantalla.",
+"heard": "Dite esto, el mundo es más grande que esta pantalla.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.89
+},
+"55153cf6": {
+"text": "Y deja caer el aire, como el final de un día largo.",
+"heard": "Y deja caer el aire como el final de un día largo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.25
 }
 }

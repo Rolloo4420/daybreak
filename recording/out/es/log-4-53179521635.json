@@ -369,5 +369,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.89
+},
+"6237b6b0": {
+"text": "¿Dónde hay más cosquilleo? ¿En el estómago? ¿En las piernas? Salúdalo. Tú vienes conmigo.",
+"heard": "¿Dónde hay más cosquilleo?  ¿En el estómago?  ¿En las piernas?  ¡Salúdalo!  ¡Tú vienes conmigo!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.3
+},
+"b166560d": {
+"text": "Fuera, la nieve arropa a toda la montaña. Las rocas. Los puentes. Los arbolitos desnudos.",
+"heard": "Fuera, la nieve arropa a toda la montaña, las rocas, los puentes, los arbolitos desnudos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.42
+},
+"540947ce": {
+"text": "Un consejo. Deja que el aire salga más largo de lo que entra. No hace falta más técnica.",
+"heard": "Un consejo, deja que el aire salga más largo de lo que entra, no hace falta más técnica.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.56
+},
+"c452dab4": {
+"text": "Las manos. Piensa en lo que hicieron hoy. Cargaron, y teclearon, y lavaron, y saludaron.",
+"heard": "Las manos, piensa en lo que hicieron hoy, cargaron y teclearon y lavaron y saludaron.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.3
+},
+"e81221de": {
+"text": "Vamos a dejar la vara de medir un rato. Imagínala. Es larga, y pesa. Ponla en el suelo.",
+"heard": "Vamos a dejar la vara de medir un rato, imagínala, es larga y pesa, ponla en el suelo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.25
+},
+"abc226cd": {
+"text": "Siente la cara. Siente el pecho. ¿Queda en algún sitio una vibración pequeña y cálida?",
+"heard": "Siente la cara, siente el pecho, queda en algún sitio una vibración pequeña y cálida.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.91
+},
+"39434700": {
+"text": "¿Cómo lo hiciste? ¿Qué usaste? ¿Cabezonería? ¿Paciencia? ¿Le pediste ayuda a alguien?",
+"heard": "¿Cómo lo hiciste? ¿Qué usaste?  Cabezonería, paciencia, le pediste ayuda a alguien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.76
+},
+"af284622": {
+"text": "La espalda se separa de la cama. Solo un poco. Es muy suave. Algo blando te sostiene.",
+"heard": "La espalda se separa de la cama, solo un poco, es muy suave, algo blando te sostiene.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.82
 }
 }

@@ -481,5 +481,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.31
+},
+"d7289576": {
+"text": "On va trouver trois mots. Il n'y en a pas de mauvais, et personne d'autre ne les entendra.",
+"heard": "On va trouver trois mots.  Il n'y en a pas de mauvais, et personne d'autre ne les entendra.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 7.34
+},
+"207dc1a7": {
+"text": "Tu comptes peut-être les heures qu'il te reste. Posons ce calcul. Tu n'as pas à le finir.",
+"heard": "Tu comptes peut-être les heures qu'il te reste.  Posons ce calcul.  Tu n'as pas à le finir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.03
+},
+"808c80fb": {
+"text": "Tout le monde tombe dedans. Remonte simplement sur la rive, et rassieds-toi dans l'herbe.",
+"heard": "Tout le monde tombe dedans.  Remonte simplement sur la rive et rassieds-toi dans l'herbe.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.91
 }
 }

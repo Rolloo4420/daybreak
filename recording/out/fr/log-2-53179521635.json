@@ -684,5 +684,47 @@
 "wrong": 0.018,
 "seed": 1,
 "sec": 9.18
+},
+"2702d9b2": {
+"text": "Commence petit. Est-ce que tu as quitté le lit, même sans en avoir envie ?",
+"heard": "Commence petit.  Est-ce que tu as quitté le lit, même sans en avoir envie?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.39
+},
+"7a8e0625": {
+"text": "Pose une main sur ton cœur, ou sur ta joue, comme pour consoler un enfant.",
+"heard": "Pose une main sur ton cœur ou sur ta joue comme pour consoler un enfant.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.28
+},
+"58ee0929": {
+"text": "Bienvenue dans cette méditation guidée, pour dire bonne nuit à ton corps.",
+"heard": "Bienvenue dans cette méditation guidée pour dire bonne nuit à ton corps.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.63
+},
+"c3039c13": {
+"text": "Assieds-toi, ou allonge-toi, et laisse sortir un souffle que tu retenais.",
+"heard": "Assieds-toi ou allonges-toi et laisse sortir un souffle que tu retenais.",
+"wrong": 0.017,
+"seed": 1,
+"sec": 8.07
+},
+"4babb8da": {
+"text": "Mes jambes sont lourdes. La droite, et la gauche. Le matelas porte tout.",
+"heard": "Mes jambes sont lourdes, la droite et la gauche, le matelas porte tout.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.88
+},
+"e8d83610": {
+"text": "Tes jambes commencent à se soulever, à peine. Elles ne pèsent plus rien.",
+"heard": "Tes jambes commencent à se soulever.  À peine, elles ne pèsent plus rien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.71
 }
 }

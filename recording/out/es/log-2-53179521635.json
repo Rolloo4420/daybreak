@@ -495,5 +495,40 @@
 "wrong": 0.017,
 "seed": 1,
 "sec": 5.45
+},
+"3f1b2d25": {
+"text": "Imagina que fuera nieva. Copos grandes, lentos. Todo se va quedando en silencio.",
+"heard": "Imagina que fuera nieva, copos grandes lentos, todo se va quedando en silencio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.49
+},
+"8813249f": {
+"text": "Mi frente está fresca. Como un poco de aire de la noche por una ventana abierta.",
+"heard": "Mi frente está fresca, como un poco de aire de la noche por una ventana abierta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.13
+},
+"2aa704e8": {
+"text": "Échate boca arriba, si te resulta cómodo. Imagina que no hay techo. Solo cielo.",
+"heard": "Échate boca arriba, si te resulta cómodo, imagina que no hay techo, solo cielo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.66
+},
+"bafefc38": {
+"text": "Ahora los hombros. Rebota un poco con las rodillas, si a ellas les parece bien.",
+"heard": "Ahora los hombros, rebota un poco con las rodillas, si a ellas les parece bien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.83
+},
+"4d79b1ff": {
+"text": "Los pinos se inclinan, con los brazos blancos. Todo es redondo. Todo es suave.",
+"heard": "Los pinos se inclinan con los brazos blancos, todo es redondo, todo es suave.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.32
 }
 }

@@ -418,5 +418,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.13
+},
+"6653cfe2": {
+"text": "No hace falta tener una enfermedad para descansar. Tampoco hace falta terminar antes.",
+"heard": "No hace falta tener una enfermedad para descansar.  Tampoco hace falta terminar antes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.27
+},
+"e018410d": {
+"text": "¿Ha quedado también alguna emoción? Un poco de fastidio, tal vez. Un poco de orgullo.",
+"heard": "¿Ha quedado también alguna emoción?  Un poco de fastidio, tal vez.  Un poco de orgullo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.66
+},
+"78079bc4": {
+"text": "Los campos no dan fruto todo el año. En invierno descansan, y nadie los llama vagos.",
+"heard": "Los campos no dan fruto todo el año, en invierno descansan y nadie los llama vagos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.5
+},
+"b0e3504e": {
+"text": "Échate, y busca la postura más cómoda. Dale la vuelta a la almohada, al lado fresco.",
+"heard": "Échate y busca la postura más cómoda.  Dale la vuelta a la almohada, al lado fresco.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.82
 }
 }

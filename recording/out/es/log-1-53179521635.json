@@ -229,5 +229,33 @@
 "wrong": 0.049,
 "seed": 3,
 "sec": 6.61
+},
+"8298c559": {
+"text": "Si alguien salió herido, te puede importar, y aun así puedes tratarte con cariño. No tienes que elegir.",
+"heard": "Si alguien salió herido, te puede importar y aún así puedes tratarte con cariño.  No tienes que elegir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.44
+},
+"dd7f2af8": {
+"text": "Mira lo que pasa. Puede que se lleve una decepción. Puede llevársela, y tú seguir siendo buena persona.",
+"heard": "Mira lo que pasa, puede que se lleve una decepción, puede llevársela y tú seguir siendo buena persona.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.12
+},
+"9af3e4df": {
+"text": "Estés donde estés, el sol está saliendo para alguien ahora mismo. Tomemos prestada un poco de esa luz.",
+"heard": "Estés donde estés, el sol está saliendo para alguien ahora mismo.  Tomemos prestada un poco de esa luz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.62
+},
+"6989e2fa": {
+"text": "Y entonces, desde algún lugar lejano, oyes un sonido. Es largo, y grave, y se curva un poco al final.",
+"heard": "Y entonces, desde algún lugar lejano, oyes un sonido, es largo y grave y se curva un poco al final.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.91
 }
 }

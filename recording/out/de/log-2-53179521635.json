@@ -26,5 +26,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.37
+},
+"a4c58fb9": {
+"text": "Und als es dunkel wird, fängt das Meer an zu leuchten. Winzige Lichter. Grün, und blau. Jedes Mal, wenn sich seine Flosse bewegt, lässt sie eine Spur aus Funken zurück.",
+"heard": "Und als es dunkel wird, fängt das Meer an zu leuchten.  Winzige Lichter, grün und blau.  Jedes Mal, wenn sich seine Flosse bewegt, lässt sie eine Spur aus Funken zurück.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.29
+},
+"47f48a7f": {
+"text": "Vor dir, auf einem flachen Hügel, steht eine weiße Kuppel. Sie ist rund und glatt, wie ein Ei. Es ist eine Sternwarte, und heute Nacht leistest du ihr Gesellschaft.",
+"heard": "Vor dir, auf einem flachen Hügel, steht eine weiße Kuppel.  Sie ist rund und glatt wie ein Ei.  Es ist eine Sternwarte, und heute Nacht leistest du ihr Gesellschaft.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.23
+},
+"5f906cb0": {
+"text": "Und dein Kopf. Er arbeitet so hart für dich. Er denkt, er muss Wache halten. Sag ihm, es ist alles gut. Die Tür ist abgeschlossen. Du darfst auch ins Bett kommen.",
+"heard": "Und dein Kopf, er arbeitet so hart für dich.  Er denkt, er muss Wache halten.  Sag ihm, es ist alles gut.  Die Tür ist abgeschlossen.  Du darfst auch ins Bett kommen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.11
 }
 }

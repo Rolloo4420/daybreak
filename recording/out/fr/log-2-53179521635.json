@@ -264,5 +264,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.11
+},
+"f96aab0b": {
+"text": "Un petit conseil. N'essaie pas de réchauffer tes mains. Dis juste les mots, et attends. L'effort tient éveillé.",
+"heard": "Un petit conseil, n'essaie pas de réchauffer tes mains, dis juste les mots et attends, l'effort tient éveillé.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.59
+},
+"39291307": {
+"text": "Ton mot, c'est peut-être la gentillesse. Peut-être le calme, ou l'humour, ou l'écoute. Laisses-en un arriver.",
+"heard": "Ton mot, c'est peut-être la gentillesse, peut-être le calme ou l'humour ou l'écoute laissant un arriver.",
+"wrong": 0.049,
+"seed": 2,
+"sec": 11.29
+},
+"e605d630": {
+"text": "En bas, la libraire remet une bûche dans le poêle. Tu entends la petite porte en fer grincer, et se refermer.",
+"heard": "En bas, la libraire remet une bûche dans le poêle.  Tu entends la petite porte en fer grincer et se refermer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.96
 }
 }

@@ -278,5 +278,33 @@
 "wrong": 0.038,
 "seed": 1,
 "sec": 6.86
+},
+"21f28643": {
+"text": "Sigue así unas cuantas veces, a tu ritmo. Si te mareas, deja de tararear, y respira con normalidad.",
+"heard": "Sigue así unas cuantas veces, a tu ritmo.  Si te mareas, deja de tararear y respira con normalidad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.28
+},
+"1194471e": {
+"text": "Fíjate en cómo has dormido. No hace falta ponerle nota. Solo fíjate en qué clase de noche ha sido.",
+"heard": "Fíjate en cómo has dormido, no hace falta ponerle nota,  solo fíjate en qué clase de noche has ido.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.25
+},
+"c2b9a609": {
+"text": "Un consejo. Los gestos pequeños cuentan. Un mensaje, un cumplido, o dejar pasar a alguien primero.",
+"heard": "Un consejo, los gestos pequeños cuentan, un mensaje, un cumplido o dejar pasar a alguien primero.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.95
+},
+"ac08d169": {
+"text": "Estás justo bajo la superficie. Arriba se mueve la última luz del sol, en redes doradas y lentas.",
+"heard": "Estás justo bajo la superficie, arriba se mueve la última luz del sol en redes doradas y lentas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.45
 }
 }

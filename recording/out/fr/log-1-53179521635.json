@@ -117,5 +117,26 @@
 "wrong": 0.019,
 "seed": 2,
 "sec": 13.38
+},
+"35c43dd9": {
+"text": "Maintenant, arrête de choisir. Laisse chaque son venir à toi, proche ou lointain, tous à la fois. Comme au milieu d'une pièce immense.",
+"heard": "Maintenant, arrête de choisir.  Laisse chaque son venir à toi,  proche ou lointain,  tous à la fois,  comme au milieu d'une pièce immense.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 17.31
+},
+"2de80f45": {
+"text": "Imagine que tu es sur une longue route dégagée, en début de soirée. Il y a d'autres routes à côté de la tienne, qui partent ailleurs.",
+"heard": "Imagine que tu es sur une longue route dégagée, en début de soirée.  Il y a d'autres routes à côté de la tienne qui partent ailleurs.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.72
+},
+"c1ecc76b": {
+"text": "La voile s'ouvre. Elle fait le bruit d'un drap qu'on secoue. Puis le vent la trouve, et elle se gonfle, et tout devient silencieux.",
+"heard": "La voile s'ouvre, elle fait le bruit d'un drap qu'on secoue,  puis le vent la trouve et elle se gonfle, et tout devient silencieux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.64
 }
 }

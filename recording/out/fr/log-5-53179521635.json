@@ -439,5 +439,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.77
+},
+"af284622": {
+"text": "Ton dos se détache du lit. Juste un peu. C'est très doux. Quelque chose de moelleux te porte.",
+"heard": "Ton dos se détache du lit, juste un peu.  C'est très doux, quelque chose de moelleux te porte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.35
+},
+"24f909cd": {
+"text": "Mets-toi au chaud, et installe-toi bien. Personne ne t'attend nulle part avant demain matin.",
+"heard": "Mets-toi au chaud et installe-toi bien.  Personne ne t'attend nulle part avant demain matin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.81
+},
+"760c50a8": {
+"text": "À quoi ressemble-t-il en ce moment ? Est-ce qu'on en prend soin ? Est-ce qu'on l'a piétiné ?",
+"heard": "À quoi ressemble-t-il en ce moment?  Est-ce qu'on en prend soin?  Est-ce qu'on l'a piétiné?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.64
 }
 }

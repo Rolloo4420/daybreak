@@ -299,5 +299,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.73
+},
+"c5dd9eaa": {
+"text": "Un petit conseil. Tu n'as pas besoin d'une longue excuse. Ça ne me convient pas, c'est une phrase complète.",
+"heard": "Un petit conseil, tu n'as pas besoin d'une longue excuse, ça ne me convient pas, c'est une phrase complète.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.91
+},
+"b5c850f9": {
+"text": "C'est peut-être sa sœur. Ou une vieille amie. Cent kilomètres les séparent, et elles se disent bonne nuit.",
+"heard": "C'est peut-être sa sœur, ou une vieille amie.  Cent kilomètres les séparent, et elles se disent bonne nuit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.48
+},
+"b2d24da8": {
+"text": "Maintenant, vois-toi le faire. Le trac est encore là. Tu le fais quand même. Ça prend moins d'une minute.",
+"heard": "Maintenant, vois-toi le faire.  Le trac est encore là.  Tu le fais quand même.  Ça prend moins d'une minute.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.57
 }
 }

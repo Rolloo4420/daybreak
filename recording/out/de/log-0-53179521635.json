@@ -12,5 +12,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 15.77
+},
+"c67357f8": {
+"text": "Es ist ein Teehaus. Es steht hier seit dreihundert Jahren, für alle, die gerade vorbeikommen. Auf dem Dach liegt dicker Schnee, und aus dem Schornstein steigt gerade der Rauch auf.",
+"heard": "Es ist ein Teehaus. Es steht hier seit 300 Jahren für alle, die gerade vorbeikommen.  Auf dem Dach liegt dicker Schnee und aus dem Schornstein steigt gerade der Rauch auf.",
+"wrong": 0.076,
+"seed": 1,
+"sec": 13.64
+},
+"0bacb085": {
+"text": "Wie würde ein Zentimeter aussehen? Nicht, den Beruf wechseln. Vielleicht, einen Kurs heraussuchen. Nicht, mit meinem Bruder alles klären. Vielleicht, ihm ein Foto schicken.",
+"heard": "Wie würde ein Zentimeter aussehen?  Nicht den Beruf wechseln, vielleicht einen Kurs heraussuchen,  nicht mit meinem Bruder alles klären, vielleicht ihm ein Foto schicken.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.89
 }
 }

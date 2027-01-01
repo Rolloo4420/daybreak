@@ -5,5 +5,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 14.77
+},
+"0572df19": {
+"text": "Sie scheinen sich nicht zu bewegen. Das Schiff ist schneller als alles, was es je gab, und trotzdem bewegt sich da draußen gar nichts. Es ist einfach groß, und ruhig, und freundlich.",
+"heard": "Sie scheinen sich nicht zu bewegen.  Das Schiff ist schneller als alles, was es je gab  und trotzdem bewegt sich da draußen gar nichts.  Es ist einfach groß und ruhig und freundlich.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.64
+},
+"56bee6ad": {
+"text": "Und das ist das Interessante. Unter dem Sog liegt oft noch etwas anderes. Vielleicht bist du müde. Vielleicht kommst du nicht weiter. Vielleicht bist du ein bisschen einsam.",
+"heard": "Und das ist das Interessante.  Unter dem Sog liegt oft noch etwas anderes.  Vielleicht bist du müde.  Vielleicht kommst du nicht weiter.  Vielleicht bist du ein bisschen einsam.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.0
 }
 }

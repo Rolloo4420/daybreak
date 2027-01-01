@@ -460,5 +460,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.52
+},
+"292a48cc": {
+"text": "Du musst dich nicht mutig fühlen. Du musst dich nur einen Zentimeter bewegen, während du Angst hast.",
+"heard": "Du musst dich nicht mutig fühlen.  Du musst dich nur einen Zentimeter bewegen, während du Angst hast.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.85
+},
+"b4d5bd20": {
+"text": "Und hier ist eine dritte Geschichte. Was, wenn es wirklich schlecht läuft, und du kommst damit klar?",
+"heard": "Und hier ist eine dritte Geschichte.  Was, wenn es wirklich schlecht läuft?  Und du kommst damit klar?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.05
+},
+"4fb08f5e": {
+"text": "Ein Tipp. Du musst jetzt nicht fertig werden. Du musst nur anfangen, und fünf Minuten dabeibleiben.",
+"heard": "Ein Tipp, du musst jetzt nicht fertig werden.  Du musst nur anfangen und fünf Minuten dabei bleiben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.84
 }
 }

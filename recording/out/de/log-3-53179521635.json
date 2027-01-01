@@ -257,5 +257,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.87
+},
+"b2d24da8": {
+"text": "Sieh dich jetzt, wie du es tust. Du bist immer noch nervös. Du machst es trotzdem. Es dauert weniger als eine Minute.",
+"heard": "Sieh dich jetzt, wie du es tust.  Du bist immer noch nervös.  Du machst es trotzdem.  Es dauert weniger als eine Minute.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.47
+},
+"f3a4cdf2": {
+"text": "Ein Tipp. Wenn du dich bei einem Profil immer klein fühlst, schalt es einen Monat stumm, und schau, was sich ändert.",
+"heard": "Ein Tipp, wenn du dich bei einem Profil immer klein fühlst, schalt es einen Monat stumm und schau, was sich ändert.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.48
+},
+"67d36c58": {
+"text": "Ein Tipp. Lass das Handy mit dem Display nach unten liegen, bis wir fertig sind. Alles darauf ist nachher noch da.",
+"heard": "Ein Tipp, lass das Handy mit dem Display nach unten liegen, bis wir fertig sind.  Alles darauf ist nachher noch da.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.12
 }
 }

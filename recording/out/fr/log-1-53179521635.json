@@ -40,5 +40,19 @@
 "wrong": 0.067,
 "seed": 1,
 "sec": 16.99
+},
+"5e22b149": {
+"text": "Pense à un endroit où tu as connu la tranquillité. Il peut être réel, ou inventé. Une cuisine. Une plage. L'arrière d'une voiture la nuit, dans ton enfance.",
+"heard": "Pense à un endroit où tu as connu la tranquillité.  Il peut être réel ou inventé.  Une cuisine.  Une plage.  L'arrière d'une voiture la nuit.  Dans ton enfance.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 18.71
+},
+"46c81b51": {
+"text": "Il y a peut-être une envie dans ta main, d'aller vers l'écran. Sens-la, simplement. Ce n'est qu'une habitude qui frappe à la porte. Tu n'as pas à ouvrir.",
+"heard": "Il y a peut-être une envie dans ta main d'aller vers l'écran sans la, simplement.  Ce n'est qu'une habitude qui frappe à la porte.  Tu n'as pas à ouvrir.",
+"wrong": 0.009,
+"seed": 1,
+"sec": 14.96
 }
 }

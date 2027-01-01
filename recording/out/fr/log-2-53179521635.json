@@ -726,5 +726,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.71
+},
+"3ec52e98": {
+"text": "Bienvenue dans cette méditation guidée, pour quand l'avenir t'inquiète.",
+"heard": "Bienvenue dans cette méditation guidée pour quand l'avenir t'inquiète.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.43
+},
+"f9cfd234": {
+"text": "Et quelque part, là-bas, quelqu'un vient de te souhaiter la même chose.",
+"heard": "Et quelque part là-bas, quelqu'un vient de te souhaiter la même chose.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.87
+},
+"418a4c2c": {
+"text": "Bienvenue dans cette méditation guidée, pour travailler en profondeur.",
+"heard": "Bienvenue dans cette méditation guidée pour travailler en profondeur.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.62
+},
+"a18a9558": {
+"text": "Tu n'as pas à mériter ces quelques minutes. Tu peux juste les prendre.",
+"heard": "Tu n'as pas à mériter ces quelques minutes.  Tu peux juste les prendre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.31
+},
+"d2cf8218": {
+"text": "Et encore une fois, plus lentement. Comme si tu avais toute la soirée.",
+"heard": "Et encore une fois, plus lentement, comme si tu avais toute la soirée.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.72
+},
+"2f007077": {
+"text": "Bienvenue dans cette méditation guidée, sur les petits pas courageux.",
+"heard": "Bienvenue dans cette méditation guidée sur les petits pas courageux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.63
 }
 }

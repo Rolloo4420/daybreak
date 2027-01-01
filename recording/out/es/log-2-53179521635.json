@@ -1097,5 +1097,68 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.43
+},
+"bdb5a4f3": {
+"text": "Ahora el izquierdo. Mi brazo izquierdo pesa.",
+"heard": "Ahora al izquierdo, mi brazo izquierdo pesa.",
+"wrong": 0.028,
+"seed": 1,
+"sec": 3.11
+},
+"41474688": {
+"text": "Buenas noches. El cielo seguirá ahí mañana.",
+"heard": "Buenas noches, el cielo seguirá ahí mañana.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.11
+},
+"c47b65f2": {
+"text": "Deja que la respiración haga lo que quiera.",
+"heard": "Deja que la respiración haga lo que quiera.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.75
+},
+"2dd40367": {
+"text": "Ella ya no habla. Creo que se ha dormido.",
+"heard": "Ella ya no habla, creo que se ha dormido.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.78
+},
+"d1786cf9": {
+"text": "Llevas mucho tiempo tirando con muy poco.",
+"heard": "Llevas mucho tiempo tirando con muy poco.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.77
+},
+"7e8a923e": {
+"text": "Las mantas pesan. Tienes la cara fresca.",
+"heard": "Las mantas pesan, tienes la cara fresca.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.09
+},
+"b4bdefc7": {
+"text": "Siente el suelo debajo de ti. Toma aire.",
+"heard": "Siente el suelo debajo de ti. Toma aire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.93
+},
+"73407aee": {
+"text": "Alarga el brazo, y apaga la última luz.",
+"heard": "Alarga el brazo y apaga la última luz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.9
+},
+"090e61a7": {
+"text": "Y tararea. Un poco más grave esta vez.",
+"heard": "Y tararea, un poco más grave esta vez.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.93
 }
 }

@@ -250,5 +250,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.63
+},
+"9e7e5fb7": {
+"text": "Esta noche hay una lámpara en el escaparate. Empujas la puerta, y suena una campanilla. Solo una vez.",
+"heard": "Esta noche hay una lámpara en el escaparate, empujas la puerta y suena una campanilla, solo una vez.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.02
+},
+"583d7628": {
+"text": "Porque ya te las has arreglado antes. Piensa en algo que un día te daba pavor, y que ya quedó atrás.",
+"heard": "Porque ya te las has arreglado antes.  Piensa en algo que un día te daba pavor y que ya quedó atrás.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.19
+},
+"8aefa142": {
+"text": "Imagina la mitad del día. Un poco de cansancio, un poco de lío. Y te acuerdas de ellas. ¿Qué cambia?",
+"heard": "Imagina la mitad del día, un poco de cansancio, un poco de lío y te acuerdas de ellas, ¿qué cambia?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.69
+},
+"d0fb5a53": {
+"text": "¿Hay algo en esta bolsa que no es tuyo? ¿El mal humor de otra persona? ¿El problema de otra persona?",
+"heard": "Hay algo en esta bolsa que no es tuyo, el mal humor de otra persona, el problema de otra persona.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.86
+},
+"6b52a3e3": {
+"text": "Pasan hojas flotando en el agua. Unas son grandes, y otras pequeñas. Todas van hacia el mismo lado.",
+"heard": "Pasan hojas flotando en el agua, unas son grandes y otras pequeñas, todas van hacia el mismo lado.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.4
+},
+"520e590a": {
+"text": "Un ave blanca está sobre una pata entre los juncos. Una garza. Te mira pasar. No le preocupa nada.",
+"heard": "Un ave blanca está sobre una pata entre los juncos.  Una garza te mira pasar.  No le preocupa nada.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.41
 }
 }

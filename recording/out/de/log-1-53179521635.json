@@ -733,5 +733,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.73
+},
+"ef20dee3": {
+"text": "Geh mit deiner Aufmerksamkeit zu deinem rechten Arm. Mein rechter Arm ist schwer.",
+"heard": "Geh mit deiner Aufmerksamkeit zu deinem rechten Arm.  Mein rechter Arm ist schwer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.44
+},
+"a1d08f58": {
+"text": "Atme ein, und spür diese Freundlichkeit, als gehörte sie schon dir. Das tut sie.",
+"heard": "Atme ein und spür diese Freundlichkeit, als gehörte sie schon dir.  Das tut sie.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.7
+},
+"0d6ac3a4": {
+"text": "Machen wir den Tag jetzt ganz klein. Vergiss den Abend. Vergiss den Nachmittag.",
+"heard": "Machen wir den Tag jetzt ganz klein. Vergiss den Abend. Vergiss den Nachmittag.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.84
+},
+"606a0a65": {
+"text": "Wenn du liegst, roll dich auf eine Seite, und ruh dort noch einen Atemzug lang.",
+"heard": "Wenn du liegst, roll dich auf eine Seite und ruh dort noch einen Atemzug lang.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.79
+},
+"bf3307b9": {
+"text": "Ein Tipp. Die Bilder müssen keinen Sinn ergeben. Je weniger Sinn, desto besser.",
+"heard": "Ein Tipp. Die Bilder müssen keinen Sinn ergeben.  Je weniger Sinn, desto besser.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.11
+},
+"8fa72983": {
+"text": "Warten wir noch auf einen. Sitz ganz ruhig, und schau, ob der Sog zurückkommt.",
+"heard": "Warten wir noch auf einen, sitz ganz ruhig und schau, ob der Sog zurückkommt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.27
 }
 }

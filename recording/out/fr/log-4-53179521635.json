@@ -453,5 +453,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.64
+},
+"6d41358d": {
+"text": "Un non, c'est une réponse à une question, un certain jour. Ce n'est pas une réponse sur toi.",
+"heard": "Un an, c'est une réponse à une question.  Un certain jour, ce n'est pas une réponse sur toi.",
+"wrong": 0.029,
+"seed": 1,
+"sec": 10.64
+},
+"15ba6f7a": {
+"text": "Laisse tes yeux se fermer, et que ton visage ne regarde personne d'autre pendant un moment.",
+"heard": "Laisse tes yeux se fermer et que ton visage ne regarde personne d'autre pendant un moment.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.34
+},
+"eec2a217": {
+"text": "Dans un instant, tu vas reprendre ta journée. Vois si tu peux laisser la règle où elle est.",
+"heard": "Dans un instant, tu vas reprendre ta journée.  Vois si tu peux laisser la règle où elle est.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.99
 }
 }

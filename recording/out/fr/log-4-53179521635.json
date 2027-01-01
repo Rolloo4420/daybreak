@@ -194,5 +194,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.24
+},
+"a4910a20": {
+"text": "Pose la main sur la porte. Quand tu ouvriras les yeux, tu la franchiras, et il n'y aura que cette chose de l'autre côté.",
+"heard": "Pose la main sur la porte.  Quand tu ouvriras les yeux, tu la franchiras.  Et il n'y aura que cette chose de l'autre côté.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.64
+},
+"b5a4a61b": {
+"text": "Pense maintenant au travail que tu veux reprendre. Quand l'envie viendra, et elle viendra, qu'est-ce que tu lui diras ?",
+"heard": "Pense maintenant au travail que tu veux reprendre.  Quand l'envie viendra, et elle viendra, qu'est-ce que tu lui diras?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.46
+},
+"7dfd3a1a": {
+"text": "Un petit conseil. Attends un jour avant de décider ce que ça veut dire. Tout paraît différent après un peu de sommeil.",
+"heard": "Un petit conseil.  Attends un jour avant de décider ce que ça veut dire.  Tout paraît différent après un peu de sommeil.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.59
 }
 }

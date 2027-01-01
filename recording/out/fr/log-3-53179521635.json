@@ -593,5 +593,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.15
+},
+"e9f8aa68": {
+"text": "Alors elle se laisse porter. Et tu t'allonges, le long de son dos large et lisse.",
+"heard": "Alors elle se laisse porter, et tu t'allonges le long de son dos, large et lisse.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.35
+},
+"89a92961": {
+"text": "Desserre la mâchoire. Bouge-la d'un côté à l'autre. Laisse ta langue se reposer.",
+"heard": "Desserre la mâchoire, bouge-la d'un côté à l'autre, laisse ta langue se reposer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.61
+},
+"7f41d61d": {
+"text": "Il fait parfaitement bon. Tu es en parfaite sécurité. Ici, rien ne peut tomber.",
+"heard": "Il fait parfaitement bon.  Tu es en parfaite sécurité.  Ici, rien ne peut tomber.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.28
 }
 }

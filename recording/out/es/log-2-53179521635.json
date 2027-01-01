@@ -1041,5 +1041,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.87
+},
+"844fdfff": {
+"text": "Dite esto. Esta energía es mía, y puedo usarla.",
+"heard": "Dite esto, esta energía es mía y puedo usarla.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.89
+},
+"ca20a63c": {
+"text": "Ahora otra. Una vez que alguien te confió algo.",
+"heard": "Ahora otra, una vez que alguien te confió algo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.11
+},
+"57123731": {
+"text": "Llegas justo a tiempo, dice. Se está abriendo.",
+"heard": "Llegas justo a tiempo, dice, se está abriendo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.1
+},
+"995c211f": {
+"text": "Dite esto. Puedo elegir adónde va mi atención.",
+"heard": "Dite esto, puedo elegir a dónde va mi atención.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.41
+},
+"40505db0": {
+"text": "Y vuelve a bajar. Un escalón. Y otro. Y otro.",
+"heard": "Y vuelve a bajar, un escalón, y otro, y otro.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.69
+},
+"a19f8f82": {
+"text": "Pesa, y está suelto, y no va a ninguna parte.",
+"heard": "Pesa y está suelto y no va a ninguna parte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.36
+},
+"e0fe910b": {
+"text": "Aquí viene otro. Pon ese también en una hoja.",
+"heard": "Aquí viene otro. Pónese también en una hoja.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.24
+},
+"6f05ae30": {
+"text": "¿Qué harás con esa hora que te has guardado?",
+"heard": "¿Qué harás con esa hora que te has guardado?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.43
 }
 }

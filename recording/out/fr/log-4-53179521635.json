@@ -271,5 +271,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.82
+},
+"99e3b910": {
+"text": "Prends une de tes mains dans l'autre. Tiens-la, simplement, comme si c'était celle de quelqu'un que tu aimes.",
+"heard": "Prends une de tes mains dans l'autre.  Tiens-la, simplement, comme si c'était celle de quelqu'un que tu aimes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.99
+},
+"ecdefe6b": {
+"text": "Attends une pensée. N'importe laquelle. Ça peut être un souci. Ça peut être, je ne fais pas ça comme il faut.",
+"heard": "Attends une pensée, n'importe laquelle.  Ça peut être un souci, ça peut être « je ne fais pas ça comme il faut ».",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.01
+},
+"83b34dde": {
+"text": "Laisse cette chose devant toi un moment. Quelle taille a-t-elle ? Celle d'une porte ? Celle d'une montagne ?",
+"heard": "Laisse cette chose devant toi un moment.  Quelle taille a-t-elle ?  Celle d'une porte ?  Celle d'une montagne ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.36
 }
 }

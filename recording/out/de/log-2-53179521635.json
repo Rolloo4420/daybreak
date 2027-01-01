@@ -404,5 +404,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.94
+},
+"e665cdd0": {
+"text": "Ein Tipp. Wenn dir heute Abend etwas wehtut, sag dieser Stelle etwas sanfter Gute Nacht, und geh weiter.",
+"heard": "Ein Tipp, wenn dir heute Abend etwas weh tut,  sag dieser Stelle etwas sanfter Gute Nacht und geh weiter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.51
+},
+"62d9a4dd": {
+"text": "Entscheide, wo du sein wirst. Entscheide, was zu ist, oder ausgeschaltet, oder in einem anderen Zimmer.",
+"heard": "Entscheide, wo du sein wirst.  Entscheide, was zu ist oder ausgeschaltet oder in einem anderen Zimmer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.13
+},
+"a1ae6d32": {
+"text": "So viel vom Tag vergeht mit Messen. Wie viel habe ich geschafft? Wie sehe ich aus? Hinke ich hinterher?",
+"heard": "So viel vom Tag vergeht mit Messen.  Wie viel habe ich geschafft?  Wie sehe ich aus?  Hinke ich hinterher?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.37
 }
 }

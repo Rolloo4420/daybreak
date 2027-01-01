@@ -131,5 +131,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.21
+},
+"47c3c11d": {
+"text": "Ziemlich bald wird etwas in dir etwas tun wollen. Nachschauen. Scrollen. Aufstehen. Etwas suchen. Genau das wollen wir hier kennenlernen.",
+"heard": "Ziemlich bald wird etwas in dir etwas tun wollen.  Nachschauen, scrollen, aufstehen, etwas suchen.  Genau das wollen wir hier kennenlernen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.32
+},
+"e666ff95": {
+"text": "Die meisten Morgen beginnen mit einer Liste von Dingen, die zu tun sind. Fangen wir anders an. Wie möchtest du sein, während du sie tust?",
+"heard": "Die meisten Morgen beginnen mit einer Liste von Dingen, die zu tun sind.  Fangen wir anders an.  Wie möchtest du sein, während du sie tust?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.46
+},
+"8aefa142": {
+"text": "Stell dir die Mitte des Tages vor. Du bist ein bisschen müde, ein bisschen beschäftigt. Und sie fallen dir wieder ein. Was ändert sich?",
+"heard": "Stell dir die Mitte des Tages vor, du bist ein bisschen müde, ein bisschen beschäftigt  und sie fallen dir wieder ein, was ändert sich.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.8
 }
 }

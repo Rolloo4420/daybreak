@@ -68,5 +68,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.94
+},
+"a9045a8c": {
+"text": "Auf einer davon ist jemand, und kommt schnell voran. Schön für diesen Menschen. Er ist nicht auf deiner Straße. Er kann dir dort den Platz nicht nehmen.",
+"heard": "Auf einer davon ist jemand und kommt schnell voran.  Schön für diesen Menschen.  Er ist nicht auf deiner Straße.  Er kann dir dort den Platz nicht nehmen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.19
+},
+"317feec3": {
+"text": "Geben wir ihnen also einen Platz zum Warten. Stell dir eine Kiste vor. Woraus ist sie? Aus Holz, aus Metall, oder aus Pappe mit einem schiefen Deckel?",
+"heard": "Geben wir ihnen also einen Platz zum Warten.  Stell dir eine Kiste vor.  Woraus ist sie?  Aus Holz? Aus Metall?  Oder aus Pappe mit einem schiefen Deckel?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.98
+},
+"0bc3df70": {
+"text": "Der kleine Roboter rollt vorbei, auf dem Rückweg vom Garten. Er hält neben deinem Sessel an. Seine Lampe wird schwächer. Und schwächer. Und geht aus.",
+"heard": "Der kleine Roboter rollt vorbei auf dem Rückweg vom Garten.  Er hält neben deinem Sessel an.  Seine Lampe wird schwächer und schwächer und geht aus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.33
 }
 }

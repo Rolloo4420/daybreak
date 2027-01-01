@@ -481,5 +481,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.97
+},
+"2a772366": {
+"text": "Gab es heute irgendetwas, das nicht schlecht war? Ein guter Kaffee zählt. Eine grüne Ampel zählt.",
+"heard": "Gab es heute irgendetwas, das nicht schlecht war,  ein guter Kaffee zählt, eine grüne Ampel zählt?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.49
+},
+"bfbee5f6": {
+"text": "So kann es auch mit der Arbeit sein. Eine Sache in der Mitte. Alles andere darf da sein, am Rand.",
+"heard": "So kann es auch mit der Arbeit sein.  Eine Sache in der Mitte.  Alles andere darf da sein, am Rand.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.45
+},
+"bbcd900c": {
+"text": "Wenn eine Sorge hereinkommt, ist das in Ordnung. Lass sie in der Ecke stehen. Halt den Rhythmus.",
+"heard": "Wenn eine Sorge hereinkommt, ist das in Ordnung.  Lass sie in der Ecke stehen.  Halt den Rhythmus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.43
+},
+"79bb3e81": {
+"text": "Merk, was die Angst in deinem Körper macht. Sie zieht dich zurück, ein wenig. Sie meint es gut.",
+"heard": "Merk, was die Angst in deinem Körper macht.  Sie zieht dich zurück ein wenig.  Sie meint es gut.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.79
 }
 }

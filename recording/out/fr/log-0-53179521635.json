@@ -75,5 +75,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 16.72
+},
+"63441af0": {
+"text": "Pense maintenant à quelqu'un qui a été gentil avec toi. Ça peut remonter à des années. Un professeur, une voisine, ou une personne dans un train.",
+"heard": "Pense maintenant à quelqu'un qui a été gentil avec toi.  Ça peut remonter à des années, un professeur, une voisine ou une personne dans un train.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.44
+},
+"1b15c2cc": {
+"text": "On voit des lampes maintenant, dans les villages. Petites et jaunes. Quelqu'un fait cuire des oignons. Quelqu'un rit. Tout ça défile, doucement.",
+"heard": "On voit des lampes maintenant, dans les villages, petites et jaunes.  Quelqu'un fait cuire des oignons.  Quelqu'un rit.  Tout ça défile, doucement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.25
 }
 }

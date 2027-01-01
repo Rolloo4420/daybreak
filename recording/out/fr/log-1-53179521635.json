@@ -1,0 +1,16 @@
+{
+"da3b5424": {
+"text": "Sur la gauche, il y a un nuage, plus fin que de la fumée. Rose d'un côté, et vert de l'autre. Des étoiles neuves naissent là-dedans. Ça leur prend des millions d'années, et personne ne leur dit de se dépêcher.",
+"heard": "Sur la gauche, il y a un nuage, plus fin que de la fumée, rose d'un côté et vert de l'autre.  Des étoiles neuves naissent là-dedans.  Ça leur prend des millions d'années et personne ne leur dit de se dépêcher.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 21.2
+},
+"19f53bfb": {
+"text": "Regardons ce jour-là encore une fois, mais avec des yeux plus justes. À quel point la fatigue pesait-elle ? Que se passait-il d'autre ? Qu'est-ce que tu ne savais pas encore ?",
+"heard": "Regarde-en ce jour-là encore une fois, mais avec des yeux plus justes.  À quel point la fatigue pesait-elle ?  Que se passait-il d'autre ?  Qu'est-ce que tu ne savais pas encore ?",
+"wrong": 0.023,
+"seed": 1,
+"sec": 15.15
+}
+}

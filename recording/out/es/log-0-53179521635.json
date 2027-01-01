@@ -971,5 +971,82 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.7
+},
+"ee4b7c95": {
+"text": "Está cerrado, dice. Pero quédate todo lo que quieras.",
+"heard": "Está cerrado, dice, pero quédate todo lo que quieras.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.61
+},
+"31f25384": {
+"text": "Al tomar aire, sube despacio por un lado del pulgar.",
+"heard": "Al tomar aire, sube despacio por un lado del pulgar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.62
+},
+"1bbaaeff": {
+"text": "Inspira bajo, para que la barriga se mueva primero.",
+"heard": "Inspira abajo para que la barriga se mueva primero.",
+"wrong": 0.024,
+"seed": 1,
+"sec": 3.49
+},
+"83bb8593": {
+"text": "Las palabras se han vuelto borrosas por los bordes.",
+"heard": "Las palabras se han vuelto borrosas por los bordes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.14
+},
+"f097f318": {
+"text": "Dite esto. Mi no puede ser amable, y mi sí también.",
+"heard": "Dite esto, mi no puede ser amable y mi sí también.",
+"wrong": 0.0,
+"seed": 3,
+"sec": 3.85
+},
+"a88c49a4": {
+"text": "Deja que se cierren los ojos. Lo estaban deseando.",
+"heard": "Deja que se cierren los ojos, lo estaban deseando.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.53
+},
+"76136b29": {
+"text": "Entra, que llueve. Las lámparas están encendidas.",
+"heard": "Entra, que llueve, las lámparas están encendidas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.63
+},
+"f96e5ca3": {
+"text": "Échate, si puedes. Si no puedes, apóyate en algo.",
+"heard": "Échate si puedes, si no puedes, apóyate en algo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.83
+},
+"65331569": {
+"text": "Estira los dedos. Despega la lengua del paladar.",
+"heard": "Estira los dedos, despega la lengua del paladar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.45
+},
+"b2b3f2c2": {
+"text": "Sea cual sea la respuesta, vale la pena saberla.",
+"heard": "Sea cual sea la respuesta, vale la pena saberla.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.41
+},
+"09483cf5": {
+"text": "Toma aire, un poco más largo que la última vez.",
+"heard": "Toma aire, un poco más largo que la última vez.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.3
 }
 }

@@ -117,5 +117,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 14.13
+},
+"c7031e69": {
+"text": "Un petit conseil. Bouge seulement tant que c'est agréable. Si quelque chose fait mal, fais plus petit, ou imagine simplement le geste.",
+"heard": "Un petit conseil, bouge seulement tant que c'est agréable.  Si quelque chose fait mal, fait plus petit, ou imagine simplement le geste.",
+"wrong": 0.009,
+"seed": 1,
+"sec": 13.43
+},
+"2b1e4225": {
+"text": "Imagine maintenant un endroit rien que pour cette personne. Un banc sous un arbre. Une étagère, avec une lampe. Un coin de cuisine.",
+"heard": "Imagine maintenant un endroit rien que pour cette personne.  Un banc sous un arbre.  Une étagère avec une lampe.  Un coin de cuisine.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.51
 }
 }

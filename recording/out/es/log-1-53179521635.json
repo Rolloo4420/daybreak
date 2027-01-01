@@ -222,5 +222,12 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.62
+},
+"b5c850f9": {
+"text": "Quizá es su hermana. O una vieja amiga. Las separan cien kilómetros, y se están dando las buenas noches.",
+"heard": "Quizá es su hermana o una vieja amiga, las separan 100 kilómetros y se están dando las buenas noches.",
+"wrong": 0.049,
+"seed": 3,
+"sec": 6.61
 }
 }

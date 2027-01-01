@@ -467,5 +467,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.66
+},
+"350b413e": {
+"text": "Remarque ce qui s'est apaisé, même un peu. Tes épaules, peut-être. Ton souffle, peut-être.",
+"heard": "Remarque ce qui s'est apaisé, même un peu.  Tes épaules, peut-être.  Ton souffle, peut-être.",
+"wrong": 0.0,
+"seed": 3,
+"sec": 9.88
+},
+"c997c0a3": {
+"text": "Tu as osé te montrer. Plein de gens ne le font jamais. Ça fait mal parce que tu as essayé.",
+"heard": "Tu as osé te montrer.  Plein de gens ne le font jamais.  Ça fait mal parce que tu as essayé.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.77
 }
 }

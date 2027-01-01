@@ -586,5 +586,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.39
+},
+"0f21230a": {
+"text": "Schau jetzt nach vorn. Was willst du eigentlich? Nicht, was gut aussieht. Was du willst.",
+"heard": "Schau jetzt nach vorn.  Was willst du eigentlich?  Nicht, was gut aussieht.  Was du willst?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.52
+},
+"52268406": {
+"text": "Willkommen zu dieser geführten Meditation für Zeiten, in denen du völlig erschöpft bist.",
+"heard": "Willkommen zu dieser geführten Meditation für Zeiten, in denen du völlig erschöpft bist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.6
+},
+"bafefc38": {
+"text": "Jetzt die Schultern. Feder ein bisschen in den Knien, wenn die damit einverstanden sind.",
+"heard": "Jetzt die Schultern, feder ein bisschen in den Knien, wenn die damit einverstanden sind.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.21
+},
+"808c80fb": {
+"text": "Jeder fällt mal hinein. Kletter einfach zurück ans Ufer, und setz dich wieder ins Gras.",
+"heard": "Jeder fällt mal hinein, kletter einfach zurück ans Ufer und setz dich wieder ins Gras.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.36
+},
+"e018410d": {
+"text": "Ist auch ein Gefühl übrig geblieben? Ein bisschen Ärger vielleicht. Ein bisschen Stolz.",
+"heard": "ist auch ein Gefühl übrig geblieben.  Ein bisschen Ärger vielleicht, ein bisschen Stolz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.87
 }
 }

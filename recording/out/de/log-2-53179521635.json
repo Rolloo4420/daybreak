@@ -334,5 +334,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.84
+},
+"bb2724de": {
+"text": "Ein kleiner Wind kommt über die Dünen. Er trägt ein paar Sandkörner von hier, nach dort. Mehr macht er nicht.",
+"heard": "Ein kleiner Wind kommt über die Dünen, er trägt ein paar Sandkörner von hier nach dort, mehr macht er nicht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.71
+},
+"fdb409c6": {
+"text": "Setz dich bequem hin, und lass die Augen zufallen. Diesmal nehmen wir nicht den Atem. Wir nehmen deine Ohren.",
+"heard": "Setz dich bequem hin und lass die Augen zufallen.  Diesmal nehmen wir nicht den Atem, wir nehmen deine Ohren.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.72
 }
 }

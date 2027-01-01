@@ -313,5 +313,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.76
+},
+"1194471e": {
+"text": "Remarque comment tu as dormi. Pas besoin de mettre une note. Remarque juste quelle sorte de nuit c'était.",
+"heard": "Remarque comment tu as dormi.  Pas besoin de mettre une note.  Remarque juste quelle sorte de nuit c'était.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.2
+},
+"cf99aa3d": {
+"text": "Se reposer dans le noir, les yeux fermés, ça repose quand même ton corps. Alors tu as déjà quelque chose.",
+"heard": "Se reposer dans le noir, les yeux fermés, ça repose quand même ton corps.  Alors tu as déjà quelque chose.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.62
+},
+"890209f0": {
+"text": "Peut-être calme. Peut-être en éveil. Peut-être juste un peu moins sous pression qu'hier. Choisis un mot.",
+"heard": "Peut-être calme, peut-être en éveil, peut-être juste un peu moins sous pression qu'hier, choisis un mot.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.09
 }
 }

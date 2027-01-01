@@ -1048,5 +1048,110 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.3
+},
+"c517ce9e": {
+"text": "Da tu centímetro hoy, mientras aún está fresco.",
+"heard": "¡Da tu centímetro hoy, mientras aún está fresco!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.42
+},
+"253a6f0c": {
+"text": "Una respiración lenta más, solo porque puedes.",
+"heard": "Una respiración lenta más, solo porque puedes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.29
+},
+"7d6661ae": {
+"text": "Dite esto. Estoy de mi parte, ahora y siempre.",
+"heard": "Dite esto, estoy de mi parte, ahora y siempre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.06
+},
+"f8b7ca66": {
+"text": "Las chispas verdes se van apagando. Una a una.",
+"heard": "Las chispas verdes se van apagando, una a una.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.55
+},
+"87192395": {
+"text": "Sal a buscar luz de verdad, en cuanto puedas.",
+"heard": "Sal a buscar luz de verdad, en cuanto pueda.",
+"wrong": 0.029,
+"seed": 1,
+"sec": 2.93
+},
+"c9c62a02": {
+"text": "Elige ahora lo siguiente que va en el centro.",
+"heard": "Elige ahora lo siguiente que va en el centro.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.7
+},
+"5e02441d": {
+"text": "Vuelve por el centro, y pasa a la izquierda.",
+"heard": "Vuelve por el centro y pasa a la izquierda.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.89
+},
+"bc8a9a8c": {
+"text": "Los pies en el suelo. Borrón y cuenta nueva.",
+"heard": "Los pies en el suelo, borrón y cuenta nueva.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.26
+},
+"0a8f03a0": {
+"text": "Es como tumbarse en una colina que respira.",
+"heard": "Es como tumbarse en una colina que respira.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.87
+},
+"7a9c329b": {
+"text": "Dite esto. Estoy aquí, y puedo darme calma.",
+"heard": "Dite esto, estoy aquí y puedo darme calma.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.58
+},
+"e966265e": {
+"text": "Deja que las voces se apaguen. Más bajito.",
+"heard": "Deja que las voces se apaguen.  Más bajito.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.25
+},
+"b65b8c0b": {
+"text": "Suficiente, con el mensaje sin contestar.",
+"heard": "Suficiente con el mensaje sin contestar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.93
+},
+"6c4f0bab": {
+"text": "Un tren lento, con las luces encendidas.",
+"heard": "Un tren lento con las luces encendidas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.89
+},
+"a21594f4": {
+"text": "¿Te callaste algo que habría hecho daño?",
+"heard": "Te callaste algo que habría hecho daño.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.39
+},
+"4e6c68ba": {
+"text": "Inspira, y crece un poco en el asiento.",
+"heard": "Inspira y crece un poco en el asiento.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.15
 }
 }

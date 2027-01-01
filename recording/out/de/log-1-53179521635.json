@@ -236,5 +236,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.19
+},
+"de9aa74e": {
+"text": "Sag dir etwas Liebes, so wie du es einem verschlafenen Kind sagen würdest. Na komm, mein Schatz. Wir machen ganz langsam.",
+"heard": "Sag dir etwas Liebes, so wie du es einem verschlafenen Kind sagen würdest.  Na komm, mein Schatz, wir machen ganz langsam.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.69
+},
+"77be0e55": {
+"text": "Ein Tipp. Sag mal, ich bin gespannt, statt, ich muss mich beruhigen. Die beiden Gefühle sind sich näher, als du denkst.",
+"heard": "Ein Tipp. Sag mal, ich bin gespannt, statt ich muss mich beruhigen.  Die beiden Gefühle sind sich näher, als du denkst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.27
+},
+"386d42d4": {
+"text": "Stell dir einen Garten um dich herum vor. Es ist dein Garten. Hier wächst deine Zeit, und deine Kraft, und deine Ruhe.",
+"heard": "Stell dir einen Garten um dich herum vor.  Es ist dein Garten.  Hier wächst deine Zeit und deine Kraft und deine Ruhe.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.35
+},
+"53286d79": {
+"text": "Vielleicht ist sie kürzer, als du dachtest. Vielleicht ist sie eine Frage. Vielleicht ist sie gar nichts, bis morgen.",
+"heard": "Vielleicht ist sie kürzer, als du dachtest.  Vielleicht ist sie eine Frage.  Vielleicht ist sie gar nichts bis morgen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.95
 }
 }

@@ -355,5 +355,26 @@
 "wrong": 0.013,
 "seed": 1,
 "sec": 8.56
+},
+"5fd6266c": {
+"text": "Le ciel tourne. Tu ne le vois pas, mais tu le sens. Toute la grande roue, qui tourne, sans un bruit.",
+"heard": "Le ciel tourne, tu ne le vois pas, mais tu le sens, toute la grande roue qui tourne sans un bruit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.12
+},
+"e42f33e9": {
+"text": "Toutes ces histoires, sur toutes ces étagères, fermées pour la nuit. Elles se reposent, elles aussi.",
+"heard": "Toutes ces histoires, sur toutes ces étagères, fermées pour la nuit.  Elles se reposent, elles aussi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.09
+},
+"292a48cc": {
+"text": "Tu n'as pas besoin de sentir du courage. Tu as juste à avancer d'un centimètre, même avec la peur.",
+"heard": "Tu n'as pas besoin de sentir du courage.  Tu as juste à avancer d'un centimètre, même avec la peur.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.21
 }
 }

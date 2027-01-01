@@ -75,5 +75,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.95
+},
+"4d1288ce": {
+"text": "Ve primero a la cocina. Ahí están las tareas de hoy. Las que hiciste, y las que no te dio tiempo a hacer. Están por toda la mesa.",
+"heard": "Ve primero a la cocina, ahí están las tareas de hoy, las que hiciste y las que no te dio tiempo hacer, están por toda la mesa.",
+"wrong": 0.01,
+"seed": 1,
+"sec": 8.59
+},
+"4d920fc8": {
+"text": "Fíjate en lo que pasa en tu cuerpo al pensarlo. Quizá un nudo en el estómago. Quizá unas ganas repentinas de ordenar la cocina.",
+"heard": "Fíjate en lo que pasa en tu cuerpo al pensarlo, quizá un nudo en el estómago,  quizá unas ganas repentinas de ordenar la cocina.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.21
+},
+"e54063ec": {
+"text": "Ahora quédate sin moverte, y siente qué ha cambiado. Quizá algo de calor, o un cosquilleo en las manos. Eres tú, despertando.",
+"heard": "Ahora quédate sin moverte y siente que ha cambiado, quizá algo de calor o un cosquilleo en las manos, eres tú despertante.",
+"wrong": 0.02,
+"seed": 1,
+"sec": 7.99
+},
+"9abff36b": {
+"text": "Hay una voz que dice, no tienes tiempo para esto. Lleva mucho rato conduciendo. Deja que se siente en el asiento de al lado.",
+"heard": "Hay una voz que dice, no tienes tiempo para esto, lleva mucho rato conduciendo, deja que se siente en el asiento de al lado.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.28
 }
 }

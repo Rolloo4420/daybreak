@@ -82,5 +82,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.53
+},
+"152024d4": {
+"text": "Al cabo de un rato, sales a tumbarte fuera. Ella ha puesto dos camas plegables, y un montón de mantas. La arena ya está fresca.",
+"heard": "Al cabo de un rato, sales a tumbarte fuera.  Ella ha puesto dos camas plegables y un montón de mantas.  ¡La arena ya está fresca!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.26
+},
+"d8e9a0fd": {
+"text": "Así que usemos estos minutos como el espacio entre dos puertas. Una se cierra detrás de ti. La siguiente aún no está abierta.",
+"heard": "Así que usemos estos minutos como el espacio entre dos puertas.  Una se cierra detrás de ti, la siguiente aún no está abierta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.63
+},
+"98af8669": {
+"text": "Y ahí está todo. Más estrellas de las que podrías contar en cien años. Blancas, y azules, y una que es del color de la miel.",
+"heard": "Y ahí está todo, más estrellas de las que podrías contar en 100 años, blancas y azules, y una que es del color de la miel.",
+"wrong": 0.043,
+"seed": 1,
+"sec": 8.0
+},
+"77be0e55": {
+"text": "Un consejo. Prueba a decir, qué emoción, en vez de, tengo que calmarme. Las dos sensaciones se parecen más de lo que crees.",
+"heard": "Un consejo, prueba a decir qué emoción en vez de tengo que calmarme.  Las dos sensaciones se parecen más de lo que crees.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.49
+},
+"a23c1746": {
+"text": "Ella toma un cuenco. Es oscuro, y un poco irregular, y lo repararon una vez, hace mucho tiempo, con una línea fina de oro.",
+"heard": "Ella toma un cuenco, es oscuro y un poco irregular y lo repararon una vez hace mucho tiempo con una línea fina de oro.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.3
 }
 }

@@ -243,5 +243,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.36
+},
+"a62e9f53": {
+"text": "Oben ist ein Schlafzimmer, die Tür steht offen. Das Bett ist schon aufgeschlagen. Der Regen klopft ganz leise aufs Dach.",
+"heard": "Oben ist ein Schlafzimmer, die Tür steht offen.  Das Bett ist schon aufgeschlagen.  Der Regen klopft ganz leise aufs Dach.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.01
+},
+"0416d8e4": {
+"text": "Und jetzt jemand Fremdes. Der Mensch an der Kasse. Der im Auto hinter dir. Jemand, dessen Namen du nie erfahren wirst.",
+"heard": "Und jetzt jemand Fremdes, der Mensch an der Kasse, der im Auto hinter dir,  jemand, dessen Namen du nie erfahren wirst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.56
+},
+"455daa72": {
+"text": "Stell dir ein stilles Zimmer vor, mit einem Sessel am Fenster. Dort sitzt jemand. Jemand, der dir sehr ähnlich sieht.",
+"heard": "Stell dir ein stilles Zimmer vor, mit einem Sessel am Fenster.  Dort sitzt jemand, jemand, der dir sehr ähnlich sieht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.21
 }
 }

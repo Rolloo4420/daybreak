@@ -390,5 +390,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.17
+},
+"87169d23": {
+"text": "La barriga. Convirtió la comida de hoy en ti, y nunca pidió ayuda. Deja que esté blanda.",
+"heard": "La barriga convirtió la comida de hoy en ti y nunca pidió ayuda, deja que esté blanda.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.81
+},
+"58ee0929": {
+"text": "Te doy la bienvenida a esta meditación guiada para darle las buenas noches a tu cuerpo.",
+"heard": "Te doy la bienvenida a esta meditación guiada para darle las buenas noches a tu cuerpo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.98
+},
+"3491da06": {
+"text": "No estás en calma. Estás mejor que en calma. Todo en ti está despierto. Abre los ojos.",
+"heard": "No estás en calma, estás mejor que en calma, todo en ti está despierto, abre los ojos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.19
+},
+"292a48cc": {
+"text": "No necesitas sentir valor. Solo necesitas moverte un centímetro, aunque tengas miedo.",
+"heard": "No necesitas sentir valor, solo necesitas moverte un centímetro, aunque tengas miedo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.48
+},
+"78976d1e": {
+"text": "Y más cerca todavía. Tu propia respiración. Tu ropa al moverte. Quizá hasta tu pulso.",
+"heard": "Y más cerca todavía, tu propia respiración, tu ropa al moverte, quizá hasta tu pulso.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.06
 }
 }

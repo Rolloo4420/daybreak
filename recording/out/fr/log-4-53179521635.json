@@ -96,5 +96,19 @@
 "wrong": 0.009,
 "seed": 1,
 "sec": 11.38
+},
+"8d26276d": {
+"text": "Quelque part sur la rive, une voix appelle à la prière. Puis une autre, plus loin. Elles se mêlent, et flottent, et s'effacent sur l'eau.",
+"heard": "Quelque part sur la rive, une voix appelle à la prière, puis une autre, plus loin.  Elle se mêle et flotte et s'efface sur l'eau.",
+"wrong": 0.067,
+"seed": 1,
+"sec": 15.88
+},
+"77be0e55": {
+"text": "Un petit conseil. Essaie de dire, j'ai hâte, au lieu de, il faut que je me calme. Les deux sensations sont plus proches que tu ne crois.",
+"heard": "Un petit conseil.  Essaye de dire « j'ai hâte » au lieu de « il faut que je me calme ».  Les deux sensations sont plus proches que tu ne crois.",
+"wrong": 0.01,
+"seed": 1,
+"sec": 15.41
 }
 }

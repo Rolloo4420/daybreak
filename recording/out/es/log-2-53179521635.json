@@ -257,5 +257,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.3
+},
+"387f0049": {
+"text": "Un consejo. Prueba a escribir cada noche una cosa que hayas hecho bien. Las pequeñas valen el doble.",
+"heard": "Un consejo, prueba a escribir cada noche una cosa que hayas hecho bien, las pequeñas valen el doble.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.42
+},
+"83b34dde": {
+"text": "Deja que se quede delante de ti un momento. ¿Cómo es de grande? ¿Como una puerta? ¿Como una montaña?",
+"heard": "Deja que se quede delante de ti un momento, como es de grande, como una puerta, como una montaña.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.61
+},
+"c40e2881": {
+"text": "¿Ayudaste a alguien? ¿Sujetaste una puerta, contestaste una pregunta, escuchaste una historia larga?",
+"heard": "¿Ayudaste a alguien? ¿Sujetaste una puerta? ¿Contestaste una pregunta? ¿Escuchaste una historia larga?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.11
+},
+"25ef1299": {
+"text": "Ponte a gusto, y tápate bien los pies. Deja que la respiración se vuelva lenta, y pequeña, y tibia.",
+"heard": "Ponte a gusto y tápate bien los pies, deja que la respiración se vuelva lenta y pequeña y tibia.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.04
+},
+"386d42d4": {
+"text": "Imagina un jardín a tu alrededor. Es tu jardín. Aquí crece tu tiempo, y tu energía, y tu descanso.",
+"heard": "Imagina un jardín a tu alrededor, es tu jardín, aquí crece tu tiempo y tu energía y tu descanso.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.09
 }
 }

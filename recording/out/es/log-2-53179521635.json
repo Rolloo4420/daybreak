@@ -705,5 +705,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.49
+},
+"b598de9f": {
+"text": "Acabas de terminar algo. Puedes llegar antes de empezar lo siguiente.",
+"heard": "Acabas de terminar algo, puedes llegar antes de empezar lo siguiente.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.31
+},
+"22e3af8b": {
+"text": "Te doy la bienvenida a esta meditación guiada para cambiar de tarea.",
+"heard": "Te doy la bienvenida a esta meditación guiada para cambiar de tarea.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.9
+},
+"4c2ccbdf": {
+"text": "Te doy la bienvenida a esta meditación guiada para compararte menos.",
+"heard": "Te doy la bienvenida a esta meditación guiada para compararte menos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.98
+},
+"01d5b514": {
+"text": "Te doy la bienvenida a esta pausa rápida con un poco de movimiento.",
+"heard": "Te doy la bienvenida a esta pausa rápida con un poco de movimiento.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.22
+},
+"3533f56a": {
+"text": "No te regaña. No te dice, deberías haber. Solo te mira, con cariño.",
+"heard": "No te regaña, no te dice, debería saber, solo te mira con cariño.",
+"wrong": 0.02,
+"seed": 1,
+"sec": 4.98
+},
+"71720111": {
+"text": "Hoy el día de alguien va a ser un poco mejor porque tú estás en él.",
+"heard": "Hoy el día de alguien va a ser un poco mejor porque tú estás en él.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.08
+},
+"3b46e70f": {
+"text": "Di esa frase por dentro. Despacio. Más despacio de lo que te sale.",
+"heard": "Y esa frase por dentro, despacio, más despacio de lo que te sale.",
+"wrong": 0.039,
+"seed": 1,
+"sec": 4.53
 }
 }

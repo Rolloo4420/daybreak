@@ -215,5 +215,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.37
+},
+"891dd5b8": {
+"text": "Ahora imagina los diez primeros segundos. Solo esos. Entras. Levantas la mirada. Dices la primera frase.",
+"heard": "Ahora imagina los 10 primeros segundos, solo esos, entras, levantas la mirada, dices la primera frase.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.43
+},
+"27acd906": {
+"text": "Si notas que has vuelto a pensar, no pasa nada. Solo elige otra imagen. Una taza. Una nube. Una puerta.",
+"heard": "Si notas que has vuelto a pensar, no pasa nada, solo elige otra imagen, una taza, una nube, una puerta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.86
+},
+"c5a3da91": {
+"text": "Te doy la bienvenida al cuento para dormir de esta noche, en una pequeña librería, una noche de lluvia.",
+"heard": "Te doy la bienvenida al cuento para dormir de esta noche en una pequeña librería, una noche de lluvia.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.42
+},
+"07822758": {
+"text": "Fuera solo está la oscuridad, y las estrellas. Dentro, las luces se han vuelto ámbar, como cada noche.",
+"heard": "Fuera solo está la oscuridad y las estrellas, dentro las luces se han vuelto ámbar como cada noche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.69
+},
+"e31e3cd8": {
+"text": "Mira lo que acabas de hacer. Una reunión, un mensaje, una hora de trabajo. ¿Hay algo sin terminar ahí?",
+"heard": "Mira lo que acabas de hacer, una reunión, un mensaje, una hora de trabajo, hay algo sin terminar ahí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.63
 }
 }

@@ -306,5 +306,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.5
+},
+"62cf5057": {
+"text": "Imagine que tu puisses voir à travers les murs, dans toute la ville. Toutes ces petites fenêtres allumées.",
+"heard": "Imagine que tu puisses voir à travers les murs, dans toute la ville, toutes ces petites fenêtres allumées.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.23
+},
+"9addc985": {
+"text": "Il y a un petit bureau, plein de projets. La semaine prochaine. L'année prochaine. L'écran brille encore.",
+"heard": "Il y a un petit bureau, plein de projets.  La semaine prochaine, l'année prochaine, l'écran brille encore.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.61
+},
+"717b90ad": {
+"text": "Ici, tout en bas, une seule chose brille doucement devant toi. C'est le travail que tu es là pour faire.",
+"heard": "Ici, tout en bas, une seule chose brille doucement devant toi.  C'est le travail que tu es là pour faire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.7
 }
 }

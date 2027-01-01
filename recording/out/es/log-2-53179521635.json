@@ -229,5 +229,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.47
+},
+"8b74f799": {
+"text": "Prepara primero tu sitio. Agua a mano. Una sola ventana abierta en la pantalla. Todo lo demás, cerrado.",
+"heard": "Prepara primero tu sitio, agua a mano, una sola ventana abierta en la pantalla, todo lo demás cerrado.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.75
+},
+"e49e1e32": {
+"text": "Caminas despacio, y dejas que los dedos recorran los lomos. Tela. Cuero. Papel, suavizado por los años.",
+"heard": "Caminas despacio y dejas que los dedos recorran los lomos, tela, cuero, papel, suavizado por los años.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.01
+},
+"9f506f71": {
+"text": "Te doy la bienvenida al cuento para dormir de esta noche, en lo profundo del mar, junto a una ballena.",
+"heard": "Te doy la bienvenida al cuento para dormir de esta noche en lo profundo del mar junto a una ballena.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.63
+},
+"8cd7f176": {
+"text": "Te acomodas ahí, y encoges las rodillas. La lluvia corre por el cristal, justo al lado de tu mejilla.",
+"heard": "Te acomodas ahí y encoges las rodillas.  La lluvia corre por el cristal, justo al lado de tu mejilla.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.3
 }
 }

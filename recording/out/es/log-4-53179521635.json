@@ -859,5 +859,89 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.41
+},
+"4ca2d10b": {
+"text": "Mírate después, de camino a casa. ¿Cómo están tus hombros?",
+"heard": "Mírate después, de camino a casa, ¿cómo están tus hombros?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.01
+},
+"a1d08f58": {
+"text": "Inspira, y siente ese cariño como si ya fuera tuyo. Lo es.",
+"heard": "Inspira y siente ese cariño como si ya fuera tuyo, ¡lo es!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.69
+},
+"e8d83610": {
+"text": "Las piernas empiezan a elevarse, apenas. Ya no pesan nada.",
+"heard": "Las piernas empiezan a elevarse, apenas ya no pesan nada.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.47
+},
+"2b8b72b5": {
+"text": "Deja que las manos pesen. Deja que el sillón te sostenga.",
+"heard": "Deja que las manos pesen, deja que el sillón te sostenga.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.75
+},
+"760c50a8": {
+"text": "¿Cómo está ahora mismo? ¿Está cuidado? ¿Lo han pisoteado?",
+"heard": "¿Cómo está ahora mismo? ¿Está cuidado? Lo han pisoteado.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.68
+},
+"d2cf8218": {
+"text": "Y otra vez, más despacio. Como si tuvieras toda la noche.",
+"heard": "Y otra vez, más despacio, como si tuvieras toda la noche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.92
+},
+"7852227e": {
+"text": "Esta noche no tienes que hacer nada más. Solo descansar.",
+"heard": "Esta noche no tienes que hacer nada más, solo descansar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.15
+},
+"c7358d80": {
+"text": "Hay mañanas que pesan. No tienes que fingir que esta no.",
+"heard": "Hay mañanas que pesan, no tienes que fingir que esta no.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.67
+},
+"520a5988": {
+"text": "Ahora solo queda la luz roja, que se mueve en el techo.",
+"heard": "Ahora solo queda la luz roja que se mueve en el techo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.51
+},
+"9077e226": {
+"text": "El calor sube, pasa las muñecas, y entra en los brazos.",
+"heard": "El calor sube, pasa las muñecas y entra en los brazos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.82
+},
+"0afbe6f6": {
+"text": "Pon una mano en el pecho, y siente el motor en marcha.",
+"heard": "Pon una mano en el pecho y siente el motor en marcha.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.35
+},
+"408df594": {
+"text": "Primero, las manos. Como si descansaran sobre el agua.",
+"heard": "Primero, las manos, como si descansaran sobre el agua.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.74
 }
 }

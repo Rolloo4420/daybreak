@@ -453,5 +453,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.27
+},
+"58f6c1f4": {
+"text": "Où la sens-tu ? Dans tes doigts ? Dans ta poitrine ? Comme un corps qui se penche en avant ?",
+"heard": "Où la sens-tu ? Dans tes doigts, dans ta poitrine, comme un corps qui se penche en avant.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.35
+},
+"f9245f9f": {
+"text": "Frotte tes mains l'une contre l'autre, jusqu'à ce qu'elles soient chaudes. Un peu plus vite.",
+"heard": "Frotte tes mains l'une contre l'autre, jusqu'à ce qu'elles soient chaudes un peu plus vite.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.36
+},
+"d6d5b43f": {
+"text": "Qu'est-ce qui dépendait de toi ? Ça, tu peux le garder. Tu peux en apprendre quelque chose.",
+"heard": "qu'est-ce qui dépendait de toi.  Ça, tu peux le garder.  Tu peux en apprendre quelque chose.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.71
+},
+"77979007": {
+"text": "Qui t'a aidé ? Qu'est-ce que tu as fait ? Tu as trouvé un chemin, une heure après l'autre.",
+"heard": "Qui t'a aidé ?  Qu'est-ce que tu as fait ?  Tu as trouvé un chemin,  une heure après l'autre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.31
 }
 }

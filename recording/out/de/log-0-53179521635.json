@@ -355,5 +355,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.89
+},
+"c82544d1": {
+"text": "Spür, wie dunkel es hinter deinen Augen ist. Es ist ein weiches Dunkel. Es ist nicht leer. Es ist nur still.",
+"heard": "Spür, wie dunkel es hinter deinen Augen ist.  Es ist ein weiches Dunkel.  Es ist nicht leer.  Es ist nur still.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.44
+},
+"820c3460": {
+"text": "Es gibt nur eine nächste Sache. Vielleicht ein Schluck Wasser. Vielleicht beide Füße auf den Boden stellen.",
+"heard": "Es gibt nur eine nächste Sache, vielleicht ein Schluck Wasser,  vielleicht beide Füße auf den Boden stellen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.62
+},
+"d2d8d732": {
+"text": "Zieh eine Decke um dich, wenn eine in der Nähe ist. Halt ein Kissen fest. Das ist nicht kindisch. Es hilft.",
+"heard": "Zieh eine Decke um dich, wenn eine in der Nähe ist.  Halt ein Kissen fest.  Das ist nicht kindisch.  Es hilft.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.04
 }
 }

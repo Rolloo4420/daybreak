@@ -47,5 +47,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.25
+},
+"140ddf74": {
+"text": "Ya eras suficiente antes de lograr nada. Cuando eras un bebé, y dormías en brazos de alguien, nadie preguntaba qué habías hecho ese día.",
+"heard": "Ya era suficiente antes de lograr nada.  Cuando eras un bebé y dormías en brazos de alguien,  nadie preguntaba qué habías hecho ese día.",
+"wrong": 0.009,
+"seed": 1,
+"sec": 7.97
+},
+"107512c8": {
+"text": "La astrónoma va señalando cosas, con voz de sueño. Ese es el Cazador. Ese es el Cisne. Esa de ahí no tiene nombre. Te la puedes quedar.",
+"heard": "La astrónoma va señalando cosas con voz de sueño.  Ese es el cazador, ese es el cisne, esa de ahí no tiene nombre.  Te la puedes quedar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.98
+},
+"a4c58fb9": {
+"text": "Y cuando oscurece, el mar empieza a brillar. Luces diminutas. Verdes, y azules. Cada vez que mueve la cola, deja un rastro de chispas.",
+"heard": "Y cuando oscurece, el mar empieza a brillar, luces diminutas, verdes y azules, cada vez que mueve la cola, deja un rastro de chispas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.19
+},
+"8b511f14": {
+"text": "Deja que pase una vez más. Pero ahora, mírala desde la última fila de un cine. Ahí estás tú, en la pantalla, haciendo lo que puedes.",
+"heard": "Deja que pase una vez más, pero ahora mírala desde la última fila de un cine.  Ahí estás tú en la pantalla haciendo lo que puedes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.95
 }
 }

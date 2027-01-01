@@ -89,5 +89,12 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 15.25
+},
+"30f69f6f": {
+"text": "Un petit conseil. Si tu peux, reste quelques minutes près d'une fenêtre ce matin. La lumière du jour aide ton corps à savoir qu'il fait jour.",
+"heard": "Un petit conseil, si tu peux, reste quelques minutes près d'une fenêtre ce matin.  La lumière du jour aide ton corps à savoir qu'il fait jour.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.02
 }
 }

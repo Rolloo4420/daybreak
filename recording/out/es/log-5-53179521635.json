@@ -502,5 +502,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.66
+},
+"e4772488": {
+"text": "Esa persona importaba. Todavía importa. Y puedes llevarla contigo, con suavidad.",
+"heard": "Esa persona importaba, todavía importa y puedes llevarla contigo con suavidad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.75
+},
+"49e6bcc3": {
+"text": "Te arrodillas en un cojín. El calor te toca primero la cara. Y luego las manos.",
+"heard": "Te arrodillas en un cojín, el calor te toca primero la cara y luego las manos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.26
+},
+"fe62f93d": {
+"text": "Y suelta el aire, y mándala hacia delante, hacia lo que estás a punto de hacer.",
+"heard": "Y suelta el aire y mándala hacia adelante, hacia lo que estás a punto de hacer.",
+"wrong": 0.016,
+"seed": 1,
+"sec": 5.09
+},
+"748e04d1": {
+"text": "Siéntate con comodidad, con los labios juntos, y los dientes apenas separados.",
+"heard": "Siéntate con comodidad, con los labios juntos y los dientes apenas separados.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.1
+},
+"a2b22e04": {
+"text": "Un consejo. Cuando te oigas decir, y si sale mal, añade otra. ¿Y si sale bien?",
+"heard": "Un consejo, cuando te oigas decir, y si sale mal, añade otra, y si sale bien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.61
+},
+"cf97aaf6": {
+"text": "Por dentro, deséale una buena mañana. Espero que hoy sea un día fácil para ti.",
+"heard": "Por dentro, deséale una buena mañana. Espero que hoy sea un día fácil para ti.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.23
+},
+"7996cfad": {
+"text": "Siéntate con la espalda recta, sin esfuerzo. Apoya las manos en las rodillas.",
+"heard": "Siéntate con la espalda recta sin esfuerzo, apoya las manos en las rodillas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.03
 }
 }

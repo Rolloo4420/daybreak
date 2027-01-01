@@ -558,5 +558,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.45
+},
+"56a6e6f8": {
+"text": "So kommt dieser Mensch mit dir. In deinen Händen. In deinen Gewohnheiten. In deinen Witzen.",
+"heard": "So kommt dieser Mensch mit dir, in deinen Händen, in deinen Gewohnheiten, in deinen Witzen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.56
+},
+"cdf1219a": {
+"text": "Schau weg vom Bildschirm. Such dir ein Fenster, oder das Entfernteste, das du sehen kannst.",
+"heard": "Schau weg vom Bildschirm, such dir ein Fenster oder das Entfernteste, das du sehen kannst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.65
+},
+"3d75d8b6": {
+"text": "Nimm einen tieferen Atemzug, und öffne die Augen. Sie gehören dir. Geh los und benutz sie.",
+"heard": "Nimm einen tieferen Atemzug und öffne die Augen.  Sie gehören dir.  Geh los und benutze sie.",
+"wrong": 0.014,
+"seed": 1,
+"sec": 8.93
+},
+"717b90ad": {
+"text": "Hier unten leuchtet eine Sache sanft vor dir. Es ist die Arbeit, für die du gekommen bist.",
+"heard": "Hier unten leuchtet eine Sache sanft vor dir.  Es ist die Arbeit, für die du gekommen bist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.13
+},
+"a9f9583f": {
+"text": "Schau in einer Stunde wieder nach deinen Schultern. Sie schleichen gern wieder nach oben.",
+"heard": "Schau in einer Stunde wieder nach deinen Schultern.  Sie schleichen gern wieder nach oben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.09
 }
 }

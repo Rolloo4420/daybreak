@@ -117,5 +117,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.6
+},
+"5df80aed": {
+"text": "Si je te demandais ce que tu as raté cette semaine, tu pourrais sûrement me répondre tout de suite. Presque tout le monde le pourrait.",
+"heard": "Si je te demandais ce que tu as raté cette semaine,  tu pourrais sûrement me répondre tout de suite.  Presque tout le monde le pourrait.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.13
+},
+"9abff36b": {
+"text": "Il y a une voix qui dit, tu n'as pas le temps pour ça. Elle conduit depuis un bon moment. Laisse-la s'asseoir à la place du passager.",
+"heard": "Il y a une voix qui dit, tu n'as pas le temps pour ça.  Elle conduit depuis un bon moment.  Laisse-la s'asseoir à la place du passager.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.52
 }
 }

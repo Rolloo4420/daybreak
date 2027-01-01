@@ -432,5 +432,26 @@
 "wrong": 0.04,
 "seed": 1,
 "sec": 9.09
+},
+"6b7296f7": {
+"text": "Inspire, et imagine quelqu'un de facile à aimer. Un enfant, un ami, une grand-mère, un chien.",
+"heard": "Inspire et imagine quelqu'un de facile à aimer.  Un enfant, un ami, une grand-mère, un chien.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 12.13
+},
+"abc226cd": {
+"text": "Sens ton visage. Sens ta poitrine. Y a-t-il encore quelque part une petite vibration chaude ?",
+"heard": "Sans ton visage,  sains ta poitrine,  y a-t-il encore quelque part  une petite vibration chaude ?",
+"wrong": 0.041,
+"seed": 1,
+"sec": 9.62
+},
+"def97eae": {
+"text": "Derrière toi, la Terre est bleue, et elle respire. Tous les océans qui vont, et qui viennent.",
+"heard": "Derrière toi, la terre est bleue et elle respire tous les océans qui vont et qui viennent.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.64
 }
 }

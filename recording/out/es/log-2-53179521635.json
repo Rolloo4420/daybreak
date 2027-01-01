@@ -82,5 +82,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.77
+},
+"9e1ada28": {
+"text": "Lo que te preocupaba esta mañana sigue en algún sitio. Pero desde aquí, es muy, muy pequeño. Una luz en una ventana, a lo lejos.",
+"heard": "Lo que te preocupaba esta mañana sigue en algún sitio, pero desde aquí es muy, muy pequeño.  Una luz en una ventana, a lo lejos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.94
+},
+"56c9fcf9": {
+"text": "Empecemos por abajo. Da las buenas noches a tus pies. Tantos pasos, en suelos duros, con zapatos que no eran del todo cómodos.",
+"heard": "Empecemos por abajo, da las buenas noches a tus pies, tantos pasos en suelos duros, con zapatos que no eran del todo cómodos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.21
+},
+"3bfe78b6": {
+"text": "Deja que la cabeza se hunda en la almohada. Deja que las piernas se alarguen. Esta noche viajamos muy lejos, y muy despacio.",
+"heard": "Deja que la cabeza se hunda en la almohada, deja que las piernas se alarguen.  Esta noche viajamos muy lejos y muy despacio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.57
+},
+"67127232": {
+"text": "Deja que la cabeza se incline despacio a la derecha, como si la oreja pesara mucho. Respira hacia el lado largo del cuello.",
+"heard": "Deja que la cabeza se incline despacio a la derecha, como si la oreja pesara mucho.  Respira hacia el lado largo del cuello.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.25
 }
 }

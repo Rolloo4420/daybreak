@@ -138,5 +138,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.04
+},
+"3ec1977f": {
+"text": "Si algo te saca a la superficie, no pasa nada. Ya conoces el camino hacia abajo. Una respiración lenta, y te hundes.",
+"heard": "Si algo te saca a la superficie, no pasa nada, ya conoces el camino hacia abajo, una respiración lenta y te hundes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.57
+},
+"a6849d69": {
+"text": "Tu mente se irá. Se irá a comprobar algo. En cuanto te des cuenta, vuelve a la taza, o a la hoja. Sin comentarios.",
+"heard": "Tu mente se irá, se irá a comprobar algo.  En cuanto te des cuenta, vuelve a la taza o a la hoja sin comentarios.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.42
+},
+"4ebb4764": {
+"text": "Mueve los dedos de las manos. Mueve los dedos de los pies. Estírate, de esa manera que dan ganas de hacer ruido.",
+"heard": "Mueve los dedos de las manos, mueve los dedos de los pies, estírate, de esa manera que dan ganas de hacer ruido.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.47
+},
+"73de74c1": {
+"text": "Si se vuelve aburrido, quédate un poco. Justo al otro lado del aburrimiento, las cosas suelen verse muy claras.",
+"heard": "Si se vuelve aburrido, quédate un poco, justo al otro lado del aburrimiento.  Las cosas suelen verse muy claras.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.77
 }
 }

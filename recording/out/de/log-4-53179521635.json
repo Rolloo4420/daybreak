@@ -418,5 +418,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.14
+},
+"cf99aa3d": {
+"text": "Im Dunkeln zu ruhen, mit geschlossenen Augen, tut deinem Körper trotzdem gut. Du hast also schon etwas.",
+"heard": "Im Dunkeln zu ruhen, mit geschlossenen Augen, tut deinem Körper trotzdem gut.  Du hast also schon etwas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.85
+},
+"78079bc4": {
+"text": "Auf Feldern wächst nicht das ganze Jahr etwas. Im Winter liegen sie still, und niemand nennt sie faul.",
+"heard": "Auf Feldern wächst nicht das ganze Jahr etwas,  im Winter liegen sie still und niemand nennt sie faul.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.67
+},
+"e9b518c6": {
+"text": "Was es auch ist, es ergibt Sinn. Du kannst wütend sein, und trotzdem wählen, was du als Nächstes tust.",
+"heard": "Was es auch ist, es ergibt Sinn.  Du kannst wütend sein und trotzdem wählen, was du als nächstes tust.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.3
+},
+"39291307": {
+"text": "Vielleicht ist dein Wort freundlich. Vielleicht ruhig, oder lustig, oder zuhören. Lass eins ankommen.",
+"heard": "Vielleicht ist dein Wort freundlich, vielleicht ruhig oder lustig oder zuhören.  Lass eins ankommen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.72
 }
 }

@@ -481,5 +481,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.63
+},
+"c2b9a609": {
+"text": "Ein Tipp. Kleine Freundlichkeiten zählen. Eine Nachricht, ein Kompliment, oder jemanden vorlassen.",
+"heard": "Ein Tipp, kleine Freundlichkeiten zählen, eine Nachricht, ein Kompliment oder jemanden vorlassen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.99
+},
+"90d0bbe1": {
+"text": "Also lösen wir jetzt gar nichts. Es ist zu dunkel, um richtig zu sehen. Wir warten auf das Licht.",
+"heard": "Also lösen wir jetzt gar nichts.  Es ist zu dunkel, um richtig zu sehen.  Wir warten auf das Licht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.2
+},
+"6d519b98": {
+"text": "Du musst deinen Kopf heute Abend nicht leer machen. Wir geben ihm nur etwas Weiches zum Spielen.",
+"heard": "Du musst deinen Kopf heute Abend nicht leer machen.  Wir geben ihm nur etwas Weiches zum Spielen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.11
+},
+"488fa5f9": {
+"text": "Gleich ist das hier zu Ende, und dann gehst du direkt dorthin. Nicht nach einem Kaffee. Direkt.",
+"heard": "Gleich ist das hier zu Ende und dann gehst du direkt dorthin, nicht nach einem Kaffee.  Direkt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.92
 }
 }

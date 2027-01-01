@@ -404,5 +404,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.69
+},
+"af7bd952": {
+"text": "Bienvenue dans l'histoire pour dormir de ce soir, sous le plus grand ciel que tu aies jamais vu.",
+"heard": "Bienvenue dans l'histoire pour dormir de ce soir sous le plus grand ciel que tu aies jamais vu.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.87
+},
+"8a1a6a29": {
+"text": "Si la page est blanche, ce n'est pas grave. Elle dit peut-être seulement, continue, je suis là.",
+"heard": "Si la page est blanche, ce n'est pas grave.  Elle dit peut-être seulement, continue, je suis là.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.48
+},
+"0be15f8a": {
+"text": "Inspire profondément une fois. Et laisse sortir l'air, comme une porte qui se ferme doucement.",
+"heard": "Inspire profondément une fois et laisse sortir l'air comme une porte qui se ferme doucement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.72
+},
+"8e5968de": {
+"text": "Étale-les devant toi, comme des photos sur une table. Regarde la personne sur chacune d'elles.",
+"heard": "est allé devant toi, comme des photos sur une table.  Regarde la personne sur chacune d'elles.",
+"wrong": 0.04,
+"seed": 1,
+"sec": 9.36
 }
 }

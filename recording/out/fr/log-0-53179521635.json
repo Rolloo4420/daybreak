@@ -215,5 +215,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.71
+},
+"474b5463": {
+"text": "Sens tes doigts, juste après. Plus chauds, peut-être. Plus lourds. C'est ça, la sensation de relâcher. Souviens-t'en.",
+"heard": "Sens des doigts, juste après, plus chaud peut-être, plus lourd.  C'est ça, la sensation de relâcher.  Souviens-t-en.",
+"wrong": 0.034,
+"seed": 3,
+"sec": 12.88
+},
+"0b16a0c9": {
+"text": "Tu n'essaies pas de te sentir merveilleusement bien. Tu donnes juste à ton corps quelque chose de régulier à suivre.",
+"heard": "Tu n'essayes pas de te sentir merveilleusement bien.  Tu donnes juste à ton corps quelque chose de régulier à suivre.",
+"wrong": 0.011,
+"seed": 1,
+"sec": 10.19
+},
+"a2b22e04": {
+"text": "Un petit conseil. Quand tu te surprends à dire, et si ça se passe mal, ajoute une question. Et si ça se passe bien ?",
+"heard": "Un petit conseil, quand tu te surprends à dire « Et si ça se passe mal ? » ajoute une question « Et si ça se passe bien ? »",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.6
 }
 }

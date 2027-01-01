@@ -236,5 +236,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.6
+},
+"73de74c1": {
+"text": "Si ça devient ennuyeux, reste un peu. Juste de l'autre côté de l'ennui, les choses deviennent souvent très claires.",
+"heard": "Si ça devient ennuyeux, reste un peu.  Juste de l'autre côté de l'ennui, les choses deviennent souvent très claires.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.79
+},
+"85fdc489": {
+"text": "Et puis les étoiles. Plus que tu n'en as jamais vu. Là-haut, elles ne scintillent pas. Elles brillent, simplement.",
+"heard": "Et puis les étoiles, plus que tu n'en as jamais vues.  Là-haut, elles ne scintillent pas.  Elles brillent simplement.",
+"wrong": 0.023,
+"seed": 1,
+"sec": 11.03
 }
 }

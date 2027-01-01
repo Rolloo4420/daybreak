@@ -817,5 +817,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.38
+},
+"39268cdb": {
+"text": "Continue à inventer des petites images, jusqu'à ce que tu oublies.",
+"heard": "Continue à inventer des petites images jusqu'à ce que tu oublies.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.99
+},
+"6f8602cf": {
+"text": "Aujourd'hui, tu as seulement à te relever. Et tu as déjà commencé.",
+"heard": "Aujourd'hui, tu as seulement à te relever et tu as déjà commencé.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.56
+},
+"ae765934": {
+"text": "Bienvenue dans cette méditation guidée, pour sentir que tu suffis.",
+"heard": "Bienvenue dans cette méditation guidée pour sentir que tu suffis.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.99
+},
+"0c67a49e": {
+"text": "Bienvenue dans cette méditation guidée, pour réveiller ton corps.",
+"heard": "Bienvenue dans cette méditation guidée pour réveiller ton corps.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.83
+},
+"582503cb": {
+"text": "Y a-t-il là-dedans quelque chose qui n'est pas pour aujourd'hui ?",
+"heard": "Y a-t-il là-dedans quelque chose qui n'est pas pour aujourd'hui ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.41
+},
+"f5574577": {
+"text": "Installe-toi bien, et prends une respiration, juste pour arriver.",
+"heard": "Installe-toi bien et prends une respiration juste pour arriver.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.96
+},
+"9a0275ba": {
+"text": "Se réveiller la nuit, c'est très banal. Il n'y a aucun problème.",
+"heard": "Se réveiller la nuit, c'est très banal.  Il n'y a aucun problème.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.78
 }
 }

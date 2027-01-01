@@ -558,5 +558,40 @@
 "wrong": 0.015,
 "seed": 1,
 "sec": 8.53
+},
+"158021ed": {
+"text": "Ramasse-les. Mets-les dans ta poche, près du cœur. Elles viennent partout avec toi.",
+"heard": "Ramasse-les, mets-les dans ta poche, près du cœur, elles viennent partout avec toi.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 9.5
+},
+"ff7e478d": {
+"text": "Si tu te sens ridicule, tant mieux. L'inquiétude a beaucoup de mal à être ridicule.",
+"heard": "Si tu te sens ridicule, tant mieux.  L'inquiétude a beaucoup de mal à être ridicule.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.13
+},
+"adfd745e": {
+"text": "Commence par les mains. Secoue-les, sans forcer, comme si elles étaient mouillées.",
+"heard": "Commence par les mains, secouler sans forcer comme si elles étaient mouillées.",
+"wrong": 0.03,
+"seed": 1,
+"sec": 7.75
+},
+"3ac7a91b": {
+"text": "Vois-toi l'écrire sur un bout de papier. Plie-le une fois. Mets-le dans la boîte.",
+"heard": "Vois-toi l'écrire sur un bout de papier.  Plie-le une fois.  Mets-le dans la boîte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.24
+},
+"9f4c1ce3": {
+"text": "Reste ici encore une minute. La journée ne peut pas t'atteindre dans ce fauteuil.",
+"heard": "Reste ici encore une minute.  La journée ne peut pas t'atteindre dans ce fauteuil.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.15
 }
 }

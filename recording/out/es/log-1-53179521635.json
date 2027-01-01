@@ -579,5 +579,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.65
+},
+"21b8e19d": {
+"text": "Deslizas la puerta de madera. Un poco de nieve entra contigo, y se derrite.",
+"heard": "Deslizas la puerta de madera, un poco de nieve entra contigo y se derrite.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.24
+},
+"b3b4e082": {
+"text": "Te doy la bienvenida a esta meditación guiada para mirarte con más ternura.",
+"heard": "Te doy la bienvenida a esta meditación guiada para mirarte con más ternura.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.38
+},
+"44356bb0": {
+"text": "Dentro de una hora, revisa otra vez la mandíbula y las manos. Y suéltalas.",
+"heard": "Dentro de una hora, revisa otra vez la mandíbula y las manos y suéltalas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.08
+},
+"fa2d6a83": {
+"text": "Los oídos. Pueden quedarse un poco abiertos, solo para los sonidos suaves.",
+"heard": "Los oídos pueden quedarse un poco abiertos, solo para los sonidos suaves.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.85
 }
 }

@@ -502,5 +502,26 @@
 "wrong": 0.013,
 "seed": 1,
 "sec": 8.18
+},
+"0cf084ce": {
+"text": "Das hier ist ein bisschen verspielt. Es ist schwer, gleichzeitig zu summen und sich zu beeilen.",
+"heard": "Das hier ist ein bisschen verspielt.  Es ist schwer, gleichzeitig zu summen und sich zu beeilen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.93
+},
+"b7549b33": {
+"text": "Sie dreht die Schale, und gibt sie dir mit beiden Händen. Und du nimmst sie, mit beiden Händen.",
+"heard": "Sie dreht die Schale und gibt sie dir mit beiden Händen und du nimmst sie mit beiden Händen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.61
+},
+"8a1a6a29": {
+"text": "Wenn die Seite leer ist, ist das in Ordnung. Vielleicht steht da nur, mach weiter, ich bin da.",
+"heard": "Wenn die Seite leer ist, ist das in Ordnung.  Vielleicht steht da nur, mach weiter, ich bin da.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.04
 }
 }

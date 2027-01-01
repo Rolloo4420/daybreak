@@ -460,5 +460,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.96
+},
+"cf19d161": {
+"text": "Te doy la bienvenida a esta meditación guiada para cuando echas de menos a alguien.",
+"heard": "Te doy la bienvenida a esta meditación guiada para cuando echas de menos a alguien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.64
+},
+"423c28a2": {
+"text": "Quédate sin moverte, o siéntate contra algo blando. Lo que tu cuerpo prefiera hoy.",
+"heard": "Quédate sin moverte o siéntate contra algo blando, lo que tu cuerpo prefiera hoy.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.1
+},
+"7a8e0625": {
+"text": "Pon una mano sobre el corazón, o en la mejilla, como si consolaras a una criatura.",
+"heard": "Pon una mano sobre el corazón o en la mejilla como si consolaras a una criatura.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.02
+},
+"03b3131a": {
+"text": "Deja que la playa se vaya borrando. Vuelve a tu habitación, y a tu propia mañana.",
+"heard": "Deja que la playa se vaya borrando, vuelve a tu habitación y a tu propia mañana.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.16
+},
+"bd68901a": {
+"text": "Nieve, en los pinos, y en el zorro, hecho un ovillo, con la cola sobre el hocico.",
+"heard": "Nieve en los pinos y en el zorro, echo un ovillo con la cola sobre el hocico.",
+"wrong": 0.017,
+"seed": 1,
+"sec": 5.45
 }
 }

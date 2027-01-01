@@ -481,5 +481,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.75
+},
+"d4d6e1c9": {
+"text": "Choisis une de ces choses. Regardons-la vraiment. Où étais-tu ? Qu'est-ce que tu as fait ?",
+"heard": "Choisis une de ces choses.  Regardons-la vraiment.  Où étais-tu?  Qu'est-ce que tu as fait?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.13
+},
+"1bafce60": {
+"text": "Chaque fois que tu la sens, sans bouger, elle apprend que ce n'est pas elle qui commande.",
+"heard": "Chaque fois que tu la sens, sans bouger, elle apprend que ce n'est pas elle qui commande.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.48
+},
+"74a42cce": {
+"text": "Un petit conseil. Si les mots ne viennent pas, imagine plutôt l'expression de son visage.",
+"heard": "Un petit conseil, si les mots ne viennent pas, imagine plutôt l'expression de son visage.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.59
+},
+"34822c47": {
+"text": "Personne ne te demande d'où tu viens. Personne ne te demande ce que tu fais dans la vie.",
+"heard": "Personne ne te demande où tu viens.  Personne ne te demande ce que tu fais dans la vie.",
+"wrong": 0.015,
+"seed": 1,
+"sec": 7.16
+},
+"86e9d803": {
+"text": "Dans ta tête, envoie-leur quelque chose. J'espère que ça deviendra plus facile pour toi.",
+"heard": "Dans ta tête, envoie-leur quelque chose.  J'espère que ça deviendra plus facile pour toi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.91
+},
+"eef16f93": {
+"text": "Que dirais-tu à quelqu'un de plus jeune que toi, qui viendrait de recevoir le même non ?",
+"heard": "Que dirais-tu à quelqu'un de plus jeune que toi, qui viendrait de recevoir le même nom ?",
+"wrong": 0.015,
+"seed": 1,
+"sec": 6.3
 }
 }

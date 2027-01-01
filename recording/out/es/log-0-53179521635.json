@@ -376,5 +376,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.91
+},
+"6a90a249": {
+"text": "Vuelve a cantar. Lo sientes, más que lo oyes. Te atraviesa el pecho, como un violonchelo.",
+"heard": "Vuelve a cantar, lo sientes más que lo oyes, te atraviesa el pecho como un violonchelo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.89
+},
+"e42f33e9": {
+"text": "Todas esas historias, en todos esos estantes, cerradas por esta noche. También descansan.",
+"heard": "Todas esas historias, en todos esos estantes, cerradas por esta noche, también descansan.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.25
+},
+"7bf83c7d": {
+"text": "Así se pasan los días pesados. No de un empujón. A trocitos, con respiraciones en medio.",
+"heard": "Así se pasan los días pesados, no de un empujón, a trocitos, con respiraciones en medio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.23
+},
+"1148647a": {
+"text": "Si hoy levantarte te parece demasiado, quédate donde estás. Podemos hacerlo en la cama.",
+"heard": "Si hoy levantarte te parece demasiado, quédate donde estás, podemos hacerlo en la cama.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.81
+},
+"04c86e70": {
+"text": "Quizá es una cara. Quizá es una risa, o un jersey, o la manera en que decía tu nombre.",
+"heard": "Quizá es una cara, quizá es una risa, o un jersey, o la manera en que decía tu nombre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.5
+},
+"c5dd9eaa": {
+"text": "Un consejo. No necesitas una excusa larga. Eso no me viene bien es una frase completa.",
+"heard": "Un consejo, no necesitas una excusa larga, eso no me viene bien, es una frase completa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.18
+},
+"62d9a4dd": {
+"text": "Decide dónde vas a estar. Decide qué estará cerrado, o apagado, o en otra habitación.",
+"heard": "Decide dónde vas a estar, decide qué estará cerrado o apagado o en otra habitación.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.99
+},
+"d3d40017": {
+"text": "Todavía no le has contestado a nadie. Esta parte de la mañana sigue siendo solo tuya.",
+"heard": "Todavía no le has contestado a nadie.  Esta parte de la mañana sigue siendo solo tuya.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.47
 }
 }

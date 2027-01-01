@@ -306,5 +306,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.09
+},
+"2fbe2d00": {
+"text": "Derrière certaines de ces fenêtres, quelqu'un est assis exactement comme ça. Le même silence. Le même mal.",
+"heard": "Derrière certaines de ces fenêtres,  quelqu'un est assis exactement comme ça.  Le même silence.  Le même mal.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.15
+},
+"39434700": {
+"text": "Comment as-tu fait ? Avec quoi ? De l'entêtement ? De la patience ? As-tu demandé de l'aide à quelqu'un ?",
+"heard": "Comment as-tu fait ?  Avec quoi ?  De l'entêtement ?  De la patience ?  As-tu demandé de l'aide à quelqu'un ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.15
+},
+"d094a1a4": {
+"text": "Le courage grandit après qu'on s'en est servi, pas avant. Alors on ne peut jamais attendre le bon moment.",
+"heard": "Le courage grandit après qu'on s'en ait servi, pas avant, alors on ne peut jamais attendre le bon moment.",
+"wrong": 0.024,
+"seed": 1,
+"sec": 10.25
 }
 }

@@ -145,5 +145,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.81
+},
+"2de80f45": {
+"text": "Stell dir vor, du bist auf einer langen, offenen Straße, am frühen Abend. Neben deiner gibt es andere Straßen, die woandershin führen.",
+"heard": "Stell dir vor, du bist auf einer langen, offenen Straße am frühen Abend.  Neben deiner gibt es andere Straßen, die woanders hinführen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.13
+},
+"b5c850f9": {
+"text": "Vielleicht ist es seine Schwester. Oder ein alter Freund. Sie sind hundert Kilometer voneinander entfernt, und sagen sich gute Nacht.",
+"heard": "Vielleicht ist es seine Schwester oder ein alter Freund.  Sie sind hundert Kilometer voneinander entfernt und sagen sich gute Nacht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.42
 }
 }

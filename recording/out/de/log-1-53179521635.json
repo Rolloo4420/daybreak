@@ -481,5 +481,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.73
+},
+"bedcca44": {
+"text": "Sorgen fühlen sich oft dringend an. Sie sagen, denk jetzt an mich, sonst passiert etwas Schlimmes.",
+"heard": "Sorgen fühlen sich oft dringend an.  Sie sagen, denk jetzt an mich, sonst passiert etwas Schlimmes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.12
+},
+"83b34dde": {
+"text": "Lass es einen Moment vor dir stehen. Wie groß ist es? So groß wie eine Tür? So groß wie ein Berg?",
+"heard": "Lass es einen Moment vor dir stehen.  Wie groß ist es?  So groß wie eine Tür, so groß wie ein Berg.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.16
+},
+"418af9e4": {
+"text": "Und noch einer. Er darf winzig sein. Etwas aus diesem Monat, das ein bisschen Mut gebraucht hat.",
+"heard": "Und noch einer, er darf winzig sein, etwas aus diesem Monat, das ein bisschen Mut gebraucht hat.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.19
+},
+"474b5463": {
+"text": "Spür deine Finger danach. Wärmer vielleicht. Schwerer. So fühlt sich Loslassen an. Merk es dir.",
+"heard": "Spür deine Finger danach, wärmer vielleicht, schwerer, so fühlt sich Loslassen an, merk es dir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.21
+},
+"3533f56a": {
+"text": "Es schimpft nicht mit dir. Es sagt nicht, du hättest sollen. Es schaut dich nur an, ganz warm.",
+"heard": "Es schimpft nicht mit dir.  Es sagt nicht, du hättest sollen.  Es schaut dich nur an, ganz warm.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.69
 }
 }

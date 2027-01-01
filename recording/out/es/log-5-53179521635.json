@@ -747,5 +747,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.76
+},
+"777cbae6": {
+"text": "Te doy la bienvenida a esta meditación guiada para darte consuelo.",
+"heard": "Te doy la bienvenida a esta meditación guiada para darte consuelo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.07
+},
+"ca37192b": {
+"text": "Ahora te da una carta. Es corta. Está escrita con tu propia letra.",
+"heard": "Ahora te da una carta, es corta, está escrita con tu propia letra.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.79
+},
+"278425a6": {
+"text": "Si hablaras ahora mismo, ¿qué dirías? Escúchalo, solo por dentro.",
+"heard": "Si hablaras ahora mismo, ¿qué dirías?  Escúchalo, solo por dentro.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.98
+},
+"9f4c1ce3": {
+"text": "Quédate aquí un minuto más. En este sillón, el día no te alcanza.",
+"heard": "Quédate aquí un minuto más, en este sillón el día no te alcanza.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.45
+},
+"ff02ea6b": {
+"text": "Puede ser más tranquilo de lo que pensabas. Puede ser más grande.",
+"heard": "Puedes ser más tranquilo de lo que pensabas, puedes ser más grande.",
+"wrong": 0.038,
+"seed": 1,
+"sec": 4.41
+},
+"883643d5": {
+"text": "¿Qué es lo más lejano que ves? ¿Un tejado? ¿Un árbol? ¿Una nube?",
+"heard": "¿Qué es lo más lejano que ves? ¿Un tejado? ¿Un árbol? ¿Una nube?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.79
+},
+"fa7bc12a": {
+"text": "El tarareo alarga la salida del aire, sin que tengas que contar.",
+"heard": "El tarareo alarga la salida del aire sin que tengas que contar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.98
+},
+"a26ac875": {
+"text": "Cierra los dedos, con suavidad, como si hubieras atrapado algo.",
+"heard": "Cierra los dedos con suavidad como si hubieras atrapado algo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.05
 }
 }

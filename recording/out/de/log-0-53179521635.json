@@ -278,5 +278,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.42
+},
+"71e6df22": {
+"text": "Hier lebt ein altes Paar. Sie fegt. Er legt Holz nach. Sie schauen auf, und lächeln, als hätten sie dich erwartet.",
+"heard": "Hier lebt ein altes Paar, sie fegt, er legt Holz nach,  sie schauen auf und lächeln, als hätten sie dich erwartet.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.73
+},
+"e605d630": {
+"text": "Unten legt die Besitzerin noch ein Holzscheit in den Ofen. Du hörst die kleine Eisentür quietschen, und zuklappen.",
+"heard": "Unten legt die Besitzerin noch ein Holzscheit in den Ofen.  Du hörst die kleine Eisentür quietschen und zuklappen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.57
+},
+"82c22c4d": {
+"text": "Ein Tipp. Wenn du mittendrin aufhörst, schreib dir auf, wo du weitermachst. Das hilft deinem Kopf beim Loslassen.",
+"heard": "Ein Tipp, wenn du mittendrin aufhörst, schreib dir auf, wo du weitermachst.  Das hilft deinem Kopf beim Loslassen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.43
 }
 }

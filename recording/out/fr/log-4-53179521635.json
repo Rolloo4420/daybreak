@@ -82,5 +82,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 17.51
+},
+"107512c8": {
+"text": "L'astronome te montre des choses, d'une voix endormie. Ça, c'est le Chasseur. Ça, c'est le Cygne. Celle-là n'a pas de nom. Tu peux la prendre.",
+"heard": "L'astronome te montre des choses d'une voix endormie.  Ça, c'est le chasseur.  Ça, c'est le signe.  Celle-là n'a pas de nom.  Tu peux la prendre.",
+"wrong": 0.019,
+"seed": 1,
+"sec": 15.57
+},
+"e666ff95": {
+"text": "La plupart des matins commencent par une liste de choses à faire. Commençons autrement. Comment aimerais-tu être, pendant que tu les fais ?",
+"heard": "La plupart des matins commencent par une liste de choses à faire.  Commençons autrement.  Comment aimerais-tu être pendant que tu l'es fait ?",
+"wrong": 0.009,
+"seed": 1,
+"sec": 11.38
 }
 }

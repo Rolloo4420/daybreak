@@ -551,5 +551,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.03
+},
+"ab23da70": {
+"text": "Ves los mejores momentos de los demás, y todo lo que hay detrás de los tuyos.",
+"heard": "Ves los mejores momentos de los demás y todo lo que hay detrás de los tuyos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.5
+},
+"3b54407e": {
+"text": "¿Qué es lo único que quieres decir? Si solo tuvieras una frase, ¿cuál sería?",
+"heard": "¿Qué es lo único que quieres decir?  Si solo tuvieras una frase, ¿cuál sería?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.05
+},
+"9f15cd6a": {
+"text": "Y entonces la ves, entre los árboles. Una luz. Baja, y amarilla, y cuadrada.",
+"heard": "Y entonces la ves, entre los árboles, una luz baja y amarilla y cuadrada.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.07
+},
+"e245e8ee": {
+"text": "Diez metros. Hay mucho silencio. Lo único que oyes es tu propia respiración.",
+"heard": "10 metros, hay mucho silencio, lo único que oyes es tu propia respiración.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.96
+},
+"98535ecf": {
+"text": "Y vuelve despacio. Aquí también hay alguien que necesita cuidados. Eres tú.",
+"heard": "Y vuelve despacio, aquí también hay alguien que necesita cuidados, eres tú.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.1
+},
+"3cd1e32d": {
+"text": "Te doy la bienvenida a esta meditación guiada para dejar atrás un mal día.",
+"heard": "Te doy la bienvenida a esta meditación guiada para dejar atrás un mal día.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.5
+},
+"aa8669ca": {
+"text": "Te doy la bienvenida a esta meditación guiada para ver lo bueno que haces.",
+"heard": "Te doy la bienvenida a esta meditación guiada para ver lo bueno que haces.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.27
 }
 }

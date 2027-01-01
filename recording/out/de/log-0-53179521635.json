@@ -166,5 +166,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.32
+},
+"8298c559": {
+"text": "Wenn jemand verletzt wurde, darf dir das nahegehen, und du darfst trotzdem freundlich zu dir sein. Du musst dich nicht entscheiden.",
+"heard": "Wenn jemand verletzt wurde, darf dir das nahe gehen und du darfst trotzdem freundlich zu dir sein.  Du musst dich nicht entscheiden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.42
+},
+"ee3f0dc6": {
+"text": "Stell dir vor, du treibst auf dem Meer. Hier oben ist es unruhig. Benachrichtigungen, Stimmen, kleine Wellen aus allen Richtungen.",
+"heard": "Stell dir vor, du treibst auf dem Meer.  Hier oben ist es unruhig.  Benachrichtigungen, Stimmen, kleine Wellen aus allen Richtungen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.77
 }
 }

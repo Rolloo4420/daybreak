@@ -159,5 +159,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.78
+},
+"1f036546": {
+"text": "Il te regarde un moment, comme s'il réfléchissait. Puis il grimpe, tourne en rond, deux fois, et s'allonge contre tes jambes.",
+"heard": "Il te regarde un moment comme s'il réfléchissait, puis grimpe, tourne en rond deux fois et s'allonge contre tes jambes.",
+"wrong": 0.021,
+"seed": 3,
+"sec": 13.41
+},
+"d271fdbc": {
+"text": "Dis-toi la vérité sur cette tâche. C'est ennuyeux. Ou, c'est difficile. Ou, j'ai peur de mal faire. Ce qui est vrai pour toi.",
+"heard": "Dis-toi la vérité sur cette tâche.  C'est ennuyeux, ou c'est difficile, ou j'ai peur de mal faire, ce qui est vrai pour toi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.71
+},
+"0dbf766b": {
+"text": "Le même souci est peut-être revenu trois ou quatre fois. Dis-lui bonjour. Ah, c'est encore toi. Et pose-le sur une feuille.",
+"heard": "Le même souci est peut-être revenu trois ou quatre fois.  Dis-lui bonjour.  Ah, c'est encore toi.  Et pose-le sur une feuille.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.85
 }
 }

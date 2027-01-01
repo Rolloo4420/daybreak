@@ -243,5 +243,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.9
+},
+"943461bc": {
+"text": "Tu peux y venir quand tu veux. Tu peux aussi repartir, et vivre ta journée, et même rire. Cette place restera là.",
+"heard": "Tu peux y venir quand tu veux.  Tu peux aussi repartir et vivre ta journée et même rire.  Cette place restera là.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.18
+},
+"2a772366": {
+"text": "Y a-t-il eu aujourd'hui quelque chose qui n'était pas mauvais ? Un bon café, ça compte. Un feu vert, ça compte.",
+"heard": "Y a-t-il eu aujourd'hui quelque chose qui n'était pas mauvais ?  Un bon café, ça compte.  Un feu vert, ça compte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.61
+},
+"eb39c504": {
+"text": "Regarde la tienne. Il y a tes propres traces de pas dessus. Retourne-toi, et vois comme elles viennent de loin.",
+"heard": "Regarde la tienne, il y a tes propres traces de pas dessus.  Retourne-toi et vois comme elles viennent de loin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.98
 }
 }

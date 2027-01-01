@@ -334,5 +334,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.84
+},
+"7dfd3a1a": {
+"text": "Ein Tipp. Warte einen Tag, bevor du entscheidest, was es bedeutet. Nach etwas Schlaf sieht vieles anders aus.",
+"heard": "Ein Tipp. Warte einen Tag, bevor du entscheidest, was es bedeutet.  Nach etwas Schlaf sieht vieles anders aus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.44
+},
+"dd7f2af8": {
+"text": "Schau, was passiert. Vielleicht ist da Enttäuschung. Die darf da sein, und du bist trotzdem ein guter Mensch.",
+"heard": "Schau, was passiert. Vielleicht ist da Enttäuschung. Die darf da sein und du bist trotzdem ein guter Mensch.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.54
+},
+"9e27ed4f": {
+"text": "Du siehst immer nur einen kleinen Teil von dem, was Menschen mit sich tragen. Das meiste erwähnen sie nicht.",
+"heard": "Du siehst immer nur einen kleinen Teil von dem, was Menschen mit sich tragen.  Das meiste erwähnen sie nicht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.89
 }
 }

@@ -355,5 +355,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.3
+},
+"1c0d5c50": {
+"text": "Ein Tipp. Zieh dich um, oder wasch dir das Gesicht. Das sagt deinem Körper, dass der Tag weitergezogen ist.",
+"heard": "Ein Tipp, zieh dich um oder wasch dir das Gesicht.  Das sagt deinem Körper, dass der Tag weitergezogen ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.6
+},
+"ac08d169": {
+"text": "Du bist knapp unter der Oberfläche. Oben bewegt sich das letzte Sonnenlicht, in langsamen, goldenen Netzen.",
+"heard": "Du bist knapp unter der Oberfläche, oben bewegt sich das letzte Sonnenlicht in langsamen, goldenen Netzen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.28
 }
 }

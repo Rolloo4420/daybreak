@@ -236,5 +236,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.55
+},
+"b140adae": {
+"text": "Tu n'as pas un problème de concentration. Beaucoup de choses autour de toi ont été conçues pour t'attirer ailleurs.",
+"heard": "Tu n'as pas un problème de concentration.  Beaucoup de choses autour de toi ont été conçues pour t'attirer ailleurs.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.55
+},
+"90e23bb2": {
+"text": "Tu n'y arriveras pas toute la journée, avec les trois. Personne n'y arrive. Mais un mot, c'est facile à retrouver.",
+"heard": "Tu n'y arriveras pas toute la journée.  Avec les trois, personne n'y arrive.  Mais un mot, c'est facile à retrouver.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.27
+},
+"0f703767": {
+"text": "C'est du sang en plus, qui va vers tes muscles. De l'air en plus. De l'attention en plus. C'est ça, se préparer.",
+"heard": "C'est du sang en plus qui va vers tes muscles, de l'air en plus, de l'attention en plus.  C'est ça, se préparer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.52
 }
 }

@@ -614,5 +614,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.28
+},
+"3190ebde": {
+"text": "Et imagine rester seulement cinq minutes. Après cinq minutes, tu peux arrêter.",
+"heard": "Et imagine rester seulement cinq minutes.  Après cinq minutes, tu peux arrêter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.18
+},
+"add05043": {
+"text": "Allonge-toi sur le dos, si c'est confortable, les bras posés le long du corps.",
+"heard": "Allonge-toi sur le dos.  Si c'est confortable, les bras posés le long du corps.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.23
+},
+"278425a6": {
+"text": "Si tu parlais là, maintenant, que dirais-tu ? Entends-le, juste dans ta tête.",
+"heard": "Si tu parlais là maintenant, que dirais-tu ?  Entends-le juste dans ta tête.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.44
+},
+"90e3f581": {
+"text": "Écoutons-en une autre. Et si ça se passe bien ? Pas parfaitement. Juste bien.",
+"heard": "Écoutons-en une autre.  Et si ça se passe bien, pas parfaitement, juste bien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.32
+},
+"4dd714f2": {
+"text": "Laisse tes mains glisser le long de ton visage, et retomber sur tes cuisses.",
+"heard": "Laisse tes mains glisser le long de ton visage et retomber sur tes cuisses.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.96
 }
 }

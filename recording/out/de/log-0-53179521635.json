@@ -544,5 +544,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.02
+},
+"8e5968de": {
+"text": "Leg sie vor dir aus, wie Fotos auf einem Tisch. Schau dir den Menschen auf allen Bildern an.",
+"heard": "Leg sie vor dir aus, wie Fotos auf einem Tisch.  Schau dir den Menschen auf allen Bildern an.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.25
+},
+"c5dcc5bf": {
+"text": "Willkommen zur Einschlafgeschichte von heute Abend, auf einem kleinen Segelboot auf dem Nil.",
+"heard": "Willkommen zur Einschlafgeschichte von heute Abend auf einem kleinen Segelboot auf dem Nil.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.52
+},
+"3cd1e32d": {
+"text": "Willkommen zu dieser geführten Meditation, in der du einen schlechten Tag hinter dir lässt.",
+"heard": "Willkommen zu dieser geführten Meditation, in der du einen schlechten Tag hinter dir lässt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.88
 }
 }

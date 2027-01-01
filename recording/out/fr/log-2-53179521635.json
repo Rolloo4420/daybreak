@@ -243,5 +243,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.76
+},
+"a62e9f53": {
+"text": "En haut, il y a une chambre, la porte ouverte. Le lit est déjà défait. La pluie tapote tout doucement sur le toit.",
+"heard": "En haut, il y a une chambre, la porte ouverte, le lit est déjà défait, la pluie tapote tout doucement sur le toit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.93
+},
+"315c8c89": {
+"text": "Tu penses un peu à la maison. Sans tristesse. Juste ses contours. Une rue. Un arbre. Une lumière restée allumée.",
+"heard": "Tu penses un peu à la maison, sans tristesse, juste ses contours, une rue, un arbre, une lumière restée allumée.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.82
+},
+"d2238098": {
+"text": "Quelqu'un te dépassera encore demain. À ce moment-là, souhaite-lui bonne route, et regarde à nouveau la tienne.",
+"heard": "Quelqu'un te dépassera encore demain.  À ce moment-là, souhaite-lui bonne route  et regarde à nouveau la tienne.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.11
 }
 }

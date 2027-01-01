@@ -1,0 +1,23 @@
+{
+"07ad9890": {
+"text": "Caminas por un pasillo largo y curvo. El suelo es blando, y está apenas tibio. Sientes el motor bajo los pies. Un zumbido grave y lento, como un gato enorme dormido.",
+"heard": "Caminas por un pasillo largo y curvo, el suelo es blando y está apenas tibio,  sientes el motor bajo los pies, un zumbido grave y lento, como un gato enorme dormido.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.4
+},
+"748f809e": {
+"text": "En una calle estrecha, en una ciudad antigua, hay una librería con la puerta verde. Ya habías pasado por delante, pero nunca la habías visto abierta tan tarde.",
+"heard": "En una calle estrecha, en una ciudad antigua, hay una librería con la puerta verde.  Ya habías pasado por delante, pero nunca la habías visto abierta tan tarde.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.52
+},
+"69035244": {
+"text": "Un poco más allá está la cocina. Alguien ha dejado una tetera caliente, y un plato con una sola galleta. Hay una nota, que dice, para quien aún no duerma.",
+"heard": "Un poco más allá está la cocina.  Alguien ha dejado una tetera caliente y un plato con una sola galleta.  Hay una nota que dice, para quien aún no duerma.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.09
+}
+}

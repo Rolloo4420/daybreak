@@ -327,5 +327,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.06
+},
+"a4910a20": {
+"text": "Pon la mano en la puerta. Cuando abras los ojos, la cruzarás, y al otro lado solo estará eso.",
+"heard": "Pon la mano en la puerta, cuando abras los ojos, la cruzarás y al otro lado solo estará eso.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.16
+},
+"2fbe2d00": {
+"text": "Detrás de algunas de esas ventanas hay alguien justo así. El mismo silencio. El mismo dolor.",
+"heard": "Detrás de algunas de esas ventanas hay alguien justo así, el mismo silencio, el mismo dolor.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.08
+},
+"c8998633": {
+"text": "Un consejo. Escribe tus tres palabras donde las veas. En una nota, o en el dorso de la mano.",
+"heard": "Un consejo, escribe tus tres palabras donde las veas, en una nota o en el dorso de la mano.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.5
+},
+"99e3b910": {
+"text": "Toma una de tus manos con la otra. Solo sostenla, como si fuera de alguien a quien quieres.",
+"heard": "Toma una de tus manos con la otra, solo sóstenla, como si fuera de alguien a quien quieres.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.5
+},
+"2e4fbd19": {
+"text": "Deja que duela un minuto. Todavía no hace falta ver el lado bueno. ¿Dónde está el moratón?",
+"heard": "Deja que duela un minuto, todavía no hace falta ver el lado bueno.  ¿Dónde está el moratón?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.51
+},
+"a3339026": {
+"text": "Se acerca algo, y tu mente no para de adelantarse. Primero vamos a traerla de vuelta aquí.",
+"heard": "Se acerca algo y tu mente no para de adelantarse.  Primero vamos a traerla de vuelta aquí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.81
 }
 }

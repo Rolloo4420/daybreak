@@ -89,5 +89,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.64
+},
+"0c6da3ad": {
+"text": "Si les nuits restent aussi longues, dis-le à quelqu'un. Un ami, un médecin, une ligne d'écoute. Il y a des gens qui ont envie de décrocher.",
+"heard": "Si les nuits restent aussi longues,  dis-le à quelqu'un,  un ami, un médecin,  une ligne d'écoute.  Il y a des gens qui ont envie de décrocher.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.34
+},
+"c1f10498": {
+"text": "Puis elle déplace le télescope, juste un peu, vers un coin où il n'y a rien du tout. Attends, dit-elle. Laisse un peu de temps à tes yeux.",
+"heard": "Puis elle déplace le télescope, juste un peu, vers un coin où il n'y a rien du tout.  Attends, dit-elle.  Laisse un peu de temps à tes yeux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.89
 }
 }

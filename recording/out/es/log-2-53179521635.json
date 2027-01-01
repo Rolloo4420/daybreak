@@ -425,5 +425,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.06
+},
+"e72a2781": {
+"text": "Hay alguien ahí, y te pide algo. Te importa esa persona. Y hoy no lo tienes para dar.",
+"heard": "Hay alguien ahí y te pide algo, te importa esa persona y hoy no lo tienes para dar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.63
+},
+"78818606": {
+"text": "Deja que los ojos se posen ahí, y descansen. Llevan todo el día trabajando de cerca.",
+"heard": "Deja que los ojos se posen ahí y descansen, llevan todo el día trabajando de cerca.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.49
+},
+"bedcca44": {
+"text": "La preocupación suele parecer urgente. Dice, piensa en mí ahora, o pasará algo malo.",
+"heard": "La preocupación suele parecer urgente. Dice, piensa en mí ahora o pasará algo malo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.77
+},
+"0be15f8a": {
+"text": "Toma aire profundo una vez. Y suéltalo, como una puerta que se cierra con suavidad.",
+"heard": "Toma aire profundo una vez y suéltalo como una puerta que se cierra con suavidad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.34
+},
+"8886bb5f": {
+"text": "Hay cojines a los dos lados, rojos y descoloridos. Eliges un sitio, y te recuestas.",
+"heard": "Hay cojines a los dos lados, rojos y descoloridos.  Eliges un sitio y te recuestas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.96
 }
 }

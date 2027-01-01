@@ -432,5 +432,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.47
+},
+"6d41358d": {
+"text": "Un no es la respuesta a una pregunta, un día concreto. No es una respuesta sobre ti.",
+"heard": "Uno es la respuesta a una pregunta, un día concreto, no es una respuesta sobre ti.",
+"wrong": 0.015,
+"seed": 1,
+"sec": 5.45
+},
+"a8f22a1f": {
+"text": "Llega a los hombros. Al cuello. A la cara. Siéntela en los párpados, suave y dorada.",
+"heard": "Llega a los hombros, al cuello, a la cara, siéntela en los párpados, suave y dorada.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.61
+},
+"e09bb500": {
+"text": "Un consejo. Empieza por algo pequeño. Lo grande puede esperar a que tengas práctica.",
+"heard": "Un consejo, empieza por algo pequeño, lo grande puede esperar a que tengas práctica.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.69
+},
+"4b7df20f": {
+"text": "Ya está. Tu cuerpo estaba haciendo guardia. Lo ha hecho bien. Ahora puede sentarse.",
+"heard": "Ya está, tu cuerpo estaba haciendo guardia, lo ha hecho bien, ahora puede sentarse.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 5.15
+},
+"c997c0a3": {
+"text": "Te atreviste a mostrarte. Mucha gente no lo hace nunca. Duele porque lo intentaste.",
+"heard": "Te atreviste a mostrarte. Mucha gente no lo hace nunca. Duele porque lo intentaste.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.47
+},
+"0a3b7cd8": {
+"text": "Siente que tus manos están calientes. Siente que alguien te abraza, y que eres tú.",
+"heard": "Siente que tus manos están calientes, siente que alguien te abraza y que eres tú.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.01
+},
+"53c1cfb9": {
+"text": "Ahora vigilarán las estrellas. Se les da bien. Llevan muchísimo tiempo haciéndolo.",
+"heard": "Ahora vigilarán las estrellas, se les da bien, llevan muchísimo tiempo haciéndolo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.21
+},
+"c69bf4d2": {
+"text": "Ahora está en tu pecho. Deja que la respiración se abra ahí. Inspira, bien amplio.",
+"heard": "Ahora está en tu pecho, deja que la respiración se abra ahí, inspira bien amplio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.59
 }
 }

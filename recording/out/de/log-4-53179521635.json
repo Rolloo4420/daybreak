@@ -75,5 +75,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.86
+},
+"0a606409": {
+"text": "Im Umkreis von hundert Kilometern gibt es keine Stadt. Keine Autos. Keine Handys. Die Stille ist so groß, dass du deine eigenen Wimpern hören kannst.",
+"heard": "Im Umkreis von 100 Kilometern gibt es keine Stadt, keine Autos, keine Handys.  Die Stille ist so groß, dass du deine eigenen Wimpern hören kannst.",
+"wrong": 0.058,
+"seed": 1,
+"sec": 13.65
+},
+"046d6ff2": {
+"text": "Such dir etwas Kleines zum Anschauen. Eine Tasse. Ein Blatt. Einen Fleck an der Wand. Etwas, das sich nicht bewegt, und auf dem keine Wörter stehen.",
+"heard": "Such dir etwas Kleines zum Anschauen, eine Tasse, ein Blatt, einen Fleck an der Wand,  etwas, das sich nicht bewegt und auf dem keine Wörter stehen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.91
 }
 }

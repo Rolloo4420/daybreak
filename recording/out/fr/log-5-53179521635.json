@@ -397,5 +397,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.28
+},
+"8cd7f176": {
+"text": "Tu t'y glisses, et tu remontes les genoux. La pluie coule sur la vitre, juste à côté de ta joue.",
+"heard": "Tu t'y glisses et tu remontes les genoux.  La pluie coule sur la vitre juste à côté de ta joue.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.63
+},
+"3bc915ed": {
+"text": "Un petit conseil. Serre à peu près à la moitié de ta force. Et saute les endroits qui font mal.",
+"heard": "Un petit conseil, serre à peu près à la moitié de ta force et saute les endroits qui font mal.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.59
+},
+"ccc5b127": {
+"text": "Ce qui reste est encore lourd, je sais. Mais cette partie est à toi, et tu peux t'asseoir avec.",
+"heard": "Ce qui reste est encore lourd, je sais, mais cette partie est à toi, et tu peux t'asseoir avec.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.89
 }
 }

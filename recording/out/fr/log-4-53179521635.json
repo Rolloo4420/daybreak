@@ -425,5 +425,12 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.99
+},
+"fdce68d4": {
+"text": "Tu portes quelque chose sur toi depuis une heure. Secouons ça, comme un chien secoue la pluie.",
+"heard": "Porte quelque chose sur toi depuis une heure.  Secouons ça, comme un chien secoue la pluie.",
+"wrong": 0.04,
+"seed": 1,
+"sec": 9.09
 }
 }

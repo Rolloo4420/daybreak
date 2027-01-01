@@ -180,5 +180,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.02
+},
+"3bfe78b6": {
+"text": "Laisse ta tête s'enfoncer dans l'oreiller. Laisse tes jambes s'allonger. Ce soir, on voyage très loin, et très lentement.",
+"heard": "Laisse ta tête s'enfoncer dans l'oreiller.  Laisse tes jambes s'allonger.  Ce soir, on voyage très loin et très lentement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.78
+},
+"ee3f0dc6": {
+"text": "Imagine que tu flottes sur la mer. Là-haut, ça remue. Des notifications, des voix, des petites vagues dans tous les sens.",
+"heard": "Imagine que tu flottes sur la mer.  Là-haut, ça remue.  Des notifications, des voix, des petites vagues dans tous les sens.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.84
 }
 }

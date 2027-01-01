@@ -355,5 +355,33 @@
 "wrong": 0.084,
 "seed": 1,
 "sec": 9.97
+},
+"04c86e70": {
+"text": "Vielleicht ist es ein Gesicht. Vielleicht ein Lachen, oder ein Pullover, oder die Art, wie dein Name klang.",
+"heard": "Vielleicht ist es ein Gesicht, vielleicht ein Lachen oder ein Pullover oder die Art, wie dein Name klang.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.91
+},
+"9addc985": {
+"text": "Da ist ein kleines Arbeitszimmer, voller Pläne. Nächste Woche. Nächstes Jahr. Der Bildschirm leuchtet noch.",
+"heard": "Da ist ein kleines Arbeitszimmer, voller Pläne.  Nächste Woche.  Nächstes Jahr.  Der Bildschirm leuchtet noch.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.93
+},
+"25ef1299": {
+"text": "Mach es dir gemütlich, und pack deine Füße warm ein. Lass deinen Atem langsam werden, und klein, und warm.",
+"heard": "Mach es dir gemütlich und pack deine Füße warm ein.  Lass deinen Atem langsam werden und klein und warm.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.56
+},
+"b5a4a61b": {
+"text": "Denk jetzt an die Arbeit, zu der du zurückwillst. Wenn der Sog kommt, und er kommt, was sagst du ihm dann?",
+"heard": "Denk jetzt an die Arbeit, zu der du zurück willst.  Wenn der Sog kommt und er kommt, was sagst du ihm dann?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.64
 }
 }

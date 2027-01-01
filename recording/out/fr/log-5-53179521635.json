@@ -320,5 +320,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.57
+},
+"7b241fb2": {
+"text": "Dans un instant, on va poser tes pensées dessus. Pas pour les jeter. Juste pour les voir depuis la rive.",
+"heard": "Dans un instant, on va poser tes pensées dessus, pas pour les jeter, juste pour les voir depuis la rive.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.8
+},
+"9e7e5fb7": {
+"text": "Ce soir, il y a une lampe dans la vitrine. Tu pousses la porte, et une clochette tinte. Une seule fois.",
+"heard": "Ce soir, il y a une lampe dans la vitrine.  Tu pousses la porte et une clochette teinte une seule fois.",
+"wrong": 0.013,
+"seed": 1,
+"sec": 10.62
+},
+"386d42d4": {
+"text": "Imagine un jardin autour de toi. C'est ton jardin. Ton temps pousse ici, et ton énergie, et ton repos.",
+"heard": "Imagine un jardin autour de toi.  C'est ton jardin.  Ton temps pousse ici, et ton énergie, et ton repos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.57
 }
 }

@@ -138,5 +138,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.57
+},
+"f4520ca9": {
+"text": "Der ganze Himmel ist jetzt hell. Und alles, was im Dunkeln seltsam aussah, ist nur ein Strand. Nur Steine, und Wasser, und ein neuer Tag.",
+"heard": "Der ganze Himmel ist jetzt hell und alles, was im Dunkeln seltsam aussah, ist nur ein Strand, nur Steine und Wasser und ein neuer Tag.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.16
+},
+"0c6da3ad": {
+"text": "Wenn die Nächte so lang bleiben, sag es jemandem. Einer Freundin, einem Arzt, einem Sorgentelefon. Es gibt Menschen, die gern abheben.",
+"heard": "Wenn die Nächte so lang bleiben, sag es jemandem, einer Freundin, einem Arzt, einem Sorgentelefon.  Es gibt Menschen, die gern abheben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.49
 }
 }

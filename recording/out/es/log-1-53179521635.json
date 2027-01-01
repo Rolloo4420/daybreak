@@ -607,5 +607,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.85
+},
+"4f7906e7": {
+"text": "Gira una rueda. Y despacio, con un rumor grave y suave, el techo se abre.",
+"heard": "Gira una rueda y despacio, con un rumor grave y suave, el techo se abre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.96
+},
+"b96af710": {
+"text": "Ahora los brazos. Dobla los codos, y tensa todo hasta el hombro. Aguanta.",
+"heard": "Ahora los brazos, dobla los codos y tensa todo hasta el hombro. ¡Aguanta!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.03
+},
+"40fdf974": {
+"text": "Estás haciendo algo difícil, y aun así con ternura. Eso me parece mucho.",
+"heard": "Estás haciendo algo difícil y aún así con ternura. Eso me parece mucho.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.02
+},
+"80e2f795": {
+"text": "No tienes que llevar el timón. No tienes que saber dónde está la orilla.",
+"heard": "No tienes que llevar el timón, no tienes que saber dónde está la orilla.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.3
 }
 }

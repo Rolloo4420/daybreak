@@ -649,5 +649,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.81
+},
+"6b3a8dc5": {
+"text": "Pon el teléfono cerca, donde notes que está ahí. Y luego déjalo en paz.",
+"heard": "Pon el teléfono cerca, donde notes que está ahí y luego déjalo en paz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.89
+},
+"a28da84e": {
+"text": "Deja ahora que esa primera puerta se cierre. Quizá hasta oigas el clic.",
+"heard": "Deja ahora que esa primera puerta se cierre, quizá hasta oigas el clic.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 4.19
+},
+"34822c47": {
+"text": "Nadie te pregunta de dónde vienes. Nadie te pregunta a qué te dedicas.",
+"heard": "Nadie te pregunta de dónde vienes, nadie te pregunta a qué te dedicas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.46
+},
+"772966a0": {
+"text": "Tu respiración ha empezado a seguir al motor. Inspira, con el zumbido.",
+"heard": "Tu respiración ha empezado a seguir al motor, inspira con el zumbi.",
+"wrong": 0.036,
+"seed": 1,
+"sec": 4.18
+},
+"bc8902b5": {
+"text": "Te doy la bienvenida a esta meditación guiada sobre las distracciones.",
+"heard": "Te doy la bienvenida a esta meditación guiada sobre las distracciones.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.08
+},
+"eee7b603": {
+"text": "Dentro de un ratito, quizá te levantes. Quizá no. Las dos cosas valen.",
+"heard": "Dentro de un ratito quizá te levantes, quizá no, las dos cosas valen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.14
+},
+"3c25cb12": {
+"text": "Quédate aquí todo el tiempo que quieras. La caja seguirá en su sitio.",
+"heard": "Quédate aquí todo el tiempo que quieras.  La caja seguirá en su sitio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.31
 }
 }

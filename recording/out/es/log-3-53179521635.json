@@ -12,5 +12,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.28
+},
+"3a2d725a": {
+"text": "Ahora, ¿qué ayudaría un cinco por ciento? Un vaso de agua. Una ventana abierta. Diez minutos en la cama. Mandar un mensaje que diga, lo estoy pasando mal.",
+"heard": "Ahora, ¿qué ayudaría un 5%?  ¿Un vaso de agua?  ¿Una ventana abierta?  ¿Diez minutos en la cama?  ¿Mandar un mensaje que diga  lo estoy pasando mal?",
+"wrong": 0.076,
+"seed": 1,
+"sec": 10.06
+},
+"3a18b3ba": {
+"text": "De noche todo parece más grande. A esta hora, cada preocupación tiene una sombra larga. Por la mañana, casi todas habrán vuelto a su tamaño de siempre.",
+"heard": "De noche todo parece más grande.  A esta hora cada preocupación tiene una sombra larga.  Por la mañana casi todas habrán vuelto a su tamaño de siempre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.6
+},
+"3cbb88c7": {
+"text": "Casi siempre, eso no es cierto. La mayoría de las preocupaciones pueden esperar a mañana, y tener el mismo tamaño. Muchas veces, son más pequeñas.",
+"heard": "Casi siempre, eso no es cierto.  La mayoría de las preocupaciones pueden esperar a mañana  y tener el mismo tamaño.  Muchas veces son más pequeñas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.95
 }
 }

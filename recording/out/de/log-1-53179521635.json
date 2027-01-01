@@ -663,5 +663,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.41
+},
+"59d41f2f": {
+"text": "Du darfst Menschen vermissen. Du darfst dir wünschen, dass dieser Abend anders wäre.",
+"heard": "Du darfst Menschen vermissen.  Du darfst dir wünschen, dass dieser Abend anders wäre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.85
+},
+"a354fd96": {
+"text": "Du musst es nicht ganz glauben. Probier es nur an, wie eine Jacke. Ich bin gespannt.",
+"heard": "Du musst es nicht ganz glauben.  Probier es nur an wie eine Jacke.  Ich bin gespannt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.28
+},
+"5b44f605": {
+"text": "Leg die Hände hinter den Rücken, oder an die Hüften, und öffne die Brust. Atme ein.",
+"heard": "Leg die Hände hinter den Rücken oder an die Hüften und öffne die Brust.  Atme ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.85
+},
+"a2afdbc4": {
+"text": "Du kannst damit aufhören, wann immer du willst. Aber du musst es nicht schnell tun.",
+"heard": "Du kannst damit aufhören, wann immer du willst, aber du musst es nicht schnell tun.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.52
+},
+"07e39ad6": {
+"text": "Ein Gedanke kann sich anfühlen wie eine Tatsache. Er ist trotzdem nur ein Gedanke.",
+"heard": "Ein Gedanke kann sich anfühlen wie eine Tatsache.  Er ist trotzdem nur ein Gedanke.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.15
 }
 }

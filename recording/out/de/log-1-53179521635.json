@@ -187,5 +187,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.95
+},
+"56c9fcf9": {
+"text": "Fangen wir unten an. Sag deinen Füßen Gute Nacht. All die Schritte, auf harten Böden, in Schuhen, die nicht ganz gepasst haben.",
+"heard": "Fangen wir unten an, sag deinen Füßen gute Nacht,  all die Schritte auf harten Böden, in Schuhen, die nicht ganz gepasst haben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.27
+},
+"782ea95e": {
+"text": "Ein Teil von dir steckt wahrscheinlich noch in dem, was du zuletzt gemacht hast. Das ist normal. Aufmerksamkeit reist langsam.",
+"heard": "Ein Teil von dir steckt wahrscheinlich noch in dem, was du zuletzt gemacht hast.  Das ist normal. Aufmerksamkeit reist langsam.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.35
+},
+"cb526802": {
+"text": "Ein Tipp. Ein Drang ist wie eine Welle. Er steigt, er erreicht den höchsten Punkt, und er geht, auch wenn du gar nichts tust.",
+"heard": "Ein Tipp, ein Drang ist wie eine Welle, er steigt, er erreicht den höchsten Punkt und er geht, auch wenn du gar nichts tust.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.75
 }
 }

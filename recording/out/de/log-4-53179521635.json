@@ -327,5 +327,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.35
+},
+"62cf5057": {
+"text": "Stell dir vor, du könntest durch die Wände sehen, über die ganze Stadt. All die kleinen beleuchteten Fenster.",
+"heard": "Stell dir vor, du könntest durch die Wände sehen über die ganze Stadt,  all die kleinen beleuchteten Fenster.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.33
+},
+"d9fc787a": {
+"text": "Erzähl mir, was passiert ist. In deinem Kopf, in drei Sätzen, als würdest du mit einer Freundin telefonieren.",
+"heard": "Erzähl mir, was passiert ist.  In deinem Kopf, in drei Sätzen, als würdest du mit einer Freundin telefonieren.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.64
+},
+"9cc7075f": {
+"text": "Such dir deine Sorgenzeit aus. Morgen nach dem Mittagessen vielleicht. Sag es der Kiste. Wir sehen uns dann.",
+"heard": "Such dir deine Sorgenzeit aus.  Morgen nach dem Mittagessen vielleicht,  sag es der Kiste.  Wir sehen uns dann.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.3
+},
+"c12dd753": {
+"text": "Denk jetzt an einen Tag, von dem du sicher warst, dass du ihn nicht überstehst. Und du hast ihn überstanden.",
+"heard": "Denk jetzt an einen Tag, von dem du sicher warst, dass du ihn nicht überstehst und du hast ihn überstanden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.31
 }
 }

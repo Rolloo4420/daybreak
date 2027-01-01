@@ -348,5 +348,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.43
+},
+"79f1c4fd": {
+"text": "Un petit conseil. Ne pense pas encore à toute la journée. Pense seulement aux dix prochaines minutes.",
+"heard": "Un petit conseil, ne pense pas encore à toute la journée, pense seulement aux dix prochaines minutes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.41
+},
+"25e67cb9": {
+"text": "Regarde maintenant ce qui t'attend. Est-ce vraiment plus dur que tout ce qu'il y a sur cette table ?",
+"heard": "Regarde maintenant ce qui t'attend.  Est-ce vraiment plus dur que tout ce qu'il y a sur cette table ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.35
+},
+"78976d1e": {
+"text": "Et encore plus près. Ta propre respiration. Tes vêtements quand tu bouges. Peut-être même ton pouls.",
+"heard": "Et encore plus près, ta propre respiration, tes vêtements quand tu bouges, peut-être même ton peau.",
+"wrong": 0.05,
+"seed": 1,
+"sec": 10.48
+},
+"25ef1299": {
+"text": "Installe-toi, et mets tes pieds bien au chaud. Laisse ton souffle devenir lent, et petit, et tiède.",
+"heard": "Installe-toi et mets tes pieds bien au chaud.  Laisse ton souffle devenir lent et petit et tiède.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.12
 }
 }

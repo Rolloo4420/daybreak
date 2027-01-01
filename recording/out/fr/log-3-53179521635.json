@@ -173,5 +173,19 @@
 "wrong": 0.01,
 "seed": 1,
 "sec": 14.48
+},
+"78e551d2": {
+"text": "Imagine maintenant un portail. Pas un mur. Un portail, avec la poignée de ton côté. Tu peux l'ouvrir, et tu peux le fermer.",
+"heard": "Imagine maintenant un portail, pas un mur, un portail avec la poignée de ton côté.  Tu peux l'ouvrir et tu peux le fermer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.18
+},
+"520e590a": {
+"text": "Un oiseau blanc se tient sur une patte dans les roseaux. Une aigrette. Elle te regarde passer. Elle ne s'inquiète de rien.",
+"heard": "L'oiseau blanc se tient sur une patte dans les roseaux, une aigrette.  Elle te regarde passer, elle ne s'inquiète de rien.",
+"wrong": 0.021,
+"seed": 1,
+"sec": 13.03
 }
 }

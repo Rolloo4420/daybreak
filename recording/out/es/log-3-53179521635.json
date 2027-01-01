@@ -68,5 +68,40 @@
 "wrong": 0.038,
 "seed": 1,
 "sec": 8.26
+},
+"1b15c2cc": {
+"text": "Ahora se ven lámparas, en los pueblos. Pequeñas y amarillas. Alguien cocina cebollas. Alguien se ríe. Todo va pasando, con suavidad.",
+"heard": "Ahora se ven lámparas en los pueblos, pequeñas y amarillas.  Alguien cocina cebollas, alguien se ríe.  Todo va pasando con suavidad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.77
+},
+"e9eaa4fa": {
+"text": "Tarde o temprano, una de ellas llamará a la tapa. Cuando lo haga, no hace falta enfadarse. Puedes decir, gracias, ya lo sé. Luego.",
+"heard": "Tarde o temprano, una de ellas llamará a la tapa.  Cuando lo haga, no hace falta enfadarse.  Puedes decir, gracias, ya lo sé, luego.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.4
+},
+"f4520ca9": {
+"text": "Ya todo el cielo está claro. Y todo lo que parecía raro en la oscuridad es solo una playa. Solo piedras, y agua, y un día nuevo.",
+"heard": "Ya todo el cielo está claro y todo lo que parecía raro en la oscuridad es solo una playa, solo piedras y agua y un día nuevo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.13
+},
+"bc6f1ca5": {
+"text": "Es otra galaxia. Esa luz salió hace dos millones y medio de años. Cruzó toda esa oscuridad, y acaba de llegar, aquí, a tu ojo.",
+"heard": "Es otra galaxia, esa luz salió hace dos millones y medio de años,  cruzó toda esa oscuridad y acaba de llegar aquí, a tu ojo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.87
+},
+"819600a8": {
+"text": "Siente ahora los puntos donde tu cuerpo toca la cama, o la silla. Los talones. La parte de atrás de las piernas. La espalda.",
+"heard": "Siente ahora los puntos donde tu cuerpo toca la cama o la silla, los talones, la parte de atrás de las piernas, la espalda.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.89
 }
 }

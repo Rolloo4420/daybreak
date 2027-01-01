@@ -166,5 +166,12 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 14.79
+},
+"b332b423": {
+"text": "Un petit conseil. Quand tout est trop, demande-toi ce qui rendrait les choses cinq pour cent plus faciles. Et ne fais que ça.",
+"heard": "Un petit conseil, quand tout est trop, demande-toi ce qui rendrait les choses 5% plus faciles et ne fais que ça.",
+"wrong": 0.082,
+"seed": 1,
+"sec": 10.07
 }
 }

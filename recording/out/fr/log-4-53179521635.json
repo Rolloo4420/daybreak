@@ -327,5 +327,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.7
+},
+"74e1b8cb": {
+"text": "Et maintenant, y en a-t-il un pour lequel tu pourrais faire quelque chose demain ? Juste un petit pas ?",
+"heard": "Et maintenant, y en a-t-il un pour lequel tu pourrais faire quelque chose demain ?  Juste un petit pas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.2
+},
+"fa91fc9d": {
+"text": "Alors laisse-moi te poser une autre question. Comment voudrais-tu te sentir, vers dix heures ce matin ?",
+"heard": "Alors laisse-moi te poser une autre question.  Comment voudrais-tu te sentir vers 10 heures ce matin?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.68
 }
 }

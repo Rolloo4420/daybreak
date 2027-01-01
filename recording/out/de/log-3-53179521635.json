@@ -334,5 +334,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.16
+},
+"bbb1fd16": {
+"text": "Schau noch einmal hin, als hättest du so etwas noch nie gesehen, und müsstest es später jemandem beschreiben.",
+"heard": "Schau noch einmal hin, als hättest du so etwas noch nie gesehen und müsstest es später jemandem beschreiben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.97
+},
+"9af3e4df": {
+"text": "Wo du auch bist, für irgendjemanden geht gerade die Sonne auf. Leihen wir uns ein bisschen von diesem Licht.",
+"heard": "Wo du auch bist, für irgendjemanden geht gerade die Sonne auf.  Leihen wir uns ein bisschen von diesem Licht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.65
+},
+"bf986012": {
+"text": "Gut. Jetzt hat es einen Namen, also musst du es nicht weiter festhalten. Leg es auf dieser Seite der Tür ab.",
+"heard": "Gut, jetzt hat es einen Namen, also musst du es nicht weiter festhalten.  Leg es auf dieser Seite der Tür ab.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.3
 }
 }

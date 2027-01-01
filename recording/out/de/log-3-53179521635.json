@@ -54,5 +54,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.89
+},
+"4657b314": {
+"text": "Ein Tipp. Such dir morgen eine Zeit fürs Sorgenmachen aus. Zehn Minuten reichen völlig. Wenn eine Sorge zu früh kommt, sag ihr, wann sie wiederkommen soll.",
+"heard": "Ein Tipp. Such dir morgen eine Zeit fürs Sorgenmachen aus.  Zehn Minuten reichen völlig.  Wenn eine Sorge zu früh kommt, sag ihr, wann sie wiederkommen soll.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.32
+},
+"2b1e4225": {
+"text": "Stell dir jetzt einen Ort vor, der nur für diesen Menschen ist. Eine Bank unter einem Baum. Ein Regal, mit einer Lampe darauf. Eine Ecke in einer Küche.",
+"heard": "Stell dir jetzt einen Ort vor, der nur für diesen Menschen ist.  Eine Bank unter einem Baum.  Ein Regal mit einer Lampe darauf.  Eine Ecke in einer Küche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.05
 }
 }

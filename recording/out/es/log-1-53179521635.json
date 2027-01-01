@@ -152,5 +152,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.11
+},
+"32f138cc": {
+"text": "Ahora suaviza la mirada. Deja el objeto en el centro, pero permite que se vea también todo lo que hay alrededor.",
+"heard": "Ahora suaviza la mirada, deja el objeto en el centro, pero permite que se vea también todo lo que hay alrededor.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.47
+},
+"32589d32": {
+"text": "Puede parecer que no cuenta, si viene de ti. Sí cuenta. Eres la única persona que ha estado ahí todo el tiempo.",
+"heard": "Puede parecer que no cuenta, si viene de ti, sí cuenta, eres la única persona que ha estado ahí todo el tiempo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.93
+},
+"d460940f": {
+"text": "Nombra lo que ha quedado suelto, en una frase corta. Aún tengo que llamarla. Aún tengo que revisar los números.",
+"heard": "Nombra lo que ha quedado suelto en una frase corta.  Aún tengo que llamarla.  Aún tengo que revisar los números.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.96
+},
+"59d5564d": {
+"text": "Vuelve al centro. Ahora inspira, y estira los dos brazos hacia arriba, hasta donde sea cómodo. Alárgate bien.",
+"heard": "Vuelve al centro, ahora inspira y estira los dos brazos hacia arriba, hasta donde sea cómodo.  ¡Alárgate bien!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.05
 }
 }

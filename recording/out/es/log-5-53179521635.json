@@ -1447,5 +1447,110 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.61
+},
+"624860a5": {
+"text": "Y ahora, silencio.",
+"heard": "Y ahora, silencio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.81
+},
+"111b831f": {
+"text": "Y abajo, un poco.",
+"heard": "Y abajo, un poco.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.96
+},
+"64b4f7d0": {
+"text": "Deja las piernas.",
+"heard": "Deja las piernas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.49
+},
+"3e91d661": {
+"text": "Y abre los ojos.",
+"heard": "Y abre los ojos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.5
+},
+"4d297752": {
+"text": "Y su cola baja.",
+"heard": "Y su cola baja.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.58
+},
+"e86d22bd": {
+"text": "Cierra la tapa.",
+"heard": "Cierra la tapa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.49
+},
+"f54824a0": {
+"text": "¿Qué ves ahí?",
+"heard": "¿Qué ves ahí?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.27
+},
+"0e193a23": {
+"text": "Y la otra.",
+"heard": "Y la otra.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.25
+},
+"76937b3e": {
+"text": "Y tararea.",
+"heard": "¡Y tararea!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.26
+},
+"7b37ec11": {
+"text": "Silencio.",
+"heard": "¡Silencio!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.17
+},
+"dda31673": {
+"text": "Profundo.",
+"heard": "Profundo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.11
+},
+"cc3a9c2c": {
+"text": "Y abajo.",
+"heard": "Y abajo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.13
+},
+"72f57611": {
+"text": "Oscuro.",
+"heard": "¡Oscuro!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.11
+},
+"3d3807e0": {
+"text": "Lejos.",
+"heard": "Lejos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 0.93
+},
+"20861137": {
+"text": "Tres.",
+"heard": "Tres.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 0.92
 }
 }

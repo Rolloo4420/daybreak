@@ -159,5 +159,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.45
+},
+"53286d79": {
+"text": "Elle est peut-être plus courte que tu ne pensais. C'est peut-être une question. C'est peut-être rien du tout, jusqu'à demain.",
+"heard": "Elle est peut-être plus courte que tu ne pensais.  C'est peut-être une question.  C'est peut-être rien du tout.  Jusqu'à demain.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.01
+},
+"7bf83c7d": {
+"text": "C'est comme ça qu'on traverse les jours lourds. Pas d'un seul coup. Par petits morceaux, avec des respirations entre chaque.",
+"heard": "C'est comme ça qu'on traverse les jours lourds, pas d'un seul coup, par petits morceaux, avec des respirations entre chaque.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.75
 }
 }

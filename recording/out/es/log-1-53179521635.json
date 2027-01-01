@@ -5,5 +5,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.37
+},
+"7d020f12": {
+"text": "La segunda palabra es para los demás. Piensa en a quién verás hoy. En casa, en el trabajo, en la calle. ¿Qué te gustaría que sintieran cuando están cerca de ti?",
+"heard": "La segunda palabra es para los demás.  Piensa en a quién verás hoy.  En casa, en el trabajo, en la calle.  ¿Qué te gustaría que sintieran cuando están cerca de ti?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.93
+},
+"5f906cb0": {
+"text": "Y la mente. Trabaja tanto para ti. Cree que tiene que seguir de guardia. Dile que está todo bien. La puerta está cerrada. Tú también puedes venir a la cama.",
+"heard": "Y la mente, trabaja tanto para ti, cree que tiene que seguir de guardia.  Dile que está todo bien, la puerta está cerrada, tú también puedes venir a la cama.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.49
 }
 }

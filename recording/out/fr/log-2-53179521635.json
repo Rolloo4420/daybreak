@@ -40,5 +40,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 18.8
+},
+"d09011be": {
+"text": "Au milieu de la salle, il y a le télescope. Il est vieux, en laiton, et long comme une barque. Il tourne si facilement que tu pourrais le bouger d'un doigt.",
+"heard": "Au milieu de la salle, il y a le télescope.  Il est vieux, en laiton, et long comme une barque.  Il tourne si facilement que tu pourrais le bouger d'un doigt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.99
+},
+"d84a76bc": {
+"text": "Maintenant, rends la tâche plus petite. Quel est le tout premier geste ? Pas, écrire le rapport. Plutôt, ouvrir le fichier, et taper une mauvaise phrase.",
+"heard": "Maintenant, rends la tâche plus petite.  Quel est le tout premier geste ?  Pas écrire le rapport.  Plutôt, ouvrir le fichier et taper une mauvaise phrase.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 16.65
+},
+"39a40e9a": {
+"text": "En bas de vieilles marches, un bateau t'attend. Une felouque. Elle est peinte en blanc et bleu, et sa voile est enroulée le long d'un grand mât penché.",
+"heard": "Un bas de vieilles marches, un bateau t'attend, une felouque.  Elle est peinte en blanc et bleu, et sa voile est enroulée le long d'un grand mât penché.",
+"wrong": 0.009,
+"seed": 1,
+"sec": 17.83
 }
 }

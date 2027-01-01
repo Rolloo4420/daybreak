@@ -922,5 +922,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.97
+},
+"520a5988": {
+"text": "Il ne reste plus que la lumière rouge, qui bouge au plafond.",
+"heard": "Il ne reste plus que la lumière rouge qui bouge au plafond.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.47
+},
+"d2d6fe5f": {
+"text": "Garde les trois ensemble, le temps d'une longue respiration.",
+"heard": "Garde les trois ensemble, le temps d'une longue respiration.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.26
+},
+"b5045783": {
+"text": "Laisse ton oreille droite descendre vers ton épaule droite.",
+"heard": "Laisse ton oreille droite descendre vers ton épaule droite.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.13
 }
 }

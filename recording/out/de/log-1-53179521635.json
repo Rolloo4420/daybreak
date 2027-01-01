@@ -152,5 +152,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.8
+},
+"1c905e9a": {
+"text": "Ihr schwebt über eine weite, weiße Ebene aus Sand. Ein Rochen hebt ab, schlägt zweimal mit den Flügeln, und lässt sich wieder nieder.",
+"heard": "Ihr schwebt über eine weite weiße Ebene aus Sand.  Ein Rochen hebt ab, schlägt zweimal mit den Flügeln und lässt sich wieder nieder.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.65
+},
+"3cbb88c7": {
+"text": "Meistens stimmt das nicht. Die meisten Sorgen können bis morgen warten, und sind dann genau gleich groß. Oft sind sie sogar kleiner.",
+"heard": "Meistens stimmt das nicht.  Die meisten Sorgen können bis morgen warten und sind dann genau gleich groß.  Oft sind sie sogar kleiner.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.56
+},
+"aa0f2bb6": {
+"text": "Irgendwann merkst du, dass du hineingefallen bist. Du schaust der Sorge nicht mehr zu. Du bist mittendrin, und sie trägt dich fort.",
+"heard": "Irgendwann merkst du, dass du hineingefallen bist.  Du schaust der Sorge nicht mehr zu.  Du bist mittendrin und sie trägt dich fort.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.15
+},
+"3ec1977f": {
+"text": "Wenn dich etwas an die Oberfläche zieht, macht das nichts. Du kennst jetzt den Weg nach unten. Ein langsamer Atemzug, und sinken.",
+"heard": "Wenn dich etwas an die Oberfläche zieht, macht das nichts.  Du kennst jetzt den Weg nach unten, ein langsamer Atemzug und sinken.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.95
+},
+"be9aaa6c": {
+"text": "Wenn wir an uns zweifeln, vergessen wir etwas. Wir vergessen alles, was wir schon geschafft haben. Also holen wir es uns zurück.",
+"heard": "Wenn wir an uns zweifeln, vergessen wir etwas.  Wir vergessen alles, was wir schon geschafft haben.  Also holen wir es uns zurück.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.95
 }
 }

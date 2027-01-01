@@ -530,5 +530,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.31
+},
+"3b46e70f": {
+"text": "Dis cette phrase dans ta tête. Lentement. Plus lentement que ce qui te semble naturel.",
+"heard": "Dis cette phrase dans ta tête, lentement, plus lentement que ce qui te semble naturel.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.31
+},
+"5924c2c1": {
+"text": "Maintenant, fais seulement la première petite chose. Le reste peut attendre son tour.",
+"heard": "Maintenant, fais seulement la première petite chose.  Le reste peut attendre son tour.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.0
 }
 }

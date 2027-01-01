@@ -201,5 +201,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.05
+},
+"1c905e9a": {
+"text": "Pasas sobre una llanura ancha de arena blanca. Una raya se levanta, aletea dos veces, y vuelve a posarse.",
+"heard": "Pasa sobre una llanura ancha de arena blanca, una raya se levanta, aletea dos veces y vuelve a posarse.",
+"wrong": 0.012,
+"seed": 1,
+"sec": 7.2
+},
+"aa0f2bb6": {
+"text": "En algún momento notarás que te has caído dentro. Ya no miras la preocupación. Estás en ella, y te lleva.",
+"heard": "En algún momento notarás que te has caído dentro, ya no miras la preocupación, estás en ella y te lle...",
+"wrong": 0.024,
+"seed": 1,
+"sec": 6.62
+},
+"043ebc14": {
+"text": "En algún punto del camino hay alguien que siente orgullo de que siguieras adelante. Esa persona eres tú.",
+"heard": "En algún punto del camino hay alguien que siente orgullo de que siguieras adelante.  Esa persona eres tú.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.62
 }
 }

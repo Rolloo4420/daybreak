@@ -376,5 +376,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.21
+},
+"9df42dab": {
+"text": "Tu compares toute ta vie à une seule photo de la leur. Tu ne vois pas leurs trois heures du matin.",
+"heard": "Tu compares toute ta vie à une seule photo de la leur.  Tu ne vois pas leurs trois heures du matin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.96
+},
+"59d41f2f": {
+"text": "Tu as le droit que les gens te manquent. Tu as le droit de vouloir une autre soirée que celle-ci.",
+"heard": "Tu as le droit que les gens te manquent.  Tu as le droit de vouloir une autre soirée que celle-ci.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.42
+},
+"2aa704e8": {
+"text": "Allonge-toi sur le dos, si c'est confortable. Imagine qu'il n'y a pas de plafond. Juste le ciel.",
+"heard": "Allonge-toi sur le dos, si c'est confortable.  Imagine qu'il n'y a pas de plafond, juste le ciel.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.28
 }
 }

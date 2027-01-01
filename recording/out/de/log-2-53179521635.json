@@ -194,5 +194,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.59
+},
+"fd3523f2": {
+"text": "Wenn ein Gedanke nicht gehen will, ist das in Ordnung. Lass ihn sich eine Weile im Wasser drehen. Du kannst ihm dabei zusehen.",
+"heard": "Wenn ein Gedanke nicht gehen will, ist das in Ordnung.  Lass ihn sich eine Weile im Wasser drehen.  Du kannst ihm dabei zusehen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.63
+},
+"e31e3cd8": {
+"text": "Schau zurück auf das, was du gerade gemacht hast. Ein Treffen, eine Nachricht, eine Stunde Arbeit. Ist etwas offen geblieben?",
+"heard": "Schau zurück auf das, was du gerade gemacht hast.  Ein Treffen, eine Nachricht, eine Stunde Arbeit.  Ist etwas offen geblieben?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.94
+},
+"682c3f4e": {
+"text": "Stell dir diese kleine Sache als Stein in deiner Tasche vor. Du trägst ihn schon ewig. Er hat ein Loch ins Futter gerieben.",
+"heard": "Stell dir diese kleine Sache als Stein in deiner Tasche vor.  Du trägst ihn schon ewig.  Er hat ein Loch ins Futter gerieben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.96
 }
 }

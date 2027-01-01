@@ -509,5 +509,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.92
+},
+"3c794e41": {
+"text": "Die Sonne berührt den Rand der Wüste. Und sie gleitet dahinter, wie eine Münze in eine Tasche.",
+"heard": "Die Sonne berührt den Rand der Wüste und sie gleitet dahinter wie eine Münze in eine Tasche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.54
+},
+"cc683c6f": {
+"text": "Du musst dich hierauf nicht konzentrieren. Du kannst wegdriften, und wiederkommen. Ich bin da.",
+"heard": "Du musst dich hierauf nicht konzentrieren.  Du kannst wegdriften und wiederkommen.  Ich bin da.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.21
+},
+"66a1706c": {
+"text": "Es gibt kein Geräusch. Es gibt kein Oben, und kein Unten. Keine Richtung, in die du müsstest.",
+"heard": "Es gibt kein Geräusch, es gibt kein Oben und kein Unten, keine Richtung, in die du müsstest.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.51
 }
 }

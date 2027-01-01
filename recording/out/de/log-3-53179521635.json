@@ -222,5 +222,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.57
+},
+"315c8c89": {
+"text": "Du denkst ein wenig an zu Hause. Nicht traurig. Nur an die Form davon. Eine Straße. Ein Baum. Ein Licht, das noch brennt.",
+"heard": "Du denkst ein wenig an Zuhause, nicht traurig, nur an die Form davon,  eine Straße, ein Baum, ein Licht, das noch brennt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.33
+},
+"89deead0": {
+"text": "Denk an einen ganz gewöhnlichen Moment mit diesem Menschen. Kein Geburtstag, nicht das Krankenhaus. Einfach ein Dienstag.",
+"heard": "Denk an einen ganz gewöhnlichen Moment mit diesem Menschen.  Kein Geburtstag, nicht das Krankenhaus, einfach ein Dienstag.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.25
+},
+"9abff36b": {
+"text": "Da ist eine Stimme, die sagt, dafür hast du keine Zeit. Sie sitzt schon lange am Steuer. Lass sie auf den Beifahrersitz.",
+"heard": "Da ist eine Stimme, die sagt, dafür hast du keine Zeit.  Sie sitzt schon lange am Steuer, lass sie auf den Beifahrersitz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.84
 }
 }

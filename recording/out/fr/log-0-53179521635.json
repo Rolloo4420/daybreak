@@ -187,5 +187,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 15.56
+},
+"59d5564d": {
+"text": "Reviens au centre. Maintenant inspire, et lève les deux bras, aussi haut que c'est confortable. Allonge-toi vers le ciel.",
+"heard": "Reviens au centre.  Maintenant, inspire et lève les deux bras.  Aussi haut que c'est confortable, allonge-toi vers le ciel.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.86
+},
+"fd3523f2": {
+"text": "Si une pensée ne veut pas partir, ce n'est pas grave. Laisse-la tourner un moment sur l'eau. Tu peux la regarder tourner.",
+"heard": "Si une pensée ne veut pas partir, ce n'est pas grave.  Laisse-la tourner un moment sur l'eau.  Tu peux la regarder tourner.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.88
 }
 }

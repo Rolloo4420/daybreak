@@ -327,5 +327,40 @@
 "wrong": 0.012,
 "seed": 1,
 "sec": 13.08
+},
+"02318537": {
+"text": "Sur l'autre rive, il n'y a que du sable. Il descend jusqu'à l'eau, doré en haut, et bleu dans les plis.",
+"heard": "Sur l'autre rive, il n'y a que du sable.  Il descend jusqu'à l'eau, dorée en haut, et bleue dans les plis.",
+"wrong": 0.027,
+"seed": 1,
+"sec": 10.93
+},
+"cce8ce60": {
+"text": "Ferme les yeux, et imagine que tu es au bord d'une rivière lente, en fin de journée. L'herbe est tiède.",
+"heard": "Ferme les yeux et imagine que tu es au bord d'une rivière lente en fin de journée.  L'herbe est tiède.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.24
+},
+"82a0f87e": {
+"text": "La prochaine fois que ta tête fait du bruit, tu peux revenir à cet endroit. La rivière coule toujours.",
+"heard": "La prochaine fois que ta tête fait du bruit,  tu peux revenir à cet endroit.  La rivière coule toujours.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.16
+},
+"86b16619": {
+"text": "Il déroule pour toi un lit épais et doux, pas loin du feu. La couette est lourde. Elle sent le cèdre.",
+"heard": "Il déroule pour toi un lit épais et doux, pas loin du feu.  La couette est lourde, elle sent le cèdre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.96
+},
+"2d3d4d8b": {
+"text": "Alors je vais te poser l'autre question. Elle est plus difficile. Qu'est-ce que tu as fait de bien ?",
+"heard": "Alors je vais te poser l'autre question.  Elle est plus difficile.  Qu'est-ce que tu as fait de bien?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.59
 }
 }

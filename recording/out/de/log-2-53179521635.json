@@ -453,5 +453,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.33
+},
+"dd16a6b7": {
+"text": "Du gehst den Weg hinauf. Jemand hat ihn mit kleinen Laternen markiert, damit du dich nicht verläufst.",
+"heard": "Du gehst den Weg hinauf.  Jemand hat ihn mit kleinen Laternen markiert, damit du dich nicht verläufst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.97
+},
+"a59c1e36": {
+"text": "Vielleicht, dass du müde warst. Vielleicht, dass es schneller vorbei war, als es sich angefühlt hat.",
+"heard": "Vielleicht, dass du müde warst.  Vielleicht, dass es schneller vorbei war, als es sich angefühlt hat.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.63
+},
+"07458466": {
+"text": "Du stehst im Flur, in dicken Socken. Die Lampen sind noch an. Es war ein langer Tag in diesem Haus.",
+"heard": "Du stehst im Flur, in dicken Socken.  Die Lampen sind noch an.  Es war ein langer Tag in diesem Haus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.76
+},
+"920bcae6": {
+"text": "Vielleicht hast du es bis mittags verloren. Das macht nichts. Du weißt ja, wo du es hingelegt hast.",
+"heard": "Vielleicht hast du es bis mittags verloren.  Das macht nichts.  Du weißt ja, wo du es hingelegt hast.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.63
 }
 }

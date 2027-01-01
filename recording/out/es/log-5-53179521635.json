@@ -19,5 +19,33 @@
 "wrong": 0.008,
 "seed": 1,
 "sec": 9.12
+},
+"d241baf3": {
+"text": "Subiendo unos escalones torcidos, hay un rincón con un asiento junto a la ventana. Hay un cojín, y una manta, y una lámpara con la pantalla torcida.",
+"heard": "Subiendo unos escalones torcidos, hay un rincón con un asiento junto a la ventana,  hay un cojín y una manta y una lámpara con la pantalla torcida.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.17
+},
+"d6f424aa": {
+"text": "Dejas que los dedos la rocen. Está fresca. Ha hecho un camino larguísimo para llegar aquí. Desde lagos, y montañas, y lluvia que cayó hace meses.",
+"heard": "Dejas que los dedos la rocen, está fresca, ha hecho un camino larguísimo para llegar aquí,  desde lagos y montañas y lluvia que cayó hace meses.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.73
+},
+"03ab98d9": {
+"text": "Hay un estante para el mar. Hay un estante para los jardines. Hay uno con un cartelito escrito a mano, que dice, libros para cuando llueve.",
+"heard": "Hay un estante para el mar, hay un estante para los jardines,  hay uno con un cartelito escrito a mano que dice,  ¡Libros para cuando llueve!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.09
+},
+"a83bc895": {
+"text": "Si la bolsa sigue pesando así, día tras día, por favor, enséñasela a alguien. Una amistad. Un médico. No está hecha para una sola persona.",
+"heard": "Si la bolsa sigue pesando así, día tras día, por favor, enséñasela a alguien.  Una amistad, un médico, no está hecha para una sola persona.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.25
 }
 }

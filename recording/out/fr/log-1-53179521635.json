@@ -201,5 +201,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.75
+},
+"5af3e323": {
+"text": "La voix du vaisseau se fait entendre, tout bas. C'est une jolie voix, comme quelqu'un qui lit une histoire à un enfant.",
+"heard": "La voix du vaisseau se fait entendre, tout bas.  C'est une jolie voix, comme quelqu'un qui lit une histoire à un enfant.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.76
+},
+"e665cdd0": {
+"text": "Un petit conseil. Si une partie de toi fait mal ce soir, dis-lui bonne nuit un peu plus doucement, et passe à la suite.",
+"heard": "Un petit conseil, si une partie de toi fait mal ce soir, dis-lui bonne nuit un peu plus doucement et passe à la suite.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.49
 }
 }

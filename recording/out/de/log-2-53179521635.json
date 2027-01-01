@@ -593,5 +593,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.09
+},
+"32ead3af": {
+"text": "Schau jetzt auf den Fluss. Er trägt schon die ganze Zeit Blätter, und er ist nicht voll.",
+"heard": "Schau jetzt auf den Fluss, er trägt schon die ganze Zeit Blätter und er ist nicht voll.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.63
+},
+"9f15cd6a": {
+"text": "Und dann siehst du es, zwischen den Bäumen. Ein Licht. Niedrig, und gelb, und viereckig.",
+"heard": "Und dann siehst du es zwischen den Bäumen, ein Licht, niedrig und gelb und viereckig.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.43
+},
+"2c57b2b6": {
+"text": "Wir tun nicht so, als wäre sie nicht da. Und wir werfen sie auch niemandem an den Kopf.",
+"heard": "Wir tun nicht so, als wäre sie nicht da, und wir werfen sie auch niemandem an den Kopf.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.71
+},
+"c997c0a3": {
+"text": "Du hast dich gezeigt. Viele Menschen tun das nie. Es tut weh, weil du es versucht hast.",
+"heard": "Du hast dich gezeigt. Viele Menschen tun das nie.  Es tut weh, weil du es versucht hast.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.59
 }
 }

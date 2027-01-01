@@ -425,5 +425,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.52
+},
+"73c81a03": {
+"text": "Ein Tipp. Wenn sich das Klopfen seltsam anfühlt, lass die Hände einfach dort liegen. Die Wärme reicht.",
+"heard": "Ein Tipp. Wenn sich das Klopfen seltsam anfühlt, lass die Hände einfach dort liegen. Die Wärme reicht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.16
+},
+"d9f8a39b": {
+"text": "Wahrscheinlich hast du versucht, dich zu beruhigen. Das machen wir nicht. Wir machen etwas Leichteres.",
+"heard": "Wahrscheinlich hast du versucht, dich zu beruhigen.  Das machen wir nicht.  Wir machen etwas Leichteres.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.49
+},
+"32f138cc": {
+"text": "Mach jetzt deinen Blick weich. Behalt den Gegenstand in der Mitte, aber sieh auch alles um ihn herum.",
+"heard": "Mach jetzt deinen Blick weich.  Behalt den Gegenstand in der Mitte, aber sieh auch alles um ihn herum.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.65
 }
 }

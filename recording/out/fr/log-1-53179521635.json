@@ -579,5 +579,19 @@
 "wrong": 0.0,
 "seed": 4,
 "sec": 10.8
+},
+"fd3bc60a": {
+"text": "Tu n'as pas besoin de motivation. Tu n'as besoin de rien ressentir de particulier.",
+"heard": "Tu n'as pas besoin de motivation.  Tu n'as besoin de rien ressentir de particulier.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.93
+},
+"62d9a4dd": {
+"text": "Décide où tu seras. Décide ce qui sera fermé, ou éteint, ou dans une autre pièce.",
+"heard": "Décide où tu seras.  Décide ce qui sera fermé ou éteint ou dans une autre pièce.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.8
 }
 }

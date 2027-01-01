@@ -131,5 +131,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.52
+},
+"0bc3df70": {
+"text": "Le petit robot repasse, en revenant du jardin. Il s'arrête à côté de ton fauteuil. Sa lampe baisse. Et baisse encore. Et s'éteint.",
+"heard": "Le petit robot repasse en revenant du jardin.  Il s'arrête à côté de ton fauteuil.  Sa lampe baisse et baisse encore et s'éteint.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.6
+},
+"56bee6ad": {
+"text": "Voilà ce qui est intéressant. Sous l'envie, il y a souvent autre chose. De la fatigue, peut-être. Un blocage. Un peu de solitude.",
+"heard": "Voilà ce qui est intéressant.  Sous l'envie, il y a souvent autre chose.  De la fatigue, peut-être.  Un blocage, un peu de solitude.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.3
+},
+"cc5e98f7": {
+"text": "On va utiliser quelques phrases simples. Je les dirai lentement. Tu peux les répéter dans ta tête, et laisser ton corps écouter.",
+"heard": "On va utiliser quelques phrases simples.  Je les dirai lentement.  Tu peux les répéter dans ta tête et laisser ton corps écouter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.88
 }
 }

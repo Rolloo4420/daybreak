@@ -131,5 +131,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.78
+},
+"c1ecc76b": {
+"text": "Das Segel öffnet sich. Es klingt wie ein Laken, das ausgeschüttelt wird. Dann findet es der Wind, und es füllt sich, und alles wird still.",
+"heard": "Das Segel öffnet sich, es klingt wie ein Laken, das ausgeschüttelt wird,  dann findet es der Wind und es füllt sich und alles wird still.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.81
+},
+"e54063ec": {
+"text": "Sitz jetzt still, und spür, was anders ist. Vielleicht ist da Wärme, oder ein leises Kribbeln in den Händen. Das bist du, beim Aufwachen.",
+"heard": "Sitz jetzt still und spür, was anders ist.  Vielleicht ist da Wärme oder ein leises Kribbeln in den Händen.  Das bist du beim Aufwachen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.7
 }
 }

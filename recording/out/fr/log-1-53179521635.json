@@ -180,5 +180,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 15.85
+},
+"07fbee11": {
+"text": "Il n'y a pas de bonne façon de vivre ça. Certains jours, c'est une vague, et d'autres, c'est juste la marée qui se retire.",
+"heard": "Il n'y a pas de bonne façon de vivre ça.  Certains jours, c'est une vague, et d'autres, c'est juste la marée qui se retire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.68
+},
+"a78de49b": {
+"text": "C'est une histoire possible. Celle qui fait peur. L'esprit raconte celle-là en premier, parce qu'elle parle le plus fort.",
+"heard": "C'est une histoire possible, celle qui fait peur.  L'esprit raconte celle-là en premier, parce qu'elle parle le plus fort.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.76
+},
+"07458466": {
+"text": "Tu es dans l'entrée, en grosses chaussettes. Les lampes sont encore allumées. La journée a été longue dans cette maison.",
+"heard": "Tu es dans l'entrée, en grosses chaussettes.  Les lampes sont encore allumées.  La journée a été longue dans cette maison.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.75
 }
 }

@@ -96,5 +96,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.6
+},
+"3b89bab7": {
+"text": "Et tu continues, lentement, devant les chambres. Toutes les portes sont fermées. Derrière chacune, quelqu'un rêve d'un endroit tout vert.",
+"heard": "Et tu continues, lentement.  Devant les chambres, toutes les portes sont fermées.  Derrière chacune, quelqu'un rêve d'un endroit tout vert.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.16
+},
+"3c580af4": {
+"text": "Qu'est-ce qui t'aiderait, à ce moment-là ? La stabilité. Le courage. La lenteur. Choisis le mot qui ressemble à une main sur ton épaule.",
+"heard": "Qu'est-ce qui t'aiderait à ce moment-là ?  La stabilité, le courage, la lenteur.  Choisis le mot qui ressemble à une main sur ton épaule.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.99
+},
+"36bb70cf": {
+"text": "Croise les bras sur ta poitrine, pour que chaque main se pose sur l'épaule opposée, ou juste en dessous. Comme un câlin que tu te fais.",
+"heard": "Croise les bras sur ta poitrine pour que chaque main se pose sur l'épaule opposée ou juste en dessous, comme un câlin que tu te fais.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.6
 }
 }

@@ -796,5 +796,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.86
+},
+"672f616e": {
+"text": "Respira despacio, y guarda ese pequeño plan en un lugar seguro.",
+"heard": "Respira despacio y guarda ese pequeño plan en un lugar seguro.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.31
+},
+"424c2f3e": {
+"text": "Otra vez. Inspira, como si oliera a algo rico desde la cocina.",
+"heard": "Otra vez, inspira como si oliera algo rico desde la cocina.",
+"wrong": 0.021,
+"seed": 1,
+"sec": 4.71
+},
+"dc720c39": {
+"text": "Te doy la bienvenida a esta meditación guiada para perdonarte.",
+"heard": "Te doy la bienvenida a esta meditación guiada para perdonarte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.74
+},
+"5ba18a6c": {
+"text": "Por ahora, quédate en lo calentito. Te dejo la música puesta.",
+"heard": "Por ahora, quédatelo calentito, te dejo la música puesta.",
+"wrong": 0.042,
+"seed": 1,
+"sec": 4.05
+},
+"bfa537e5": {
+"text": "Da un paso hacia eso. Siente cómo el camino sostiene tu peso.",
+"heard": "Da un paso hacia eso, siente cómo el camino sostiene tu peso.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.21
+},
+"496b8839": {
+"text": "Es verde, y caliente, y un poco amargo. Baja hasta el fondo.",
+"heard": "Es verde y caliente y un poco amargo. Baja hasta el fondo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.83
 }
 }

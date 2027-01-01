@@ -866,5 +866,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.78
+},
+"3319e967": {
+"text": "Et lisse. Laisse pendre tes joues. Laisse ta langue se coucher.",
+"heard": "Élise, laisse pendre tes joues, laisse ta langue se coucher.",
+"wrong": 0.04,
+"seed": 1,
+"sec": 7.6
+},
+"7b639439": {
+"text": "Quelque part entre les deux, il y a ce qui a besoin d'être dit.",
+"heard": "Quelque part entre les deux, il y a ce qui a besoin d'être dit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.15
+},
+"c2271d45": {
+"text": "Bienvenue dans cette méditation guidée, pour les matins lourds.",
+"heard": "Bienvenue dans cette méditation guidée pour les matins lourds.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.01
+},
+"0650c9f2": {
+"text": "C'est un petit morceau de calme. Il est à toi. Ouvre les yeux.",
+"heard": "C'est un petit morceau de calme.  Il est à toi.  Ouvre les yeux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.8
+},
+"6d14dc2c": {
+"text": "Tu traverses une fine couche de nuages. Le dessus est argenté.",
+"heard": "Tu traverses une fine couche de nuages.  Le dessus est argenté.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.79
+},
+"ee4b7c95": {
+"text": "C'est fermé, dit-elle. Mais reste aussi longtemps que tu veux.",
+"heard": "C'est fermé, dit-elle, mais reste aussi longtemps que tu veux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.16
+},
+"87192395": {
+"text": "Va chercher un peu de vraie lumière du jour, dès que tu peux.",
+"heard": "Va chercher un peu de vraie lumière du jour, dès que tu peux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.2
+},
+"01d5b514": {
+"text": "Bienvenue dans cette petite pause, avec un peu de mouvement.",
+"heard": "Bienvenue dans cette petite pause, avec un peu de mouvement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.97
 }
 }

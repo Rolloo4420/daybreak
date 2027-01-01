@@ -467,5 +467,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.36
+},
+"11554b06": {
+"text": "Das ist wirklich passiert. Es gehört dir noch immer. Du kannst dorthin zurück, wann immer du magst.",
+"heard": "Das ist wirklich passiert.  Es gehört dir noch immer.  Du kannst dorthin zurück, wann immer du magst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.05
+},
+"e32050ad": {
+"text": "Geh jetzt den Weg zurück, in deinem Tempo. Ein, auf dem Weg nach oben. Aus, auf dem Weg nach unten.",
+"heard": "Geh jetzt den Weg zurück in deinem Tempo.  Ein auf dem Weg nach oben.  Aus auf dem Weg nach unten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.33
+},
+"d48d64cb": {
+"text": "Dein Körper hat sich auf etwas gefasst gemacht. Zeigen wir ihm, dass er sich wieder ausruhen darf.",
+"heard": "Dein Körper hat sich auf etwas gefasst gemacht.  Zeigen wir ihm, dass er sich wieder ausruhen darf.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.77
 }
 }

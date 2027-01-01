@@ -1160,5 +1160,75 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.93
+},
+"c1d1f44e": {
+"text": "Recuéstate. Deja que trabaje la silla.",
+"heard": "Recuéstate, deja que trabaje la silla.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.07
+},
+"0db995ba": {
+"text": "Ha sido un mal día. No una mala vida.",
+"heard": "Ha sido un mal día, no una mala vida.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.95
+},
+"a4b11753": {
+"text": "Ahora léela otra vez. Y luego decide.",
+"heard": "Ahora léela otra vez y luego decide.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.11
+},
+"488711ab": {
+"text": "Toma una buena bocanada de ese aire.",
+"heard": "Toma una buena bocanada de ese aire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.46
+},
+"c0516d98": {
+"text": "¿Intentaste algo, aunque no saliera?",
+"heard": "Intentaste algo aunque no saliera.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.72
+},
+"202e3783": {
+"text": "¿Qué sabe, que tú todavía no sabes?",
+"heard": "¿Qué sabe que tú todavía no sabes?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.35
+},
+"6a54e02f": {
+"text": "Inspira, subiendo por el más largo.",
+"heard": "Inspira, subiendo por el más largo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.62
+},
+"b3fc791c": {
+"text": "Y suelta el aire, aún más despacio.",
+"heard": "Y suelta el aire aún más despacio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.77
+},
+"e3e99a0e": {
+"text": "Deja los brazos. Déjalos de verdad.",
+"heard": "Deja los brazos, déjalos de verdad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.69
+},
+"1e58d42d": {
+"text": "El agua susurra junto a la madera.",
+"heard": "El agua susurra junto a la madera.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.29
 }
 }

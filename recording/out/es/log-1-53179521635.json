@@ -33,5 +33,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.83
+},
+"e1162034": {
+"text": "Estás a bordo de una nave. Es larga como una calle, y silenciosa como una biblioteca. Salió de casa hace mucho tiempo, y no tiene ninguna prisa.",
+"heard": "Estás a bordo de una nave, es larga como una calle y silenciosa como una biblioteca, salió de casa hace mucho tiempo y no tiene ninguna prisa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.45
+},
+"317feec3": {
+"text": "Así que vamos a darles un sitio donde esperar. Imagina una caja. ¿De qué está hecha? ¿De madera, de metal, o de cartón con la tapa torcida?",
+"heard": "Así que vamos a darles un sitio donde esperar, imagina una caja, ¿de qué está hecha?  ¿De madera, de metal o de cartón con la tapa torcida?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.05
 }
 }

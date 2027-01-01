@@ -271,5 +271,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.97
+},
+"6f6578a7": {
+"text": "As-tu mangé quelque chose ? Lavé une tasse ? C'est ça qui fait tenir une vie, et personne n'applaudit jamais.",
+"heard": "As-tu mangé quelque chose ?  Lavez une tasse ?  C'est ça qui fait tenir une vie.  Et personne n'applaudit jamais.",
+"wrong": 0.012,
+"seed": 1,
+"sec": 10.29
+},
+"ec56eabe": {
+"text": "Un petit conseil. Tourne le réveil de l'autre côté. Savoir l'heure ne t'aidera pas, et tu n'en as pas besoin.",
+"heard": "Un petit conseil, tourne le réveil de l'autre côté.  Savoir l'heure ne t'aidera pas, et tu n'en as pas besoin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.4
+},
+"820c3460": {
+"text": "Il n'y a qu'une chose à faire ensuite. Boire une gorgée d'eau, peut-être. Ou poser les deux pieds par terre.",
+"heard": "Il n'y a qu'une chose à faire ensuite.  Boire une gorgée d'eau, peut-être,  ou poser les deux pieds par terre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.36
 }
 }

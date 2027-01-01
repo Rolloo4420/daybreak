@@ -292,5 +292,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.09
+},
+"d5e6ea22": {
+"text": "Ahora trae a alguien a quien de verdad verás hoy. Tal vez vive contigo. Tal vez trabaja a tu lado.",
+"heard": "Ahora trae a alguien a quien de verdad verás hoy, tal vez vive contigo, tal vez trabaja a tu lado.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.67
+},
+"bf986012": {
+"text": "Bien. Ya tiene nombre, así que no tienes que seguir sujetándolo. Déjalo a este lado de la puerta.",
+"heard": "Bien, ya tiene nombre, así que no tienes que seguir sujetándolo, déjalo a este lado de la puerta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.59
+},
+"124af57e": {
+"text": "No es una historia de verdad. Es solo la colina. La luz cambia, y las ovejas se mueven de sitio.",
+"heard": "No es una historia de verdad, es solo la colina, la luz cambia y las ovejas se mueven de sitio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.28
+},
+"71a3013e": {
+"text": "Te doy la bienvenida a esta meditación guiada para dejar a un lado las preocupaciones por ahora.",
+"heard": "Te doy la bienvenida a esta meditación guiada para dejar a un lado las preocupaciones por ahora.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.18
+},
+"4fb08f5e": {
+"text": "Un consejo. No tienes que terminarlo ahora. Solo tienes que empezar, y quedarte cinco minutos.",
+"heard": "Un consejo, no tienes que terminarlo ahora, solo tienes que empezar y quedarte cinco minutos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.12
 }
 }

@@ -96,5 +96,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.43
+},
+"3b89bab7": {
+"text": "Und du gehst weiter, langsam, an den Schlafräumen vorbei. Die Türen sind alle geschlossen. Hinter jeder träumt jemand von einem Ort, der grün ist.",
+"heard": "Und du gehst weiter, langsam, an den Schlafräumen vorbei.  Die Türen sind alle geschlossen.  Hinter jeder träumt jemand von einem Ort, der grün ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.37
+},
+"4d1288ce": {
+"text": "Geh zuerst in die Küche. Dort sind die Aufgaben von heute. Was du getan hast, und wozu du nicht gekommen bist. Sie liegen überall auf dem Tisch.",
+"heard": "Geh zuerst in die Küche. Dort sind die Aufgaben von heute.  Was du getan hast und wozu du nicht gekommen bist.  Sie liegen überall auf dem Tisch.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.58
+},
+"1f036546": {
+"text": "Sie schaut dich eine Weile an, als würde sie überlegen. Dann klettert sie herauf, dreht sich im Kreis, zweimal, und legt sich an deine Beine.",
+"heard": "Sie schaut dich eine Weile an, als würde sie überlegen.  Dann klettert sie herauf, dreht sich im Kreis zweimal und legt sich an deine Beine.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.15
 }
 }

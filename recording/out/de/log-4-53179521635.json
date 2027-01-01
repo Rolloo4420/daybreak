@@ -299,5 +299,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.94
+},
+"c452dab4": {
+"text": "Deine Hände. Denk daran, was sie heute getan haben. Sie haben getragen, und getippt, und gewaschen, und gewinkt.",
+"heard": "Deine Hände. Denk daran, was sie heute getan haben.  Sie haben getragen und getippt und gewaschen und gewinkt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.37
+},
+"97c1d916": {
+"text": "Ein Tipp. Wenn du immer müde bist, egal wie viel du ruhst, lohnt es sich, mit einer Ärztin darüber zu sprechen.",
+"heard": "Ein Tipp, wenn du immer müde bist, egal wie viel du ruhst, lohnt es sich, mit einer Ärztin darüber zu sprechen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.35
+},
+"ecdefe6b": {
+"text": "Warte auf einen Gedanken. Irgendeinen. Es kann eine Sorge sein. Es kann auch sein, ich mache das nicht richtig.",
+"heard": "Warte auf einen Gedanken.  Irgendeinen.  Es kann eine Sorge sein.  Es kann auch sein, ich mach das nicht richtig.",
+"wrong": 0.011,
+"seed": 1,
+"sec": 10.88
+},
+"c1cf7426": {
+"text": "Ein Tipp. Du musst nicht mit einer Sorge streiten. Du kannst sie vorbeitreiben lassen, auch wenn sie laut ist.",
+"heard": "Ein Tipp. Du musst nicht mit einer Sorge streiten.  Du kannst sie vorbeitreiben lassen, auch wenn sie laut ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.35
 }
 }

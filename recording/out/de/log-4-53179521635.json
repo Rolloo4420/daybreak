@@ -852,5 +852,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.23
+},
+"53f5cec4": {
+"text": "Du musst diesen Menschen nicht loslassen. Wir machen ihm nur einen Platz.",
+"heard": "Du musst diesen Menschen nicht loslassen.  Wir machen ihm nur einen Platz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.88
+},
+"b877f2b5": {
+"text": "Willkommen zu dieser geführten Meditation, in der du Anspannung loslässt.",
+"heard": "Willkommen zu dieser geführten Meditation, in der du Anspannung loslässt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.0
+},
+"21b55d84": {
+"text": "Du bist hergekommen, und das freut mich. Sitzen wir eine Weile zusammen.",
+"heard": "Du bist hergekommen und das freut mich.  Sitzen wir eine Weile zusammen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.64
+},
+"57df771e": {
+"text": "Er deckt die Straße zu. Niemand kann irgendwohin. Niemand erwartet dich.",
+"heard": "Er deckt die Straße zu.  Niemand kann irgendwo hin.  Niemand erwartet dich.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.95
+},
+"d6d5b43f": {
+"text": "Was lag in deiner Hand? Das kannst du behalten. Daraus kannst du lernen.",
+"heard": "Was lag in deiner Hand, das kannst du behalten, daraus kannst du lernen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.86
+},
+"34822c47": {
+"text": "Niemand fragt dich, woher du kommst. Niemand fragt dich, was du machst.",
+"heard": "Niemand fragt dich, woher du kommst.  Niemand fragt dich, was du machst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.92
 }
 }

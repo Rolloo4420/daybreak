@@ -474,5 +474,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.17
+},
+"58f6c1f4": {
+"text": "¿Dónde lo sientes? ¿En los dedos? ¿En el pecho? ¿Como un inclinarse hacia delante?",
+"heard": "¿Dónde lo sientes? En los dedos, en el pecho, como un inclinarse hacia adelante.",
+"wrong": 0.016,
+"seed": 1,
+"sec": 5.45
+},
+"d7289576": {
+"text": "Vamos a buscar tres palabras. No hay ninguna equivocada, y nadie más las va a oír.",
+"heard": "Vamos a buscar tres palabras, no hay ninguna equivocada y nadie más las va a oír.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.0
+},
+"b7549b33": {
+"text": "Gira el cuenco, y te lo da con las dos manos. Y tú lo recibes, con las dos tuyas.",
+"heard": "Gira el cuenco y te lo da con las dos manos y tú lo recibes con las dos tuyas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.23
 }
 }

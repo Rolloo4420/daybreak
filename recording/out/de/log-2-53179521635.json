@@ -12,5 +12,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.81
+},
+"bc6f1ca5": {
+"text": "Es ist eine andere Galaxie. Dieses Licht ist vor zweieinhalb Millionen Jahren aufgebrochen. Es hat das ganze Dunkel durchquert, und ist gerade gelandet, hier, in deinem Auge.",
+"heard": "Es ist eine andere Galaxie. Dieses Licht ist vor zweieinhalb Millionen Jahren aufgebrochen.  Es hat das ganze Dunkel durchquert und ist gerade gelandet, hier in deinem Auge.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.99
+},
+"bf59ece4": {
+"text": "Die Besitzerin schaut hinter einem Schreibtisch auf. Sie hat silbernes Haar, eine Brille an einer Schnur, und eine riesige graue Katze, die auf ihrer Buchhaltung schläft.",
+"heard": "Die Besitzerin schaut hinter einem Schreibtisch auf.  Sie hat silbernes Haar, eine Brille an einer Schnur  und eine riesige graue Katze, die auf ihrer Buchhaltung schläft.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.37
 }
 }

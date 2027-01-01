@@ -103,5 +103,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 14.89
+},
+"090232f0": {
+"text": "Cette personne sait déjà tout ce que tu traverses. Elle se souvient de cette semaine, exactement. Elle se souvient de ce que ça faisait.",
+"heard": "Cette personne sait déjà tout ce que tu traverses.  Elle se souvient de cette semaine, exactement.  Elle se souvient de ce que ça faisait.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.28
+},
+"0a606409": {
+"text": "Il n'y a pas une ville à cent kilomètres. Pas de voitures. Pas de téléphones. Le silence est si grand, que tu entends tes propres cils.",
+"heard": "Il n'y a pas une ville à cent kilomètres, pas de voiture, pas de téléphone.  Le silence est si grand que tu entends tes propres cils.",
+"wrong": 0.019,
+"seed": 2,
+"sec": 13.38
 }
 }

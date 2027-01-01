@@ -726,5 +726,68 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.22
+},
+"0ba15a2e": {
+"text": "Bien. Tu cuerpo está listo. Vamos a llevarlo hoy a un sitio bonito.",
+"heard": "Bien, tu cuerpo está listo. Vamos a llevarlo hoy a un sitio bonito.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.46
+},
+"4544c108": {
+"text": "Muy bien. Siente dónde vibra. Los labios. La nariz. Quizá el pecho.",
+"heard": "Muy bien, siente dónde vibra, los labios, la nariz, quizá el pecho.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.14
+},
+"c244628a": {
+"text": "Si tienes un nudo en la garganta, no pasa nada. No sueltes tu mano.",
+"heard": "Si tienes un nudo en la garganta, no pasa nada, no sueltes tu mano.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.66
+},
+"61a15e9f": {
+"text": "Ahora gíralos hacia atrás, despacio. Círculos grandes y perezosos.",
+"heard": "Ahora gíralos hacia atrás, despacio, círculos grandes y perezosos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.71
+},
+"c51c2b96": {
+"text": "Hay algo que harías, con un poquito más de valor. Ya sabes qué es.",
+"heard": "Hay algo que harías con un poquito más de valor, ya sabes qué es.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.26
+},
+"17a18bd0": {
+"text": "Deja que el día se aleje de la orilla. Esta noche vamos despacio.",
+"heard": "Deja que el día se aleje de la orilla, esta noche vamos despacio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.23
+},
+"916c1923": {
+"text": "¿Y cuándo? Imagina el momento. Mírate haciéndolo, y mira su cara.",
+"heard": "¿Y cuándo? Imagina el momento. Mírate haciéndolo y mira su cara.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.77
+},
+"fb927ea5": {
+"text": "Te doy la bienvenida a esta meditación guiada para cerrar el día.",
+"heard": "Te doy la bienvenida a esta meditación guiada para cerrar el día.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.89
+},
+"74bfa903": {
+"text": "Deja que el calor se quede, y que el sueño llegue cuando quiera.",
+"heard": "Deja que el calor se quede y que el sueño llegue cuando quiera.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.88
 }
 }

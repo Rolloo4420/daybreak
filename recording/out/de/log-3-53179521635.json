@@ -96,5 +96,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.67
+},
+"cc998af1": {
+"text": "Dein Herz. Es hat kein einziges Mal angehalten. Nicht, als du beschäftigt warst, nicht, als du wütend warst. Es hat weitergemacht, den ganzen Tag.",
+"heard": "Dein Herz, es hat kein einziges Mal angehalten.  Nicht, als du beschäftigt warst.  Nicht, als du wütend warst.  Es hat weitergemacht den ganzen Tag.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.1
+},
+"a23c1746": {
+"text": "Sie nimmt eine Schale. Sie ist dunkel, und ein bisschen uneben, und sie wurde einmal geflickt, vor langer Zeit, mit einer dünnen Linie aus Gold.",
+"heard": "Sie nimmt eine Schale, sie ist dunkel und ein bisschen uneben  und sie wurde einmal geflickt, vor langer Zeit mit einer dünnen Linie aus Gold.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.16
+},
+"1fd45f58": {
+"text": "Es ist das Ende eines heißen Tages in Assuan. Die Steine sind noch warm. Der Fluss ist breit, und glatt, und hat die Farbe von Tee mit Honig.",
+"heard": "Es ist das Ende eines heißen Tages in Aswan.  Die Steine sind noch warm.  Der Fluss ist breit und glatt  und hat die Farbe von Tee mit Honig.",
+"wrong": 0.018,
+"seed": 1,
+"sec": 12.67
 }
 }

@@ -117,5 +117,19 @@
 "wrong": 0.018,
 "seed": 1,
 "sec": 12.67
+},
+"75f096f3": {
+"text": "Heute Nacht kannst du unter Wasser atmen. Es ist leicht. Das Wasser ist warm wie eine Badewanne, und es hat nichts dagegen, dass du da bist.",
+"heard": "Heute Nacht kannst du unter Wasser atmen.  Es ist leicht, das Wasser ist warm wie eine Badewanne  und es hat nichts dagegen, dass du da bist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.32
+},
+"3a18b3ba": {
+"text": "Nachts sehen Dinge größer aus. Jede Sorge wirft um diese Zeit einen langen Schatten. Am Morgen haben die meisten wieder ihre normale Größe.",
+"heard": "Nachts sehen Dinge größer aus.  Jede Sorge wirft um diese Zeit einen langen Schatten.  Am Morgen haben die meisten wieder ihre normale Größe.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.69
 }
 }

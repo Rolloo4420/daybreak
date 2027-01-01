@@ -544,5 +544,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.04
+},
+"6ee60926": {
+"text": "Très loin, tout au bord de l'eau, le ciel commence à changer. Une fine ligne de bleu.",
+"heard": "Très loin, tout au bord de l'eau, le ciel commence à changer, une fine ligne de bleu.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.99
+},
+"907a6078": {
+"text": "Tu es entre les deux. Rien derrière toi. Rien devant toi. Reste ici un petit moment.",
+"heard": "Tu es entre les deux.  Rien derrière toi.  Rien devant toi.  Reste ici.  Un petit moment.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.79
+},
+"d72854cb": {
+"text": "Tu laisses tes bottes près de la porte. On te donne des chaussons, doublés de laine.",
+"heard": "Tu laisses tes bottes près de la porte.  On te donne des chaussons, doublés de laine.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.11
+},
+"9c9fc21b": {
+"text": "Installe-toi confortablement, et laisse tes yeux se fermer encore quelques minutes.",
+"heard": "Installe-toi confortablement et laisse tes yeux se fermer encore quelques minutes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.69
 }
 }

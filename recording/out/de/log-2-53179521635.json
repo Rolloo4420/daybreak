@@ -285,5 +285,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.68
+},
+"124af57e": {
+"text": "Es ist eigentlich keine Geschichte. Es ist nur der Hügel. Das Licht verändert sich, und die Schafe wandern umher.",
+"heard": "Es ist eigentlich keine Geschichte, es ist nur der Hügel, das Licht verändert sich und die Schafe wandern umher.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.3
+},
+"e75be9ea": {
+"text": "Jetzt ist es fast dunkel. Nur die Treppe ist noch beleuchtet. Leg die Hand aufs Geländer, und geh langsam hinauf.",
+"heard": "Jetzt ist es fast dunkel, nur die Treppe ist noch beleuchtet.  Leg die Hand aufs Geländer und geh langsam hinauf.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.77
+},
+"6b52a3e3": {
+"text": "Auf dem Wasser treiben Blätter vorbei. Manche sind groß, und manche klein. Sie ziehen alle in dieselbe Richtung.",
+"heard": "Auf dem Wasser treiben Blätter vorbei, manche sind groß und manche klein, sie ziehen alle in dieselbe Richtung.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.15
 }
 }

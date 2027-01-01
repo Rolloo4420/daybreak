@@ -292,5 +292,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.37
+},
+"891dd5b8": {
+"text": "Stell dir jetzt die ersten zehn Sekunden vor. Nur die. Du gehst hinein. Du schaust auf. Du sagst den ersten Satz.",
+"heard": "Stell dir jetzt die ersten zehn Sekunden vor, nur die, du gehst hinein, du schaust auf, du sagst den ersten Satz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.71
+},
+"59d5564d": {
+"text": "Zurück zur Mitte. Atme jetzt ein, und streck beide Arme nach oben, so hoch es angenehm ist. Mach dich ganz lang.",
+"heard": "Zurück zur Mitte, atme jetzt ein und streck beide Arme nach oben, so hoch es angenehm ist.  Mach dich ganz lang.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.73
+},
+"07822758": {
+"text": "Draußen ist nur das Dunkel, und die Sterne. Drinnen sind die Lichter bernsteinfarben geworden, wie jeden Abend.",
+"heard": "Draußen ist nur das Dunkel und die Sterne, drinnen sind die Lichter Bernsteinfarben geworden, wie jeden Abend.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.33
+},
+"a4910a20": {
+"text": "Leg die Hand an die Tür. Wenn du die Augen öffnest, gehst du hindurch, und nur diese eine Sache wird dort sein.",
+"heard": "Leg die Hand an die Tür, wenn du die Augen öffnest, gehst du hindurch und nur diese eine Sache wird dort sein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.8
+},
+"08e7a76c": {
+"text": "Leg dich zurück, und lass deine Schultern breit werden. Lass deinen Atem kommen und gehen, wie Wasser an Holz.",
+"heard": "Leg dich zurück und lass deine Schultern breit werden, lass deinen Atem kommen und gehen wie Wasser an Holz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.82
 }
 }

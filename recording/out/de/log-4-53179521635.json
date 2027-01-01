@@ -54,5 +54,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 14.29
+},
+"bc3ced15": {
+"text": "An der Tür steht eine Astronomin. Sie arbeitet hier seit dreißig Jahren. Sie trägt einen großen Wollpullover, und sie hat zwei Becher Kakao in den Händen.",
+"heard": "An der Tür steht eine Astronomin.  Sie arbeitet hier seit 30 Jahren.  Sie trägt einen großen Wollpullover und sie hat zwei Becher Kakao in den Händen.",
+"wrong": 0.063,
+"seed": 1,
+"sec": 11.23
+},
+"8d26276d": {
+"text": "Irgendwo am Ufer ruft eine Stimme zum Gebet. Und dann noch eine, von weiter her. Sie überlagern sich, und treiben dahin, und verklingen über dem Wasser.",
+"heard": "Irgendwo am Ufer ruft eine Stimme zum Gebet und dann noch eine, von weiter her.  Sie überlagern sich und treiben dahin und verklingen über dem Wasser.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.93
+},
+"27859339": {
+"text": "Draußen hat die Welt wahrscheinlich schon angefangen. Autos, Vögel, irgendwo eine Dusche. Lass sie ohne dich anfangen. Du holst sie leicht wieder ein.",
+"heard": "Draußen hat die Welt wahrscheinlich schon angefangen.  Autos, Vögel, irgendwo eine Dusche, lass sie ohne dich anfangen.  Du holst sie leicht wieder ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.86
 }
 }

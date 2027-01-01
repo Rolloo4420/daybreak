@@ -621,5 +621,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.17
+},
+"5924c2c1": {
+"text": "Ahora haz solo la primera cosa pequeña. Lo demás puede esperar su turno.",
+"heard": "Ahora haz solo la primera cosa pequeña, lo demás puede esperar su turno.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 4.71
+},
+"c0b7838c": {
+"text": "Cuando vuelvas a moverte, hazlo despacio. Llévate algo de esta suavidad.",
+"heard": "Cuando vuelvas a moverte, hazlo despacio, llévate algo de esta suavidad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.94
+},
+"f8ee0f38": {
+"text": "Camina un poco más, en tu mente. Nota cómo el abrigo cae de otra manera.",
+"heard": "Camina un poco más en tu mente, nota cómo el abrigo cae de otra manera.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.64
+},
+"4205f35d": {
+"text": "Y después, otra cosa pequeña. Las cortinas. El café. Una camisa limpia.",
+"heard": "Y después, otra cosa pequeña, las cortinas, el café, una camisa limpia.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.05
+},
+"68f14037": {
+"text": "Te doy la bienvenida a esta meditación guiada sobre el calor y el peso.",
+"heard": "Te doy la bienvenida a esta meditación guiada sobre el calor y el peso.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.19
+},
+"9c284d18": {
+"text": "Frótate las manos, y sacúdete los brazos, como si te quitaras el polvo.",
+"heard": "Frótate las manos y sacúdete los brazos, como si te quitaras el polvo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.65
+},
+"2084123d": {
+"text": "Esta mano ha hecho mucho por ti. Pasa el pulgar despacio por el dorso.",
+"heard": "Esta mano ha hecho mucho por ti, pasa el pulgar despacio por el dorso.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.54
+},
+"6e54864f": {
+"text": "Te doy la bienvenida a esta meditación guiada para una atención firme.",
+"heard": "Te doy la bienvenida a esta meditación guiada para una atención firme.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.23
 }
 }

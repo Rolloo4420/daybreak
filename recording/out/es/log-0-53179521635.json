@@ -1412,5 +1412,152 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.71
+},
+"7f8c3b89": {
+"text": "Una vez más. Aprieta.",
+"heard": "Una vez más, aprieta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.93
+},
+"e0b50da7": {
+"text": "Tomas aire, con ella.",
+"heard": "Tomas aire, con ella.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.77
+},
+"d7a2c0de": {
+"text": "Inspira también esa.",
+"heard": "Inspira también esa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.58
+},
+"fdb934e8": {
+"text": "El aire entra, solo.",
+"heard": "¡El aire entra, solo!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.05
+},
+"a4c808ff": {
+"text": "Y suelta, despacio.",
+"heard": "Y suelta, despacio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.06
+},
+"0ed57e3d": {
+"text": "El jardín respira.",
+"heard": "El jardín respira.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.71
+},
+"9437d7fa": {
+"text": "Y abajo, despacio.",
+"heard": "Y abajo, despacio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.94
+},
+"122a0db6": {
+"text": "Luego los brazos.",
+"heard": "Luego los brazos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.41
+},
+"6c5aa702": {
+"text": "Inspira con ella.",
+"heard": "Inspira con ella.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.58
+},
+"9508ced4": {
+"text": "Bueno. Vaya día.",
+"heard": "Bueno, vaya día.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.77
+},
+"72cf8930": {
+"text": "Estoy en calma.",
+"heard": "¡Estoy en calma!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.42
+},
+"fac10011": {
+"text": "Cubre la lista.",
+"heard": "¡Cubre la lista!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.44
+},
+"f6f0e81d": {
+"text": "Su cola sube.",
+"heard": "¡Su cola sube!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.48
+},
+"1fe0e150": {
+"text": "Y la cara.",
+"heard": "Y la cara.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.26
+},
+"a96fadca": {
+"text": "Duerme ya.",
+"heard": "¡Duerme ya!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.18
+},
+"9f03d1b5": {
+"text": "Adelante.",
+"heard": "¡Adelante!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.21
+},
+"e6a39bdb": {
+"text": "Descansa.",
+"heard": "¡Descansa!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.34
+},
+"cef1c19a": {
+"text": "Van dos.",
+"heard": "¡Bandos!",
+"wrong": 0.167,
+"seed": 1,
+"sec": 0.98
+},
+"866480cc": {
+"text": "Y para.",
+"heard": "Y para...",
+"wrong": 0.0,
+"seed": 1,
+"sec": 0.94
+},
+"3db40d42": {
+"text": "Lento.",
+"heard": "Lento.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.02
+},
+"66588c70": {
+"text": "Seco.",
+"heard": "¡SECO!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.01
 }
 }

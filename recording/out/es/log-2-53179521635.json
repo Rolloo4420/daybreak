@@ -887,5 +887,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.48
+},
+"3aaf2a9a": {
+"text": "Dite esto. Puedo ir más despacio siempre que lo necesite.",
+"heard": "Dite esto, puedo ir más despacio siempre que lo necesite.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.15
+},
+"c6bd2451": {
+"text": "Y suéltala. Suéltala del todo. Que esté redonda y blanda.",
+"heard": "Y suéltala, suéltala del todo, que esté redonda y blanda.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.18
+},
+"552cad80": {
+"text": "¿Se mueve algo ahí fuera? Míralo, hasta que desaparezca.",
+"heard": "Se mueve algo ahí fuera, míralo hasta que desaparezca.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.83
+},
+"b6c43dd5": {
+"text": "¿Hay algo que te gustaría decirle? Adelante. Dilo ahora.",
+"heard": "¿Hay algo que te gustaría decirle?  Adelante, dilo ahora.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.89
+},
+"1680bbf8": {
+"text": "Una respiración más. No tienes que hacer nada con ella.",
+"heard": "Una respiración más, no tienes que hacer nada con ella.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.91
+},
+"89c351ca": {
+"text": "Dite esto. Tengo algo que decir, y me tomaré mi tiempo.",
+"heard": "Dite esto, tengo algo que decir y me tomaré mi tiempo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.05
+},
+"cfb5b70c": {
+"text": "Tienes todo lo que necesitas, justo al final del brazo.",
+"heard": "Tienes todo lo que necesitas justo al final del brazo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.58
 }
 }

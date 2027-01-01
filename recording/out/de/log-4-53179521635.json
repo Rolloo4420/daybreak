@@ -208,5 +208,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.36
+},
+"d8c6c074": {
+"text": "Auch dieser Mensch ist heute Morgen aufgewacht. Auch er möchte, dass alles gut geht. Ich hoffe, dein Tag wird heute leicht.",
+"heard": "Auch dieser Mensch ist heute Morgen aufgewacht.  Auch er möchte, dass alles gut geht.  Ich hoffe, dein Tag wird heute leicht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.15
+},
+"7db742f0": {
+"text": "Jetzt sind da so viele Sterne, dass auch der Fluss voll davon ist. Du treibst mit Sternen über dir, und Sternen unter dir.",
+"heard": "Jetzt sind da so viele Sterne, dass auch der Fluss voll davon ist.  Du treibst mit Sternen über dir und Sternen unter dir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.25
+},
+"44f43b3e": {
+"text": "Hat dein Kopf angefangen, Geschichten über die Geräusche zu erzählen? Das macht er gern. Komm zurück zum einfachen Hören.",
+"heard": "Hat dein Kopf angefangen, Geschichten über die Geräusche zu erzählen?  Das macht er gern.  Komm zurück zum einfachen Hören.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.35
+},
+"c0dc1205": {
+"text": "Und dich lassen wir nicht aus. Leg eine Hand auf die Brust, und sag es nach innen. Ich hoffe, mein Tag wird heute leicht.",
+"heard": "Und dich lassen wir nicht aus.  Leg eine Hand auf die Brust und sag es nach innen.  Ich hoffe, mein Tag wird heute leicht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.15
+},
+"9d8c7125": {
+"text": "Stress versteckt sich gern in den Muskeln. Also suchen wir ihn, machen ihn ein bisschen größer, und lassen ihn dann los.",
+"heard": "Stress versteckt sich gern in den Muskeln, also suchen wir ihn, machen ihn ein bisschen größer und lassen ihn dann los.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.56
 }
 }

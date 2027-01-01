@@ -152,5 +152,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 14.98
+},
+"fdb409c6": {
+"text": "Assieds-toi confortablement, et laisse tes yeux se fermer. Cette fois, on ne se sert pas du souffle. On se sert de tes oreilles.",
+"heard": "Assieds confortablement et laisses tes yeux se fermer.  Cette fois, on ne se sert pas du souffle, on se sert de tes oreilles.",
+"wrong": 0.04,
+"seed": 1,
+"sec": 13.02
+},
+"ddd365ce": {
+"text": "Un esprit agité aime suivre un fil. Ça, puis ça, et puis encore ça. Ce soir, on ne lui donne pas de fil. Seulement des images.",
+"heard": "Un esprit agité aime suivre un fil.  Ça, puis ça, et puis encore ça.  Ce soir, on ne lui donne pas de fil.  Seulement des images.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.79
 }
 }

@@ -1069,5 +1069,110 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.32
+},
+"7a7be245": {
+"text": "Dite esto. Puedo sentir el tirón, y quedarme.",
+"heard": "¡Dite esto! ¡Puedo sentir el tirón y quedarme!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.58
+},
+"c4321821": {
+"text": "Inspira, y di esa palabra bajito, por dentro.",
+"heard": "Inspira y di esa palabra bajito por dentro.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.8
+},
+"4c8ad255": {
+"text": "Haz ahora esa cosa pequeña, y deja lo demás.",
+"heard": "Haz ahora esa cosa pequeña y déjalo de más.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.27
+},
+"9028fe62": {
+"text": "Bien. No ha pasado nada terrible al decirlo.",
+"heard": "Bien, no ha pasado nada terrible al decirlo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.17
+},
+"f22dad76": {
+"text": "Cierra los puños. Fuerte. Deja que tiemblen.",
+"heard": "Cierra los puños, fuerte, deja que tiemblen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.37
+},
+"75b09b3f": {
+"text": "Inspira, y siente cómo te sostiene la cama.",
+"heard": "Inspira y siente cómo te sostiene la cama.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.33
+},
+"d7e3c18f": {
+"text": "Quédate con eso. También estaba en el día.",
+"heard": "Quédate con eso, también estaba en el día.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.87
+},
+"9733cae7": {
+"text": "Descansa aquí todo el tiempo que quieras.",
+"heard": "Descansa aquí todo el tiempo que quieras.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.61
+},
+"59d52307": {
+"text": "Dite esto. Tengo tiempo, y voy a entrar.",
+"heard": "Dite esto, tengo tiempo y voy a entrar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.52
+},
+"958a0957": {
+"text": "Un gato, durmiendo sobre un coche tibio.",
+"heard": "Un gato durmiendo sobre un coche tibio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.04
+},
+"07752a70": {
+"text": "Y suéltalo con un suspiro, que se oiga.",
+"heard": "Y suéltalo con un suspiro, ¡que se oiga!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.95
+},
+"c3773d12": {
+"text": "Solo están la lluvia, y tu respiración.",
+"heard": "Solo está la lluvia y tu respiración.",
+"wrong": 0.032,
+"seed": 1,
+"sec": 2.93
+},
+"45e75e79": {
+"text": "Busca una postura cómoda, y toma aire.",
+"heard": "Busca una postura cómoda y toma aire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.95
+},
+"fdd3a3b7": {
+"text": "Y deja que se vaya, sin ninguna prisa.",
+"heard": "Y deja que se vaya sin ninguna prisa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.7
+},
+"3ae7689f": {
+"text": "Pregúntale. ¿Qué querías en realidad?",
+"heard": "Pregúntale, ¿qué querías en realidad?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.79
 }
 }

@@ -621,5 +621,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.87
+},
+"2a27e070": {
+"text": "Du musst sie nicht wegräumen. Dort liegen sie gut bis morgen. Schau sie nur einmal an.",
+"heard": "Du musst sie nicht wegräumen. Dort liegen sie gut bis morgen. Schau sie nur einmal an.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.3
+},
+"6d41358d": {
+"text": "Ein Nein ist die Antwort auf eine Frage, an einem Tag. Es ist keine Antwort über dich.",
+"heard": "Ein Nein ist die Antwort auf eine Frage an einem Tag.  Es ist keine Antwort über dich.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.22
+},
+"dd10c7e1": {
+"text": "Ein Tipp. Sprich den Namen manchmal laut aus. Es darf wehtun, und zugleich schön sein.",
+"heard": "Ein Tipp, sprich den Namen manchmal laut aus.  Es darf wehtun und zugleich schön sein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.55
+},
+"4d3bfba8": {
+"text": "Setz dich so hin, dass nichts sich anstrengen muss. Lass deinen Rücken gehalten sein.",
+"heard": "Setz dich so hin, dass nichts sich anstrengen muss.  Lass deinen Rücken gehalten sein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.35
+},
+"d1db2c6f": {
+"text": "Leg die Hände auf die Knie. Atme ein, öffne die Brust, und schau ein wenig nach oben.",
+"heard": "Leg die Hände auf die Knie, atme ein, öffne die Brust und schau ein wenig nach oben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.98
 }
 }

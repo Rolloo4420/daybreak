@@ -117,5 +117,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.22
+},
+"ffeab26d": {
+"text": "Er taucht aus dem Blau auf, langsam. Erst ist er ein Schatten. Dann eine Form. Dann ist er so groß wie ein Haus, und so sanft wie eine Wolke.",
+"heard": "Er taucht aus dem Blau auf, langsam.  Erst ist er ein Schatten, dann eine Form,  dann ist er so groß wie ein Haus und so sanft wie eine Wolke.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.96
+},
+"def44497": {
+"text": "Genug zu sein heißt nicht, dass du aufhörst zu wachsen. Ein kleiner Baum ist schon ein ganzer Baum. Er wartet nicht darauf, einer zu werden.",
+"heard": "Genug zu sein heißt nicht, dass du aufhörst zu wachsen.  Ein kleiner Baum ist schon ein ganzer Baum.  Er wartet nicht darauf, einer zu werden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.78
 }
 }

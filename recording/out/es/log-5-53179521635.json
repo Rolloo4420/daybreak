@@ -103,5 +103,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.28
+},
+"85ccd8a1": {
+"text": "Acabas de calmar tu respiración, sin forzar nada. Puedes hacerlo en el coche. En la ducha. En la escalera, antes de entrar.",
+"heard": "Acabas de calmar tu respiración, sin forzar nada, puedes hacerlo en el coche, en la ducha, en la escalera, antes de entrar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.99
+},
+"c1ecc76b": {
+"text": "La vela se abre. Suena como una sábana que se sacude. Luego la encuentra el viento, y se hincha, y todo queda en silencio.",
+"heard": "La vela se abre, suena como una sábana que se sacude, luego la encuentra el viento y se hincha y todo queda en silencio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.74
+},
+"b3830eb8": {
+"text": "Recuerda algo que antes no sabías hacer, y que ahora haces sin pensar. Leer. Conducir. Hablar otro idioma. Cocinar arroz.",
+"heard": "Recuerda algo que antes no sabías hacer y que ahora haces sin pensar.  Leer, conducir, hablar otro idioma, cocinar arroz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.96
+},
+"48e2641e": {
+"text": "¿Dónde está el calor? ¿En la cara? ¿En el pecho? ¿En el estómago? Deja que queme. No puede hacerte daño. Es solo calor.",
+"heard": "¿Dónde está el calor? ¿En la cara? ¿En el pecho? ¿En el estómago?  Deja que queme, no puede hacerte daño, es solo calor.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.58
+},
+"be9aaa6c": {
+"text": "Cuando dudamos de nosotros, se nos olvidan cosas. Se nos olvida todo lo que ya hemos hecho. Así que vamos a buscarlo.",
+"heard": "Cuando dudamos de nosotros, se nos olvidan cosas, se nos olvida todo lo que ya hemos hecho.  Así que vamos a buscarlo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.2
 }
 }

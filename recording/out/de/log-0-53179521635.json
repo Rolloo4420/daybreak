@@ -565,5 +565,12 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.88
+},
+"af284622": {
+"text": "Dein Rücken löst sich vom Bett. Nur ein kleines Stück. Ganz sanft. Etwas Weiches hält dich.",
+"heard": "Dein Rücken löst sich vom Bett, nur ein kleines Stück, ganz sanft, etwas Weiches hält dich.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.65
 }
 }

@@ -663,5 +663,75 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.53
+},
+"bf07f5cb": {
+"text": "Recuestas la cabeza. La taza está vacía, y sigue tibia entre tus manos.",
+"heard": "Recuestas la cabeza, la taza está vacía y sigue tibia entre tus manos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.01
+},
+"390185ab": {
+"text": "Empuja los pies contra el suelo. Siente cómo se encienden las piernas.",
+"heard": "Empuja los pies contra el suelo, siente cómo se encienden las piernas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.54
+},
+"7f41d61d": {
+"text": "La temperatura es perfecta. Nada te puede pasar. Aquí nada puede caer.",
+"heard": "La temperatura es perfecta, nada te puede pasar, aquí nada puede caer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.18
+},
+"bed00ff7": {
+"text": "Las piernas. Te levantaron. Te volvieron a sentar. Esperaron en colas.",
+"heard": "Las piernas te levantaron, te volvieron a sentar, esperaron en colas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.82
+},
+"fca3fdd2": {
+"text": "Te doy la bienvenida a esta meditación guiada para recuperar la calma.",
+"heard": "Te doy la bienvenida a esta meditación guiada para recuperar la calma.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.32
+},
+"4ccb5e9d": {
+"text": "Pincha porque te importa. A quien no le importa no le quita el sueño.",
+"heard": "Pincha porque te importa, a quien no le importa no le quita el sueño.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.16
+},
+"a2afdbc4": {
+"text": "Puedes dejar esto cuando quieras. Pero no tienes que hacerlo deprisa.",
+"heard": "Puedes dejar esto cuando quieras, pero no tienes que hacerlo deprisa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.17
+},
+"0b9fcb7a": {
+"text": "¿Cómo lo dirías, si esa persona estuviera aquí mismo, delante de ti?",
+"heard": "¿Cómo lo dirías si esa persona estuviera aquí mismo, delante de ti?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.32
+},
+"418a4c2c": {
+"text": "Te doy la bienvenida a esta meditación guiada para trabajar a fondo.",
+"heard": "Te doy la bienvenida a esta meditación guiada para trabajar a fondo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.07
+},
+"e4026a6c": {
+"text": "Cuando llegue, ponlo con suavidad sobre una hoja. Y mira cómo se va.",
+"heard": "Cuando llegue, ponlo con suavidad sobre una hoja y mira cómo se va.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.5
 }
 }

@@ -110,5 +110,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.56
+},
+"a6849d69": {
+"text": "Ton esprit va s'en aller. Il ira vérifier quelque chose. Dès que tu le remarques, reviens à la tasse, ou à la feuille. Sans commentaire.",
+"heard": "Ton esprit va s'en aller.  Il ira vérifier quelque chose.  Dès que tu le remarques, reviens à la tasse ou à la feuille.  Sans commentaire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 16.29
+},
+"ffeab26d": {
+"text": "Elle sort du bleu, lentement. D'abord, c'est une ombre. Puis une forme. Puis elle est grande comme une maison, et douce comme un nuage.",
+"heard": "Elle sort du bleu, lentement.  D'abord, c'est une ombre, puis une forme,  puis elle est grande comme une maison,  et douce comme un nuage.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 16.07
 }
 }

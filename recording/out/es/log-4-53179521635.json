@@ -180,5 +180,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.35
+},
+"4bb25fbd": {
+"text": "Te doy la bienvenida al cuento para dormir de esta noche, a bordo de una nave tranquila entre las estrellas.",
+"heard": "Te doy la bienvenida al cuento para dormir de esta noche a bordo de una nave tranquila entre las estrellas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.18
+},
+"810cd642": {
+"text": "Subes despacio, como un globo que alguien ha soltado en una habitación tranquila. El techo se abre para ti.",
+"heard": "Subes despacio, como un globo que alguien ha soltado en una habitación tranquila.  El techo se abre para ti.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.61
+},
+"455daa72": {
+"text": "Imagina una habitación tranquila, con un sillón junto a la ventana. Hay alguien ahí. Se parece mucho a ti.",
+"heard": "Imagina una habitación tranquila, con un sillón junto a la ventana.  Hay alguien ahí, se parece mucho a ti.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.01
+},
+"78f41180": {
+"text": "Los hombros. Súbelos hacia las orejas. Arriba, arriba. Aquí es donde mucha gente guarda la semana entera.",
+"heard": "Los hombros, súbelos hacia las orejas, arriba, arriba, aquí es donde mucha gente guarda la semana entera.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.09
+},
+"ee3f0dc6": {
+"text": "Imagina que flotas en el mar. Aquí arriba está movido. Avisos, voces, pequeñas olas en todas direcciones.",
+"heard": "Imagina que flotas en el mar, aquí arriba está movido, avisos, voces, pequeñas olas en todas direcciones.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.37
 }
 }

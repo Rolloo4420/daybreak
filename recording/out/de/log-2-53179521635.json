@@ -215,5 +215,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.96
+},
+"22c63f50": {
+"text": "Und du darfst dir selbst gute Gesellschaft sein. Was würdest du einem Gast machen? Tee? Toast? Mach ein bisschen Musik an.",
+"heard": "Und du darfst dir selbst gute Gesellschaft sein.  Was würdest du einem Gast machen?  Tee?  Toast?  Mach ein bisschen Musik an.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.62
+},
+"21f28643": {
+"text": "Mach jetzt ein paar Runden so weiter, in deinem Tempo. Wenn dir schwindlig wird, hör auf zu summen, und atme ganz normal.",
+"heard": "Mach jetzt ein paar Runden so weiter in deinem Tempo.  Wenn dir schwindlig wird, hör auf zu summen und atme ganz normal.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.4
+},
+"75b2c83f": {
+"text": "Das erste Wort ist für dich. Dafür, wie du heute mit dir umgehen möchtest. Geduldig vielleicht. Oder sanft. Oder ehrlich.",
+"heard": "Das erste Wort ist für dich, dafür, wie du heute mit dir umgehen möchtest.  Geduldig vielleicht, oder sanft, oder ehrlich.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.17
 }
 }

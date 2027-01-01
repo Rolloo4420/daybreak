@@ -12,5 +12,12 @@
 "wrong": 0.023,
 "seed": 1,
 "sec": 15.42
+},
+"47f48a7f": {
+"text": "Devant toi, sur une petite colline, il y a un dôme blanc. Il est rond et lisse, comme un œuf. C'est un observatoire, et ce soir, c'est ton tour de lui tenir compagnie.",
+"heard": "Devant toi, sur une petite colline, il y a un dôme blanc.  Il est rond et lisse, comme un œuf.  C'est un observatoire, et ce soir, c'est ton tour de lui tenir compagnie.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 17.48
 }
 }

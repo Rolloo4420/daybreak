@@ -229,5 +229,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.55
+},
+"631c4125": {
+"text": "C'est une baleine, qui chante. Elle ne chante pour personne en particulier. Elle dit juste à la mer qu'elle est là.",
+"heard": "C'est une baleine qui chante.  Elle ne chante pour personne en particulier.  Elle dit juste à la mère qu'elle est là.",
+"wrong": 0.011,
+"seed": 1,
+"sec": 11.39
+},
+"571b3c79": {
+"text": "Choisis maintenant une petite chose gentille à faire avant ce soir. Quelque chose qui prend moins de cinq minutes.",
+"heard": "Choisis maintenant une petite chose gentille à faire avant ce soir.  Quelque chose qui prend moins de cinq minutes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.9
 }
 }

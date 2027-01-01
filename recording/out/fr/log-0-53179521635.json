@@ -264,5 +264,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.06
+},
+"ee3199cb": {
+"text": "Tout au bout du couloir, il y a une fenêtre. C'est la plus grande du vaisseau. Elle va du sol jusqu'au plafond.",
+"heard": "Tout au bout du couloir, il y a une fenêtre.  C'est la plus grande du vaisseau.  Elle va du sol jusqu'au plafond.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.1
+},
+"2a868a29": {
+"text": "Ton cœur bat fort. Tes mains sont peut-être un peu froides. Quelque chose va se passer, et ton corps le sait.",
+"heard": "Ton cœur bat fort, tes mains sont peut-être un peu froides.  Quelque chose va se passer et ton corps le sait.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.54
+},
+"bb2724de": {
+"text": "Un petit vent passe sur les dunes. Il déplace quelques grains de sable d'ici, à là. C'est tout ce qu'il fait.",
+"heard": "Un petit vent passe sur les dunes.  Il déplace quelques grains de sable d'ici à là.  C'est tout ce qu'il fait.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.0
 }
 }

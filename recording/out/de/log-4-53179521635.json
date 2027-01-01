@@ -509,5 +509,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.79
+},
+"7a609b1a": {
+"text": "Gute Arbeit passiert oft unter der Oberfläche, wo es still ist. Tauchen wir zusammen hinunter.",
+"heard": "Gute Arbeit passiert oft unter der Oberfläche, wo es still ist.  Tauchen wir zusammen hinunter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.25
+},
+"1261b479": {
+"text": "Wenn du die Augen öffnest, tauchst du nicht wieder auf. Du bleibst hier unten, und fängst an.",
+"heard": "Wenn du die Augen öffnest, tauchst du nicht wieder auf.  Du bleibst hier unten und fängst an.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.91
+},
+"7690bbf8": {
+"text": "Du kennst die Worte. Du kennst sie besser als jeder andere. Versuch, sie dir selbst zu sagen.",
+"heard": "Du kennst die Worte. Du kennst sie besser als jeder andere. Versuch sie dir selbst zu sagen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.97
+},
+"ec56eabe": {
+"text": "Ein Tipp. Dreh die Uhr weg. Die Uhrzeit zu kennen hilft dir nicht, und du brauchst sie nicht.",
+"heard": "Ein Tipp, dreh die Uhr weg.  Die Uhrzeit zu kennen hilft dir nicht und du brauchst sie nicht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.55
+},
+"4ccb5e9d": {
+"text": "Es sticht, weil es dir wichtig ist. Menschen, denen es egal ist, liegen deswegen nicht wach.",
+"heard": "Es sticht, weil es dir wichtig ist.  Menschen, denen es egal ist, liegen deswegen nicht wach.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.43
+},
+"b0e3504e": {
+"text": "Leg dich hin, und mach es dir so bequem, wie du kannst. Dreh das Kissen auf die kühle Seite.",
+"heard": "Leg dich hin und mach es dir so bequem, wie du kannst.  Dreh das Kissen auf die kühle Seite.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.4
 }
 }

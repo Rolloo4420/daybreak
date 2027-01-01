@@ -61,5 +61,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.32
+},
+"a83bc895": {
+"text": "Wenn die Tasche so schwer bleibt, Tag für Tag, dann zeig sie bitte jemandem. Einer Freundin. Einem Arzt. Sie ist nicht für einen Menschen allein gedacht.",
+"heard": "Wenn die Tasche so schwer bleibt, Tag für Tag, dann zeig sie bitte jemandem, einer Freundin, einem Arzt.  Sie ist nicht für einen Menschen allein gedacht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.14
+},
+"d271fdbc": {
+"text": "Sag dir die Wahrheit darüber. Das ist langweilig. Oder, das ist schwierig. Oder, ich habe Angst, es schlecht zu machen. Was auch immer für dich stimmt.",
+"heard": "Sag dir die Wahrheit darüber, das ist langweilig oder das ist schwierig  oder ich habe Angst, es schlecht zu machen, was auch immer für dich stimmt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.52
+},
+"5e0f78b9": {
+"text": "Der Laden ist viel größer, als er von der Straße aussieht. Die Regale gehen immer weiter, und weiter, und sie lehnen sich aneinander wie alte Freunde.",
+"heard": "Der Laden ist viel größer, als er von der Straße aussieht.  Die Regale gehen immer weiter und weiter und sie lehnen sich aneinander wie alte Freunde.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.71
 }
 }

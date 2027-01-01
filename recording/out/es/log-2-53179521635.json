@@ -838,5 +838,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.83
+},
+"94649d82": {
+"text": "Ahora todo. A la vez. Haciendo el tonto todo lo que quieras.",
+"heard": "Ahora todo a la vez, haciendo el tonto todo lo que quieras.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.11
+},
+"d659a170": {
+"text": "Siente todo tu cansancio. Deja que sea verdad. No puedo más.",
+"heard": "Siente todo tu cansancio, deja que sea verdad, no puedo más.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.36
+},
+"6f8602cf": {
+"text": "Hoy solo tienes que volver a levantarte. Y ya has empezado.",
+"heard": "Hoy solo tienes que volver a levantarte y ya has empezado.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.9
+},
+"109850d3": {
+"text": "Dilo otra vez, con un poco menos de disculpa. Esta vez no.",
+"heard": "Dilo otra vez, con un poco menos de disculpa.  Esta vez no.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.37
+},
+"7ca12c28": {
+"text": "¿Qué quieres de verdad que pase después de darle a enviar?",
+"heard": "¿Qué quieres de verdad que pase después de darle a enviar?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.39
+},
+"c799acf8": {
+"text": "Haz tu pequeño gesto pronto, antes de que el día se llene.",
+"heard": "Haz tu pequeño gesto pronto, antes de que el día se llene.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.75
+},
+"22d5105c": {
+"text": "Dite esto. Soy suficiente, aunque no todo esté terminado.",
+"heard": "Dite esto, soy suficiente, aunque no todo esté terminado.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.48
 }
 }

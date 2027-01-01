@@ -362,5 +362,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.16
+},
+"90d0bbe1": {
+"text": "Alors on ne va rien résoudre maintenant. Il fait trop sombre pour bien voir. On attendra la lumière.",
+"heard": "Alors on ne va rien résoudre maintenant.  Il fait trop sombre pour bien voir.  On attendra la lumière.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.83
+},
+"82c22c4d": {
+"text": "Un petit conseil. Quand tu t'arrêtes au milieu, note où tu reprendras. Ça aide ton esprit à lâcher.",
+"heard": "Un petit conseil, quand tu t'arrêtes au milieu, note où tu reprendras, ça aide ton esprit à lâcher.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.16
+},
+"748e04d1": {
+"text": "Assieds-toi confortablement, les lèvres posées l'une sur l'autre, les dents juste un peu écartées.",
+"heard": "Assieds-toi confortablement, les lèvres posées l'une sur l'autre, les dents juste un peu écartées.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.47
+},
+"2c57b2b6": {
+"text": "On ne va pas faire comme si elle n'existait pas. Et on ne va pas non plus la jeter sur quelqu'un.",
+"heard": "On ne va pas faire comme si elle n'existait pas.  Et on ne va pas non plus la jeter sur quelqu'un.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.71
 }
 }

@@ -61,5 +61,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.33
+},
+"4657b314": {
+"text": "Un petit conseil. Choisis un moment demain pour t'inquiéter. Dix minutes suffisent largement. Quand un souci arrive en avance, dis-lui quand revenir.",
+"heard": "Un petit conseil, choisis un moment demain pour t'inquiéter.  Dix minutes suffisent largement.  Quand un souci arrive en avance, dis-lui quand revenir.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 11.93
+},
+"6b2c947f": {
+"text": "Quelques petits poissons vont passer. Un souci. Une idée pour plus tard. Une chose oubliée. Laisse-les nager. Tu n'as pas à suivre chaque poisson.",
+"heard": "Quelques petits poissons vont passer.  Un souci.  Une idée pour plus tard.  Une chose oubliée.  Laisse-les nager.  Tu n'as pas à suivre chaque poisson.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 16.72
 }
 }

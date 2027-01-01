@@ -124,5 +124,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.19
+},
+"56c9fcf9": {
+"text": "Commençons par le bas. Dis bonne nuit à tes pieds. Tous ces pas, sur des sols durs, dans des chaussures pas tout à fait confortables.",
+"heard": "Commençons par le bas.  Dis bonne nuit à tes pieds, tous ces pas, sur des sols durs, dans des chaussures pas tout à fait confortables.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.03
+},
+"e9eaa4fa": {
+"text": "Tôt ou tard, l'un d'eux va frapper au couvercle. Quand ça arrive, pas besoin de te fâcher. Tu peux dire, merci, je sais. Plus tard.",
+"heard": "Tôt ou tard, l'un d'eux va frapper au couvercle.  Quand ça arrive, pas besoin de te fâcher.  Tu peux dire « Merci, je sais. »  Plus tard.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 16.87
+},
+"cb526802": {
+"text": "Un petit conseil. Une envie, c'est comme une vague. Elle monte, elle atteint son sommet, et elle s'en va, même si tu ne fais rien.",
+"heard": "Un petit conseil, une envie c'est comme une vague, elle monte, elle atteint son sommet et elle s'en va, même si tu ne fais rien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.0
 }
 }

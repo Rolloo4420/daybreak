@@ -698,5 +698,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.15
+},
+"6237b6b0": {
+"text": "Wo kribbelt es am meisten? Im Bauch? In den Beinen? Sag hallo dazu. Du kommst mit.",
+"heard": "Wo kribbelt es am meisten?  Im Bauch?  In den Beinen?  Sag Hallo dazu.  Du kommst mit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.24
+},
+"cfddb969": {
+"text": "Fang mit den Händen an. Mach zwei Fäuste. Drück zu. Spür, wie viel Arbeit das ist.",
+"heard": "Fang mit den Händen an.  Mach zwei Fäuste.  Drück zu.  Spür, wie viel Arbeit das ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.84
+},
+"ff7e478d": {
+"text": "Wenn du dir albern vorkommst, gut so. Sorgen haben es sehr schwer, albern zu sein.",
+"heard": "Wenn du dir albern vorkommst, gut so.  Sorgen haben es sehr schwer, albern zu sein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.75
+},
+"4d79b1ff": {
+"text": "Die Kiefern neigen sich, mit Weiß auf den Armen. Alles ist rund. Alles ist weich.",
+"heard": "Die Kiefern neigen sich mit Weiß auf den Armen.  Alles ist rund.  Alles ist weich.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.74
+},
+"9543bbae": {
+"text": "Sag mit mir, ganz innen. Ich kann Angst haben, und mich einen Zentimeter bewegen.",
+"heard": "Sag mit mir, ganz innen, ich kann Angst haben und mich einen Zentimeter bewegen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.73
 }
 }

@@ -768,5 +768,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.73
+},
+"131dd3c8": {
+"text": "Lass deine Augen darauf ruhen, so wie deine Hand auf einem Tisch ruhen würde.",
+"heard": "Lass deine Augen darauf ruhen, so wie deine Hand auf einem Tisch ruhen würde.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.94
+},
+"39a72946": {
+"text": "Willkommen zu dieser geführten Meditation, in der du mit dem Licht aufwachst.",
+"heard": "Willkommen zu dieser geführten Meditation, in der du mit dem Licht aufwachst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.93
+},
+"b0e81d23": {
+"text": "Lass das Handy, wo es ist. Öffne die Augen, und bleib bei deiner einen Sache.",
+"heard": "Lass das Handy, wo es ist, öffne die Augen und bleib bei deiner einen Sache.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.08
+},
+"15280443": {
+"text": "Du musst dich heute nicht gut fühlen. Fünf Prozent leichter wäre schon viel.",
+"heard": "Du musst dich heute nicht gut fühlen.  Fünf Prozent leichter wäre schon viel.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.02
+},
+"5a8b57a9": {
+"text": "Holen wir sie wieder herunter. Atme ein, und zieh sie hoch bis zu den Ohren.",
+"heard": "Holen wir sie wieder herunter, atme ein und zieh sie hoch bis zu den Ohren.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.17
+},
+"9ea77fc8": {
+"text": "Das ist keine Angeberei. Das ist nur die ganze Geschichte, statt der halben.",
+"heard": "Das ist keine Angeberei, das ist nur die ganze Geschichte statt der Halben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.77
 }
 }

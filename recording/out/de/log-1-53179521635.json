@@ -12,5 +12,26 @@
 "wrong": 0.006,
 "seed": 1,
 "sec": 15.17
+},
+"30c88f69": {
+"text": "Er steigt auf, um Luft zu holen. Du steigst mit ihm auf. Da ist ein großes, weiches Rauschen, und eine Wolke aus Nebel, und der Mond, ganz rund, auf glattem, schwarzem Wasser.",
+"heard": "Er steigt auf, um Luft zu holen.  Du steigst mit ihm auf.  Da ist ein großes, weiches Rauschen  und eine Wolke aus Nebel  und der Mond ganz rund  auf glattem, schwarzem Wasser.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.4
+},
+"748f809e": {
+"text": "In einer schmalen Straße, in einer alten Stadt, gibt es eine Buchhandlung mit einer grünen Tür. Du bist schon oft daran vorbeigegangen, aber so spät war sie noch nie offen.",
+"heard": "In einer schmalen Straße, in einer alten Stadt, gibt es eine Buchhandlung mit einer grünen Tür.  Du bist schon oft daran vorbeigegangen, aber so spät war sie noch nie offen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.19
+},
+"e1162034": {
+"text": "Du bist an Bord eines Schiffs. Es ist so lang wie eine Straße, und so still wie eine Bibliothek. Es ist vor langer Zeit von zu Hause aufgebrochen, und es hat keine Eile.",
+"heard": "Du bist an Bord eines Schiffs.  Es ist so lang wie eine Straße und so still wie eine Bibliothek.  Es ist vor langer Zeit von zu Hause aufgebrochen und es hat keine Eile.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.65
 }
 }

@@ -82,5 +82,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.2
+},
+"bb1edce5": {
+"text": "Ihr kommt an einem Wald aus Seetang vorbei, hoch, und grün, und schwankend. Kleine silberne Fische hängen darin, wie Blätter. Sie sind im Halbschlaf.",
+"heard": "Ihr kommt an einem Wald aus Seetang vorbei, hoch und grün und schwankend.  Kleine silberne Fische hängen darin wie Blätter.  Sie sind im Halbschlaf.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.09
+},
+"a6849d69": {
+"text": "Dein Kopf wird abschweifen. Er wird nach irgendetwas sehen wollen. Sobald du es merkst, komm zurück zur Tasse, oder zum Blatt. Ganz ohne Kommentar.",
+"heard": "Dein Kopf wird abschweifen, er wird nach irgendetwas sehen wollen.  Sobald du es merkst, komm zurück zur Tasse oder zum Blatt, ganz ohne Kommentar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.67
 }
 }

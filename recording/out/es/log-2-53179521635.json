@@ -110,5 +110,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.25
+},
+"def44497": {
+"text": "Ser suficiente no significa que vayas a dejar de crecer. Un árbol pequeño ya es un árbol entero. No está esperando a serlo.",
+"heard": "Ser suficiente no significa que vayas a dejar de crecer.  Un árbol pequeño ya es un árbol entero.  No está esperando hacerlo.",
+"wrong": 0.02,
+"seed": 1,
+"sec": 7.87
+},
+"1a8f1a6f": {
+"text": "Por una ventana redonda puedes mirar la nieve. Está oscureciendo, pero la nieve tiene su propia luz. Una especie de azul.",
+"heard": "Por una ventana redonda puedes mirar la nieve, está oscureciendo, pero la nieve tiene su propia luz, una especie de azul.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.9
+},
+"046d6ff2": {
+"text": "Elige algo pequeño para mirar. Una taza. Una hoja. Una marca en la pared. Algo que no se mueva, y que no tenga palabras.",
+"heard": "Elige algo pequeño para mirar, una taza, una hoja, una marca en la pared, algo que no se mueva y que no tenga palabras.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.11
+},
+"ffeab26d": {
+"text": "Sale del azul, despacio. Primero es una sombra. Luego una forma. Luego es grande como una casa, y suave como una nube.",
+"heard": "Sale del azul, despacio, primero es una sombra, luego una forma, luego es grande como una casa y suave como una nube.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.04
 }
 }

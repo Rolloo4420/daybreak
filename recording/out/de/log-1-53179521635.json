@@ -775,5 +775,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.27
+},
+"1c362285": {
+"text": "Willkommen zu dieser geführten Meditation, in der du dein Lampenfieber nutzt.",
+"heard": "Willkommen zu dieser geführten Meditation, in der du dein Lampenfieber nutzt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.32
+},
+"4babb8da": {
+"text": "Meine Beine sind schwer. Das rechte, und das linke. Die Matratze trägt alles.",
+"heard": "Meine Beine sind schwer, das rechte und das linke, die Matratze trägt alles.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.16
+},
+"e4026a6c": {
+"text": "Wenn er kommt, setz ihn sanft auf ein Blatt. Und schau zu, wie er davonzieht.",
+"heard": "Wenn er kommt, setz ihn sanft auf ein Blatt und schau zu, wie er davon zieht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.77
+},
+"4a03e247": {
+"text": "Niemand sagt etwas. Der Kapitän nickt, als hätte sie ihre Sache gut gemacht.",
+"heard": "Niemand sagt etwas. Der Kapitän nickt, als hätte sie ihre Sache gut gemacht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.03
+},
+"5de27d43": {
+"text": "Vielleicht sagt es, das, wofür du dich so schämst? Daran denke ich fast nie.",
+"heard": "Vielleicht sagt es das, wofür du dich so schämst.  Daran denke ich fast nie.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.62
 }
 }

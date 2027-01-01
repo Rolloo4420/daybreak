@@ -285,5 +285,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.0
+},
+"387f0049": {
+"text": "Un petit conseil. Essaie de noter, chaque soir, une chose que tu as bien faite. Les petites comptent double.",
+"heard": "Un petit conseil, essaye de noter chaque soir une chose que tu as bien faite, les petites comptes doubles.",
+"wrong": 0.047,
+"seed": 1,
+"sec": 12.62
+},
+"bedcca44": {
+"text": "L'inquiétude semble souvent urgente. Elle dit, pense à moi maintenant, ou quelque chose de grave va arriver.",
+"heard": "L'inquiétude semble souvent urgente.  Elle dit « Pense à moi maintenant ou quelque chose de grave va arriver. »",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.02
 }
 }

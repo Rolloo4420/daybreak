@@ -166,5 +166,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.85
+},
+"a9781e5c": {
+"text": "Des rois ont descendu ce fleuve, et des paysans, et des enfants, et des lunes. Il les a tous portés. Il te porte, toi aussi.",
+"heard": "Les rois ont descendu ce fleuve, et des paysans, et des enfants, et des lunes, il les a tous portés.  Ils te portent, toi aussi.",
+"wrong": 0.043,
+"seed": 1,
+"sec": 15.32
+},
+"e2011ab7": {
+"text": "Dans ta tête, prends une respiration tranquille, et commence à descendre. Lentement. Tu peux très bien respirer là-dessous.",
+"heard": "Dans ta tête, prends une respiration tranquille et commence à descendre.  Lentement, tu peux très bien respirer là-dessous.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.02
 }
 }

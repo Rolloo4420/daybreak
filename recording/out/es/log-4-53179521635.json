@@ -1104,5 +1104,117 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.96
+},
+"6fd5594c": {
+"text": "Suficiente, con eso en lo que me equivoqué.",
+"heard": "¡Suficiente! ¡Con eso en lo que me equivoqué!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.93
+},
+"b51f88ed": {
+"text": "Para un segundo. ¿Dónde están tus hombros?",
+"heard": "Para un segundo, ¿dónde están tus hombros?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.81
+},
+"8951bd7f": {
+"text": "Hubo un día en que eso parecía imposible.",
+"heard": "Hubo un día en que eso parecía imposible.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.68
+},
+"3a5a2fd0": {
+"text": "Acabas de crecer dos centímetros. Sigue.",
+"heard": "¡Acabas de crecer dos centímetros!  ¡Sigue!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.67
+},
+"940dcdcf": {
+"text": "La barca se mece. Un poco hacia un lado.",
+"heard": "La barca se mece un poco hacia un lado.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.1
+},
+"b98182fa": {
+"text": "Un columpio vacío, que se mueve un poco.",
+"heard": "Un columpio vacío que se mueve un poco.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.96
+},
+"a743752a": {
+"text": "Y cuando quieras, suelta, con suavidad.",
+"heard": "Y cuando quieras, suelta, con suavidad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.0
+},
+"30ff34ee": {
+"text": "Ahora pregúntale. ¿Qué estás cuidando?",
+"heard": "Ahora pregúntale, ¿qué estás cuidando?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.55
+},
+"e5a03fcc": {
+"text": "Esto es un descanso, aunque sea corto.",
+"heard": "Esto es un descanso, aunque sea corto.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.03
+},
+"2cb3c1c5": {
+"text": "Siéntate enfrente. Aquí no hay prisa.",
+"heard": "Siéntate enfrente, aquí no hay prisa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.77
+},
+"0af429d8": {
+"text": "El corazón sigue fuerte, y te lleva.",
+"heard": "El corazón sigue fuerte y te lleva...",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.7
+},
+"6bcd59c1": {
+"text": "Inspira, sin tener que hacerlo bien.",
+"heard": "Inspira, sin tener que hacerlo bien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.67
+},
+"cd27739a": {
+"text": "¿Cómo es de fuerte, del uno al diez?",
+"heard": "¿Cómo es de fuerte? Del 1 al 10.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.51
+},
+"433538a4": {
+"text": "Y suelta, bajando por el otro lado.",
+"heard": "Y suelta, bajando por el otro lado.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.69
+},
+"76341aab": {
+"text": "Inspira, y siente tus propios pies.",
+"heard": "Inspira y siente tus propios pies.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.86
+},
+"bfd58f46": {
+"text": "¿Qué estaban haciendo? ¿A qué olía?",
+"heard": "¿Qué estaban haciendo? ¿A qué olía?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.39
 }
 }

@@ -572,5 +572,12 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.69
+},
+"6f5ae602": {
+"text": "Le visage. Plisse-le tout entier. Le nez, les yeux, le front. Personne ne regarde.",
+"heard": "Le visage, plisse-le tout entier, le nez, les yeux, le front, personne ne regarde.",
+"wrong": 0.0,
+"seed": 4,
+"sec": 10.8
 }
 }

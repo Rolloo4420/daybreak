@@ -201,5 +201,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.88
+},
+"c67e8543": {
+"text": "Referme doucement le portail. Et regarde ce qu'il y a derrière toi. Le calme. Le vert. Les choses qui ont besoin de toi.",
+"heard": "Réferme doucement le portail et regarde ce qu'il y a derrière toi, le calme, le verre, les choses qui ont besoin de toi.",
+"wrong": 0.022,
+"seed": 1,
+"sec": 15.36
+},
+"c70157cc": {
+"text": "La solitude, ça fait mal. Un vrai mal, un peu comme la faim. Ça veut dire que tu as besoin des autres, comme nous tous.",
+"heard": "La solitude, ça fait mal, un vrai mal, un peu comme la faim.  Ça veut dire que tu as besoin des autres, comme nous tous.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.71
 }
 }

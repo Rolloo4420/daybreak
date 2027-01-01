@@ -215,5 +215,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.63
+},
+"a7facf3e": {
+"text": "Diré una palabra. Mírala un momento, como tú quieras. Y cuando llegue la siguiente, deja ir la anterior.",
+"heard": "Diré una palabra, mírala un momento como tú quieras y cuando llegue la siguiente, deja ir la anterior.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.4
+},
+"62cf5057": {
+"text": "Imagina que pudieras ver a través de las paredes, por toda la ciudad. Todas esas ventanitas encendidas.",
+"heard": "Imagina que pudieras ver a través de las paredes, por toda la ciudad, todas esas ventanitas encendidas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.74
+},
+"c7031e69": {
+"text": "Un consejo. Muévete solo hasta donde sea agradable. Si algo duele, hazlo más pequeño, o solo imagínalo.",
+"heard": "Un consejo, muévete solo hasta donde sea agradable.  Si algo duele, hazlo más pequeño o solo imagínalo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.33
+},
+"44f43b3e": {
+"text": "¿Tu mente ha empezado a contar historias sobre los sonidos? Suele hacerlo. Vuelve a escuchar, sin más.",
+"heard": "Tu mente ha empezado a contar historias sobre los sonidos, suele hacerlo, vuelve a escuchar, sin más.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.08
+},
+"34dfcb7e": {
+"text": "Te doy la bienvenida al cuento para dormir de esta noche, en lo alto, en el silencio de las montañas.",
+"heard": "Te doy la bienvenida al cuento para dormir de esta noche, en lo alto, en el silencio de las montañas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.04
 }
 }

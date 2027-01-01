@@ -768,5 +768,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.63
+},
+"a7d23f13": {
+"text": "Maintenant, toute la maison est dans le noir. Chaque pièce se repose.",
+"heard": "Maintenant, toute la maison est dans le noir.  Chaque pièce se repose.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.08
+},
+"dcf4795e": {
+"text": "Sens le siège sous toi. Sens tes pieds. C'est ici que tu es vraiment.",
+"heard": "sens le siège sous toi, sens tes pieds, c'est ici que tu es vraiment.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.4
+},
+"5cc1b4a3": {
+"text": "Une étoile filante passe. Et puis plus rien. Personne ne dit un mot.",
+"heard": "Une étoile filante passe, et puis plus rien, personne ne dit un mot.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.28
+},
+"9a4778c3": {
+"text": "Ferme les yeux un instant. Vois si tu peux encore imaginer la forme.",
+"heard": "Ferme les yeux un instant, vois si tu peux encore imaginer la forme.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.68
+},
+"131dd3c8": {
+"text": "Laisse tes yeux s'y poser, comme ta main se poserait sur une table.",
+"heard": "Laisse tes yeux s'y poser, comme ta main se poserait sur une table.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.0
+},
+"55153cf6": {
+"text": "Et laisse l'expiration retomber, comme la fin d'une longue journée.",
+"heard": "et laisse l'expiration retomber, comme la fin d'une longue journée.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.96
+},
+"b877f2b5": {
+"text": "Bienvenue dans cette méditation guidée, pour relâcher les tensions.",
+"heard": "Bienvenue dans cette méditation guidée pour relâcher les tensions.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.38
 }
 }

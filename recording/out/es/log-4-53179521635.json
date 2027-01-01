@@ -327,5 +327,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.47
+},
+"a1450557": {
+"text": "El día hay que cerrarlo, como una casa por la noche. Demos una vuelta, y apaguemos las luces.",
+"heard": "El día hay que cerrarlo como una casa por la noche.  Demos una vuelta y apaguemos las luces.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.32
+},
+"1c0d5c50": {
+"text": "Un consejo. Cámbiate de ropa, o lávate la cara. Le dice a tu cuerpo que el día ya ha pasado.",
+"heard": "Un consejo, cámbiate de ropa o lávate la cara, le dice a tu cuerpo que el día ya ha pasado.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.21
+},
+"a3f75434": {
+"text": "Eres tú, dentro de muchos años. Hay arrugas alrededor de los ojos, de las que salen de reír.",
+"heard": "Eres tú, dentro de muchos años, hay arrugas alrededor de los ojos, de las que salen de reír.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.07
+},
+"86b16619": {
+"text": "Te desenrolla una cama gruesa y blanda, no lejos del fuego. El edredón pesa. Huele a cedro.",
+"heard": "Te desenrolla una cama gruesa y blanda, no lejos del fuego, el edredón pesa, huele a cedro.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.47
+},
+"0f21230a": {
+"text": "Mira ahora hacia delante. ¿Qué quieres de verdad? No lo que queda bien. Lo que tú quieres.",
+"heard": "Mira ahora hacia adelante, ¿qué quieres de verdad?  No lo que queda bien, lo que tú quieres.",
+"wrong": 0.014,
+"seed": 1,
+"sec": 5.86
+},
+"a30ea3ee": {
+"text": "¿Con quién te has estado comparando? Seguro que alguien te ha venido enseguida a la mente.",
+"heard": "¿Con quién te has estado comparando?  Seguro que alguien te ha venido enseguida a la mente.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.89
 }
 }

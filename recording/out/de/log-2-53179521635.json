@@ -621,5 +621,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.59
+},
+"165f1451": {
+"text": "Aber vorher denk an eine Sache, die du streichen könntest. Nicht erledigen. Streichen.",
+"heard": "Aber vorher denk an eine Sache, die du streichen könntest, nicht erledigen.  Streichen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.71
+},
+"47392219": {
+"text": "Du musst nicht schwimmen. Du musst dich nicht festhalten. Das Wasser trägt euch beide.",
+"heard": "Du musst nicht schwimmen, du musst dich nicht festhalten, das Wasser trägt euch beide.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.59
+},
+"bf07f5cb": {
+"text": "Du lehnst den Kopf zurück. Deine Tasse ist leer, und noch immer warm in deinen Händen.",
+"heard": "Du lehnst den Kopf zurück, deine Tasse ist leer und noch immer warm in deinen Händen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.41
+},
+"3190ebde": {
+"text": "Und stell dir vor, du bleibst nur fünf Minuten. Nach fünf Minuten darfst du aufhören.",
+"heard": "Und stell dir vor, du bleibst nur fünf Minuten.  Nach fünf Minuten darfst du aufhören.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.93
 }
 }

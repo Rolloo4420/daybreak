@@ -558,5 +558,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.17
+},
+"03e652b2": {
+"text": "Mira si ese sitio puede ablandarse un cinco por ciento. No todo. Solo cinco.",
+"heard": "Mira si ese sitio puede ablandarse un 5%.  No todo, solo 5.",
+"wrong": 0.15,
+"seed": 1,
+"sec": 5.61
+},
+"713838f0": {
+"text": "Tus oídos siempre están abiertos. Hoy los vamos a usar para calmar la mente.",
+"heard": "Tus oídos siempre están abiertos, hoy los vamos a usar para calmar la mente.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.95
+},
+"d01c4c81": {
+"text": "Cuando llegue, no luches, y no lo sigas. Solo di, bajito, ahí está el tirón.",
+"heard": "Cuando llegue, no luches y no lo sigas, solo di, bajito, ahí está el tirón.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.49
+},
+"3190ebde": {
+"text": "E imagina quedarte solo cinco minutos. Pasados cinco minutos, puedes parar.",
+"heard": "E imagina quedarte solo 5 minutos, pasados 5 minutos, puedes parar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.19
 }
 }

@@ -600,5 +600,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.27
+},
+"3a86b06e": {
+"text": "Mírate haciendo justo eso. Tu mano se mueve. La página se abre. Empiezas.",
+"heard": "Mírate haciendo justo eso, tu mano se mueve, la página se abre, ¡empieza!",
+"wrong": 0.018,
+"seed": 1,
+"sec": 5.19
+},
+"89a92961": {
+"text": "Afloja la mandíbula. Muévela de un lado a otro. Deja descansar la lengua.",
+"heard": "Afloja la mandíbula, muévela de un lado a otro, deja descansar la lengua.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.9
+},
+"2f99e289": {
+"text": "El cielo se pone rosa. Luego violeta. Luego de un azul profundo y suave.",
+"heard": "El cielo se pone rosa, luego violeta, luego de un azul profundo y suave.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.26
+},
+"5e5e96a6": {
+"text": "Tienes un enfado. Bien. Quiero decir, qué bien que lo hayas traído aquí.",
+"heard": "Tienes un enfado. Bien, quiero decir, qué bien que lo hayas traído aquí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.49
+},
+"d2356b18": {
+"text": "Imagina que la haces, despacio. No que la haces bien. Solo que la haces.",
+"heard": "Imagina que la haces, despacio, no que la haces bien, solo que la haces.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.9
+},
+"07e39ad6": {
+"text": "Un pensamiento puede parecer un hecho. Aun así, es solo un pensamiento.",
+"heard": "Un pensamiento puede parecer un hecho, aún así es sólo un pensamiento.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.25
+},
+"51953c53": {
+"text": "¿Puedes permitirte no saber, solo lo que dura una respiración? Inspira.",
+"heard": "Puedes permitirte no saber solo lo que dura una respiración.  Inspira.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.81
 }
 }

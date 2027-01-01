@@ -40,5 +40,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 15.07
+},
+"6c379ee1": {
+"text": "Puis il y a un petit point doré. Tu regardes encore, et il a des anneaux. Saturne, dit-elle. Elle est juste suspendue là, comme un objet dans une vitrine.",
+"heard": "puis y'a un petit point doré.  Tu regardes encore,  et il a des anneaux,  Saturne, dit-elle.  Elle est juste suspendue, là,  comme un objet dans une vitrine.",
+"wrong": 0.017,
+"seed": 2,
+"sec": 15.72
+},
+"e54063ec": {
+"text": "Maintenant, ne bouge plus, et sens ce qui a changé. Un peu de chaleur, peut-être, ou un léger fourmillement dans les mains. C'est toi, qui te réveilles.",
+"heard": "Maintenant, ne bouge plus, essence, ce qui a changé.  Un peu de chaleur peut-être, ou un léger fourmilement dans les mains.  C'est toi qui te réveille.",
+"wrong": 0.043,
+"seed": 1,
+"sec": 17.49
 }
 }

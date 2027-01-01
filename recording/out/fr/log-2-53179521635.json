@@ -593,5 +593,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.01
+},
+"de3a0b5b": {
+"text": "Retourne au cercle le plus lointain. Restes-y, jusqu'à ce que je parle à nouveau.",
+"heard": "Retourne au cercle le plus lointain.  Reste-y jusqu'à ce que je parle à nouveau.",
+"wrong": 0.016,
+"seed": 1,
+"sec": 8.51
+},
+"83dfe273": {
+"text": "Bienvenue dans cette méditation guidée, pour un esprit qui refuse de s'éteindre.",
+"heard": "Bienvenue dans cette méditation guidée pour un esprit qui refuse de s'éteindre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.42
 }
 }

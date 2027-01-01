@@ -250,5 +250,19 @@
 "wrong": 0.023,
 "seed": 1,
 "sec": 11.03
+},
+"a1450557": {
+"text": "La journée a besoin d'être fermée, comme une maison le soir. Faisons le tour ensemble, et éteignons les lumières.",
+"heard": "La journée a besoin d'être fermée, comme une maison le soir.  Faisons le tour ensemble et éteignons les lumières.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.75
+},
+"97c1d916": {
+"text": "Un petit conseil. Si la fatigue est toujours là, même avec du repos, ça vaut la peine d'en parler à un médecin.",
+"heard": "Un petit conseil, si la fatigue est toujours là, même avec du repos, ça vaut la peine d'en parler à un médecin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.06
 }
 }

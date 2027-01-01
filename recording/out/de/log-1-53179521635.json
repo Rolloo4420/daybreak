@@ -327,5 +327,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.82
+},
+"043ebc14": {
+"text": "Irgendwo weiter vorn ist ein Mensch, der stolz darauf ist, dass du weitergemacht hast. Dieser Mensch bist du.",
+"heard": "Irgendwo weiter vorn ist ein Mensch, der stolz darauf ist, dass du weitergemacht hast.  Dieser Mensch bist du.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.07
+},
+"9990cb6f": {
+"text": "Ein Tipp. Führ auf deinem Handy eine Liste mit Dingen, auf die du stolz bist. Lies sie vor etwas Schwierigem.",
+"heard": "Ein Tipp. Führ auf deinem Handy eine Liste mit Dingen, auf die du stolz bist.  Lies sie vor etwas Schwierigem.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.35
+},
+"eb17f0d3": {
+"text": "Es muss nicht gut sein. Es muss angefangen sein. Eine schlechte Seite kannst du verbessern. Eine leere nicht.",
+"heard": "Es muss nicht gut sein.  Es muss angefangen sein.  Eine schlechte Seite kannst du verbessern, eine leere nicht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.67
+},
+"a7facf3e": {
+"text": "Ich sage ein Wort. Sieh es einen Moment, so wie du magst. Und wenn das nächste kommt, lass das letzte gehen.",
+"heard": "Ich sage ein Wort, ziehe es einen Moment, so wie du magst.  Und wenn das nächste kommt, lass das letzte gehen.",
+"wrong": 0.024,
+"seed": 1,
+"sec": 9.88
 }
 }

@@ -54,5 +54,12 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.01
+},
+"0416d8e4": {
+"text": "Et maintenant, quelqu'un que tu ne connais pas. La personne à la caisse. Celle dans la voiture derrière toi. Quelqu'un dont tu ne sauras jamais le nom.",
+"heard": "Et maintenant, quelqu'un que tu ne connais pas.  La personne à la caisse.  Celle dans la voiture derrière toi.  Quelqu'un dont tu ne sauras jamais le nom.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.33
 }
 }

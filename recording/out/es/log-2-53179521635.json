@@ -1,0 +1,23 @@
+{
+"8b529d5e": {
+"text": "La dueña sube, y baja la luz de la lámpara, hasta que solo queda un pequeño círculo dorado. Te quita el libro de las manos, y le pone una cinta, para guardar tu página.",
+"heard": "La dueña sube y baja la luz de la lámpara hasta que solo queda un pequeño círculo dorado.  Te quita el libro de las manos y le pone una cinta para guardar tu página.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.29
+},
+"d09011be": {
+"text": "En el centro de la sala está el telescopio. Es antiguo, de latón, y tan largo como una barca de remos. Gira con tanta facilidad que podrías moverlo con un dedo.",
+"heard": "En el centro de la sala está el telescopio.  Es antiguo, de latón y tan largo como una barca de remos.  Gira con tanta facilidad que podrías moverlo con un dedo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.62
+},
+"41e579a5": {
+"text": "Primero pasas por el jardín. Alguien pensó en traer un jardín. Detrás del cristal hay helechos, y un limonero pequeño, y una neblina que sale por la noche.",
+"heard": "Primero pasas por el jardín, alguien pensó en traer un jardín, detrás del cristal hay helechos,  y un limonero pequeño, y una neblina que sale por la noche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.18
+}
+}

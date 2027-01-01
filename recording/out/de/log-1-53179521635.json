@@ -852,5 +852,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.41
+},
+"3bc915ed": {
+"text": "Ein Tipp. Spann etwa mit halber Kraft an. Und lass alles aus, was wehtut.",
+"heard": "Ein Tipp, spann etwa mit halber Kraft an und lass alles aus, was wehtut.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.59
+},
+"7f41d61d": {
+"text": "Dir ist genau richtig warm. Du bist ganz sicher. Hier kann nichts fallen.",
+"heard": "Dir ist genau richtig warm.  Du bist ganz sicher, hier kann nichts fallen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.24
+},
+"f9245f9f": {
+"text": "Reib deine Hände aneinander, bis sie warm werden. Ein bisschen schneller.",
+"heard": "Reib deine Hände aneinander, bis sie warm werden, ein bisschen schneller.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.47
+},
+"4544c108": {
+"text": "Schön. Spür, wo es vibriert. Die Lippen. Die Nase. Vielleicht die Brust.",
+"heard": "Schön spür, wo es vibriert, die Lippen, die Nase, vielleicht die Brust.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.17
+},
+"6f8602cf": {
+"text": "Heute musst du nur wieder aufstehen. Und du hast schon damit angefangen.",
+"heard": "Heute musst du nur wieder aufstehen und du hast schon damit angefangen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.57
+},
+"ee537131": {
+"text": "Jede Nachricht will, dass du an etwas denkst. Gerade will niemand etwas.",
+"heard": "Jede Nachricht will, dass du an etwas denkst.  Gerade will niemand etwas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.26
 }
 }

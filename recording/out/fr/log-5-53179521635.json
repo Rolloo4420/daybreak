@@ -1,0 +1,16 @@
+{
+"fe6c9ed0": {
+"text": "Un petit robot tout rond avance cahin-caha entre les rangées, et arrose les plantes. Il a une lampe sur la tête, réglée tout bas. Il fait un minuscule bip, très poli, et continue.",
+"heard": "Un petit robot tout rond avance Kaan Chaha entre les rangées et arrose les plantes.  Il a une lampe sur la tête, réglée tout bas.  Il fait un minuscule bip, très poli et continu.",
+"wrong": 0.036,
+"seed": 1,
+"sec": 18.49
+},
+"0572df19": {
+"text": "Elles ne semblent pas bouger. Le vaisseau va plus vite que tout ce qui a jamais existé, et pourtant, rien ne bouge là-dehors. C'est juste grand, et calme, et bienveillant.",
+"heard": "Elle ne semble pas bouger.  Le vaisseau va plus vite que tout ce qui a jamais existé.  Et pourtant, rien ne bouge là-dehors.  C'est juste grand et calme et bienveillant.",
+"wrong": 0.023,
+"seed": 1,
+"sec": 15.42
+}
+}

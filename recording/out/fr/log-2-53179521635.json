@@ -390,5 +390,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.55
+},
+"a59c1e36": {
+"text": "Peut-être qu'il y avait de la fatigue. Peut-être que ça a duré moins longtemps que tu ne croyais.",
+"heard": "Peut-être qu'il y avait de la fatigue.  Peut-être que ça a duré moins longtemps que tu ne croyais.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.36
+},
+"6d519b98": {
+"text": "Tu n'as pas à vider ton esprit ce soir. On va juste lui donner quelque chose de doux pour jouer.",
+"heard": "Tu n'as pas à vider ton esprit ce soir.  On va juste lui donner quelque chose de doux pour jouer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.64
+},
+"e81221de": {
+"text": "Posons la règle un moment. Imagine-la. Elle est longue, et elle est lourde. Couche-la par terre.",
+"heard": "Posons la règle un moment.  Imagine-la.  Elle est longue et elle est lourde.  Couche-la par terre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.59
+},
+"a16bbd99": {
+"text": "Pose une main sur ta poitrine. Sens quelque chose qui bat là-dedans, et qui te tient compagnie.",
+"heard": "Pose une main sur ta poitrine, sens quelque chose qui bat là-dedans et qui te tient compagnie.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.71
+},
+"2e4fbd19": {
+"text": "Laisse ça faire mal une minute. Pas besoin de voir le bon côté tout de suite. Où est le bleu ?",
+"heard": "Laisse ça faire mal une minute.  Pas besoin de voir le bon côté tout de suite.  Où est le bleu ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.6
 }
 }

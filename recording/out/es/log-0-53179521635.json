@@ -1265,5 +1265,152 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.57
+},
+"49e4e1e0": {
+"text": "Trae esa sensación aquí contigo.",
+"heard": "Trae esa sensación aquí contigo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.31
+},
+"d31d7142": {
+"text": "Un piano, con una tecla hundida.",
+"heard": "Un piano con una tecla hundida.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.52
+},
+"75829c09": {
+"text": "Y deja que se vaya con el aire.",
+"heard": "Y deja que se vaya con el aire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.03
+},
+"33db6883": {
+"text": "Toma aire, un poco más ligero.",
+"heard": "Toma aire, un poco más ligero.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.57
+},
+"7b1d33b7": {
+"text": "Deja que tu estrella te cuide.",
+"heard": "Deja que tu estrella te cuide.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.23
+},
+"111fe1d8": {
+"text": "Y suelta lo último que quede.",
+"heard": "Y suelta lo último que quede.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.05
+},
+"bc139e99": {
+"text": "Y suelta el aire, bien largo.",
+"heard": "Y suelta el aire, bien largo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.2
+},
+"0ac5a69a": {
+"text": "Un campo, con un solo árbol.",
+"heard": "Un campo con un solo árbol.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.41
+},
+"65f6aa2f": {
+"text": "Y apaga la luz de la cocina.",
+"heard": "Y apaga la luz de la cocina.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.13
+},
+"e7cce9fc": {
+"text": "Sigues aquí. Sigues mirando.",
+"heard": "Sigues aquí, sigues mirando.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.45
+},
+"6e5a14e4": {
+"text": "Suelta el aire una vez más.",
+"heard": "¡Suelta el aire una vez más!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.27
+},
+"fec63b32": {
+"text": "Y deja un silencio después.",
+"heard": "Y deja un silencio después.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.18
+},
+"a31e679e": {
+"text": "Y deja que bajen flotando.",
+"heard": "Y deja que bajen flotando.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.01
+},
+"147fd8a1": {
+"text": "Y tararea, largo y grave.",
+"heard": "Y tararea largo y grave.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.38
+},
+"b3a01450": {
+"text": "Inspira. Siente los pies.",
+"heard": "Inspira, siente los pies.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.2
+},
+"197b4082": {
+"text": "La lluvia en el cristal.",
+"heard": "La lluvia en el cristal.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.96
+},
+"ea997c6f": {
+"text": "Parpadea cuando quieras.",
+"heard": "Parpadea cuando quieras.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.81
+},
+"50ecbe0d": {
+"text": "Bebes el té a sorbitos.",
+"heard": "¡Bebes el té a sorbitos!",
+"wrong": 0.0,
+"seed": 2,
+"sec": 1.84
+},
+"3d7faa14": {
+"text": "Y suelta, hacia abajo.",
+"heard": "Y suelta hacia abajo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.2
+},
+"957641d0": {
+"text": "¿Hace calor, o fresco?",
+"heard": "¿Hace calor o fresco?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.04
+},
+"f946bf5c": {
+"text": "Quédate con su nombre.",
+"heard": "¡Quédate con su nombre!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.71
 }
 }

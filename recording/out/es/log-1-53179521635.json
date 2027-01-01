@@ -68,5 +68,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.51
+},
+"25c89ad7": {
+"text": "Sigue hasta el salón. Aquí están las conversaciones de hoy. Todavía las oyes un poco. Lo que dijeron. Lo que te habría gustado decir.",
+"heard": "Sigue hasta el salón, aquí están las conversaciones de hoy, todavía las oyes un poco, lo que dijeron, lo que te habría gustado decir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.03
+},
+"9a1ac77f": {
+"text": "La tercera palabra es para el momento difícil. Casi siempre hay uno. La cola, el correo, eso que sale mal a las cuatro de la tarde.",
+"heard": "La tercera palabra es para el momento difícil, casi siempre hay uno, la cola, el correo, eso que sale mal a las 4 de la tarde.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.69
 }
 }

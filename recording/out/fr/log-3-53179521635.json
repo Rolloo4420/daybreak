@@ -208,5 +208,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.49
+},
+"1c905e9a": {
+"text": "Vous passez au-dessus d'une large plaine de sable blanc. Une raie s'en détache, bat deux fois des ailes, et se repose.",
+"heard": "Vous passez au-dessus d'une large plaine de sable blanc.  Une raie s'en détache, bas deux fois des ailes, et se repose.",
+"wrong": 0.011,
+"seed": 1,
+"sec": 10.48
+},
+"7a29112f": {
+"text": "Un matin lourd ne veut pas dire que c'est de la paresse. Les corps et les esprits ont leur météo, et en voilà un peu.",
+"heard": "Un matin lourd ne veut pas dire que c'est de la paresse.  Les corps et les esprits ont leur météo, et en voilà un peu.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.52
+},
+"67d36c58": {
+"text": "Un petit conseil. Laisse ton téléphone face contre la table jusqu'à la fin. Tout ce qu'il y a dessus sera encore là.",
+"heard": "Un petit conseil.  Laisse ton téléphone face contre la table jusqu'à la fin.  Tout ce qu'il y a dessus sera encore là.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.05
 }
 }

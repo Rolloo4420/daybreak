@@ -334,5 +334,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.09
+},
+"a3f75434": {
+"text": "C'est toi, dans bien des années. Il y a des rides autour des yeux, celles qui viennent à force de rire.",
+"heard": "C'est toi, dans bien des années.  Il y a des rides autour des yeux,  celles qui viennent à force de rire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.43
+},
+"418af9e4": {
+"text": "Et encore une. Elle peut être minuscule. Quelque chose, ce mois-ci, qui t'a demandé un peu de courage.",
+"heard": "Et encore une, elle peut être minuscule, quelque chose ce mois-ci qui t'a demandé un peu de courage.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.66
 }
 }

@@ -586,5 +586,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.19
+},
+"e9f8aa68": {
+"text": "Así que se deja llevar. Y tú te tumbas, a lo largo de su lomo ancho y liso.",
+"heard": "Así que se deja llevar y tú te tumbas a lo largo de su lomo, ancho y liso.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.18
+},
+"4c0484e1": {
+"text": "Y deja las manos quietas. Quédate en el abrazo unas cuantas respiraciones.",
+"heard": "Y deja las manos quietas, quédate en el abrazo unas cuantas respiraciones.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.51
+},
+"131dd3c8": {
+"text": "Deja que los ojos descansen ahí, como descansaría tu mano sobre una mesa.",
+"heard": "Deja que los ojos descansen ahí, como descansaría tu mano sobre una mesa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.77
+},
+"5de27d43": {
+"text": "Quizá te dice, ¿eso que te da tanta vergüenza? Casi nunca pienso en ello.",
+"heard": "Quizá te dice, eso que te da tanta vergüenza, casi nunca pienso en ello.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.77
+},
+"cc683c6f": {
+"text": "No tienes que concentrarte en esto. Puedes irte y volver. Yo estaré aquí.",
+"heard": "No tienes que concentrarte en esto, puedes irte y volver, yo estaré aquí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.16
 }
 }

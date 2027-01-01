@@ -131,5 +131,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.51
+},
+"48c14263": {
+"text": "Trouve une partie de toi qui va à peu près bien. Tes mains, peut-être. Ou le bout de ton nez. Repose-toi là quelques respirations.",
+"heard": "Trouve une partie de toi qui va à peu près bien.  Tes mains, peut-être, ou le bout de ton nez.  Repose-toi là, quelques respirations.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.2
+},
+"def44497": {
+"text": "Suffire ne veut pas dire que tu vas arrêter de grandir. Un petit arbre est déjà un arbre entier. Il n'attend pas d'en devenir un.",
+"heard": "Sous-fire ne veut pas dire que tu vas arrêter de grandir.  Un petit arbre est déjà un arbre entier.  Il n'attend pas d'en devenir un.",
+"wrong": 0.02,
+"seed": 1,
+"sec": 11.06
+},
+"ec098f72": {
+"text": "Y a-t-il une chose que tu pourrais faire, et qui aiderait ? Si oui, choisis quand tu la feras. Si non, alors tu as fait ta part.",
+"heard": "Y a-t-il une chose que tu pourrais faire et qui aiderait ?  Si oui, choisis quand tu la feras.  Sinon, alors tu as fait ta part.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.33
 }
 }

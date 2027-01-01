@@ -75,5 +75,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.59
+},
+"48c14263": {
+"text": "Such eine Stelle an dir, die sich ganz in Ordnung anfühlt. Vielleicht die Hände. Vielleicht die Nasenspitze. Ruh dich dort ein paar Atemzüge lang aus.",
+"heard": "Such eine Stelle an dir, die sich ganz in Ordnung anfühlt.  Vielleicht die Hände, vielleicht die Nasenspitze.  Ruh dich dort ein paar Atemzüge lang aus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.83
+},
+"152024d4": {
+"text": "Nach einer Weile gehst du nach draußen, und legst dich hin. Sie hat zwei Feldbetten aufgestellt, und einen Stapel Decken. Der Sand ist kühl geworden.",
+"heard": "Nach einer Weile gehst du nach draußen und legst dich hin.  Sie hat zwei Feldbetten aufgestellt und einen Stapel Decken.  Der Sand ist kühl geworden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.44
+},
+"107512c8": {
+"text": "Die Astronomin zeigt dir dies und das, mit schläfriger Stimme. Das ist der Jäger. Das ist der Schwan. Der da hat keinen Namen. Den kannst du haben.",
+"heard": "Die Astronomin zeigt dir dies und das mit schläfriger Stimme.  Das ist der Jäger, das ist der Schwan, der da hat keinen Namen.  Den kannst du haben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.6
+},
+"35c43dd9": {
+"text": "Hör jetzt auf zu wählen. Lass alle Geräusche zu dir kommen, nah und fern, alle auf einmal. Als würdest du mitten in einem sehr weiten Raum sitzen.",
+"heard": "Hör jetzt auf zu wählen. Lass alle Geräusche zu dir kommen, nah und fern, alle auf einmal,  als würdest du mitten in einem sehr weiten Raum sitzen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.07
 }
 }

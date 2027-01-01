@@ -5,5 +5,12 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 17.93
+},
+"07ad9890": {
+"text": "Du gehst durch einen langen, gebogenen Gang. Der Boden ist weich, und ein ganz klein wenig warm. Du spürst den Motor unter deinen Füßen. Ein tiefes, langsames Brummen, wie eine große schlafende Katze.",
+"heard": "Du gehst durch einen langen, gebogenen Gang.  Der Boden ist weich und ein ganz klein wenig warm.  Du spürst den Motor unter deinen Füßen,  ein tiefes, langsames Brummen wie eine große schlafende Katze.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.77
 }
 }

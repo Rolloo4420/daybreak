@@ -404,5 +404,26 @@
 "wrong": 0.013,
 "seed": 3,
 "sec": 10.65
+},
+"1148647a": {
+"text": "Si se lever semble trop dur aujourd'hui, reste où tu es. On peut faire ça en position allongée.",
+"heard": "Si ce lever semble trop dur aujourd'hui, reste où tu es.  On peut faire ça en position allongée.",
+"wrong": 0.014,
+"seed": 1,
+"sec": 9.84
+},
+"bed00ff7": {
+"text": "Tes jambes. Elles t'ont fait lever. Elles t'ont fait asseoir. Elles ont attendu dans des files.",
+"heard": "Tes jambes, elles t'ont fait lever, elles t'ont fait asseoir, elles ont attendu dans des fils.",
+"wrong": 0.014,
+"seed": 1,
+"sec": 9.8
+},
+"3b54407e": {
+"text": "Quelle est la seule chose que tu veux dire ? Si tu n'avais qu'une phrase, ce serait laquelle ?",
+"heard": "Quelle est la seule chose que tu veux dire ?  Si tu n'avais qu'une phrase, ce serait laquelle ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.2
 }
 }

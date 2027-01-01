@@ -180,5 +180,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.68
+},
+"e49e1e32": {
+"text": "Du gehst langsam daran entlang, und lässt deine Finger über die Buchrücken gleiten. Leinen. Leder. Papier, vom Alter ganz weich.",
+"heard": "Du gehst langsam daran entlang und lässt deine Finger über die Buchrücken gleiten.  Leinen, Leder, Papier, vom Alter ganz weich.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.21
+},
+"270d4024": {
+"text": "Du schaust zu, wie der Schnee sie füllt. Eine. Und noch eine. Bis da kein Fuchs mehr ist, und kein Pfad, und gar keine Spuren.",
+"heard": "Du schaust zu, wie der Schnee sie füllt, eine und noch eine, bis da kein Fuchs mehr ist und kein Pfad und gar keine Spuren.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.85
 }
 }

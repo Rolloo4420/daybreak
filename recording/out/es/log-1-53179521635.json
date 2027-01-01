@@ -495,5 +495,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.23
+},
+"1261b479": {
+"text": "Cuando abras los ojos, no volverás a subir. Te quedarás aquí abajo, y empezarás.",
+"heard": "Cuando abras los ojos no volverás a subir, te quedarás aquí abajo y empezarás.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.29
+},
+"82c72dea": {
+"text": "Un consejo. Si te pierdes por la casa, quédate en la habitación en la que estés.",
+"heard": "Un consejo, si te pierdes por la casa, quédate en la habitación en la que estés.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.94
+},
+"22eb73ec": {
+"text": "Un consejo. Tararea tan bajito como quieras. Funciona aunque nadie más lo oiga.",
+"heard": "Un consejo, tarare a tan bajito como quieras, funciona aunque nadie más lo oiga.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.98
+},
+"5b44f605": {
+"text": "Pon las manos detrás de la espalda, o en las caderas, y abre el pecho. Inspira.",
+"heard": "Pon las manos detrás de la espalda o en las caderas y abre el pecho.  Inspira.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.02
 }
 }

@@ -516,5 +516,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.87
+},
+"dcf4795e": {
+"text": "Siente el asiento debajo de ti. Siente los pies. Aquí es donde estás de verdad.",
+"heard": "Siente el asiento debajo de ti, siente los pies, aquí es donde estás de verdad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.01
+},
+"606a0a65": {
+"text": "Si estás en la cama, gírate hacia un lado, y descansa ahí una respiración más.",
+"heard": "Si estás en la cama, gírate hacia un lado y descansa ahí una respiración más.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.12
+},
+"a16bbd99": {
+"text": "Pon una mano en el pecho. Siente algo que late ahí dentro, y te hace compañía.",
+"heard": "Pon una mano en el pecho, siente algo que late ahí dentro y te hace compañía.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.06
+},
+"c12dd753": {
+"text": "Piensa ahora en un día que creías que no ibas a poder superar. Y lo superaste.",
+"heard": "Piensa ahora en un día que creías que no ibas a poder superar y lo superaste.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.12
+},
+"158021ed": {
+"text": "Recógelas. Guárdalas en el bolsillo de la camisa. Van contigo a todas partes.",
+"heard": "Recógelas, guárdalas en el bolsillo de la camisa, van contigo a todas partes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.29
+},
+"9c9fc21b": {
+"text": "Siéntate en un sitio cómodo, y deja que los ojos se cierren unos minutos más.",
+"heard": "Siéntate en un sitio cómodo y deja que los ojos se cierren unos minutos más.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.69
+},
+"2b5a320e": {
+"text": "Te doy la bienvenida a esta meditación guiada para empezar el día sin prisa.",
+"heard": "Te doy la bienvenida a esta meditación guiada para empezar el día sin prisa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.55
+},
+"8a1a6a29": {
+"text": "Si la hoja está en blanco, no pasa nada. Quizá solo dice, sigue, aquí estoy.",
+"heard": "Si la hoja está en blanco, no pasa nada, quizás solo dice, sigue, aquí estoy.",
+"wrong": 0.018,
+"seed": 1,
+"sec": 5.32
 }
 }

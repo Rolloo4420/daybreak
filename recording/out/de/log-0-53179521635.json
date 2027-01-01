@@ -103,5 +103,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.89
+},
+"938a26ad": {
+"text": "Es gibt also drei Geschichten. Es geht schief. Es geht gut. Es geht schief, und du schaffst es. Du weißt nicht, welche es wird. Das weiß niemand.",
+"heard": "Es gibt also drei Geschichten.  Es geht schief.  Es geht gut.  Es geht schief.  Und du schaffst es.  Du weißt nicht, welche es wird.  Das weiß niemand.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 14.41
+},
+"a8148cbf": {
+"text": "Vielleicht war etwas unfair. Vielleicht hat jemand eine Grenze überschritten. Vielleicht liegt darunter ein Schmerz, und die Wut war zuerst da.",
+"heard": "Vielleicht war etwas unfair.  Vielleicht hat jemand eine Grenze überschritten.  Vielleicht liegt darunter ein Schmerz und die Wut war zuerst da.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.22
 }
 }

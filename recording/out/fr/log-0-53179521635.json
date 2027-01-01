@@ -40,5 +40,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 16.51
+},
+"22c63f50": {
+"text": "Et tu as le droit d'être une bonne compagnie pour toi. Que préparerais-tu pour quelqu'un qui vient te voir ? Un thé ? Des tartines ? Mets un peu de musique.",
+"heard": "et tu as le droit d'être une bonne compagnie pour toi.  Que préparerais-tu pour quelqu'un qui vient te voir ?  Un thé ?  Des tartines ?  Mais un peu de musique ?",
+"wrong": 0.017,
+"seed": 1,
+"sec": 15.56
+},
+"30c88f69": {
+"text": "Elle remonte pour respirer. Tu remontes avec elle. Il y a un grand souffle doux, et un nuage de brume, et la lune, toute ronde, sur l'eau noire et plate.",
+"heard": "Elle remonte pour respirer.  Tu remontes avec elle.  Il y a un grand souffle doux et un nuage de brume  et la lune toute ronde sur l'eau noire et plate.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.01
 }
 }

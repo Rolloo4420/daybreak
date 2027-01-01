@@ -740,5 +740,75 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.46
+},
+"ab994be2": {
+"text": "Cada primer día. Cada mala noche. Estuviste en todo, y sigues aquí.",
+"heard": "Cada primer día, cada mala noche, estuviste en todo y sigues aquí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.96
+},
+"53f5cec4": {
+"text": "No tienes que soltar a esa persona. Solo vamos a hacerle un sitio.",
+"heard": "No tienes que soltar a esa persona, solo vamos a hacerle un sitio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.91
+},
+"c3ea35e4": {
+"text": "Ahora suelta el aire por la boca, como si soplaras sobre un fuego.",
+"heard": "Ahora suelta el aire por la boca como si soplara sobre un fuego.",
+"wrong": 0.019,
+"seed": 1,
+"sec": 4.15
+},
+"edccdce5": {
+"text": "Pon los dos pies en el suelo, y deja que tu peso baje hasta ellos.",
+"heard": "Pon los dos pies en el suelo y deja que tu peso baje hasta ellos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.0
+},
+"8fa72983": {
+"text": "Esperemos una más. Quédate en silencio, a ver si vuelve el tirón.",
+"heard": "Esperemos una más, quédate en silencio, a ver si vuelve el tirón.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.62
+},
+"de3a0b5b": {
+"text": "Vuelve al círculo lejano. Quédate ahí, hasta que vuelva a hablar.",
+"heard": "Vuelve al círculo lejano, quédate ahí hasta que vuelva a hablar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.17
+},
+"6f5ae602": {
+"text": "La cara. Arrúgala toda. Nariz, ojos, frente. Nadie está mirando.",
+"heard": "La cara, arrúgala toda, nariz, ojos, frente, nadie está mirando.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.44
+},
+"e9104a3c": {
+"text": "Un metro. El ruido ya es más suave. Deja que la frente se alise.",
+"heard": "Un metro. El ruido ya es más suave. Deja que la frente se alice.",
+"wrong": 0.021,
+"seed": 1,
+"sec": 4.48
+},
+"737cde40": {
+"text": "Imagina que, cada vez que sueltas el aire, pesas un poco menos.",
+"heard": "Imagina que cada vez que sueltas el aire pesas un poco menos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.51
+},
+"7d7dbc5f": {
+"text": "No hay motor. Solo está el agua, que susurra junto a la barca.",
+"heard": "No hay motor, solo está el agua que susurra junto a la barca.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.05
 }
 }

@@ -509,5 +509,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.05
+},
+"6b3a8dc5": {
+"text": "Leg dein Handy irgendwo in deine Nähe, wo du spürst, dass es da ist. Und dann lass es in Ruhe.",
+"heard": "Leg dein Handy irgendwo in deine Nähe, wo du spürst, dass es da ist, und dann lass es in Ruhe.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.11
+},
+"03b3131a": {
+"text": "Lass den Strand langsam verblassen. Komm zurück in dein Zimmer, und in deinen eigenen Morgen.",
+"heard": "Lass den Strand langsam verblassen.  Komm zurück in dein Zimmer und in deinen eigenen Morgen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.17
+},
+"691fb1d5": {
+"text": "Welche Sorge kommt zuerst? Gib ihr einen kurzen Namen. Geld. Die Prüfung. Was sie gesagt hat.",
+"heard": "Welche Sorge kommt zuerst?  Gebt ihr einen kurzen Namen.  Geld? Die Prüfung?  Was sie gesagt hat?",
+"wrong": 0.027,
+"seed": 1,
+"sec": 9.93
 }
 }

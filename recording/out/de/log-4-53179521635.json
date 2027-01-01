@@ -446,5 +446,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.72
+},
+"7b241fb2": {
+"text": "Gleich legen wir deine Gedanken darauf. Nicht, um sie wegzuwerfen. Nur, um sie vom Ufer aus zu sehen.",
+"heard": "Gleich legen wir deine Gedanken darauf, nicht um sie wegzuwerfen, nur um sie vom Ufer auszusehen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.38
+},
+"18bc89cf": {
+"text": "Dein Körper hat heute Nacht viel gearbeitet, während du geschlafen hast. Sagen wir ihm guten Morgen.",
+"heard": "Dein Körper hat heute Nacht viel gearbeitet, während du geschlafen hast.  Sagen wir ihm guten Morgen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.21
+},
+"ab8571b5": {
+"text": "Fang jetzt an zu klopfen, ganz leicht. Eine Hand, und dann die andere. Links. Rechts. Links. Rechts.",
+"heard": "Fang jetzt an zu klopfen, ganz leicht, eine Hand und dann die andere, links, rechts, links, rechts.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.91
+},
+"17d48147": {
+"text": "Ein Tipp. Eine warme Hand und ein langsamer Atem können beruhigen, auch wenn es deine eigenen sind.",
+"heard": "Ein Tipp, eine warme Hand und ein langsamer Atem können beruhigen, auch wenn es deine eigenen sind.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.87
+},
+"82c72dea": {
+"text": "Ein Tipp. Wenn du im Haus den Faden verlierst, bleib einfach in dem Zimmer, in dem du gerade bist.",
+"heard": "Ein Tipp, wenn du im Haus den Faden verlierst,  bleib einfach in dem Zimmer, in dem du gerade bist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.97
 }
 }

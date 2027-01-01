@@ -40,5 +40,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.14
+},
+"9a78c88a": {
+"text": "Jemand kommt vorbei, in weichen Schuhen, und legt dir eine Decke über die Knie. Ganz ohne Worte. Eine Ecke wird festgesteckt, und dann entfernen sich die Schritte.",
+"heard": "Jemand kommt vorbei in weichen Schuhen und legt dir eine Decke über die Knie, ganz ohne Worte.  Eine Ecke wird festgesteckt und dann entfernen sich die Schritte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.74
+},
+"ce8f77b6": {
+"text": "Jedes Mal, wenn ich dich gebeten habe, hast du deine Aufmerksamkeit bewegt, und sie ist mitgegangen. Das ist eine echte Fähigkeit, und du hast sie gerade geübt.",
+"heard": "Jedes Mal, wenn ich dich gebeten habe, hast du deine Aufmerksamkeit bewegt und sie ist mitgegangen.  Das ist eine echte Fähigkeit und du hast sie gerade geübt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.51
 }
 }

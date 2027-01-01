@@ -103,5 +103,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.89
+},
+"6ce5e1aa": {
+"text": "El capitán baja la vela, y deja que el río haga el trabajo. Empieza a tararear una canción vieja, sin principio, y sin fin.",
+"heard": "El capitán baja la vela y deja que el río haga el trabajo.  Empieza a tararear una canción vieja, sin principio y sin fin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.14
+},
+"2de80f45": {
+"text": "Imagina que vas por un camino largo y abierto, al caer la tarde. Hay otros caminos junto al tuyo, que van a otros lugares.",
+"heard": "Imagina que vas por un camino largo y abierto, al caer la tarde, hay otros caminos junto al tuyo que van a otros lugares.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.81
+},
+"75b2c83f": {
+"text": "La primera palabra es para ti. Para cómo te gustaría tratarte hoy. Con paciencia, quizá. O con ternura. O con sinceridad.",
+"heard": "La primera palabra es para ti, para cómo te gustaría tratarte hoy, con paciencia quizá, o con ternura, o con sinceridad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.52
+},
+"47c3c11d": {
+"text": "Muy pronto, algo en ti querrá hacer algo. Mirar. Deslizar. Levantarse. Buscar una cosa. Eso es lo que venimos a conocer.",
+"heard": "Muy pronto, algo en ti querrá hacer algo.  Mirar, deslizar, levantarse, buscar una cosa.  Eso es lo que venimos a conocer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.39
+},
+"0416d8e4": {
+"text": "Y ahora, alguien que no conoces. La persona de la caja. Quien conduce detrás de ti. Alguien cuyo nombre nunca sabrás.",
+"heard": "Y ahora, alguien que no conoces, la persona de la caja, quien conduce detrás de ti, alguien cuyo nombre nunca sabrás.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.61
 }
 }

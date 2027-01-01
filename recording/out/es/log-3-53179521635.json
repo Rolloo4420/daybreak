@@ -180,5 +180,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.67
+},
+"118415e0": {
+"text": "Frena un poco, para que puedas ponerte a su lado. Le pones la mano en el lomo. Tiene la piel lisa, y fresca.",
+"heard": "Frena un poco para que puedas ponerte a su lado.  Le pones la mano en el lomo.  Tiene la piel lisa y fresca.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.88
+},
+"97c1d916": {
+"text": "Un consejo. Si el cansancio sigue siempre ahí, por mucho que descanses, vale la pena contárselo a un médico.",
+"heard": "Un consejo, si el cansancio sigue siempre ahí, por mucho que descanses, vale la pena contárselo a un médico.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.32
+},
+"22c63f50": {
+"text": "Y puedes ser buena compañía para ti. ¿Qué le prepararías a una visita? ¿Té? ¿Tostadas? Pon algo de música.",
+"heard": "Y puede ser buena compañía para ti.  ¿Qué le prepararías a una visita?  Té, tostadas, pon algo de música.",
+"wrong": 0.013,
+"seed": 1,
+"sec": 7.32
+},
+"691fb1d5": {
+"text": "¿Cuál es la primera preocupación que aparece? Ponle un nombre corto. Dinero. El examen. Lo que dijo ella.",
+"heard": "¿Cuál es la primera preocupación que aparece?  Ponle un nombre corto, dinero, el examen, lo que dijo ella.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.18
+},
+"e2011ab7": {
+"text": "En tu mente, respira con calma, y empieza a hundirte. Despacio. Aquí abajo puedes respirar perfectamente.",
+"heard": "En tu mente, respira con calma y empieza a hundirte, despacio.  Aquí abajo puedes respirar perfectamente.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.33
+},
+"820c3460": {
+"text": "Solo hay una cosa que viene ahora. Puede ser un sorbo de agua. Puede ser poner los dos pies en el suelo.",
+"heard": "Solo hay una cosa que viene ahora, puede ser un sorbo de agua, puede ser poner los dos pies en el suelo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.25
+},
+"07fbee11": {
+"text": "No hay una forma correcta de hacer esto. Unos días es una ola, y otros días es solo la marea que se va.",
+"heard": "No hay una forma correcta de hacer esto.  Unos días es una ola y otros días es solo la marea que se va.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.31
 }
 }

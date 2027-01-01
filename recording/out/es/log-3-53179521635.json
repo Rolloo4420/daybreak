@@ -1097,5 +1097,117 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.22
+},
+"c4568347": {
+"text": "Deja la frente lisa. Deja la barriga blanda.",
+"heard": "Deja la frente lisa, deja la barriga blanda.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.11
+},
+"58bd8123": {
+"text": "¿Lo sientes? Eso es un poco más de espacio.",
+"heard": "¿Lo sientes? Eso es un poco más de espacio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.37
+},
+"dbc2b9fa": {
+"text": "Dite esto. Eso ya se fue. ¿Qué viene ahora?",
+"heard": "Dite esto, eso ya se fue, ¿qué viene ahora?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.43
+},
+"504da051": {
+"text": "Bien. Ahora eliges, en vez de reaccionar.",
+"heard": "Bien, ahora eliges en vez de reaccionar.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 3.2
+},
+"2b880288": {
+"text": "Dite esto. Sigo aquí, y no he terminado.",
+"heard": "Dite esto, sigo aquí y no he terminado.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.55
+},
+"9156f784": {
+"text": "El camino es largo. Hay tiempo de sobra.",
+"heard": "El camino es largo, hay tiempo de sobra.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.02
+},
+"b85687ae": {
+"text": "Quizá sí. Entonces será la próxima foto.",
+"heard": "Quizás sí, entonces será la próxima foto.",
+"wrong": 0.031,
+"seed": 1,
+"sec": 3.41
+},
+"88951dd8": {
+"text": "Suelta el aire, y deja que se extienda.",
+"heard": "¡Suelta el aire y deja que se extienda!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.74
+},
+"23c02edc": {
+"text": "Tres respiraciones. No es más que eso.",
+"heard": "Tres respiraciones, no es más que eso.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.04
+},
+"d473837a": {
+"text": "Y dilo, por dentro. Siento que pasara.",
+"heard": "Y dilo, por dentro, siento que pasará.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.02
+},
+"11f4b54d": {
+"text": "Los hombros. Ya pueden bajar los dos.",
+"heard": "Los hombros ya pueden bajar los dos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.78
+},
+"0210ce2a": {
+"text": "Otra vez. Inspira. Y un poquito más.",
+"heard": "Otra vez, inspira y un poquito más.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.03
+},
+"6afd27af": {
+"text": "La mayoría quiere que te salga bien.",
+"heard": "La mayoría quiere que te salga bien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.44
+},
+"c5f00417": {
+"text": "Siente el pequeño pinchazo. Sí, ese.",
+"heard": "Siente el pequeño pinchazo, sí, es...",
+"wrong": 0.036,
+"seed": 1,
+"sec": 2.77
+},
+"32b0016b": {
+"text": "El Cazador sube, a ocupar su lugar.",
+"heard": "El cazador sube a ocupar su lugar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.72
+},
+"757ed45c": {
+"text": "Y muy, muy lejos, alguien responde.",
+"heard": "Y muy, muy lejos, alguien responde.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.54
 }
 }

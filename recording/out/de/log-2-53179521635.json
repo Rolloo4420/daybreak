@@ -530,5 +530,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.51
+},
+"b598de9f": {
+"text": "Du bist gerade mit etwas fertig geworden. Du darfst erst ankommen, bevor das Nächste beginnt.",
+"heard": "Du bist gerade mit etwas fertig geworden.  Du darfst erst ankommen, bevor das nächste beginnt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.75
+},
+"1bafce60": {
+"text": "Jedes Mal, wenn du ihn spürst, und dich nicht bewegst, lernt er, dass er nicht der Chef ist.",
+"heard": "Jedes Mal, wenn du ihn spürst und dich nicht bewegst, lernt er, dass er nicht der Chef ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.34
+},
+"a3f75434": {
+"text": "Das bist du, in vielen Jahren. Da sind Fältchen um die Augen, solche, die vom Lachen kommen.",
+"heard": "Das bist du in vielen Jahren, da sind Fältchen um die Augen, solche, die vom Lachen kommen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.37
+},
+"eef16f93": {
+"text": "Was würdest du jemandem sagen, der jünger ist als du, und gerade dasselbe Nein bekommen hat?",
+"heard": "Was würdest du jemandem sagen, der jünger ist als du und gerade dasselbe Nein bekommen hat?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.45
 }
 }

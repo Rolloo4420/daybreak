@@ -61,5 +61,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.0
+},
+"d451a51c": {
+"text": "Imagine une maison. Une maison que tu connais, ou que tu inventes. C'est la nuit, et une pluie douce tombe dehors. Il n'y a plus que toi de debout.",
+"heard": "Imagine une maison, une maison que tu connais ou que tu inventes.  C'est la nuit et une pluie douce tombe dehors.  Il n'y a plus que toi de debout.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.52
+},
+"5614386b": {
+"text": "La marche n'est pas difficile. Tes bottes sont bonnes, et ton manteau est épais. Le seul bruit, c'est la neige, qui craque un peu sous tes pieds.",
+"heard": "La marche n'est pas difficile, tes bottes sont bonnes et ton manteau est épais.  Le seul bruit, c'est la neige qui craque un peu sous tes pieds.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 16.94
 }
 }

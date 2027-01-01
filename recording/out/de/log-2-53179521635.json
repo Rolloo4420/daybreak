@@ -173,5 +173,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.89
+},
+"ee9b61de": {
+"text": "Merk, ob etwas in dir widerspricht. Ja, aber. Das ist nur der Maßstab, der vom Boden aus redet. Du kannst ihn dort liegen lassen.",
+"heard": "Merk, ob etwas in dir widerspricht.  Ja, aber das ist nur der Maßstab, der vom Boden aus redet.  Du kannst ihn dort liegen lassen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.17
+},
+"ca0a03be": {
+"text": "Du schlägst das Buch auf. Auf der ersten Seite ist ein Bild von einem Hügel. Auf der zweiten Seite ist derselbe Hügel, am Abend.",
+"heard": "Du schlägst das Buch auf. Auf der ersten Seite ist ein Bild von einem Hügel, auf der zweiten Seite ist derselbe Hügel am Abend.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.04
+},
+"819600a8": {
+"text": "Spür jetzt die Stellen, an denen dein Körper das Bett berührt, oder den Stuhl. Die Fersen. Die Rückseite der Beine. Den Rücken.",
+"heard": "Spür jetzt die Stellen, an denen dein Körper das Bett berührt,  oder den Stuhl, die Fersen, die Rückseite der Beine, den Rücken.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.59
 }
 }

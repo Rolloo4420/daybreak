@@ -425,5 +425,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.82
+},
+"fe8c6508": {
+"text": "Ahora llevas dentro un poco de esa luz. Hoy puedes regalar algo de ella. No se gasta.",
+"heard": "Ahora llevas dentro un poco de esa luz.  Hoy puedes regalar algo de ella.  No se gasta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.58
+},
+"9e27ed4f": {
+"text": "Solo ves una pequeña parte de lo que la gente lleva encima. De casi todo, no hablan.",
+"heard": "Solo ves una pequeña parte de lo que la gente lleva encima, de casi todo.  No hablan.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.33
+},
+"dce12775": {
+"text": "Imagínalo. El mismo día, el mismo sitio. Y va bien. Algo incómodo, quizá. Pero bien.",
+"heard": "Imagínalo, el mismo día, el mismo sitio, y va bien, algo incómodo quizá, pero bien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.86
+},
+"15ba6f7a": {
+"text": "Deja que se cierren los ojos, y que tu cara no sea asunto de nadie durante un rato.",
+"heard": "Deja que se cierren los ojos y que tu cara no sea asunto de nadie durante un rato.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.28
+},
+"a1ae6d32": {
+"text": "Nos pasamos el día midiendo. ¿Cuánto he hecho? ¿Qué aspecto tengo? ¿Voy por detrás?",
+"heard": "Nos pasamos el día midiendo. ¿Cuánto he hecho? ¿Qué aspecto tengo? Voy por detrás.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.58
+},
+"d1db2c6f": {
+"text": "Pon las manos en las rodillas. Inspira, abre el pecho, y mira un poco hacia arriba.",
+"heard": "Pon las manos en las rodillas, inspira, abre el pecho y mira un poco hacia arriba.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.71
 }
 }

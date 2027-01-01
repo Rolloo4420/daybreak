@@ -61,5 +61,19 @@
 "wrong": 0.009,
 "seed": 1,
 "sec": 17.83
+},
+"9b5abc87": {
+"text": "Tu montes un sentier de montagne depuis l'après-midi. Il s'est mis à neiger il y a une heure environ. De gros flocons lents, qui tombent tout droit.",
+"heard": "Tu montes un scintier de montagne depuis l'après-midi.  Il s'est mis à neiger il y a une heure environ.  De gros flocons lents qui tombent tout droit.",
+"wrong": 0.017,
+"seed": 1,
+"sec": 15.88
+},
+"a83bc895": {
+"text": "Si le sac reste aussi lourd, jour après jour, s'il te plaît, montre-le à quelqu'un. Un ami. Un médecin. Il n'est pas fait pour une seule personne.",
+"heard": "Si le sac reste aussi lourd, jour après jour, s'il te plaît, montre-le à quelqu'un.  Un ami, un médecin.  Il n'est pas fait pour une seule personne.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 18.59
 }
 }

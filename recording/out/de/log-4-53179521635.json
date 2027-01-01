@@ -152,5 +152,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.17
+},
+"cc5e98f7": {
+"text": "Wir nehmen ein paar einfache Sätze. Ich spreche sie langsam. Du kannst sie in Gedanken wiederholen, und deinen Körper zuhören lassen.",
+"heard": "Wir nehmen ein paar einfache Sätze.  Ich spreche sie langsam.  Du kannst sie in Gedanken wiederholen und deinen Körper zuhören lassen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.8
+},
+"943461bc": {
+"text": "Du kannst ihn besuchen, wann immer du willst. Du kannst auch fortgehen, und deinen Tag leben, und sogar lachen. Dieser Platz bleibt.",
+"heard": "Du kannst ihn besuchen, wann immer du willst.  Du kannst auch fortgehen und deinen Tag leben und sogar lachen.  Dieser Platz bleibt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.96
+},
+"e9eaa4fa": {
+"text": "Früher oder später klopft eine von ihnen an den Deckel. Dann musst du nicht böse werden. Du kannst sagen, danke, ich weiß. Später.",
+"heard": "Früher oder später klopft eine von ihnen an den Deckel.  Dann musst du nicht böse werden.  Du kannst sagen, danke, ich weiß, später.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.66
+},
+"9a1ac77f": {
+"text": "Das dritte Wort ist für den schwierigen Moment. Meistens gibt es einen. Die Schlange, die Mail, das, was um vier Uhr schiefgeht.",
+"heard": "Das dritte Wort ist für den schwierigen Moment.  Meistens gibt es einen, die Schlange, die Mail, das, was um vier Uhr schief geht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.09
 }
 }

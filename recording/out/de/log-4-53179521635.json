@@ -992,5 +992,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.01
+},
+"a61dc349": {
+"text": "Du hast zwei Hände, und einen Atem. Mehr brauchen wir dafür nicht.",
+"heard": "Du hast zwei Hände und einen Atem.  Mehr brauchen wir dafür nicht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.6
+},
+"60be3c3c": {
+"text": "Klopf weiter, und lass diesen Ort ein bisschen deutlicher werden.",
+"heard": "Klopf weiter und lass diesen Ort ein bisschen deutlicher werden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.57
+},
+"6d14dc2c": {
+"text": "Du gleitest durch eine dünne Wolkenschicht. Oben ist sie silbern.",
+"heard": "Du gleitest durch eine dünne Wolkenschicht.  Oben ist sie silbern.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.48
+},
+"b0674025": {
+"text": "Der Hügel ist jetzt dunkel. Die Schafe haben sich alle hingelegt.",
+"heard": "Der Hügel ist jetzt dunkel, die Schafe haben sich alle hingelegt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.49
+},
+"ed1b8263": {
+"text": "Leg das Handy mit dem Display nach unten. Es läuft dir nicht weg.",
+"heard": "Leck das Handy mit dem Display nach unten.  Es läuft dir nicht weg.",
+"wrong": 0.039,
+"seed": 1,
+"sec": 5.51
+},
+"31183ed5": {
+"text": "Gibt es etwas, von dem du dir wünschst, dass es dir jemand sagt?",
+"heard": "Gibt es etwas, von dem du dir wünschst, dass es dir jemand sagt?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.72
+},
+"6bc4d554": {
+"text": "Geh jetzt und tu etwas Alltägliches, Warmes. Der Tag ist vorbei.",
+"heard": "Geh jetzt und tu etwas Alltägliches, Warmes.  Der Tag ist vorbei.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.8
 }
 }

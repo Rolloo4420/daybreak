@@ -789,5 +789,75 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.88
+},
+"f9cfd234": {
+"text": "Y en algún lugar, ahí fuera, alguien acaba de desearte lo mismo.",
+"heard": "Y en algún lugar ahí fuera alguien acaba de desearte lo mismo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.15
+},
+"830f945d": {
+"text": "Hiciste lo que pudiste, con lo que tenías, ese día en concreto.",
+"heard": "Hiciste lo que pudiste con lo que tenías ese día en concreto.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.25
+},
+"835330f8": {
+"text": "Deja que el cuerpo pese primero. Y luego, deja que sea ligero.",
+"heard": "Deja que el cuerpo pese primero y luego deja que sea ligero.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.55
+},
+"f5574577": {
+"text": "Busca una postura cómoda, y respira una vez, solo para llegar.",
+"heard": "Busca una postura cómoda y respira una vez, solo para llegar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.5
+},
+"6bc4d554": {
+"text": "Ve ahora a hacer algo sencillo y cálido. El día ha terminado.",
+"heard": "Ve ahora a hacer algo sencillo y cálido.  ¡El día ha terminado!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.33
+},
+"f9245f9f": {
+"text": "Frótate las manos hasta que se calienten. Un poco más rápido.",
+"heard": "Frótate las manos hasta que se calienten un poco más rápido.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.6
+},
+"751bf199": {
+"text": "¿A quién le dices que sí, cuando todo tu cuerpo dice que no?",
+"heard": "¿A quién le dices que sí cuando todo tu cuerpo dice que no?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.83
+},
+"a7d23f13": {
+"text": "Ahora toda la casa está a oscuras. Cada habitación descansa.",
+"heard": "Ahora toda la casa está a oscuras, cada habitación descansa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.25
+},
+"1d169080": {
+"text": "Deja que la habitación se desvanezca. Quédate con la carta.",
+"heard": "Deja que la habitación se desvanezca, quédate con la carta.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 3.7
+},
+"a3105e7e": {
+"text": "La gente que te quiere también quiere que tengas un jardín.",
+"heard": "La gente que te quiere también quiere que tengas un jardín.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.41
 }
 }

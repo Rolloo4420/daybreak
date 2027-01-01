@@ -551,5 +551,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.51
+},
+"88d83fa6": {
+"text": "Él empuja la orilla con un pie descalzo. Y así, sin más, la tierra te suelta.",
+"heard": "Él empuja la orilla con un pie descalzo y así, sin más, la tierra te suelta.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.34
+},
+"d1343661": {
+"text": "Ahora puedes inventar las tuyas. Cualquier cosa pequeña. Mírala, y déjala ir.",
+"heard": "Ahora puedes inventar las tuyas, cualquier cosa pequeña, mírala y déjala ir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.35
+},
+"705082ef": {
+"text": "Te doy la bienvenida a esta meditación guiada para los días que pesan mucho.",
+"heard": "Te doy la bienvenida a esta meditación guiada para los días que pesan mucho.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.54
+},
+"c3082eb4": {
+"text": "¿Y qué no? Su presupuesto. Su humor. Su momento. Deja esa parte en el suelo.",
+"heard": "¿Y qué no? Su presupuesto, su humor, su momento, deja esa parte en el suelo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.65
 }
 }

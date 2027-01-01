@@ -418,5 +418,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.92
+},
+"87169d23": {
+"text": "Dein Bauch. Er hat aus dem Essen von heute dich gemacht, und nie um Hilfe gebeten. Lass ihn weich sein.",
+"heard": "Dein Bauch. Er hat aus dem Essen von heute dich gemacht und nie um Hilfe gebeten. Lass ihn weich sein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.17
+},
+"3b54407e": {
+"text": "Was ist die eine Sache, die du sagen willst? Wenn du nur einen einzigen Satz hättest, welcher wäre es?",
+"heard": "Was ist die eine Sache, die du sagen willst, wenn du nur einen einzigen Satz hättest, welcher wäre es?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.73
+},
+"a8f22a1f": {
+"text": "Es erreicht deine Schultern. Deinen Hals. Dein Gesicht. Spür es auf den Augenlidern, weich und golden.",
+"heard": "Es erreicht deine Schultern, deinen Hals, dein Gesicht, spür's auf den Augenlidern, weich und golden.",
+"wrong": 0.012,
+"seed": 1,
+"sec": 11.69
+},
+"0cb4e7e3": {
+"text": "Wie fühlt sich das an? Vielleicht glaubst du nur ein Zehntel davon. Ein Zehntel ist ein guter Anfang.",
+"heard": "Wie fühlt sich das an?  Vielleicht glaubst du nur ein Zehntel davon.  Ein Zehntel ist ein guter Anfang.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.52
+},
+"53079c05": {
+"text": "Sie gießt das Wasser ein. Sie schlägt den Tee, langsam, und es klingt, als würde jemand Samt bürsten.",
+"heard": "Sie gießt das Wasser ein, sie schlägt den Tee, langsam,  und es klingt, als würde jemand Samt bürsten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.08
 }
 }

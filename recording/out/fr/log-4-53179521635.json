@@ -215,5 +215,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.59
+},
+"89fa5913": {
+"text": "Sur une rive, il y a des palmiers, et des champs verts, et un garçon qui rentre chez lui derrière deux vaches lentes.",
+"heard": "Sur une rive, il y a des palmiers et des champs verts et un garçon qui rentre chez lui derrière deux vaches lentes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.69
+},
+"819600a8": {
+"text": "Sens maintenant les endroits où ton corps touche le lit, ou la chaise. Tes talons. L'arrière de tes jambes. Ton dos.",
+"heard": "Sens maintenant les endroits où ton corps touche le lit ou la chaise, tes talons, l'arrière de tes jambes, ton dos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.32
 }
 }

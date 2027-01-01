@@ -355,5 +355,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.31
+},
+"466b9906": {
+"text": "Hier draußen gibt es keine Nacht, und keinen Morgen. Es gibt nur das hier. Warm, und dunkel, und schwebend.",
+"heard": "Hier draußen gibt es keine Nacht und keinen Morgen.  Es gibt nur das hier, warm und dunkel und schwebend.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.76
+},
+"c67e8543": {
+"text": "Schließ das Tor sanft. Und schau, was hinter dir liegt. Die Stille. Das Grün. Die Dinge, die dich brauchen.",
+"heard": "Schließ das Tor sanft und schau, was hinter dir liegt,  die Stille, das Grün, die Dinge, die dich brauchen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.55
+},
+"423c28a2": {
+"text": "Bleib still liegen, oder setz dich auf und lehn dich an etwas Weiches. Was deinem Körper heute lieber ist.",
+"heard": "Bleib still liegen oder setz dich auf und lehn dich an etwas Weiches, was deinem Körper heute lieber ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.31
+},
+"c51c2b96": {
+"text": "Es gibt etwas, das du tun würdest, wenn du ein kleines bisschen mutiger wärst. Du weißt schon, was es ist.",
+"heard": "Es gibt etwas, das du tun würdest, wenn du ein kleines bisschen mutiger wärst.  Du weißt schon, was es ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.27
 }
 }

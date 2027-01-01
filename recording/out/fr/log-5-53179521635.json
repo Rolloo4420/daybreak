@@ -341,5 +341,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.57
+},
+"c51c2b96": {
+"text": "Il y a quelque chose que tu ferais, avec un tout petit peu plus de courage. Tu sais déjà ce que c'est.",
+"heard": "Il y a quelque chose que tu ferais avec un tout petit peu plus de courage.  Tu sais déjà ce que c'est.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.82
+},
+"c82544d1": {
+"text": "Sens comme il fait noir derrière tes yeux. C'est un noir doux. Il n'est pas vide. Il est juste calme.",
+"heard": "Sense comme il fait noir derrière tes yeux, c'est un noir doux.  Il n'est pas vide.  Il est juste calme.",
+"wrong": 0.013,
+"seed": 1,
+"sec": 8.56
 }
 }

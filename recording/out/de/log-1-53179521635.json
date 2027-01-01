@@ -355,5 +355,40 @@
 "wrong": 0.024,
 "seed": 1,
 "sec": 9.88
+},
+"e2011ab7": {
+"text": "Nimm in Gedanken einen ruhigen Atemzug, und lass dich sinken. Langsam. Du kannst hier unten wunderbar atmen.",
+"heard": "Nimm in Gedanken einen ruhigen Atemzug und lass dich sinken.  Langsam, du kannst hier unten wunderbar atmen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.24
+},
+"8e57fe68": {
+"text": "So schlafen Wale, weißt du. Sie halten nicht an. Sie lassen sich treiben, und eine Hälfte von ihnen träumt.",
+"heard": "So schlafen Wale, weißt du?  Sie halten nicht an, sie lassen sich treiben und eine Hälfte von ihnen träumt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.68
+},
+"fe8c6508": {
+"text": "Jetzt ist ein bisschen von diesem Licht in dir. Du kannst heute etwas davon verschenken. Es geht nicht aus.",
+"heard": "Jetzt ist ein bisschen von diesem Licht in dir.  Du kannst heute etwas davon verschenken.  Es geht nicht aus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.49
+},
+"8886bb5f": {
+"text": "Auf beiden Seiten liegen Kissen, rot und verblichen. Du suchst dir einen Platz aus, und legst dich zurück.",
+"heard": "Auf beiden Seiten liegen Kissen, rot und verblichen.  Du suchst dir einen Platz aus und legst dich zurück.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.71
+},
+"573c3408": {
+"text": "Ein Tipp. Warte mit der Antwort, bis die Hitze nachgelassen hat. Du hast auch in einer Stunde noch recht.",
+"heard": "Ein Tipp. Warte mit der Antwort, bis die Hitze nachgelassen hat.  Du hast auch in einer Stunde noch recht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.07
 }
 }

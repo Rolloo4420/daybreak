@@ -894,5 +894,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.92
+},
+"972327d7": {
+"text": "Es brennt nirgends. Was auch wartet, kann noch ein paar Minuten warten.",
+"heard": "Es brennt nirgends.  Was auch wartet, kann noch ein paar Minuten warten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.67
+},
+"d38abc8f": {
+"text": "Heute Abend ist alles weit weg. Sogar die Dinge, die dich beschäftigen.",
+"heard": "Heute Abend ist alles weit weg, sogar die Dinge, die dich beschäftigen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.55
+},
+"0c67a49e": {
+"text": "Willkommen zu dieser geführten Meditation, die deinen Körper aufweckt.",
+"heard": "Willkommen zu dieser geführten Meditation, die deinen Körper aufweckt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.34
+},
+"6e643015": {
+"text": "Denk an die Sache, die du vor dir herschiebst. Du weißt schon, welche.",
+"heard": "Denk an die Sache, die du vor dir herschiebst.  Du weißt schon welche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.63
+},
+"adfd745e": {
+"text": "Fang mit den Händen an. Schüttel sie, ganz locker, als wären sie nass.",
+"heard": "Fang mit den Händen an, schüttel sie, ganz locker, als wären sie nass.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.41
+},
+"eb71695b": {
+"text": "Atme aus. Es hat dich die ganze Nacht getragen, und es ist nicht müde.",
+"heard": "Atme aus. Es hat dich die ganze Nacht getragen und es ist nicht müde.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.99
+},
+"8222f823": {
+"text": "Dein Körper macht sich nur für Dinge so bereit, die dir wichtig sind.",
+"heard": "Dein Körper macht sich nur für Dinge so bereit, die dir wichtig sind.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.97
 }
 }

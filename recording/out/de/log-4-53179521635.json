@@ -656,5 +656,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.98
+},
+"58ee0929": {
+"text": "Willkommen zu dieser geführten Meditation, in der du deinem Körper Gute Nacht sagst.",
+"heard": "Willkommen zu dieser geführten Meditation, in der du deinem Körper gute Nacht sagst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.31
+},
+"83dfe273": {
+"text": "Willkommen zu dieser geführten Meditation für einen Kopf, der nicht abschalten will.",
+"heard": "Willkommen zu dieser geführten Meditation für einen Kopf, der nicht abschalten will.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.3
+},
+"0ba15a2e": {
+"text": "Gut. Dein Körper ist bereit. Nehmen wir ihn heute irgendwohin mit, wo es schön ist.",
+"heard": "Gut. Dein Körper ist bereit. Nehmen wir ihn heute irgendwo hin mit, wo es schön ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.08
+},
+"75035f95": {
+"text": "Nimm sie jetzt zusammen. Sag dir deine drei Wörter, ganz langsam. Eins. Zwei. Drei.",
+"heard": "Nimm sie jetzt zusammen, sag Dir Deine drei Wörter ganz langsam.  Eins, zwei, drei.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.77
+},
+"d72854cb": {
+"text": "Du lässt deine Stiefel an der Tür. Jemand gibt dir Hausschuhe, mit Wolle gefüttert.",
+"heard": "Du lässt eine Stiefel an der Tür, jemand gibt dir Hausschuhe, mit Wolle gefüttert.",
+"wrong": 0.015,
+"seed": 1,
+"sec": 6.8
 }
 }

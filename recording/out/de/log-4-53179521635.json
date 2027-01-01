@@ -124,5 +124,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.26
+},
+"0dbf766b": {
+"text": "Vielleicht ist dieselbe Sorge schon drei- oder viermal wiedergekommen. Sag hallo zu ihr. Ach, du schon wieder. Und setz sie auf ein Blatt.",
+"heard": "Vielleicht ist dieselbe Sorge schon drei- oder viermal wiedergekommen.  Sag Hallo zu ihr.  Ach, du schon wieder.  Und setz sie auf ein Blatt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.28
+},
+"d2238098": {
+"text": "Morgen wird dich wieder jemand überholen. Dann kannst du diesem Menschen alles Gute wünschen, und wieder auf deine eigene Straße schauen.",
+"heard": "Morgen wird dich wieder jemand überholen, dann kannst du diesem Menschen alles Gute wünschen  und wieder auf deine eigene Straße schauen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.62
+},
+"19f53bfb": {
+"text": "Schauen wir noch einmal auf diesen Tag, aber mit faireren Augen. Wie müde warst du? Was war sonst noch los? Was wusstest du noch nicht?",
+"heard": "Schauen wir noch einmal auf diesen Tag, aber mit faireren Augen.  Wie müde warst du? Was war sonst noch los? Was wusstest du noch nicht?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.05
+},
+"6ce5e1aa": {
+"text": "Der Kapitän holt das Segel ein, und überlässt dem Fluss die Arbeit. Er fängt an zu summen, ein altes Lied, ohne Anfang, und ohne Ende.",
+"heard": "Der Kapitän holt das Segel ein und überlässt dem Fluss die Arbeit.  Er fängt an zu summen, ein altes Lied, ohne Anfang und ohne Ende.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.17
 }
 }

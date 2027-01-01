@@ -89,5 +89,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 13.33
+},
+"5df80aed": {
+"text": "Wenn ich dich fragen würde, was du diese Woche falsch gemacht hast, könntest du es mir wahrscheinlich sofort sagen. Das könnten die meisten von uns.",
+"heard": "Wenn ich dich fragen würde, was du diese Woche falsch gemacht hast,  könntest du es mir wahrscheinlich sofort sagen.  Das könnten die meisten von uns.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.78
+},
+"090232f0": {
+"text": "Dein älteres Ich weiß schon alles, was du gerade durchmachst. Es erinnert sich an genau diese Woche. Es erinnert sich, wie sie sich angefühlt hat.",
+"heard": "Dein älteres Ich weiß schon alles, was du gerade durchmachst.  Es erinnert sich an genau diese Woche.  Es erinnert sich, wie sie sich angefühlt hat.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.89
 }
 }

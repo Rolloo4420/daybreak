@@ -1216,5 +1216,131 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.39
+},
+"fadf03c4": {
+"text": "Suelta el aire, y deja que se pose.",
+"heard": "¡Suelta el aire y deja que se pose!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.7
+},
+"3823813d": {
+"text": "Ella tararea. Apenas es un sonido.",
+"heard": "¡Ella tararea! ¡Apenas es un sonido!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.7
+},
+"9d966cd3": {
+"text": "Te metes dentro. Ya está caliente.",
+"heard": "Te metes dentro, ya está caliente.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.58
+},
+"f788d5cd": {
+"text": "Y suelta lo que quede de la noche.",
+"heard": "Y suelta lo que quede de la noche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.21
+},
+"556e959c": {
+"text": "Y baja del todo, hasta la muñeca.",
+"heard": "Y baja del todo. ¡Hasta la muñeca!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.62
+},
+"9833018c": {
+"text": "Ahora permítete pensar eso de ti.",
+"heard": "Ahora permítete pensar eso de ti.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.55
+},
+"30b8d0d3": {
+"text": "Dite esto. Estoy aquí. Me quedo.",
+"heard": "Dite esto, estoy aquí, me quedo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.11
+},
+"a95441b0": {
+"text": "Ahora ve frenando. Más despacio.",
+"heard": "Ahora ve frenando, más despacio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.71
+},
+"4df93686": {
+"text": "El abuelo de alguien, riéndose.",
+"heard": "El abuelo de alguien, riéndose.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.35
+},
+"dada7a23": {
+"text": "Tres cosas buenas. Todas tuyas.",
+"heard": "Tres cosas buenas, todas tuyas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.55
+},
+"6b01a5ea": {
+"text": "¿Qué vas a hacer, exactamente?",
+"heard": "¿Qué vas a hacer exactamente?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.5
+},
+"d47837f1": {
+"text": "Solo una de esas cosas. ¿Cuál?",
+"heard": "Solo una de esas cosas, ¿cuál?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.45
+},
+"77856cf1": {
+"text": "Una llave, en una cinta azul.",
+"heard": "Una llave en una cinta azul.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.57
+},
+"ef5c51ef": {
+"text": "Y los hombros. Y las piernas.",
+"heard": "Y los hombros y las piernas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.25
+},
+"529137c0": {
+"text": "El río sigue, toda la noche.",
+"heard": "El río sigue toda la noche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.5
+},
+"c42637d8": {
+"text": "¿Y qué dice la última línea?",
+"heard": "¿Y qué dice la última línea?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.06
+},
+"45a0c3af": {
+"text": "Todo el mundo está a salvo.",
+"heard": "Todo el mundo está a salvo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.76
+},
+"d6998ba1": {
+"text": "Abre los ojos. Buenos días.",
+"heard": "¡Abre los ojos! ¡Buenos días!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.43
 }
 }

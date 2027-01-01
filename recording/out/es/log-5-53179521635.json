@@ -866,5 +866,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.25
+},
+"b0674025": {
+"text": "La colina ya está oscura. Las ovejas se han tumbado todas.",
+"heard": "La colina ya está oscura, las ovejas se han tumbado todas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.74
+},
+"ed1b8263": {
+"text": "Pon el teléfono boca abajo. No se va a ir a ninguna parte.",
+"heard": "Pon el teléfono boca abajo, no se va a ir a ninguna parte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.94
+},
+"3003bbc3": {
+"text": "Dite esto. Mi cuerpo está despierto, y estoy de su parte.",
+"heard": "Dite esto, mi cuerpo está despierto y estoy de su parte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.33
+},
+"7a7edb24": {
+"text": "Hola. Así que no duermes. No pasa nada. Te hago compañía.",
+"heard": "Hola, así que no duermes, no pasa nada, te hago compañía.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.42
+},
+"f4e34565": {
+"text": "Casi cualquier cosa se puede hacer durante cinco minutos.",
+"heard": "Casi cualquier cosa se puede hacer durante cinco minutos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.0
+},
+"9cc9c0e8": {
+"text": "La barbilla hacia el pecho. Deja que la nuca se alargue.",
+"heard": "La barbilla hacia el pecho, deja que la nuca se alargue.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.74
+},
+"d2d6fe5f": {
+"text": "Sostén las tres a la vez, durante una respiración larga.",
+"heard": "Sostén las tres a la vez durante una respiración larga.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.73
+},
+"5cc1b4a3": {
+"text": "Pasa una estrella fugaz. Y ya no está. Nadie dice nada.",
+"heard": "Pasa una estrella fugaz y ya no está.  Nadie dice nada.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.32
 }
 }

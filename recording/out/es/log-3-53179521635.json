@@ -894,5 +894,103 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.04
+},
+"d29d2b20": {
+"text": "Si hoy fuera una bolsa, ¿cuánto pesaría? ¿Qué hay dentro?",
+"heard": "Si hoy fuera una bolsa, ¿cuánto pesaría? ¿Qué hay dentro?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.73
+},
+"67e7d27d": {
+"text": "Ahora el círculo del medio. La habitación. Descansa ahí.",
+"heard": "Ahora el círculo del medio, la habitación, descansa ahí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.08
+},
+"c06f130c": {
+"text": "No necesitan perfección. Necesitan saber lo que piensas.",
+"heard": "No necesitan perfección, necesitan saber lo que piensas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.83
+},
+"45425870": {
+"text": "Miras durante mucho rato. Se te olvida que tienes pies.",
+"heard": "Miras durante mucho rato, se te olvida que tienes pies.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.74
+},
+"8fdf91c0": {
+"text": "Dite esto. La calma siempre está al alcance de la mano.",
+"heard": "Dite esto, la calma siempre está al alcance de la mano.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.84
+},
+"d74df11b": {
+"text": "La lluvia se suaviza un poco. No tiene prisa por parar.",
+"heard": "La lluvia se suaviza un poco, no tiene prisa por parar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.74
+},
+"3d847903": {
+"text": "Dite esto. Puedo estar en calma, aunque todo se mueva.",
+"heard": "Dite esto, puedo estar en calma, aunque todo se mueva.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.06
+},
+"7ae6fa98": {
+"text": "Cierra los ojos. Deja que la respiración sea como sea.",
+"heard": "Cierra los ojos, deja que la respiración sea como sea.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.85
+},
+"b29c8699": {
+"text": "Dóblala, y guárdala en un bolsillo, cerca del corazón.",
+"heard": "¡Dóblala y guárdala en un bolsillo, cerca del corazón!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.0
+},
+"66c797f0": {
+"text": "¿Y después? ¿Cómo te sientes, un centímetro más allá?",
+"heard": "Y después, ¿cómo te sientes un centímetro más allá?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.98
+},
+"bbb8e1e1": {
+"text": "Un punto quieto, y toda la habitación a su alrededor.",
+"heard": "Un punto quieto y toda la habitación a su alrededor.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.69
+},
+"0adfc830": {
+"text": "Abre los ojos, y ve a alegrarle la mañana a alguien.",
+"heard": "Abre los ojos y ve a alegrarle la mañana a alguien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.64
+},
+"e4a1261e": {
+"text": "Pon el índice de la otra mano en la base del pulgar.",
+"heard": "Pon el índice de la otra mano en la base del pulgar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.13
+},
+"6d8498ec": {
+"text": "Ponte de pie, si puedes. Esta es más divertida así.",
+"heard": "Ponte de pie si puedes, esta es más divertida, sí.",
+"wrong": 0.026,
+"seed": 1,
+"sec": 3.67
 }
 }

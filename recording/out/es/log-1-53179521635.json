@@ -397,5 +397,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.47
+},
+"17d48147": {
+"text": "Un consejo. Una mano caliente y una respiración lenta pueden calmar, aunque sean tuyas.",
+"heard": "Un consejo, una mano caliente y una respiración lenta pueden calmar, aunque sean tuyas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.36
+},
+"0f703767": {
+"text": "Es más sangre que va a tus músculos. Más aire. Más atención. Así se siente prepararse.",
+"heard": "Es más sangre que va a tus músculos, más aire, más atención, así se siente prepararse.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.14
+},
+"0b16a0c9": {
+"text": "No intentas sentirte de maravilla. Solo le das a tu cuerpo algo constante que seguir.",
+"heard": "No intentas sentirte de maravilla, solo le das a tu cuerpo algo constante que seguir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.13
 }
 }

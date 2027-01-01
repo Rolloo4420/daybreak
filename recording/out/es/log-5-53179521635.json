@@ -453,5 +453,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.71
+},
+"a93bbb4d": {
+"text": "Ahora deja hablar a la preocupación. ¿Qué teme que pase? Deja que termine la frase.",
+"heard": "Ahora deja hablar a la preocupación.  ¿Qué teme que pase?  Deja que termine la frase.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.55
+},
+"dd16a6b7": {
+"text": "Subes por el sendero. Alguien lo ha marcado con farolillos, para que no te pierdas.",
+"heard": "Subes por el sendero, alguien lo ha marcado con farolillos para que no te pierdas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.93
+},
+"52268406": {
+"text": "Te doy la bienvenida a esta meditación guiada para cuando ya no te quedan fuerzas.",
+"heard": "Te doy la bienvenida a esta meditación guiada para cuando ya no te quedan fuerzas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.81
+},
+"b9d61d63": {
+"text": "Llegaremos al planeta azul en primavera. Hasta entonces, no tienes que hacer nada.",
+"heard": "Llegaremos al planeta azul en primavera, hasta entonces no tienes que hacer nada.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.29
+},
+"786e959b": {
+"text": "Cuelgas el abrigo mojado. Te quitas los zapatos, porque parece ese tipo de sitio.",
+"heard": "Cuelgas el abrigo mojado, te quitas los zapatos porque parece ese tipo de sitio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.16
+},
+"d9f8a39b": {
+"text": "Seguramente has intentado calmarte. No vamos a hacer eso. Haremos algo más fácil.",
+"heard": "Seguramente has intentado calmarte, no vamos a hacer eso, haremos algo más fácil.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.65
+},
+"699f76cd": {
+"text": "La línea se vuelve naranja. Y ahí, muy pequeñito, asoma el primer borde del sol.",
+"heard": "La línea se vuelve naranja y ahí, muy pequeñito, asoma el primer borde del sol.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.66
 }
 }

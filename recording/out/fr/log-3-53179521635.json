@@ -544,5 +544,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.0
+},
+"ab994be2": {
+"text": "Chaque premier jour. Chaque mauvaise nuit. Tu étais là pour tout, et tu es encore là.",
+"heard": "Chaque premier jour, chaque mauvaise nuit, tu étais là pour tout, et tu es encore là.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 10.62
+},
+"b7a78468": {
+"text": "Encore une fois, tends les bras vers le haut. Et cette fois, écarte bien les doigts.",
+"heard": "Encore une fois, tend les bras vers le haut, et cette fois, écarte bien les doigts.",
+"wrong": 0.015,
+"seed": 1,
+"sec": 8.53
 }
 }

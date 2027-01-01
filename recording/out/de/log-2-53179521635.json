@@ -264,5 +264,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.97
+},
+"6b7296f7": {
+"text": "Atme ein, und stell dir jemanden vor, den man leicht lieb hat. Ein Kind, eine Freundin, eine Großmutter, einen Hund.",
+"heard": "Atme ein und stell dir jemanden vor, den man leicht lieb hat.  Ein Kind, eine Freundin, eine Großmutter, einen Hund.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 13.97
+},
+"67127232": {
+"text": "Lass deinen Kopf langsam nach rechts sinken, als wäre dein Ohr sehr schwer. Atme in die lange Seite deines Halses.",
+"heard": "Lass deinen Kopf langsam nach rechts sinken, als wäre dein Ohr sehr schwer.  Atme in die lange Seite deines Halses.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.5
+},
+"8cab3ce1": {
+"text": "Deine Augen sind den ganzen Tag von einem zum anderen gesprungen. Geben wir ihnen einen einzigen Platz zum Landen.",
+"heard": "Deine Augen sind den ganzen Tag von einem zum anderen gesprungen.  Geben wir ihnen einen einzigen Platz zum Landen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.68
 }
 }

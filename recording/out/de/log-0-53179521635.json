@@ -313,5 +313,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.72
+},
+"a1450557": {
+"text": "Der Tag will abgeschlossen werden, wie ein Haus am Abend. Gehen wir zusammen herum, und machen die Lichter aus.",
+"heard": "Der Tag will abgeschlossen werden wie ein Haus am Abend.  Gehen wir zusammen herum und machen die Lichter aus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.53
+},
+"fdce68d4": {
+"text": "Du schleppst seit einer Stunde etwas mit dir herum. Schütteln wir es ab, so wie ein Hund den Regen abschüttelt.",
+"heard": "Du schleppst seit einer Stunde etwas mit dir herum.  Schütteln wir es ab, so wie ein Hund den Regen abschüttelt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.37
+},
+"fa011233": {
+"text": "Ein Tipp. Du musst ein Geräusch nicht mögen, um ihm zuzuhören. Sogar ein brummender Kühlschrank ist gut genug.",
+"heard": "Ein Tipp, du musst ein Geräusch nicht mögen, um ihm zuzuhören.  Sogar ein brummender Kühlschrank ist gut genug.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.84
 }
 }

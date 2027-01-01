@@ -1,0 +1,23 @@
+{
+"f5ef256f": {
+"text": "Er ist auf einem langen Weg. Jedes Jahr schwimmt er vom kalten Wasser ins warme Wasser, und wieder zurück. Das dauert Monate. Er ist noch nie zu spät gekommen, weil er noch nie darüber nachgedacht hat.",
+"heard": "Er ist auf einem langen Weg.  Jedes Jahr schwimmt er vom kalten Wasser ins warme Wasser und wieder zurück.  Das dauert Monate.  Er ist noch nie zu spät gekommen, weil er noch nie darüber nachgedacht hat.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.09
+},
+"5c92c29e": {
+"text": "Jetzt ist da nur Nacht, und kühle, klare Luft. Die Stadt liegt unter dir, klein und golden. Alles, was dir heute Sorgen gemacht hat, ist da unten. Schau, wie winzig die Straßen sind.",
+"heard": "Jetzt ist da nur Nacht und kühle, klare Luft.  Die Stadt liegt unter dir, klein und golden.  Alles, was dir heute Sorgen gemacht hat, ist da unten.  Schau, wie winzig die Straßen sind.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 16.68
+},
+"9b246598": {
+"text": "Da draußen ist ein Fuchs. Er geht durch den Garten, ganz ordentlich. Er bleibt stehen, und schaut zum Fenster. Und dann geht er weiter, und hinterlässt kleine, runde Spuren.",
+"heard": "Da draußen ist ein Fuchs, er geht durch den Garten ganz ordentlich,  er bleibt stehen und schaut zum Fenster und dann geht er weiter und hinterlässt kleine, runde Spuren.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.44
+}
+}

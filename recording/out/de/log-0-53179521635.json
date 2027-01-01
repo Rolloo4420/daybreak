@@ -194,5 +194,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 12.82
+},
+"524808da": {
+"text": "Ein Tipp. Lass die Augen diesmal offen, und lass sie faul sein. Du ruhst dich auf dem Gegenstand aus, du starrst ihn nicht an.",
+"heard": "Ein Tipp. Lass die Augen diesmal offen und lass sie faul sein.  Du ruhst dich auf dem Gegenstand aus. Du starrst ihn nicht an.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 12.2
+},
+"a9781e5c": {
+"text": "Könige sind diesen Fluss hinuntergetrieben, und Bauern, und Kinder, und Monde. Er hat sie alle getragen. Jetzt trägt er dich.",
+"heard": "Könige sind diesen Fluss hinuntergetrieben und Bauern und Kinder und Munde.  Er hat sie alle getragen, jetzt trägt er dich.",
+"wrong": 0.01,
+"seed": 1,
+"sec": 12.02
 }
 }

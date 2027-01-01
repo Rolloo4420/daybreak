@@ -439,5 +439,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.7
+},
+"02318537": {
+"text": "Am anderen Ufer ist nur Sand. Er reicht bis hinunter ans Wasser, oben golden, und blau in den Falten.",
+"heard": "Am anderen Ufer ist nur Sand, erreicht bis hinunter ans Wasser, oben golden und blau in den Falten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.16
+},
+"4f7906e7": {
+"text": "Sie dreht an einem Rad. Und langsam, mit einem tiefen, weichen Grollen, gleitet das Dach auseinander.",
+"heard": "Sie dreht an einem Rad und langsam, mit einem tiefen, weichen Grollen, gleitet das Dach auseinander.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.2
+},
+"85fdc489": {
+"text": "Und dann die Sterne. Mehr, als du je gesehen hast. Hier oben funkeln sie nicht. Sie leuchten einfach.",
+"heard": "Und dann die Sterne.  Mehr als du je gesehen hast.  Hier oben funkeln sie nicht.  Sie leuchten einfach.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.52
 }
 }

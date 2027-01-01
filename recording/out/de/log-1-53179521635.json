@@ -894,5 +894,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.26
+},
+"5cc1b4a3": {
+"text": "Eine Sternschnuppe zieht vorbei. Dann ist sie fort. Niemand sagt etwas.",
+"heard": "Eine Sternschnuppe zieht vorbei, dann ist sie fort.  Niemand sagt etwas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.95
+},
+"add05043": {
+"text": "Leg dich auf den Rücken, wenn das bequem ist, die Arme ruhen neben dir.",
+"heard": "Leg dich auf den Rücken, wenn das bequem ist, die Arme ruhen neben dir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.09
+},
+"de3a0b5b": {
+"text": "Geh wieder hinaus zum fernen Kreis. Bleib dort, bis ich wieder spreche.",
+"heard": "Geh wieder hinaus zum fernen Kreis.  Bleib dort, bis ich wieder spreche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.28
+},
+"4ca2d10b": {
+"text": "Sieh dich danach, auf dem Heimweg. Wie fühlen sich deine Schultern an?",
+"heard": "Sieh dich danach auf dem Heimweg.  Wie fühlen sich deine Schultern an?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.97
+},
+"737cde40": {
+"text": "Stell dir vor, dass du mit jedem Ausatmen ein bisschen leichter wirst.",
+"heard": "Stell dir vor, dass du mit jedem Ausatmen ein bisschen leichter wirst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.91
+},
+"b12a814b": {
+"text": "Hör sie dir an. Die Ruhe nach dem Summen ist eine ganz besondere Ruhe.",
+"heard": "Hör sie dir an.  Die Ruhe nach dem Summen ist eine ganz besondere Ruhe.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.15
 }
 }

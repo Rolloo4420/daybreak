@@ -19,5 +19,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 18.86
+},
+"27859339": {
+"text": "Dehors, le monde a sans doute déjà commencé. Les voitures, les oiseaux, la douche de quelqu'un d'autre. Laisse-le commencer sans toi. Tu le rattraperas facilement.",
+"heard": "Le monde a sans doute déjà commencé.  Les voitures, les oiseaux, la douche de quelqu'un d'autre.  Laisse-le commencer sans toi.  Tu le rattraperas facilement.",
+"wrong": 0.047,
+"seed": 1,
+"sec": 17.13
+},
+"e1162034": {
+"text": "Tu es à bord d'un vaisseau. Il est long comme une rue, et silencieux comme une bibliothèque. Il a quitté la maison il y a très longtemps, et il n'est pas pressé.",
+"heard": "Tu es à bord d'un vaisseau.  Il est long comme une rue, et silencieux comme une bibliothèque.  Il a quitté la maison il y a très longtemps, et il n'est pas pressé.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 15.66
 }
 }

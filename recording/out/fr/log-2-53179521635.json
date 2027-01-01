@@ -523,5 +523,40 @@
 "wrong": 0.015,
 "seed": 1,
 "sec": 6.3
+},
+"c12dd753": {
+"text": "Pense maintenant à un jour qui te semblait impossible à traverser. Et tu l'as traversé.",
+"heard": "Pense maintenant à un jour qui te semblait impossible à traverser, et tu l'as traversé.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.95
+},
+"3491da06": {
+"text": "Tu n'es pas calme. C'est mieux que le calme. Tout en toi est réveillé. Ouvre les yeux.",
+"heard": "Tu n'es pas calme, c'est mieux que le calme.  Tout en toi est réveillé.  Ouvre les yeux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.32
+},
+"eee7b603": {
+"text": "Dans un petit moment, tu te lèveras peut-être. Ou peut-être pas. Les deux sont permis.",
+"heard": "Dans un petit moment, tu te lèveras peut-être, ou peut-être pas.  Les deux sont permis.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.78
+},
+"78818606": {
+"text": "Laisse tes yeux s'y poser, et se reposer. Ils ont travaillé de près toute la journée.",
+"heard": "Laisse tes yeux s'y poser et se reposer.  Ils ont travaillé de près toute la journée.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.51
+},
+"9ea77fc8": {
+"text": "Ce n'est pas se vanter. C'est juste raconter toute l'histoire, au lieu de la moitié.",
+"heard": "Ce n'est pas se vanter, c'est juste raconter toute l'histoire au lieu de la moitié.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.57
 }
 }

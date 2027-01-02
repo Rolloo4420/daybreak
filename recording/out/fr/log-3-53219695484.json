@@ -327,5 +327,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.24
+},
+"7fe9f5a0": {
+"text": "Dis-toi ceci. Le monde est plus grand que cet écran.",
+"heard": "Dis-toi ceci, le monde est plus grand que cet écran.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 4.89
+},
+"63b9158a": {
+"text": "Sens son poids. Sens si elle est chaude, ou froide.",
+"heard": "sans son poids, sans si elle est chaude ou froide.",
+"wrong": 0.051,
+"seed": 1,
+"sec": 5.49
 }
 }

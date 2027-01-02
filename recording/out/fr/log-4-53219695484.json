@@ -369,5 +369,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.22
+},
+"a6e80a57": {
+"text": "Note ça dans ta tête. C'est une première preuve.",
+"heard": "Note ça dans ta tête.  C'est une première preuve.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.27
+},
+"57123731": {
+"text": "Tu arrives juste à temps, dit-elle. Ça s'ouvre.",
+"heard": "Tu arrives juste à temps, dit-elle.  Ça s'ouvre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.98
+},
+"0210ce2a": {
+"text": "Encore. Inspire. Et ajoute un petit peu d'air.",
+"heard": "Encore, inspire et ajoute un petit peu d'air.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.99
+},
+"df61a1c4": {
+"text": "Et inspire, en montant le long du petit doigt.",
+"heard": "et inspire en montant le long du petit doigt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.7
 }
 }

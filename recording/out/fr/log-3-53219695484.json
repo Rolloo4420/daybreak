@@ -5,5 +5,54 @@
 "wrong": 0.111,
 "seed": 1,
 "sec": 7.75
+},
+"34dfcb7e": {
+"text": "Bienvenue dans l'histoire pour dormir de ce soir, tout là-haut, dans le calme des montagnes.",
+"heard": "Bienvenue dans l'histoire pour dormir de ce soir, tout là-haut dans le calme des montagnes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.06
+},
+"3c794e41": {
+"text": "Le soleil touche le bord du désert. Et il glisse derrière, comme une pièce dans une poche.",
+"heard": "Le soleil touche le bord du désert et il glisse derrière comme une pièce dans une poche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.2
+},
+"49e6bcc3": {
+"text": "Tu t'agenouilles sur un coussin. La chaleur touche d'abord ton visage. Et puis tes mains.",
+"heard": "Tu t'agenouilles sur un coussin.  La chaleur touche d'abord ton visage,  et puis tes mains.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.07
+},
+"b4d5bd20": {
+"text": "Et voici une troisième histoire. Et si ça se passe mal, et que tu t'en sors quand même ?",
+"heard": "Et voici une troisième histoire.  Et si ça se passe mal,  et que tu t'en sors quand même.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.92
+},
+"d3d40017": {
+"text": "Tu n'as encore répondu à personne. Cette partie du matin est encore entièrement à toi.",
+"heard": "Tu n'as encore répondu à personne.  Cette partie du matin est encore entièrement à toi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.75
+},
+"c77ebf35": {
+"text": "Une journée se passe mieux quand elle a une direction. Pas besoin d'un plan parfait.",
+"heard": "Une journée se passe mieux quand elle a une direction.  Pas besoin d'un plan parfait.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.79
+},
+"ddf1da44": {
+"text": "Et pose-le au bord du chemin. Tu sauras où il est. Tu n'as juste plus à le porter.",
+"heard": "et pose-le au bord du chemin.  Tu sauras où il est.  Tu n'as juste plus à le porter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.13
 }
 }

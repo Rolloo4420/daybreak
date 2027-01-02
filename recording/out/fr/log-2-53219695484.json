@@ -481,5 +481,82 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.73
+},
+"f8716be9": {
+"text": "Et expire, lentement.",
+"heard": "et expire lentement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.87
+},
+"1c22664e": {
+"text": "Expire, longuement.",
+"heard": "Expire longuement.",
+"wrong": 0.0,
+"seed": 3,
+"sec": 2.18
+},
+"ecd3d12b": {
+"text": "Et éteins la lampe.",
+"heard": "et éteint la lampe.",
+"wrong": 0.067,
+"seed": 1,
+"sec": 2.12
+},
+"6c5aa702": {
+"text": "Inspire avec lui.",
+"heard": "Inspire avec lui.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.72
+},
+"f6f0e81d": {
+"text": "Sa queue monte.",
+"heard": "Sa queue monte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.52
+},
+"ee2b5b3b": {
+"text": "La nuit douce.",
+"heard": "La nuit douce.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.58
+},
+"de544586": {
+"text": "Une tartine.",
+"heard": "Une tartine.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.45
+},
+"ac6bb637": {
+"text": "Une plume.",
+"heard": "Une plume.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.24
+},
+"72f57611": {
+"text": "Le noir.",
+"heard": "Le noir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.05
+},
+"20861137": {
+"text": "Trois.",
+"heard": "3",
+"wrong": 0.0,
+"seed": 1,
+"sec": 0.96
+},
+"2bd01f56": {
+"text": "Toi.",
+"heard": "Toi",
+"wrong": 0.0,
+"seed": 1,
+"sec": 0.83
 }
 }

@@ -418,5 +418,75 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.63
+},
+"c5f00417": {
+"text": "Spür den kleinen Stich dabei. Ja, genau den.",
+"heard": "Spür den kleinen Stich dabei.  Ja, genau den.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.04
+},
+"6846480c": {
+"text": "Sie pustet eine Lampe aus. Dann die andere.",
+"heard": "Sie pustet eine Lampe aus, dann die andere.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.32
+},
+"33db6883": {
+"text": "Nimm einen Atemzug, ein bisschen leichter.",
+"heard": "Nimm einen Atemzug, ein bisschen leichter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.62
+},
+"8fdf91c0": {
+"text": "Sag dir das. Ruhe ist immer in Reichweite.",
+"heard": "Sag dir das, Ruhe ist immer in Reichweite.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.9
+},
+"530b32da": {
+"text": "Und der längste Seufzer von allen dreien.",
+"heard": "und der längste Seufzer von allen dreien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.52
+},
+"e6e7a8ad": {
+"text": "Welcher Teil läuft immer wieder von vorn?",
+"heard": "Welcher Teil läuft immer wieder von vorn?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.78
+},
+"6a46ab38": {
+"text": "Du kannst jetzt aufhören, mir zuzuhören.",
+"heard": "Du kannst jetzt aufhören, mir zuzuhören.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.9
+},
+"49e4e1e0": {
+"text": "Bring dieses Gefühl mit hierher zurück.",
+"heard": "Bring dieses Gefühl mit hierher zurück.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.26
+},
+"e6ffb25b": {
+"text": "Sie zeigt dir, wohin du schauen sollst.",
+"heard": "Sie zeigt dir, wohin du schauen sollst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.64
+},
+"556e959c": {
+"text": "Und ganz hinunter, bis zum Handgelenk.",
+"heard": "und ganz hinunter bis zum Handgelenk.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.21
 }
 }

@@ -278,5 +278,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.8
+},
+"f6568e3c": {
+"text": "Es nickt. Es hat Zeit für dich. Die wird es immer haben.",
+"heard": "Es nickt, es hat Zeit für dich, die wird es immer haben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.09
+},
+"9c3f569c": {
+"text": "Geh jetzt zurück. Aber behalt ein Stück Himmel bei dir.",
+"heard": "Geh jetzt zurück, aber behalt ein Stück Himmel bei dir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.16
+},
+"215a10da": {
+"text": "Woran du auch festhingst, es ist kleiner als das hier.",
+"heard": "Woran du auch festsingst, es ist kleiner als das hier.",
+"wrong": 0.023,
+"seed": 3,
+"sec": 5.08
+},
+"b99c9486": {
+"text": "Du bist nicht die Blätter. Du bist der Mensch am Ufer.",
+"heard": "Du bist nicht die Blätter, du bist der Mensch am Ufer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.97
+},
+"45425870": {
+"text": "Du schaust lange hin. Du vergisst, dass du Füße hast.",
+"heard": "Du schaust lange hin.  Du vergisst, dass du Füße hast.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.2
+},
+"39268cdb": {
+"text": "Mach weiter mit kleinen Bildern, bis du es vergisst.",
+"heard": "Mach weiter mit kleinen Bildern, bis du es vergisst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.34
 }
 }

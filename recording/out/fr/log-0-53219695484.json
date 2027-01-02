@@ -439,5 +439,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.72
+},
+"4a0b0e69": {
+"text": "Bien. Dis-la-toi une fois, clairement.",
+"heard": "Bien, dis-la toi une fois, clairement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.37
+},
+"3f795dd5": {
+"text": "Les braises crépitent, et se tassent.",
+"heard": "Les braises crépitent et se tassent.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.18
+},
+"cd27739a": {
+"text": "Elle est forte comment, de un à dix ?",
+"heard": "Elle est forte comment ?  De 1 à 10.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.6
+},
+"530b32da": {
+"text": "Et le soupir le plus long des trois.",
+"heard": "et le soupir le plus long des trois.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.71
 }
 }

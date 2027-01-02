@@ -159,5 +159,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.75
+},
+"64e93d66": {
+"text": "Inspire, et monte les épaules jusqu'aux oreilles. Garde-les là-haut.",
+"heard": "Inspire et monte les épaules jusqu'aux oreilles.  Garde-les là-haut.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.44
+},
+"014ff1db": {
+"text": "Tu agites la main, et tes doigts laissent des étoiles derrière eux.",
+"heard": "Tu agites la main et tes doigts laissent des étoiles derrière eux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.95
+},
+"74bfa903": {
+"text": "Laisse la chaleur rester, et laisse le sommeil venir quand il veut.",
+"heard": "Laisse la chaleur rester et laisse le sommeil venir quand il veut.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.0
 }
 }

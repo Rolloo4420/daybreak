@@ -404,5 +404,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.59
+},
+"b4bdefc7": {
+"text": "Sens le sol sous toi. Inspire.",
+"heard": "Sens le sol sous toi  Inspire",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.13
+},
+"0ac5a69a": {
+"text": "Un champ, avec un seul arbre.",
+"heard": "Un champ avec un seul arbre.",
+"wrong": 0.0,
+"seed": 4,
+"sec": 3.2
 }
 }

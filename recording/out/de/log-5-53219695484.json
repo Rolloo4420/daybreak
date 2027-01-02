@@ -173,5 +173,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.44
+},
+"3319e967": {
+"text": "Und glatt. Lass die Wangen hängen. Lass die Zunge sich hinlegen.",
+"heard": "Und glatt, lass die Wangen hängen, lass die Zunge sich hinlegen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.7
+},
+"82ab1a0c": {
+"text": "Was hast du von diesem Menschen gelernt, das du noch heute tust?",
+"heard": "Was hast du von diesem Menschen gelernt, das du noch heute tust?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.04
+},
+"fa4d1233": {
+"text": "Du würdest nicht sagen, gib auf. Also sag es auch nicht zu dir.",
+"heard": "Du würdest nicht sagen, gib auf, also sag es auch nicht zu dir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.09
 }
 }

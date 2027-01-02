@@ -152,5 +152,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.75
+},
+"4ca2d10b": {
+"text": "Vois-toi après, sur le chemin du retour. Comment sont tes épaules ?",
+"heard": "Voyez-toi après, sur le chemin du retour.  Comment sont tes épaules ?",
+"wrong": 0.058,
+"seed": 3,
+"sec": 7.5
+},
+"cede6a42": {
+"text": "Ce moment n'est pas la chose qui te fait peur. Ce moment est calme.",
+"heard": "Ce moment n'est pas la chose qui te fait peur.  Ce moment est calme.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.96
 }
 }

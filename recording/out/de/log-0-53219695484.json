@@ -516,5 +516,89 @@
 "wrong": 0.033,
 "seed": 1,
 "sec": 3.41
+},
+"7acdcf5b": {
+"text": "Was fällt dir auf, von hier hinten?",
+"heard": "Was fällt dir auf von hier hinten?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.95
+},
+"0ac5a69a": {
+"text": "Ein Feld, mit einem einzigen Baum.",
+"heard": "Ein Feld mit einem einzigen Baum.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.43
+},
+"30ff34ee": {
+"text": "Frag sie jetzt. Was beschützt du?",
+"heard": "Frag sie jetzt, was beschützt du?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.11
+},
+"0341c264": {
+"text": "Dir ist warm bis in die Knochen.",
+"heard": "Dir ist warm bis in die Knochen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.76
+},
+"bc8a9a8c": {
+"text": "Füße am Boden. Alles auf Anfang.",
+"heard": "Füße am Boden, alles auf Anfang.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.36
+},
+"98bb82c8": {
+"text": "Danke, Herz. Geh jetzt langsam.",
+"heard": "Danke, Herz.  Geh jetzt langsam.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.4
+},
+"9ff0a255": {
+"text": "Ein Leuchtturm, ganz weit weg.",
+"heard": "Ein Leuchtturm, ganz weit weg.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.44
+},
+"2a8e0af4": {
+"text": "Und hinauspusten. Und öffnen.",
+"heard": "Und hinaus pusten und öffnen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.83
+},
+"3d9246fa": {
+"text": "Was hat dieser Mensch getan?",
+"heard": "Was hat dieser Mensch getan?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.54
+},
+"d6fef0d0": {
+"text": "So. Du hast ihn überstanden.",
+"heard": "So, du hast ihn überstanden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.06
+},
+"07752a70": {
+"text": "Und seufz ihn laut heraus.",
+"heard": "und seufzt ihn laut heraus.",
+"wrong": 0.048,
+"seed": 1,
+"sec": 2.96
+},
+"62348e47": {
+"text": "Der Mond, in einer Pfütze.",
+"heard": "Der Mond in einer Pfütze.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.73
 }
 }

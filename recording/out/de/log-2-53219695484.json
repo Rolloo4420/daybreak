@@ -278,5 +278,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.0
+},
+"ef7a2439": {
+"text": "Du hast die Erlaubnis, aufzuhören. Die hattest du immer.",
+"heard": "Du hast die Erlaubnis aufzuhören, die hattest du immer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.17
+},
+"8a131792": {
+"text": "Lass deine Augen zufallen. Lass deine Hände still sein.",
+"heard": "Lass deine Augen zufallen, lass deine Hände still sein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.98
+},
+"11f4b54d": {
+"text": "Deine Schultern. Ihr dürft jetzt beide herunterkommen.",
+"heard": "Deine Schultern, ihr dürft jetzt beide herunterkommen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.8
+},
+"b72e46cb": {
+"text": "Leg deine Hände flach auf die Beine. Spür ihr Gewicht.",
+"heard": "Leg deine Hände flach auf die Beine, spür ihr Gewicht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.28
+},
+"17fe5d46": {
+"text": "Atme ein, und richte dich innerlich ein bisschen auf.",
+"heard": "Atme ein und richte dich innerlich ein bisschen auf.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.82
 }
 }

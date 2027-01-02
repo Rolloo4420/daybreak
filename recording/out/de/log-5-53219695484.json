@@ -82,5 +82,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.01
+},
+"109850d3": {
+"text": "Sag es noch einmal, mit etwas weniger Entschuldigung darin. Diesmal nicht.",
+"heard": "Sag es noch einmal mit etwas weniger Entschuldigung darin, diesmal nicht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.32
+},
+"8a935425": {
+"text": "Denk an das letzte Mal. Wo hast du dieses Nein gespürt? Im Bauch? Im Hals?",
+"heard": "Denk an das letzte Mal, wo hast du dieses Nein gespürt?  Im Bauch, im Hals.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.18
 }
 }

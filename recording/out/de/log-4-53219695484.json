@@ -26,5 +26,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.85
+},
+"2d3d4d8b": {
+"text": "Also stelle ich dir die andere Frage. Die ist schwerer. Was hast du richtig gemacht?",
+"heard": "Also stelle ich dir die andere Frage, die ist schwerer.  Was hast du richtig gemacht?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.92
+},
+"9c284d18": {
+"text": "Reib die Hände aneinander, und streif deine Arme ab, als würdest du Staub abklopfen.",
+"heard": "Reib die Hände aneinander und streif deine Arme ab, als würdest du Staub abklopfen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.1
+},
+"def97eae": {
+"text": "Hinter dir ist die Erde blau, und sie atmet. Alle Meere bewegen sich, hin und her.",
+"heard": "Hinter dir ist die Erde blau und sie atmet.  Alle Meere bewegen sich hin und her.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.62
+},
+"3f1b2d25": {
+"text": "Stell dir vor, draußen fällt Schnee. Große, langsame Flocken. Alles wird stiller.",
+"heard": "Stell dir vor, draußen fällt Schnee, große, langsame Flocken, alles wird stiller.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.55
+},
+"b9d61d63": {
+"text": "Wir erreichen den blauen Planeten im Frühling. Bis dahin musst du gar nichts tun.",
+"heard": "Wir erreichen den blauen Planeten im Frühling.  Bis dahin musst du gar nichts tun.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.88
+},
+"88d83fa6": {
+"text": "Er stößt sich mit einem nackten Fuß ab. Und einfach so lässt das Land dich los.",
+"heard": "Er stößt sich mit einem nackten Fuß ab und einfach so lässt das Land dich los.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.09
 }
 }

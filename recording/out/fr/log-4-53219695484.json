@@ -446,5 +446,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.39
+},
+"bcedb5dc": {
+"text": "Maintenant, une inspiration bien stable.",
+"heard": "Maintenant, une inspiration bien stable.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.0
+},
+"940dcdcf": {
+"text": "Le bateau se balance. Un peu d'un côté.",
+"heard": "Le bateau se balance, un peu d'un côté.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.75
+},
+"bae96bb2": {
+"text": "Puis un peu de rose, juste en dessous.",
+"heard": "puis un peu de rose, juste en dessous.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.57
 }
 }

@@ -159,5 +159,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.05
+},
+"1b2551fc": {
+"text": "Ce sont deux phrases très différentes. Seule la première est vraie.",
+"heard": "Ce sont deux phrases très différentes.  Seule la première est vraie.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.79
+},
+"9cc9c0e8": {
+"text": "Le menton vers la poitrine. Laisse l'arrière de ton cou s'allonger.",
+"heard": "Le menton vers la poitrine.  Laisse l'arrière de ton cou s'allonger.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 7.85
+},
+"494769e9": {
+"text": "Avant de partir, y a-t-il quelque chose que tu aimerais lui dire ?",
+"heard": "Avant de partir, y a-t-il quelque chose que tu aimerais lui dire?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.31
+},
+"8b96513d": {
+"text": "Pendant les prochaines minutes, la gravité peut prendre sa soirée.",
+"heard": "Pendant les prochaines minutes, la gravité peut prendre sa soirée.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.29
+},
+"14d230b1": {
+"text": "Tu en prends un. Il est petit, et bleu, et il tient dans ta main.",
+"heard": "Tu en prends un, il est petit et bleu et il tient dans ta main.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.75
 }
 }

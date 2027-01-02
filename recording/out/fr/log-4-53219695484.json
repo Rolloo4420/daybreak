@@ -159,5 +159,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.69
+},
+"0ac3e313": {
+"text": "Mets-toi debout, si tu préfères. Appuie les pieds dans le sol, fort.",
+"heard": "Mets-toi debout, si tu préfères.  Appuie les pieds dans le sol, fort.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.89
+},
+"916c1923": {
+"text": "Et quand ? Imagine ce moment. Vois-toi le faire, et vois son visage.",
+"heard": "Et quand, imagine ce moment, vois-toi le faire et vois son visage.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.77
+},
+"1c362285": {
+"text": "Bienvenue dans cette méditation guidée, pour te servir de ton trac.",
+"heard": "Bienvenue dans cette méditation guidée pour te servir de ton trac.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.85
 }
 }

@@ -600,5 +600,68 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.73
+},
+"b8b6d31d": {
+"text": "Atme ein, und nimm es auf.",
+"heard": "Atme ein und nimm es auf.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 3.81
+},
+"23ceecbe": {
+"text": "Und du schwimmst mit ihm.",
+"heard": "Und du schwimmst mit ihm.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.19
+},
+"b529d68b": {
+"text": "Und aus. Öffne die Augen.",
+"heard": "Und aus.  Öffne die Augen.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 3.6
+},
+"8367b8b9": {
+"text": "Atme etwas Frisches ein.",
+"heard": "Atme etwas Frisches ein.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 2.83
+},
+"3f239f99": {
+"text": "Du atmest mit ihr. Ein.",
+"heard": "Du atmest mit ihr ein.",
+"wrong": 0.0,
+"seed": 4,
+"sec": 3.53
+},
+"ecd3d12b": {
+"text": "Und mach die Lampe aus.",
+"heard": "und mach die Lampe aus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.41
+},
+"9437d7fa": {
+"text": "Und herunter, langsam.",
+"heard": "Und herunter, langsam.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.2
+},
+"4a762d15": {
+"text": "Und lange wieder aus.",
+"heard": "Und lange wieder aus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.2
+},
+"d7a2c0de": {
+"text": "Atme auch dieses ein.",
+"heard": "Atme auch dieses ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.67
 }
 }

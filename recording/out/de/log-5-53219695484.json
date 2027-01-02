@@ -278,5 +278,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.83
+},
+"2cf14cdf": {
+"text": "Sag dir das. Diesen hier kann ich vorbeitreiben lassen.",
+"heard": "Sag dir das, diesen hier kann ich vorbeitreiben lassen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.05
+},
+"ba48bbd7": {
+"text": "Morgen hat sein eigenes Licht. Es braucht deines nicht.",
+"heard": "Morgen hat sein eigenes Licht.  Es braucht deines nicht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.46
+},
+"751bf199": {
+"text": "Zu wem sagst du Ja, wenn dein ganzer Körper Nein sagt?",
+"heard": "Zu wem sagst du ja, wenn dein ganzer Körper nein sagt?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.2
+},
+"e352a406": {
+"text": "Atme ein, und lass die Wärme bis zu den Knien steigen.",
+"heard": "Atme ein und lass die Wärme bis zu den Knien steigen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.99
 }
 }

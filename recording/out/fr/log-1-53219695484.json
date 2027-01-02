@@ -5,5 +5,33 @@
 "wrong": 0.042,
 "seed": 1,
 "sec": 9.35
+},
+"98535ecf": {
+"text": "Et reviens lentement. Ici aussi, quelqu'un a besoin qu'on prenne soin de lui. C'est toi.",
+"heard": "et reviens lentement.  Ici aussi,  quelqu'un a besoin qu'on prenne soin de lui.  C'est toi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.19
+},
+"786ac578": {
+"text": "Un petit conseil. Fais un pas si petit que tu aurais presque honte de ne pas le faire.",
+"heard": "Un petit conseil, fais un pas si petit que tu aurais presque honte de ne pas le faire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.18
+},
+"bd68901a": {
+"text": "De la neige, sur les pins, et sur le renard, roulé en boule, la queue sur le museau.",
+"heard": "de la neige sur l'épin et sur le renard roulé en boule, la queue sur le museau.",
+"wrong": 0.032,
+"seed": 1,
+"sec": 9.83
+},
+"bf07f5cb": {
+"text": "Tu appuies ta tête en arrière. Ta tasse est vide, et encore tiède entre tes mains.",
+"heard": "Tu appuies ta tête en arrière, ta tasse est vide et encore tiède entre tes mains.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.07
 }
 }

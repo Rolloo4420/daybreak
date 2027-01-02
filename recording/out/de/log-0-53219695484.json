@@ -341,5 +341,68 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.08
+},
+"1cd9a8e0": {
+"text": "Spür dieses ganze Kribbeln. Das ist Leben da drin.",
+"heard": "Spür dieses ganze Kribbeln, das ist Leben da drin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.93
+},
+"ad370000": {
+"text": "Und wenn du wieder beim Daumen bist, halt dort an.",
+"heard": "Und wenn du wieder beim Daumen bist, halt dort an.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.75
+},
+"662e656e": {
+"text": "Du liest nicht mehr. Du hältst nur noch das Buch.",
+"heard": "Du liest nicht mehr.  Du hältst nur noch das Buch.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.88
+},
+"c4016f09": {
+"text": "Willkommen zu dieser kurzen Pause für müde Augen.",
+"heard": "Willkommen zu dieser kurzen Pause für müde Augen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.01
+},
+"a4b11753": {
+"text": "Lies sie jetzt noch einmal. Und dann entscheide.",
+"heard": "Lies sie jetzt noch einmal und dann entscheide.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.68
+},
+"1680bbf8": {
+"text": "Noch ein Atemzug. Du musst nichts damit machen.",
+"heard": "Noch ein Atemzug. Du musst nichts damit machen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.81
+},
+"a743752a": {
+"text": "Und wenn du so weit bist, lass los, ganz sanft.",
+"heard": "Und wenn du so weit bist, lass los, ganz sanft.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.09
+},
+"76136b29": {
+"text": "Komm herein aus dem Regen. Die Lampen sind an.",
+"heard": "Komm herein aus dem Regen, die Lampen sind an.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.65
+},
+"1d169080": {
+"text": "Lass das Zimmer verblassen. Behalt den Brief.",
+"heard": "Lass das Zimmer verblassen.  Behalt den Brief.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.52
 }
 }

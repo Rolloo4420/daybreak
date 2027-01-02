@@ -572,5 +572,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.29
+},
+"d1b79005": {
+"text": "Noch einmal. Tief, und weit.",
+"heard": "Noch einmal tief und weit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.83
+},
+"d57a7820": {
+"text": "Das war's. Geh es sanft an.",
+"heard": "Das war's. Geh es sanft an.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 3.92
+},
+"41225eff": {
+"text": "Ein, am Ringfinger hinauf.",
+"heard": "Ein, am Ringfinger hinauf.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.79
+},
+"b3a01450": {
+"text": "Atme ein. Spür deine Füße.",
+"heard": "Atme ein, spüre deine Füße.",
+"wrong": 0.048,
+"seed": 3,
+"sec": 4.16
+},
+"1c5eba05": {
+"text": "Du kannst jetzt schlafen.",
+"heard": "Du kannst jetzt schlafen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.25
 }
 }

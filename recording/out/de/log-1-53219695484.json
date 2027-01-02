@@ -677,5 +677,82 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.29
+},
+"9f03d1b5": {
+"text": "Und weiter geht's.",
+"heard": "Und weiter geht's.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.93
+},
+"a4c808ff": {
+"text": "Und aus, langsam.",
+"heard": "Und aus. Langsam.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.2
+},
+"30193891": {
+"text": "Ein, und öffnen.",
+"heard": "Ein und öffnen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.26
+},
+"1c22664e": {
+"text": "Atme aus, lang.",
+"heard": "Atme aus. Lang.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.02
+},
+"b5982eab": {
+"text": "Und loslassen.",
+"heard": "und loslassen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.92
+},
+"a96fadca": {
+"text": "Schlaf jetzt.",
+"heard": "Schlaf jetzt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.88
+},
+"ac6bb637": {
+"text": "Eine Feder.",
+"heard": "Eine Feder.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.84
+},
+"a05d9cb8": {
+"text": "Atme aus.",
+"heard": "Atme aus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.91
+},
+"590b994a": {
+"text": "Schwer.",
+"heard": "Schwer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.56
+},
+"38591a81": {
+"text": "Hinab.",
+"heard": "Hinab",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.42
+},
+"dda31673": {
+"text": "Tief.",
+"heard": "tief.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.34
 }
 }

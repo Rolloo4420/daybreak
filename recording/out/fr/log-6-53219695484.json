@@ -544,5 +544,26 @@
 "wrong": 0.0,
 "seed": 3,
 "sec": 2.13
+},
+"62348e47": {
+"text": "La lune, dans une flaque.",
+"heard": "La lune dans une flaque.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.24
+},
+"6e31b3a6": {
+"text": "Le vieil homme fredonne.",
+"heard": "Le vieil homme Fredon.",
+"wrong": 0.1,
+"seed": 1,
+"sec": 1.85
+},
+"628a40b3": {
+"text": "Alors, comment vas-tu ?",
+"heard": "Alors, comment vas-tu ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.9
 }
 }

@@ -187,5 +187,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.02
+},
+"bc13d6f5": {
+"text": "Dieser Mensch hat etwas in dir gesehen. Was glaubst du, war es?",
+"heard": "Dieser Mensch hat etwas in dir gesehen.  Was glaubst du war es?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.82
+},
+"0d4737cf": {
+"text": "Bevor du irgendjemandem antwortest, atme noch einmal lang aus.",
+"heard": "Bevor du irgendjemandem antwortest, atme noch einmal lang aus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.52
+},
+"4324f957": {
+"text": "Willkommen zu dieser geführten Meditation für einsame Momente.",
+"heard": "Willkommen zu dieser geführten Meditation für einsame Momente.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.0
+},
+"a3b78d5d": {
+"text": "Und was würde dafür sorgen, dass es gut läuft? Nur eine Sache.",
+"heard": "Und was würde dafür sorgen, dass es gut läuft?  Nur eine Sache.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.27
+},
+"552cad80": {
+"text": "Bewegt sich da draußen etwas? Schau ihm nach, bis es weg ist.",
+"heard": "Bewegt sich da draußen etwas, schau ihm nach, bis es weg ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.55
+},
+"e1f8f602": {
+"text": "Lass die Lichter aus, und lass die Nacht auf alles aufpassen.",
+"heard": "Lass die Lichter aus und lass die Nacht auf alles aufpassen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.23
+},
+"3c25cb12": {
+"text": "Bleib hier, so lange du möchtest. Die Kiste läuft nicht weg.",
+"heard": "Bleib hier, solange du möchtest.  Die Kiste läuft nicht weg.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.69
 }
 }

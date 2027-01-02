@@ -75,5 +75,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.55
+},
+"830f945d": {
+"text": "Du hast getan, was du konntest, mit dem, was du hattest, an genau diesem Tag.",
+"heard": "Du hast getan, was du konntest mit dem, was du hattest, an genau diesem Tag.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.53
+},
+"699f76cd": {
+"text": "Der Streifen wird orange. Und da, ganz klein, ist der erste Rand der Sonne.",
+"heard": "Der Streifen wird orange und da, ganz klein, ist der erste Rand der Sonne.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.57
+},
+"d4401f2b": {
+"text": "Wenn die Augen aufhören zu springen, wird der Kopf oft mit ihnen langsamer.",
+"heard": "Wenn die Augen aufhören zu springen, wird der Kopf oft mit ihnen langsamer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.79
+},
+"777cbae6": {
+"text": "Willkommen zu dieser geführten Meditation, in der du dich selbst tröstest.",
+"heard": "Willkommen zu dieser geführten Meditation, in der du dich selbst tröstest.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.24
 }
 }

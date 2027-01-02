@@ -306,5 +306,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.62
+},
+"433538a4": {
+"text": "Et expire, en descendant de l'autre côté.",
+"heard": "et expire en descendant de l'autre côté.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 4.11
+},
+"e966265e": {
+"text": "Laisse les voix baisser. Encore plus bas.",
+"heard": "Laisse les voies baisser encore plus bas.",
+"wrong": 0.061,
+"seed": 1,
+"sec": 4.69
+},
+"6a46ab38": {
+"text": "Tu peux arrêter de m'écouter maintenant.",
+"heard": "Tu peux arrêter de m'écouter maintenant.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.56
 }
 }

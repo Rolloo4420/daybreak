@@ -677,5 +677,82 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.08
+},
+"94316279": {
+"text": "Ruh dich dort aus.",
+"heard": "Ruh' dich dort aus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.35
+},
+"624860a5": {
+"text": "Und jetzt Stille.",
+"heard": "Und jetzt Stille.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.91
+},
+"122a0db6": {
+"text": "Dann deine Arme.",
+"heard": "Dann deine Arme.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.14
+},
+"097115ba": {
+"text": "Ein Papierboot.",
+"heard": "Ein Papierboot.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.18
+},
+"958946a1": {
+"text": "Und noch eine.",
+"heard": "Und noch eine.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.78
+},
+"247d47d3": {
+"text": "Ein, sammeln.",
+"heard": "Einsammeln",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.35
+},
+"7b37ec11": {
+"text": "Ganz still.",
+"heard": "Ganz still.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.72
+},
+"c2d73b4a": {
+"text": "Ein Knopf.",
+"heard": "Ein Knopf.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.71
+},
+"f26a0ebd": {
+"text": "Und ahh.",
+"heard": "Und ah.",
+"wrong": 0.167,
+"seed": 1,
+"sec": 1.94
+},
+"2704992f": {
+"text": "Lampe.",
+"heard": "Lampe",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.57
+},
+"ad03c757": {
+"text": "Sand.",
+"heard": "Sand.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 1.44
 }
 }

@@ -285,5 +285,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.95
+},
+"c9c62a02": {
+"text": "Choisis maintenant la prochaine chose à mettre au milieu.",
+"heard": "Choisis maintenant la prochaine chose à mettre au milieu.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.85
+},
+"66c797f0": {
+"text": "Et après ? Comment te sens-tu, un centimètre plus loin ?",
+"heard": "Et après, comment te sens-tu un centimètre plus loin ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.1
+},
+"b99c9486": {
+"text": "Tu n'es pas les feuilles. Tu es la personne sur la rive.",
+"heard": "Tu n'es pas les feuilles, tu es la personne sur la rive.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.98
 }
 }

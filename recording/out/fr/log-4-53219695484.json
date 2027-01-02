@@ -243,5 +243,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.43
+},
+"5832f051": {
+"text": "Demain ne sait rien d'aujourd'hui. Personne ne lui a raconté.",
+"heard": "Demain ne sait rien d'aujourd'hui.  Personne ne lui a raconté.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.6
+},
+"00a953a6": {
+"text": "Continue comme ça, et laisse ton souffle trouver son chemin.",
+"heard": "Continue comme ça et laisse ton souffle trouver son chemin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.16
+},
+"777cbae6": {
+"text": "Bienvenue dans cette méditation guidée, pour te réconforter.",
+"heard": "Bienvenue dans cette méditation guidée pour te réconforter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.24
 }
 }

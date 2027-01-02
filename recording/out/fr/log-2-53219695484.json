@@ -19,5 +19,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.79
+},
+"cf97aaf6": {
+"text": "Dans ta tête, souhaite-lui une bonne matinée. J'espère que ta journée sera facile.",
+"heard": "Dans ta tête, souhaite-lui une bonne matinée.  J'espère que ta journée sera facile.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.23
+},
+"51953c53": {
+"text": "Peux-tu t'autoriser à ne pas savoir, juste le temps d'une respiration ? Inspire.",
+"heard": "Peux-tu t'autoriser à ne pas savoir ?  Juste le temps d'une respiration.  Inspire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.03
 }
 }

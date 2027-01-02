@@ -250,5 +250,75 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.76
+},
+"c6bd2451": {
+"text": "Und lass ihn raus. Ganz raus. Er darf rund und weich sein.",
+"heard": "Und lass ihn raus, ganz raus.  Er darf rund und weich sein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.31
+},
+"4259dc18": {
+"text": "Das ist nicht abgelaufen. Niemand hat es dir weggenommen.",
+"heard": "Das ist nicht abgelaufen.  Niemand hat es dir weggenommen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.16
+},
+"bc8902b5": {
+"text": "Willkommen zu dieser geführten Meditation über Ablenkung.",
+"heard": "Willkommen zu dieser geführten Meditation über Ablenkung.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.55
+},
+"66c797f0": {
+"text": "Und danach? Wie fühlst du dich, einen Zentimeter weiter?",
+"heard": "Und danach, wie fühlst du dich einen Zentimeter weiter?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.97
+},
+"3764f960": {
+"text": "Willkommen zu dieser kurzen Pause, bevor du antwortest.",
+"heard": "Willkommen zu dieser kurzen Pause, bevor du antwortest.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.23
+},
+"c9c62a02": {
+"text": "Such dir jetzt das Nächste aus, das in die Mitte kommt.",
+"heard": "Such dir jetzt das nächste aus, das in die Mitte kommt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.05
+},
+"864880aa": {
+"text": "Was dir heute auch bevorsteht, diese Hände kommen mit.",
+"heard": "Was dir heute auch bevorsteht, diese Hände kommen mit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.73
+},
+"01d5b514": {
+"text": "Willkommen zu dieser kurzen Pause mit etwas Bewegung.",
+"heard": "Willkommen zu dieser kurzen Pause mit etwas Bewegung.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.08
+},
+"8944bb0a": {
+"text": "Sag dir das. Ich bestimme das Tempo an diesem Morgen.",
+"heard": "Sag dir das. Ich bestimme das Tempo an diesem Morgen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.0
+},
+"806b6d79": {
+"text": "Lehn dich jetzt zurück, und lass die Augen zufallen.",
+"heard": "Lehn dich jetzt zurück und lass die Augen zufallen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.59
 }
 }

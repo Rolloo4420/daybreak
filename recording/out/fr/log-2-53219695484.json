@@ -418,5 +418,40 @@
 "wrong": 0.0,
 "seed": 4,
 "sec": 3.2
+},
+"96285384": {
+"text": "Aïe. Disons ça d'abord. Aïe.",
+"heard": "Aïe, disons ça d'abord.  Aïe.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.96
+},
+"4b688312": {
+"text": "Inspire, un peu de courage.",
+"heard": "Inspire un peu de courage.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.47
+},
+"2a8e0af4": {
+"text": "Et souffle tout. Et ouvre.",
+"heard": "Essouffle tout.  Et ouvre.",
+"wrong": 0.05,
+"seed": 3,
+"sec": 3.19
+},
+"0341c264": {
+"text": "Tu as chaud jusqu'aux os.",
+"heard": "Tu as chaud jusqu'aux os.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.86
+},
+"d844079c": {
+"text": "De la neige, sur le toit.",
+"heard": "de la neige sur le toit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.73
 }
 }

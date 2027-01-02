@@ -110,5 +110,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.44
+},
+"4119ad3e": {
+"text": "La maison dort. La rue dort. Les oiseaux ont la tête sous l'aile.",
+"heard": "La maison dort, la rue dort, les oiseaux ont la tête sous l'aile.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 8.38
+},
+"f96e5ca3": {
+"text": "Allonge-toi, si tu peux. Sinon, appuie-toi contre quelque chose.",
+"heard": "Allonge-toi, si tu peux.  Sinon, appuie-toi contre quelque chose.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.69
+},
+"eb86cb0a": {
+"text": "L'écran peut attendre deux minutes. Il y a tout un ciel dehors.",
+"heard": "L'écran peut attendre deux minutes.  Il y a tout un ciel dehors.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.07
 }
 }

@@ -320,5 +320,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.71
+},
+"d38abc8f": {
+"text": "Tout est très loin ce soir. Même ce que tu as en tête.",
+"heard": "Tout est très loin ce soir, même ce que tu as en tête.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.31
+},
+"c06c493d": {
+"text": "Ne l'envoie pas encore. Enlève tes pouces de l'écran.",
+"heard": "Ne l'envoie pas encore.  Enlève tes pouces de l'écran.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.45
+},
+"4c8ad255": {
+"text": "Fais ta petite chose maintenant, et laisse le reste.",
+"heard": "Fais ta petite chose maintenant et laisse le reste.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.41
+},
+"202e3783": {
+"text": "Qu'est-ce qu'elle sait, que tu ne sais pas encore ?",
+"heard": "Qu'est-ce qu'elle sait que tu ne sais pas encore ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.88
+},
+"995c211f": {
+"text": "Dis-toi ceci. Je peux choisir où va mon attention.",
+"heard": "Dis-toi ceci, je peux choisir où va mon attention.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.83
+},
+"c773875a": {
+"text": "Expire d'abord. Longuement, avec un peu de bruit.",
+"heard": "Expire d'abord, longuement, avec un peu de bruit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.69
 }
 }

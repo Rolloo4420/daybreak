@@ -145,5 +145,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.32
+},
+"520a5988": {
+"text": "Jetzt ist da nur noch das rote Licht, das sich an der Decke bewegt.",
+"heard": "Jetzt ist da nur noch das rote Licht, das sich an der Decke bewegt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.27
+},
+"8692407d": {
+"text": "Alles gut. Es hat drei Sekunden gedauert. Niemanden hat es gestört.",
+"heard": "Alles gut. Es hat drei Sekunden gedauert.  Niemanden hat es gestört.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.15
+},
+"d659a170": {
+"text": "Spür, wie müde du bist. Lass es einfach wahr sein. Ich bin so müde.",
+"heard": "Spür, wie müde du bist. Lass es einfach wahr sein. Ich bin so müde.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.97
+},
+"ac4265a5": {
+"text": "Willkommen zu dieser geführten Meditation mit dem summenden Atem.",
+"heard": "Willkommen zu dieser geführten Meditation mit dem summenden Atem.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.82
+},
+"f9cfd234": {
+"text": "Und irgendwo da draußen hat dir gerade jemand dasselbe gewünscht.",
+"heard": "Und irgendwo da draußen hat dir gerade jemand dasselbe gewünscht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.64
+},
+"58a28b5b": {
+"text": "Willkommen zu dieser geführten Meditation übers Wiederaufstehen.",
+"heard": "Willkommen zu dieser geführten Meditation übers Wiederaufstehen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.02
 }
 }

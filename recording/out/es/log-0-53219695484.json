@@ -82,5 +82,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.58
+},
+"4d369a8e": {
+"text": "Te doy la bienvenida a esta pausa rápida, con tu propia mano.",
+"heard": "Te doy la bienvenida a esta pausa rápida, con tu propia mano.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.85
+},
+"a61dc349": {
+"text": "Tienes dos manos, y una respiración. No necesitamos nada más.",
+"heard": "Tienes dos manos y una respiración, no necesitamos nada más.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.49
+},
+"3764f960": {
+"text": "Te doy la bienvenida a esta pausa rápida antes de contestar.",
+"heard": "Te doy la bienvenida a esta pausa rápida antes de contestar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.9
+},
+"86e9d803": {
+"text": "En tu mente, mándales algo. Espero que se te haga más fácil.",
+"heard": "En tu mente, mándales algo. Espero que se te haga más fácil.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.22
+},
+"cede6a42": {
+"text": "Este momento no es eso que temes. Este momento es tranquilo.",
+"heard": "Este momento no es eso que temes, este momento es tranquilo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.86
 }
 }

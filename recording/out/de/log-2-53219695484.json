@@ -656,5 +656,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.58
+},
+"e158ca9e": {
+"text": "Und aus, ganz leicht.",
+"heard": "Und aus ganz leicht.",
+"wrong": 0.0,
+"seed": 3,
+"sec": 3.04
+},
+"4808501a": {
+"text": "Bis ganz nach unten.",
+"heard": "Bis ganz nach unten.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 2.6
+},
+"cb2c5293": {
+"text": "Atme aus. Ganz aus.",
+"heard": "Atme aus, ganz aus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.4
+},
+"1ca0ce2e": {
+"text": "Weit, und langsam.",
+"heard": "weit und langsam.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.38
+},
+"bdbcf787": {
+"text": "Atme ein, langsam.",
+"heard": "Atme ein. Langsam.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.08
+},
+"b86df5eb": {
+"text": "Langsames Wasser.",
+"heard": "Langsames Wasser.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.22
 }
 }

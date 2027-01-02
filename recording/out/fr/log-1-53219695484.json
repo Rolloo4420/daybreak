@@ -551,5 +551,19 @@
 "wrong": 0.0,
 "seed": 3,
 "sec": 2.08
+},
+"1b7d7e01": {
+"text": "Et soupire, par la bouche.",
+"heard": "et soupire par la bouche.",
+"wrong": 0.0,
+"seed": 3,
+"sec": 2.37
+},
+"b529d68b": {
+"text": "Et expire. Ouvre les yeux.",
+"heard": "et expire.  Ouvre les yeux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.16
 }
 }

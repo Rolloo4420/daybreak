@@ -488,5 +488,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.63
+},
+"197c89a6": {
+"text": "¿Cuál es la parte que más importa?",
+"heard": "¿Cuál es la parte que más importa?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.23
+},
+"745c446d": {
+"text": "Una última inspiración, tranquila.",
+"heard": "Una última inspiración, tranquila.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.63
+},
+"d3ec93db": {
+"text": "Gracias, pies. Ahora, a descansar.",
+"heard": "Gracias, pies. Ahora, a descansar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.08
+},
+"39199473": {
+"text": "La última. Inspira, hasta arriba.",
+"heard": "La última, inspira hasta arriba.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.92
+},
+"713b51b5": {
+"text": "El zumbido sigue. Grave, y lento.",
+"heard": "El zumbido sigue grave y lento.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.1
+},
+"d8ffc8b9": {
+"text": "No hay prisa, dice. Seguirá aquí.",
+"heard": "No hay prisa, dice, seguirá aquí.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.6
+},
+"6910e977": {
+"text": "Pon ahí algo suyo. Algo pequeño.",
+"heard": "Pon ahí algo suyo, algo pequeño.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.78
 }
 }

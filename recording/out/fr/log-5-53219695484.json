@@ -5,5 +5,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 10.6
+},
+"dce12775": {
+"text": "Imagine. Le même jour, le même endroit. Et ça va. Un peu gênant, peut-être. Mais ça va.",
+"heard": "Imagine, le même jour, le même endroit, et ça va.  Un peu gênant peut-être, mais ça va.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.57
+},
+"10a0afe5": {
+"text": "Le silence n'est pas une erreur. C'est toi, qui leur laisses le temps de t'entendre.",
+"heard": "Le silence n'est pas une erreur.  C'est toi qui leur laisses le temps de t'entendre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.21
 }
 }

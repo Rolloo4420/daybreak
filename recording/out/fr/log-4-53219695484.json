@@ -586,5 +586,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.87
+},
+"fac10011": {
+"text": "Elle recouvre la liste.",
+"heard": "Elle recouvre la liste.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.91
+},
+"a2ac72b6": {
+"text": "Mes pieds sont chauds.",
+"heard": "Mes pieds sont chauds.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.73
+},
+"78c2969c": {
+"text": "Le chat, qui respire.",
+"heard": "Le chat qui respire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.23
+},
+"8774158e": {
+"text": "Et d'une expiration.",
+"heard": "et d'une expiration.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.77
+},
+"1cdb1d37": {
+"text": "Et ouvre les mains.",
+"heard": "et ouvre les mains.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.82
+},
+"0ed57e3d": {
+"text": "Le jardin respire.",
+"heard": "Le jardin respire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.75
+},
+"c77e5d62": {
+"text": "Un peu d'un côté.",
+"heard": "Un peu d'un côté.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.6
 }
 }

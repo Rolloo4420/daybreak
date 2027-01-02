@@ -481,5 +481,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.92
+},
+"5a520a20": {
+"text": "Tu connais ta phrase. Va la dire.",
+"heard": "Tu connais ta phrase, va la dire.",
+"wrong": 0.0,
+"seed": 3,
+"sec": 3.57
+},
+"51711949": {
+"text": "Merci, les jambes. Reposez-vous.",
+"heard": "Merci les jambes, reposez-vous.",
+"wrong": 0.0,
+"seed": 3,
+"sec": 3.41
 }
 }

@@ -467,5 +467,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.57
+},
+"6846480c": {
+"text": "Elle souffle une lampe. Puis l'autre.",
+"heard": "Elle souffle une lampe, puis l'autre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.71
+},
+"09aa9207": {
+"text": "Une pierre, encore chaude du soleil.",
+"heard": "Une pierre encore chaude du soleil.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.54
+},
+"bb9f6cdc": {
+"text": "Sors-le. Regarde-le encore une fois.",
+"heard": "Sors-le, regarde-le encore une fois.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.21
+},
+"92484525": {
+"text": "Encore deux comme ça, à ton rythme.",
+"heard": "Encore deux, comme ça, à ton rythme.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.7
 }
 }

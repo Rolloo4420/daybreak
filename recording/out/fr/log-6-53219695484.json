@@ -5,5 +5,40 @@
 "wrong": 0.014,
 "seed": 1,
 "sec": 8.5
+},
+"713838f0": {
+"text": "Tes oreilles sont toujours ouvertes. Aujourd'hui, elles vont nous servir à calmer l'esprit.",
+"heard": "Tes oreilles sont toujours ouvertes.  Aujourd'hui, elles vont nous servir à calmer l'esprit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.34
+},
+"0cf084ce": {
+"text": "Celle-ci est un peu joueuse. C'est difficile de fredonner et de se presser en même temps.",
+"heard": "Celle-ci est un peu joueuse.  C'est difficile de fredonner et de se presser en même temps.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.41
+},
+"552cad80": {
+"text": "Est-ce que quelque chose bouge, là-bas ? Suis-le des yeux, jusqu'à ce qu'il disparaisse.",
+"heard": "Est-ce que quelque chose bouge là-bas ?  Suis-le des yeux jusqu'à ce qu'il disparaisse.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.01
+},
+"e018410d": {
+"text": "Est-ce qu'il reste aussi une émotion ? Un peu d'agacement, peut-être. Un peu de fierté.",
+"heard": "Est-ce qu'il reste aussi une émotion?  Un peu d'agacement, peut-être?  Un peu de fierté?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.51
+},
+"883643d5": {
+"text": "Quelle est la chose la plus lointaine que tu voies ? Un toit ? Un arbre ? Un nuage ?",
+"heard": "Quelle est la chose la plus lointaine que tu vois ?  Un toit ? Un arbre ? Un nuage ?",
+"wrong": 0.016,
+"seed": 1,
+"sec": 8.55
 }
 }

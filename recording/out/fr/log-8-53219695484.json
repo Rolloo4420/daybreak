@@ -362,5 +362,19 @@
 "wrong": 0.0,
 "seed": 2,
 "sec": 3.72
+},
+"30b8d0d3": {
+"text": "Dis-toi ceci. Je suis là. Je reste.",
+"heard": "Dis-toi ceci, je suis là, je reste.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.6
+},
+"d5e9ad1b": {
+"text": "Bonne nuit. Le fleuve va te porter.",
+"heard": "Bonne nuit, le fleuve va te porter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.67
 }
 }

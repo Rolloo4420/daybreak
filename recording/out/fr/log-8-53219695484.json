@@ -103,5 +103,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.96
+},
+"025c30d4": {
+"text": "Encore une longue expiration. Et quand tu le sens, ouvre les yeux.",
+"heard": "Encore une longue expiration.  Et quand tu le sens, ouvre les yeux.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 7.64
+},
+"cf3203cf": {
+"text": "Laisse-les s'ouvrir. Elles n'ont plus rien à tenir jusqu'à demain.",
+"heard": "Laisse-les s'ouvrir, elles n'ont plus rien à tenir jusqu'à demain.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.56
+},
+"55caae79": {
+"text": "Bienvenue dans cette petite pause, pour ta nuque et tes épaules.",
+"heard": "Bienvenue dans cette petite pause pour ta nuque et tes épaules.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.99
+},
+"a3b78d5d": {
+"text": "Et qu'est-ce qui ferait que ça se passe bien ? Une seule chose.",
+"heard": "Et qu'est-ce qui ferait que ça se passe bien?  Une seule chose.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.88
+},
+"b12a814b": {
+"text": "Écoute-le. Le calme après un son fredonné est un calme à part.",
+"heard": "Écoute-le.  Le calme, après un son frédonné, est un calme à part.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.76
 }
 }

@@ -33,5 +33,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.18
+},
+"c244628a": {
+"text": "S'il y a une boule dans ta gorge, ce n'est pas grave. Garde ta main dans l'autre.",
+"heard": "S'il y a une boule dans ta gorge, ce n'est pas grave.  Garde ta main dans l'autre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.6
+},
+"a6094310": {
+"text": "Quelqu'un te manque. Laisse cette personne te venir à l'esprit, comme elle veut.",
+"heard": "Quelqu'un te manque.  Laisse cette personne te venir à l'esprit comme elle veut.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.88
+},
+"d29d2b20": {
+"text": "Si aujourd'hui était un sac, il pèserait combien ? Qu'est-ce qu'il y a dedans ?",
+"heard": "Si aujourd'hui était un sac, il pèserait combien ?  Qu'est-ce qu'il y a dedans ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.28
+},
+"d1c93a0b": {
+"text": "Installe-toi dans un endroit calme. Laisse ton souffle ralentir quand il veut.",
+"heard": "Installe-toi dans un endroit calme.  Laisse ton souffle ralentir quand il veut.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.2
+},
+"6e4424bd": {
+"text": "Laisse-les glisser jusqu'à tes cuisses. Et quand tu le sens, relève les yeux.",
+"heard": "Laisse-les glisser jusqu'à tes cuisses, et quand tu le sens, relève les yeux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.4
 }
 }

@@ -103,5 +103,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.35
+},
+"165f1451": {
+"text": "Mais avant ça, pense à une chose que tu pourrais rayer. Pas faire. Rayer.",
+"heard": "Mais avant ça, pense à une chose que tu pourrais rayer, pas faire, rayer.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 9.16
+},
+"07e39ad6": {
+"text": "Une pensée peut ressembler à un fait. Ce n'est quand même qu'une pensée.",
+"heard": "Une pensée peut ressembler à un fait, ce n'est quand même qu'une pensée.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.88
+},
+"d9ea8558": {
+"text": "Et du noir sort une petite tache. Comme un souffle sur une vitre froide.",
+"heard": "et du noir sort une petite tâche,  comme un souffle sur une vitre froide.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.69
+},
+"86c5ec35": {
+"text": "Tu peux regarder le sol, ou fermer les yeux. Ce qui te rassure le plus.",
+"heard": "Tu peux regarder le sol ou fermer les yeux, ce qui te rassure le plus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.06
 }
 }

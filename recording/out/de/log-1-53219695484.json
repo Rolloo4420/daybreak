@@ -285,5 +285,75 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.22
+},
+"e4446eba": {
+"text": "Gute Nacht an alles an dir. Es gibt nichts mehr zu tun.",
+"heard": "Gute Nacht an alles an dir. Es gibt nichts mehr zu tun.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.09
+},
+"a33957a8": {
+"text": "Die Kuppel schläft auch, mit ihrem einen offenen Auge.",
+"heard": "Die Kuppel schläft auch mit ihrem einen offenen Auge.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.76
+},
+"040c53c5": {
+"text": "Es eilt nicht. Langsam ist auch eine Geschwindigkeit.",
+"heard": "Es eilt nicht. Langsam ist auch eine Geschwindigkeit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.19
+},
+"034f5304": {
+"text": "Und lass die Luft mit einem weichen Ton hinaus. Ahh.",
+"heard": "und lass die Luft mit einem weichen Ton hinaus.  Ha.",
+"wrong": 0.049,
+"seed": 1,
+"sec": 5.29
+},
+"a21594f4": {
+"text": "Hast du etwas für dich behalten, das wehgetan hätte?",
+"heard": "Hast du etwas für dich behalten, das wehgetan hätte?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.91
+},
+"253a6f0c": {
+"text": "Noch ein langsamer Atemzug, einfach weil du kannst.",
+"heard": "Noch ein langsamer Atemzug, einfach weil du kannst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.44
+},
+"c1d1f44e": {
+"text": "Lehn dich zurück. Lass den Stuhl die Arbeit machen.",
+"heard": "lehn dich zurück, lass den Stuhl die Arbeit machen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.0
+},
+"472d0a3a": {
+"text": "Das goldene Licht verblasst. Das Blau wird tiefer.",
+"heard": "Das goldene Licht verblasst, das Blau wird tiefer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.01
+},
+"bbb8e1e1": {
+"text": "Ein ruhiger Punkt, und der ganze Raum darum herum.",
+"heard": "Ein ruhiger Punkt und der ganze Raum darum herum.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.44
+},
+"6f37b7c5": {
+"text": "Der Schlaf hat keine Eile. Er weiß, wo du wohnst.",
+"heard": "Der Schlaf hat keine Eile, er weiß, wo du wohnst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.85
 }
 }

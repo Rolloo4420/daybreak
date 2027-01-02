@@ -1,0 +1,23 @@
+{
+"d01c4c81": {
+"text": "Wenn es kommt, kämpf nicht dagegen, und folg ihm nicht. Sag nur ganz leise, da ist der Sog.",
+"heard": "Wenn es kommt, kämpf nicht dagegen und folg ihm nicht,  sag nur ganz leise, da ist der Sog.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.31
+},
+"4b7df20f": {
+"text": "So. Dein Körper hat Wache gestanden. Das hat er gut gemacht. Jetzt darf er sich hinsetzen.",
+"heard": "So, dein Körper hat Wache gestanden.  Das hat er gut gemacht.  Jetzt darf er sich hinsetzen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.37
+},
+"d4d6e1c9": {
+"text": "Such dir eins davon aus. Schauen wir es uns richtig an. Wo warst du? Was hast du getan?",
+"heard": "Such dir eins davon aus.  Schauen wir es uns richtig an.  Wo warst du?  Was hast du getan?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.24
+}
+}

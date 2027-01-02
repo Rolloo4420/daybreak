@@ -306,5 +306,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.56
+},
+"c773875a": {
+"text": "Atme zuerst aus. Ganz lang, mit ein bisschen Geräusch.",
+"heard": "Atme zuerst aus, ganz lang mit ein bisschen Geräusch.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.27
+},
+"76900be1": {
+"text": "Wenn ein Wort kommt, halt es einen Atemzug lang fest.",
+"heard": "Wenn ein Wort kommt, halt es einen Atemzug lang fest.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.58
+},
+"4c8ad255": {
+"text": "Tu jetzt deine eine kleine Sache, und lass den Rest.",
+"heard": "Tu jetzt deine eine kleine Sache und lass den Rest.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.93
+},
+"f22dad76": {
+"text": "Mach deine Hände zu Fäusten. Fest. Lass sie zittern.",
+"heard": "Mach deine Hände zu Fäusten, fest, lass sie zittern.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.9
+},
+"81bdbdde": {
+"text": "Was ist die eine Sache, die sie sich merken sollen?",
+"heard": "Was ist die eine Sache, die sie sich merken sollen?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.62
+},
+"fce3ec4b": {
+"text": "Schreib sie auf. Falt das Papier. Und hinein damit.",
+"heard": "Schreib sie auf, falt das Papier und hinein damit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.4
+},
+"83bb8593": {
+"text": "Die Worte sind an den Rändern ganz weich geworden.",
+"heard": "Die Worte sind an den Rändern ganz weich geworden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.09
+},
+"2cb3c1c5": {
+"text": "Setz dich gegenüber hin. Hier gibt es keine Eile.",
+"heard": "Setz dich gegenüber hin. Hier gibt es keine Eile.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.96
 }
 }

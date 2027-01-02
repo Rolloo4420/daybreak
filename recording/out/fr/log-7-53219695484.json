@@ -229,5 +229,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.84
+},
+"f3578d87": {
+"text": "Ton corps tourne, très lentement, comme quelque chose qui dort.",
+"heard": "Ton corps tourne, très lentement, comme quelque chose qui dort.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.63
+},
+"844fdfff": {
+"text": "Dis-toi ceci. Cette énergie est à moi, et je peux m'en servir.",
+"heard": "Dis-toi ceci, cette énergie est à moi et je peux m'en servir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.75
+},
+"8692407d": {
+"text": "Tout va bien. Ça a pris trois secondes. Ça n'a gêné personne.",
+"heard": "Tout va bien, ça a pris trois secondes, ça n'a gêlé personne.",
+"wrong": 0.022,
+"seed": 1,
+"sec": 6.31
+},
+"0afbe6f6": {
+"text": "Pose une main sur ta poitrine, et sens le moteur qui tourne.",
+"heard": "Pose une main sur ta poitrine et sens le moteur qui tourne.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.29
+},
+"c85eccdd": {
+"text": "Être bien à nouveau, ce n'est pas abandonner cette personne.",
+"heard": "Et bien à nouveau, ce n'est pas abandonner cette personne.",
+"wrong": 0.042,
+"seed": 1,
+"sec": 4.55
 }
 }

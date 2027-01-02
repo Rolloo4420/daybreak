@@ -152,5 +152,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.83
+},
+"ff02ea6b": {
+"text": "Vielleicht ist es leiser, als du dachtest. Vielleicht ist es größer.",
+"heard": "Vielleicht ist es leiser, als du dachtest.  Vielleicht ist es größer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.75
+},
+"795dd650": {
+"text": "Du warst für viele Menschen da. Heute Abend ist jemand für dich da.",
+"heard": "Du warst für viele Menschen da.  Heute Abend ist jemand für dich da.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.95
+},
+"1dab4f3c": {
+"text": "Mach es dir bequem, und lass die Decke genau richtig schwer sein.",
+"heard": "Mach es dir bequem und lass die Decke genau richtig schwer sein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.74
+},
+"6d74d854": {
+"text": "Der Zweifel will Beweise. Zum Glück hast du ziemlich viele davon.",
+"heard": "Der Zweifel will Beweise. Zum Glück hast du ziemlich viele davon.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.65
+},
+"cfb5b70c": {
+"text": "Du hast alles, was du dafür brauchst, gleich am Ende deines Arms.",
+"heard": "Du hast alles, was du dafür brauchst, gleich am Ende deines Arms.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.44
+},
+"00728263": {
+"text": "Vielleicht sagt es, du hast es besser gemacht, als du dachtest.",
+"heard": "Vielleicht sagt es, du hast es besser gemacht, als du dachtest.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.44
+},
+"844fdfff": {
+"text": "Sag dir das. Diese Energie gehört mir, und ich kann sie nutzen.",
+"heard": "Sag dir das, diese Energie gehört mir und ich kann sie nutzen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.01
 }
 }

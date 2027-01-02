@@ -978,5 +978,110 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 0.99
+},
+"3d9246fa": {
+"text": "¿Qué hizo?",
+"heard": "¿Qué hizo?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.09
+},
+"ac6bb637": {
+"text": "Una pluma.",
+"heard": "¡Una pluma!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.19
+},
+"ecb1d9c3": {
+"text": "Y una más.",
+"heard": "Y una más.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.16
+},
+"b5982eab": {
+"text": "Y suelta.",
+"heard": "¡Y suelta!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.17
+},
+"bced5b74": {
+"text": "Y, abajo.",
+"heard": "Y abajo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.15
+},
+"f85321c7": {
+"text": "Y arriba.",
+"heard": "¡Y arriba!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.0
+},
+"2704992f": {
+"text": "Lámpara.",
+"heard": "¡Lámpara!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.01
+},
+"e7b1734c": {
+"text": "Un copo.",
+"heard": "Un coco.",
+"wrong": 0.167,
+"seed": 1,
+"sec": 1.19
+},
+"2391d88d": {
+"text": "Quieto.",
+"heard": "¡Quieto!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.0
+},
+"958946a1": {
+"text": "Y otro.",
+"heard": "¡Y otro!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.01
+},
+"abdba8dc": {
+"text": "Y abre.",
+"heard": "¡Y abre!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 0.96
+},
+"53572421": {
+"text": "Suave.",
+"heard": "¡Suave!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 0.97
+},
+"ad03c757": {
+"text": "Arena.",
+"heard": "¡Arena!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.03
+},
+"ea18fff9": {
+"text": "Azul.",
+"heard": "¡Azul!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.15
+},
+"2bd01f56": {
+"text": "Tú.",
+"heard": "¡Tú!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 0.78
 }
 }

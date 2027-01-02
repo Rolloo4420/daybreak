@@ -537,5 +537,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.14
+},
+"b70875fb": {
+"text": "Dein Tempo ist ein echtes Tempo.",
+"heard": "Dein Tempo ist ein echtes Tempo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.25
+},
+"64b4f7d0": {
+"text": "Lass deine Beine abgelegt sein.",
+"heard": "Lass deine Beine abgelegt sein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.01
+},
+"7e355a01": {
+"text": "Schnee, auf einem Briefkasten.",
+"heard": "Schnee auf einem Briefkasten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.73
+},
+"f5c8167b": {
+"text": "Und lass ihn von allein gehen.",
+"heard": "und lass ihn von allein gehen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.82
+},
+"e44f5ff5": {
+"text": "Links. Rechts. Links. Rechts.",
+"heard": "Links, rechts, links, rechts.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.29
 }
 }

@@ -152,5 +152,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.41
+},
+"b33740ab": {
+"text": "In dieser Minute gibt es nichts zu lösen. Es gibt nur diese Minute.",
+"heard": "In dieser Minute gibt es nichts zu lösen.  Es gibt nur diese Minute.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.82
+},
+"581987d7": {
+"text": "Willkommen zu dieser geführten Meditation für mitten in der Nacht.",
+"heard": "Willkommen zu dieser geführten Meditation für mitten in der Nacht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.92
+},
+"d2cf8218": {
+"text": "Und noch einmal, langsamer. Als hättest du den ganzen Abend Zeit.",
+"heard": "Und noch einmal, langsamer, als hättest du den ganzen Abend Zeit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.44
 }
 }

@@ -117,5 +117,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.67
+},
+"9a67dc2f": {
+"text": "Bien. C'est une promesse, et elle est petite. Les petites, tu les tiens.",
+"heard": "Bien, c'est une promesse et elle est petite.  Les petites, tu les tiens.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 7.9
+},
+"37e0a1b8": {
+"text": "Pas besoin de la presser. Les feuilles vont à la vitesse de la rivière.",
+"heard": "Pas besoin de la presser, les feuilles vont à la vitesse de la rivière.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.16
+},
+"016c1c6c": {
+"text": "Maintenant, rapproche-toi. Qu'est-ce que tu entends dans cette pièce ?",
+"heard": "Maintenant, rapproche-toi.  Qu'est-ce que tu entends dans cette pièce ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.33
 }
 }

@@ -131,5 +131,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.06
+},
+"176caa9b": {
+"text": "Plus haut. Les lumières se mélangent, comme une poignée de paillettes.",
+"heard": "Plus haut, les lumières se mélangent comme une poignée de paillettes.",
+"wrong": 0.0,
+"seed": 3,
+"sec": 6.69
+},
+"aa8669ca": {
+"text": "Bienvenue dans cette méditation guidée, pour voir le bien que tu fais.",
+"heard": "Bienvenue dans cette méditation guidée pour voir le bien que tu fais.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.86
+},
+"2807bc83": {
+"text": "Enlève tes chaussures, si tu les as encore. Assieds-toi, pour de bon.",
+"heard": "Enlève tes chaussures si tu les as encore.  Assieds-toi pour de bon.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.95
 }
 }

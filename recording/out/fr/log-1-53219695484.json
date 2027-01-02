@@ -516,5 +516,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.05
+},
+"e44f5ff5": {
+"text": "Gauche. Droite. Gauche. Droite.",
+"heard": "gauche, droite, gauche, droite.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.58
+},
+"adb16ed2": {
+"text": "Expire, lentement, longuement.",
+"heard": "Expire, lentement, longuement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.81
 }
 }

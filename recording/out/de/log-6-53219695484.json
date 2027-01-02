@@ -194,5 +194,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.96
+},
+"418a4c2c": {
+"text": "Willkommen zu dieser geführten Meditation für tiefes Arbeiten.",
+"heard": "Willkommen zu dieser geführten Meditation für tiefes Arbeiten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.0
+},
+"995c211f": {
+"text": "Sag dir das. Ich kann wählen, wohin meine Aufmerksamkeit geht.",
+"heard": "Sag dir das. Ich kann wählen, wohin meine Aufmerksamkeit geht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.53
+},
+"138296e8": {
+"text": "Du gießt dir eine Tasse ein. Du hältst sie mit beiden Händen.",
+"heard": "Du gießt ihr eine Tasse ein.  Du hältst sie mit beiden Händen.",
+"wrong": 0.041,
+"seed": 1,
+"sec": 5.01
+},
+"c3b7f07f": {
+"text": "Spür deine Füße. Spür den Boden. Er ist noch da. Und du auch.",
+"heard": "Spür deine Füße. Spür den Boden. Er ist noch da. Und du auch.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.0
+},
+"2b8b72b5": {
+"text": "Lass deine Hände schwer werden. Lass dich vom Sessel halten.",
+"heard": "Lass deine Hände schwer werden.  Lass dich vom Sessel halten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.11
+},
+"cf3203cf": {
+"text": "Lass sie aufgehen. Sie müssen bis morgen nichts mehr halten.",
+"heard": "Lass sie aufgehen.  Sie müssen bis morgen nichts mehr halten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.94
+},
+"4d369a8e": {
+"text": "Willkommen zu dieser kurzen Pause, mit deiner eigenen Hand.",
+"heard": "Willkommen zu dieser kurzen Pause mit deiner eigenen Hand.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.04
+},
+"6afd27af": {
+"text": "Die meisten von ihnen möchten, dass es gut für dich läuft.",
+"heard": "Die meisten von ihnen möchten, dass es gut für dich läuft.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.76
 }
 }

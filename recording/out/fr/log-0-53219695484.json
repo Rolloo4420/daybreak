@@ -467,5 +467,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.71
+},
+"65f6aa2f": {
+"text": "Et éteins la lumière de la cuisine.",
+"heard": "et éteint la lumière de la cuisine.",
+"wrong": 0.036,
+"seed": 1,
+"sec": 3.93
+},
+"059b496d": {
+"text": "Serre encore une fois. Je suis là.",
+"heard": "Serre encore une fois, je suis là.",
+"wrong": 0.0,
+"seed": 3,
+"sec": 3.45
+},
+"7b1d33b7": {
+"text": "Laisse ton étoile veiller sur toi.",
+"heard": "Laisse ton étoile veiller sur toi.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 3.3
+},
+"88951dd8": {
+"text": "Expire, et laisse-la se répandre.",
+"heard": "Expire et laisse-la se répandre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.25
 }
 }

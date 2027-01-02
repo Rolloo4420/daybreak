@@ -47,5 +47,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.04
+},
+"606a0a65": {
+"text": "Si tu es au lit, tourne-toi sur le côté, et repose-toi là encore une respiration.",
+"heard": "Si tu es au lit, tourne-toi sur le côté et repose-toi là encore une respiration.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.82
+},
+"0b9fcb7a": {
+"text": "Comment le dirais-tu, si cette personne était assise là, juste en face de toi ?",
+"heard": "Comment le dirais-tu si cette personne était assise là, juste en face de toi?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.47
+},
+"e4446eba": {
+"text": "Bonne nuit à tout ton corps, de la tête aux pieds. Il n'y a plus rien à faire.",
+"heard": "Bonne nuit à tout ton corps, de la tête aux pieds, il n'y a plus rien à faire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.34
+},
+"9c284d18": {
+"text": "Frotte-toi les mains, puis brosse tes bras, comme pour enlever la poussière.",
+"heard": "Frotte-toi les mains, puis brosse tes bras comme pour enlever la poussière.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.6
+},
+"7481e632": {
+"text": "Tu as vécu toute la journée dans ce corps. Remercions-le avant qu'il dorme.",
+"heard": "Tu as vécu toute la journée dans ce corps.  Remercions-le avant qu'il dorme.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.95
+},
+"71720111": {
+"text": "La journée de quelqu'un sera un peu meilleure parce que tu en fais partie.",
+"heard": "La journée de quelqu'un sera un peu meilleure, parce que tu en fais partie.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.39
 }
 }

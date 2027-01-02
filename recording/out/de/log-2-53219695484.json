@@ -194,5 +194,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.63
+},
+"d473837a": {
+"text": "Und sag es, ganz innen. Es tut mir leid, dass das passiert ist.",
+"heard": "Und sag es ganz innen.  Es tut mir leid, dass das passiert ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.92
+},
+"255d4c8d": {
+"text": "Sag es leise, und schau, wie es ankommt. Ich bin genug, heute.",
+"heard": "Sag es leise und schau, wie es ankommt.  Ich bin genug heute.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.62
+},
+"ee046f43": {
+"text": "Mein Atem ist ruhig. Es atmet mich. Ich muss nichts dafür tun.",
+"heard": "Mein Atem ist ruhig.  Es atmet mich.  Ich muss nichts dafür tun.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.34
 }
 }

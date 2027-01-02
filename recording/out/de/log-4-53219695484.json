@@ -621,5 +621,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.53
+},
+"205226e5": {
+"text": "Was fühlst du? Ein Wort.",
+"heard": "Was fühlst du? Ein Wort.",
+"wrong": 0.0,
+"seed": 4,
+"sec": 3.43
+},
+"bc139e99": {
+"text": "Und ein langes Ausatmen.",
+"heard": "und ein langes Ausatmen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.38
+},
+"c1ac008f": {
+"text": "Lass die Lampe dort an.",
+"heard": "Lass die Lampe dort an.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.34
+},
+"497c8c56": {
+"text": "Ein schlafendes Pferd.",
+"heard": "ein schlafendes Pferd.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.31
+},
+"f8716be9": {
+"text": "Und atme aus, langsam.",
+"heard": "Und atme aus. Langsam.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 3.44
+},
+"7092474e": {
+"text": "Gib ihm ein Einatmen.",
+"heard": "Gib ihm ein Einatmen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.44
+},
+"f30456f7": {
+"text": "Schnee, auf dem Pfad.",
+"heard": "Schnee auf dem Pfad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.24
 }
 }

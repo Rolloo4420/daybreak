@@ -327,5 +327,26 @@
 "wrong": 0.023,
 "seed": 1,
 "sec": 4.68
+},
+"07fa050d": {
+"text": "Pose ça près de la porte. Ce sera encore là jeudi.",
+"heard": "Pose ça près de la porte.  Ce sera encore là, je dis.",
+"wrong": 0.053,
+"seed": 1,
+"sec": 5.14
+},
+"22040374": {
+"text": "Enfonce-toi dans ton oreiller, et ferme les yeux.",
+"heard": "Enfonce-toi dans ton oreiller et ferme les yeux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.09
+},
+"3ae7689f": {
+"text": "Demande-lui. Qu'est-ce que tu voulais vraiment ?",
+"heard": "Demande-lui, qu'est-ce que tu voulais vraiment?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.96
 }
 }

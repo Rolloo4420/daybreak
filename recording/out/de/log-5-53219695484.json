@@ -411,5 +411,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.26
+},
+"eef4b6d1": {
+"text": "Das ist der einzige Vergleich, der fair ist.",
+"heard": "Das ist der einzige Vergleich, der fair ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.73
+},
+"713b51b5": {
+"text": "Das Brummen geht weiter. Tief, und langsam.",
+"heard": "Das Brummen geht weiter, tief und langsam.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.32
+},
+"41474688": {
+"text": "Gute Nacht. Der Himmel ist morgen noch da.",
+"heard": "Gute Nacht, der Himmel ist morgen noch da.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.34
+},
+"c3773d12": {
+"text": "Da sind nur noch der Regen, und dein Atem.",
+"heard": "Da sind nur noch der Regen und dein Atem.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.53
 }
 }

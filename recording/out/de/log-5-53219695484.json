@@ -12,5 +12,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.61
+},
+"6653cfe2": {
+"text": "Du musst nicht krank sein, um dich auszuruhen. Du musst auch nicht erst fertig werden.",
+"heard": "Du musst nicht krank sein, um dich auszuruhen.  Du musst auch nicht erst fertig werden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.85
+},
+"e9f8aa68": {
+"text": "Also lässt er sich treiben. Und du legst dich hin, auf seinen breiten, glatten Rücken.",
+"heard": "Also lässt er sich treiben und du legst dich hin auf seinen breiten, glatten Rücken.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.75
 }
 }

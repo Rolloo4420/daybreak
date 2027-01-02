@@ -425,5 +425,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.47
+},
+"59d52307": {
+"text": "Dis-toi ceci. J'ai le temps, et j'y vais.",
+"heard": "Dis-toi ceci, j'ai le temps et j'y vais.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.38
+},
+"f788d5cd": {
+"text": "Et laisse partir ce qui reste de la nuit.",
+"heard": "et laisse partir ce qui reste de la nuit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.61
+},
+"9156f784": {
+"text": "La route est longue. On a tout le temps.",
+"heard": "La route est longue, on a tout le temps.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.25
+},
+"6ed941a4": {
+"text": "Inspire, en montant le long de l'index.",
+"heard": "Inspire en montant le long de l'index.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.23
+},
+"69279d45": {
+"text": "Seulement trois respirations. On y va.",
+"heard": "Seulement trois respirations.  On y va.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.37
+},
+"4fda9d67": {
+"text": "Prends une inspiration plus profonde.",
+"heard": "Prends une inspiration plus profonde.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.91
+},
+"ea997c6f": {
+"text": "Cligne des yeux quand tu en as envie.",
+"heard": "Cligne des yeux quand tu en as envie.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.66
 }
 }

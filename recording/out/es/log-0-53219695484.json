@@ -656,5 +656,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.98
+},
+"205226e5": {
+"text": "¿Qué sientes? Una palabra.",
+"heard": "¿Qué sientes? Una palabra.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.39
+},
+"b8b6d31d": {
+"text": "Inspira, y deja que entre.",
+"heard": "Inspira y deja que entre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.22
+},
+"cb06d64e": {
+"text": "Y abajo, soltando el aire.",
+"heard": "Y abajo, soltando el aire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.12
+},
+"1603d21f": {
+"text": "Nadie va a ninguna parte.",
+"heard": "Nadie va a ninguna parte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.8
+},
+"6a2f0a88": {
+"text": "La nave conoce el camino.",
+"heard": "La nave conoce el camino.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.97
+},
+"be5a9cb7": {
+"text": "Suelta, un poco de miedo.",
+"heard": "¡Suelta un poco de miedo!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.29
+},
+"d1b79005": {
+"text": "Otra vez. Bajo, y amplio.",
+"heard": "Otra vez, bajo y amplio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.62
 }
 }

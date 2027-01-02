@@ -250,5 +250,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.27
+},
+"e1137e36": {
+"text": "Expire, arrondis le dos, et regarde vers le bas.",
+"heard": "Expire, arrondis le dos et regarde vers le bas.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 5.23
+},
+"89465af5": {
+"text": "Se demander pardon à soi-même, ça compte aussi.",
+"heard": "Se demander pardon à soi-même, ça compte aussi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.73
+},
+"3c71aca3": {
+"text": "Assieds-toi, le dos long, et les pieds au sol.",
+"heard": "Assieds-toi, le dos long et les pieds au sol.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.04
+},
+"6c08e65d": {
+"text": "Tes mains sont chaudes. Tes yeux sont lourds.",
+"heard": "Tes mains sont chaudes, tes yeux sont lourds.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.35
 }
 }

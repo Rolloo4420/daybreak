@@ -551,5 +551,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.52
+},
+"69279d45": {
+"text": "Nur drei Atemzüge. Los geht's.",
+"heard": "Nur drei Atemzüge. Los geht's.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.26
+},
+"eb587930": {
+"text": "Ich habe etwas daraus gelernt.",
+"heard": "Ich habe etwas daraus gelernt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.53
+},
+"cb911c39": {
+"text": "So. Die Welt dreht sich noch.",
+"heard": "So, die Welt dreht sich noch.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.94
+},
+"cf38c362": {
+"text": "Der Schnee fällt immer noch.",
+"heard": "Der Schnee fällt immer noch.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.29
+},
+"adb16ed2": {
+"text": "Atme aus, langsam und lang.",
+"heard": "Atme aus, langsam und lang.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.16
 }
 }

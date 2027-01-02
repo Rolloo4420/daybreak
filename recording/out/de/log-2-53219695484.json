@@ -243,5 +243,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.96
+},
+"9c6a063b": {
+"text": "Wenn du dann zum Handy greifst, dann, weil du es so willst.",
+"heard": "Wenn du dann zum Handy greifst, dann, weil du es so willst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.51
+},
+"ae765934": {
+"text": "Willkommen zu dieser geführten Meditation übers Genugsein.",
+"heard": "Willkommen zu dieser geführten Meditation übers Genugsein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.96
+},
+"d18e09c6": {
+"text": "Und wenn du so weit bist, öffne deine Augen für das Licht.",
+"heard": "Und wenn du so weit bist, öffne deine Augen für das Licht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.84
+},
+"5f351197": {
+"text": "Lass es in die Arme hinaufwandern. Ganz schlackrige Arme.",
+"heard": "Lass es in die Arme hinaufwandern, ganz schlackrige Arme.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.93
+},
+"ef69f071": {
+"text": "Atme ein, und lass die Energie durch die Füße aufsteigen.",
+"heard": "Atme ein und lass die Energie durch die Füße aufsteigen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.0
 }
 }

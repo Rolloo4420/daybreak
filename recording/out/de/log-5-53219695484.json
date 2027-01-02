@@ -663,5 +663,54 @@
 "wrong": 0.0,
 "seed": 3,
 "sec": 3.04
+},
+"b3e297ba": {
+"text": "Und lass sie fallen.",
+"heard": "und lass sie fallen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.96
+},
+"f54824a0": {
+"text": "Was siehst du dort?",
+"heard": "Was siehst du dort?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.25
+},
+"47e9a4fd": {
+"text": "Gibt es noch eine?",
+"heard": "Gibt es noch eine?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.12
+},
+"1fe0e150": {
+"text": "Und dein Gesicht.",
+"heard": "Und dein Gesicht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.96
+},
+"009eaf7c": {
+"text": "Öffne die Augen.",
+"heard": "Öffne die Augen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.96
+},
+"ecb1d9c3": {
+"text": "Und noch einmal.",
+"heard": "Und noch einmal.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.07
+},
+"911cab1e": {
+"text": "Aus, und rund.",
+"heard": "Aus und rund.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.92
 }
 }

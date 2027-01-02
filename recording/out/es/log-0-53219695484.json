@@ -152,5 +152,47 @@
 "wrong": 0.043,
 "seed": 1,
 "sec": 3.75
+},
+"379c3ea1": {
+"text": "Cuando puedas, deja que el primer pie encuentre el suelo.",
+"heard": "Cuando puedas, deja que el primer pie encuentre el suelo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.42
+},
+"c06c493d": {
+"text": "No la mandes todavía. Aparta los pulgares de la pantalla.",
+"heard": "No la mandes todavía, aparta los pulgares de la pantalla.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.72
+},
+"351aacd5": {
+"text": "Sigue flotando. No tienes que aterrizar en ningún sitio.",
+"heard": "¡Sigue flotando! ¡No tienes que aterrizar en ningún sitio!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.56
+},
+"b5045783": {
+"text": "Deja que la oreja derecha caiga hacia el hombro derecho.",
+"heard": "Deja que la oreja derecha caiga hacia el hombro derecho.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.41
+},
+"0c5c469f": {
+"text": "La tetera sigue cantando, muy bajito. Es una sola nota.",
+"heard": "La tetera sigue cantando muy bajito, es una sola nota.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.21
+},
+"8692407d": {
+"text": "No pasa nada. Fueron tres segundos. A nadie le importó.",
+"heard": "No pasa nada, fueron tres segundos, a nadie le importó.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.02
 }
 }

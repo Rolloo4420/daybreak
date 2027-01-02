@@ -194,5 +194,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.63
+},
+"00728263": {
+"text": "Elle te dit peut-être, tu t'en sortais mieux que tu ne croyais.",
+"heard": "Elle te dit peut-être, tu t'en sortais mieux que tu ne croyais.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.33
+},
+"9077e226": {
+"text": "La chaleur remonte, au-delà des poignets, jusque dans tes bras.",
+"heard": "La chaleur remonte au-delà des poignets, jusque dans tes bras.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.05
+},
+"ed1b8263": {
+"text": "Pose le téléphone face contre la table. Ça ne va pas s'envoler.",
+"heard": "Pose le téléphone face contre la table.  Ça ne va pas s'envoler.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.15
+},
+"8194a77f": {
+"text": "Tout le monde est rentré. Les pieds, et les mains, et le cœur.",
+"heard": "Tout le monde est rentré, les pieds et les mains et le cœur.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.07
+},
+"82ab1a0c": {
+"text": "Qu'est-ce que cette personne t'a appris, que tu fais encore ?",
+"heard": "Qu'est-ce que cette personne t'a appris que tu fais encore ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.39
+},
+"09483cf5": {
+"text": "Prends une inspiration un peu plus longue que la précédente.",
+"heard": "Prends une inspiration un peu plus longue que la précédente.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.51
 }
 }

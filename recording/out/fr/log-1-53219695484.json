@@ -362,5 +362,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.69
+},
+"751bf199": {
+"text": "À qui dis-tu oui, quand tout ton corps dit non ?",
+"heard": "À qui dis-tu oui, quand tout ton corps dit non ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.78
+},
+"17fe5d46": {
+"text": "Inspire, et redresse-toi un peu, à l'intérieur.",
+"heard": "Inspire et redresse-toi un peu à l'intérieur.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 5.37
+},
+"dd4f80bc": {
+"text": "Viens comme tu es. Pas besoin de bien te tenir.",
+"heard": "Viens comme tu es, pas besoin de bien te tenir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.62
+},
+"bfda7450": {
+"text": "Restes-y un moment. Personne ne va te presser.",
+"heard": "Reste-y un moment, personne ne va te presser.",
+"wrong": 0.028,
+"seed": 1,
+"sec": 4.77
+},
+"b51f88ed": {
+"text": "Arrête-toi une seconde. Où sont tes épaules ?",
+"heard": "Arrête-toi une seconde, où sont tes épaules ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.19
 }
 }

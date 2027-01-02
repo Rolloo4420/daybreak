@@ -327,5 +327,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.56
+},
+"205226e5": {
+"text": "Qu'est-ce que tu ressens ? Un seul mot.",
+"heard": "Qu'est-ce que tu ressens ?  Un seul mot.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.67
+},
+"0af429d8": {
+"text": "Ton cœur bat toujours, et il te porte.",
+"heard": "Ton cœur bat toujours et il te porte.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 4.16
+},
+"3d9246fa": {
+"text": "Qu'est-ce que cette personne a fait ?",
+"heard": "Qu'est-ce que cette personne a fait ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.01
 }
 }

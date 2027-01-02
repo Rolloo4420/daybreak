@@ -621,5 +621,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.25
+},
+"348b54cb": {
+"text": "Et passe à gauche.",
+"heard": "Et passe à gauche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.32
+},
+"fa4669a6": {
+"text": "Encore. En haut.",
+"heard": "Encore en haut.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.28
+},
+"9f03d1b5": {
+"text": "C'est reparti.",
+"heard": "C'est reparti.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.35
+},
+"76937b3e": {
+"text": "Et fredonne.",
+"heard": "et Fredon.",
+"wrong": 0.2,
+"seed": 1,
+"sec": 1.58
+},
+"dda31673": {
+"text": "Le profond.",
+"heard": "Le profond.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.1
+},
+"9a5c38ab": {
+"text": "Et lâche.",
+"heard": "Et lâche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.32
+},
+"375889de": {
+"text": "Dérive.",
+"heard": "Dérives",
+"wrong": 0.167,
+"seed": 1,
+"sec": 1.19
+},
+"e6a39bdb": {
+"text": "Repos.",
+"heard": "Rhetos",
+"wrong": 0.4,
+"seed": 4,
+"sec": 1.32
 }
 }

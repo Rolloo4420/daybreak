@@ -54,5 +54,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.49
+},
+"c4016f09": {
+"text": "Te doy la bienvenida a esta pausa rápida para los ojos cansados.",
+"heard": "Te doy la bienvenida a esta pausa rápida para los ojos cansados.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.84
+},
+"491b041a": {
+"text": "Así que fue un no. O fue silencio, que puede doler todavía más.",
+"heard": "Así que fue un no, o fue silencio, que puede doler todavía más.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.54
+},
+"10136b77": {
+"text": "Quédate en él un poco más. Y luego, a tu ritmo, abre los ojos.",
+"heard": "Quédate en él un poco más y luego a tu ritmo abre los ojos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.66
+},
+"ce9e8458": {
+"text": "Te doy la bienvenida a esta meditación guiada sobre el enfado.",
+"heard": "Te doy la bienvenida a esta meditación guiada sobre el enfado.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.58
 }
 }

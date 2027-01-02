@@ -390,5 +390,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.77
+},
+"757d3b27": {
+"text": "Et expire, avec le ronronnement.",
+"heard": "et expire avec le ronronnement.",
+"wrong": 0.0,
+"seed": 3,
+"sec": 3.79
+},
+"b94fef60": {
+"text": "Expire, et relâche les épaules.",
+"heard": "Expire et relâche les épaules.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.89
+},
+"6b01a5ea": {
+"text": "Que vas-tu faire, exactement ?",
+"heard": "Que vas-tu faire exactement ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.23
+},
+"f2bc147e": {
+"text": "Un centimètre. Ouvre les yeux.",
+"heard": "un centimètre, ouvre les yeux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.97
 }
 }

@@ -712,5 +712,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.92
+},
+"fb0d4bee": {
+"text": "Und aus, lang.",
+"heard": "Und aus. Lang.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.76
+},
+"76937b3e": {
+"text": "Und summen.",
+"heard": "und summen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.8
+},
+"9536b18b": {
+"text": "Anspannen.",
+"heard": "Anspannen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.79
+},
+"66588c70": {
+"text": "Trocken.",
+"heard": "Trocken.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.6
+},
+"2391d88d": {
+"text": "Ruhig.",
+"heard": "Ruhig.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 1.48
+},
+"3d3807e0": {
+"text": "Weit.",
+"heard": "weit",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.61
 }
 }

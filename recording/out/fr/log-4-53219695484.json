@@ -495,5 +495,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.7
+},
+"50ecbe0d": {
+"text": "Tu bois ton thé à petites gorgées.",
+"heard": "Tu bois ton thé à petite gorgée.",
+"wrong": 0.074,
+"seed": 1,
+"sec": 2.74
+},
+"e7cce9fc": {
+"text": "Toujours ici. Toujours à regarder.",
+"heard": "Toujours ici, toujours à regarder.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.81
 }
 }

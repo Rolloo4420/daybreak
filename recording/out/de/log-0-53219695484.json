@@ -292,5 +292,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.03
+},
+"dd4f80bc": {
+"text": "Komm so, wie du bist. Du musst nicht ordentlich sitzen.",
+"heard": "Komm so, wie du bist. Du musst nicht ordentlich sitzen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.0
+},
+"89ffac43": {
+"text": "Es hat sich nicht beeilt. Und ist trotzdem angekommen.",
+"heard": "Es hat sich nicht beeilt und ist trotzdem angekommen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.18
+},
+"0210ce2a": {
+"text": "Noch einmal. Ein. Und noch ein Schlückchen Luft dazu.",
+"heard": "Noch einmal, ein und noch ein Schlückchen Luft dazu.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.05
+},
+"e1137e36": {
+"text": "Atme aus, mach den Rücken rund, und schau nach unten.",
+"heard": "Atme aus, mach den Rücken rund und schau nach unten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.66
+},
+"8194a77f": {
+"text": "Jetzt sind alle zu Hause. Füße, und Hände, und Herz.",
+"heard": "Jetzt sind alle zu Hause, Füße und Hände und Herz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.66
+},
+"22040374": {
+"text": "Kuschel dich in dein Kissen, und schließ die Augen.",
+"heard": "Kuschel dich in dein Kissen und schließ die Augen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.54
+},
+"bd2eb15a": {
+"text": "Du blätterst um. Das Geräusch dabei ist ganz klein.",
+"heard": "Du blätterst um. Das Geräusch dabei ist ganz klein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.08
 }
 }

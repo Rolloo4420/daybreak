@@ -208,5 +208,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.63
+},
+"ce9e8458": {
+"text": "Bienvenue dans cette méditation guidée sur la colère.",
+"heard": "Bienvenue dans cette méditation guidée sur la colère.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.57
+},
+"5ad199bc": {
+"text": "Prends quelques respirations ordinaires, et attends.",
+"heard": "Prends quelques respirations ordinaires et attends.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.6
+},
+"351aacd5": {
+"text": "Continue de flotter. Tu n'as à te poser nulle part.",
+"heard": "Continue de flotter, tu n'as à te poser nulle part.",
+"wrong": 0.0,
+"seed": 3,
+"sec": 4.78
+},
+"b7f77a7b": {
+"text": "Comme autour d'une tasse de thé, un soir de froid.",
+"heard": "comme autour d'une tasse de thé, un soir de froid.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.9
 }
 }

@@ -418,5 +418,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.76
+},
+"6a54e02f": {
+"text": "Inspire, en montant le long du plus grand.",
+"heard": "Inspire en montant le long du plus grand.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.43
+},
+"0b3c5972": {
+"text": "Deux minutes. Tes épaules attendaient ça.",
+"heard": "Deux minutes.  Tes épaules attendaient ça.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.63
+},
+"98bb82c8": {
+"text": "Merci, mon cœur. Va doucement maintenant.",
+"heard": "Merci mon cœur, va doucement maintenant.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.6
+},
+"2cb3c1c5": {
+"text": "Assieds-toi en face. Rien ne presse ici.",
+"heard": "Assieds-toi en face, rien ne presse ici.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.39
 }
 }

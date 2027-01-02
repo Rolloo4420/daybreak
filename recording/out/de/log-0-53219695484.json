@@ -26,5 +26,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.71
+},
+"ef278b0c": {
+"text": "Merk, dass die Geräusche geschäftig sind, das Hören aber nicht. Das Hören ist still.",
+"heard": "Merk, dass die Geräusche geschäftig sind, das Hören aber nicht.  Das Hören ist still.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.67
+},
+"79f1c4fd": {
+"text": "Ein Tipp. Denk noch nicht an den ganzen Tag. Denk nur an die nächsten zehn Minuten.",
+"heard": "Ein Tipp. Denkt noch nicht an den ganzen Tag. Denkt nur an die nächsten 10 Minuten.",
+"wrong": 0.031,
+"seed": 1,
+"sec": 7.59
+},
+"6eaf2d66": {
+"text": "Was brauchst du heute Abend? Essen, oder Ruhe, oder Gesellschaft, oder dein Bett?",
+"heard": "Was brauchst du heute Abend?  Essen? Oder Ruhe? Oder Gesellschaft? Oder dein Bett?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.72
+},
+"d7289576": {
+"text": "Wir suchen drei Wörter. Es gibt keine falschen, und niemand sonst wird sie hören.",
+"heard": "Wir suchen drei Wörter, es gibt keine falschen und niemand sonst wird sie hören.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.87
+},
+"d1c93a0b": {
+"text": "Setz dich an einen ruhigen Ort. Lass deinen Atem langsamer werden, wann er will.",
+"heard": "Setz dich an einen ruhigen Ort, lass deinen Atem langsamer werden, wann er will.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.47
 }
 }

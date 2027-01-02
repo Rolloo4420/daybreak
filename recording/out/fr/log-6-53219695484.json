@@ -565,5 +565,75 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.9
+},
+"111b831f": {
+"text": "Et ça descend, un peu.",
+"heard": "Et ça descend.  Un peu.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.71
+},
+"cf38c362": {
+"text": "La neige tombe encore.",
+"heard": "La neige tombe encore.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.95
+},
+"b3e297ba": {
+"text": "Et laisse-les tomber.",
+"heard": "et laisse-les tomber.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.63
+},
+"9ff0a255": {
+"text": "Un phare, très loin.",
+"heard": "Un phare très loin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.83
+},
+"497c8c56": {
+"text": "Un cheval qui dort.",
+"heard": "Un cheval qui dort.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 1.85
+},
+"30e3d0c9": {
+"text": "Plus rien à tenir.",
+"heard": "plus rien à tenir",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.63
+},
+"ebae7492": {
+"text": "Encore, inspire.",
+"heard": "Encore, inspire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.16
+},
+"94316279": {
+"text": "Repose-toi là.",
+"heard": "Repose-toi là.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.56
+},
+"5a3fb938": {
+"text": "Les étoiles.",
+"heard": "Les étoiles.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.2
+},
+"cef1c19a": {
+"text": "Et de deux.",
+"heard": "Et de deux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.14
 }
 }

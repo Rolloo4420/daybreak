@@ -201,5 +201,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.01
+},
+"ee4b7c95": {
+"text": "Wir haben geschlossen, sagt sie. Aber bleib, so lange du magst.",
+"heard": "Wir haben geschlossen, sagt sie, aber bleib, solange du magst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.63
+},
+"8769cef0": {
+"text": "Sie ist sehr schwer, und sehr warm. Sie fängt an zu schnurren.",
+"heard": "Sie ist sehr schwer und sehr warm.  Sie fängt an zu schnurren.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.1
+},
+"f5574577": {
+"text": "Mach es dir bequem, und nimm einen Atemzug, nur um anzukommen.",
+"heard": "Mach es dir bequem und nimm einen Atemzug, nur um anzukommen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.72
+},
+"c0e2c0c3": {
+"text": "Du hältst es am Rand, weil es heiß ist. Du riechst die Minze.",
+"heard": "Du hältst es am Rand, weil es heiß ist.  Du riechst die Minze.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.75
+},
+"265171f2": {
+"text": "Wir klettern nicht auf den Berg. Wir gehen einen Zentimeter.",
+"heard": "Wir klettern nicht auf den Berg, wir gehen einen Zentimeter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.12
+},
+"92bc71fb": {
+"text": "Du musst nichts dafür tun. Der Morgen weiß, wie man ankommt.",
+"heard": "Du musst nichts dafür tun, der Morgen weiß, wie man ankommt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.4
+},
+"31f25384": {
+"text": "Fahr beim Einatmen langsam an der Seite des Daumens hinauf.",
+"heard": "Fahr beim Einatmen langsam an der Seite des Daumens hinauf.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.19
 }
 }

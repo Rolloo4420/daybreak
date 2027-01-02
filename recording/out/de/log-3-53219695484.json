@@ -670,5 +670,96 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.45
+},
+"de544586": {
+"text": "Eine Scheibe Toast.",
+"heard": "Eine Scheibe Toast.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.32
+},
+"3133440d": {
+"text": "Hinauf, ein wenig.",
+"heard": "Hinauf, ein wenig.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.37
+},
+"fa4669a6": {
+"text": "Noch einmal. Hoch.",
+"heard": "Noch einmal hoch.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.23
+},
+"d5d52462": {
+"text": "Alles ganz still.",
+"heard": "Alles ganz still.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.89
+},
+"9cbc810e": {
+"text": "Für wen ist sie?",
+"heard": "Für wen ist sie?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.08
+},
+"ee2b5b3b": {
+"text": "Weiches Dunkel.",
+"heard": "Weiches Dunkel.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.07
+},
+"cef1c19a": {
+"text": "Das sind zwei.",
+"heard": "Das sind zwei.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.96
+},
+"ef40bc2b": {
+"text": "Ruh dich aus.",
+"heard": "Ruh' dich aus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.03
+},
+"c0dbbf40": {
+"text": "Und rechts.",
+"heard": "Und rechts.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.75
+},
+"375889de": {
+"text": "Treiben.",
+"heard": "treiben",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.66
+},
+"72f57611": {
+"text": "Dunkel.",
+"heard": "Dunkel",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.57
+},
+"53572421": {
+"text": "Weich.",
+"heard": "Weich.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.45
+},
+"ea18fff9": {
+"text": "Blau.",
+"heard": "Blau",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.35
 }
 }

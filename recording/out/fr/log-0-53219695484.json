@@ -495,5 +495,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.25
+},
+"8ed2f74e": {
+"text": "Oui. Ça a l'air dur, c'est vrai.",
+"heard": "Oui, ça a l'air dur, c'est vrai.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.74
+},
+"c9ebed4b": {
+"text": "Repose-toi dans cette lourdeur.",
+"heard": "Repose-toi dans cette lourdeur.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.37
+},
+"7d7d77a6": {
+"text": "Ouvre les yeux, quand tu veux.",
+"heard": "Ouvre les yeux quand tu veux.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 2.98
+},
+"fadf03c4": {
+"text": "Expire, et laisse-le se poser.",
+"heard": "Expire et laisse-le se poser.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.02
+},
+"305168f7": {
+"text": "Elle recouvre le calendrier.",
+"heard": "Elle recouvre le calendrier.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.23
+},
+"147fd8a1": {
+"text": "Et fredonne, long et grave.",
+"heard": "et fredon, long et grave.",
+"wrong": 0.095,
+"seed": 1,
+"sec": 4.66
 }
 }

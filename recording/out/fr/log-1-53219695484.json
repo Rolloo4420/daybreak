@@ -215,5 +215,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.8
+},
+"4c2ccbdf": {
+"text": "Bienvenue dans cette méditation guidée, pour moins te comparer.",
+"heard": "Bienvenue dans cette méditation guidée pour moins de comparer.",
+"wrong": 0.019,
+"seed": 1,
+"sec": 6.2
+},
+"b5ccb461": {
+"text": "Commence par une seule chose, et donne-lui toute ton attention.",
+"heard": "Commence par une seule chose et donne-lui toute ton attention.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.15
+},
+"215a10da": {
+"text": "Ce qui te bloquait, quoi que ce soit, c'est plus petit que ça.",
+"heard": "Ce qui te bloquait quoi que ce soit, c'est plus petit que ça.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.74
 }
 }

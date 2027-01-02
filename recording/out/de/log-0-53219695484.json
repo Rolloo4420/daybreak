@@ -404,5 +404,68 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.52
+},
+"bfd58f46": {
+"text": "Was habt ihr gemacht? Wonach hat es gerochen?",
+"heard": "Was habt ihr gemacht? Wonach hat es gerochen?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.27
+},
+"6fd5594c": {
+"text": "Genug, mit dem, was ich falsch gemacht habe.",
+"heard": "Genug mit dem, was ich falsch gemacht habe.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.72
+},
+"3d81af4e": {
+"text": "Gute Nacht. Deine Seite ist morgen noch da.",
+"heard": "Gute Nacht. Deine Seite ist morgen noch da.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.76
+},
+"739ebf39": {
+"text": "Lass dich umsorgen, ein paar Atemzüge lang.",
+"heard": "Lass dich umsorgen, ein paar Atemzüge lang.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.46
+},
+"4af88cf8": {
+"text": "Und lass die Luft von allein zurückkommen.",
+"heard": "und lass die Luft von allein zurückkommen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.37
+},
+"dbc2b9fa": {
+"text": "Sag dir das. Das ist weg. Was kommt jetzt?",
+"heard": "Sag dir das. Das ist weg. Was kommt jetzt?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.0
+},
+"b65b8c0b": {
+"text": "Genug, mit der unbeantworteten Nachricht.",
+"heard": "Genug mit der unbeantworteten Nachricht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.32
+},
+"090e61a7": {
+"text": "Und summen. Diesmal ein bisschen tiefer.",
+"heard": "Und summen diesmal ein bisschen tiefer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.59
+},
+"abc193f6": {
+"text": "Gute Nacht. Der Schnee hält alles still.",
+"heard": "Gute Nacht. Der Schnee hält alles still.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.28
 }
 }

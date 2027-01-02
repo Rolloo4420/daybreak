@@ -579,5 +579,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.99
+},
+"0a81bd8f": {
+"text": "Atme ein, und heb das Kinn.",
+"heard": "Atme ein und heb das Kinn.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.4
+},
+"0d9e05ff": {
+"text": "Und aus, mit einem Summen.",
+"heard": "Und aus mit einem Summen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.24
+},
+"6a502a3e": {
+"text": "Meine linke Hand ist warm.",
+"heard": "Meine linke Hand ist warm.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.58
+},
+"d42e3d78": {
+"text": "Ein Bein. Schüttel es aus.",
+"heard": "Ein Bein, schüttel es aus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.56
+},
+"30e3d0c9": {
+"text": "Nichts mehr festzuhalten.",
+"heard": "nichts mehr festzuhalten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.88
+},
+"0550f9ee": {
+"text": "Mach den Bildschirm aus.",
+"heard": "Mach den Bildschirm aus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.41
+},
+"a223ce7f": {
+"text": "Finde deinen Zentimeter.",
+"heard": "Finde Deinen Zentimeter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.73
+},
+"816051be": {
+"text": "Beide Arme sind schwer.",
+"heard": "Beide Arme sind schwer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.43
 }
 }

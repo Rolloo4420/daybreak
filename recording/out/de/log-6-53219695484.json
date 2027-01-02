@@ -607,5 +607,75 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.25
+},
+"78c2969c": {
+"text": "Die Katze, wie sie atmet.",
+"heard": "Die Katze, wie sie atmet.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.16
+},
+"6a54e02f": {
+"text": "Ein, am längsten hinauf.",
+"heard": "Ein, am längsten hinauf.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.79
+},
+"348b54cb": {
+"text": "Und hinüber nach links.",
+"heard": "und hinüber nach links.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.4
+},
+"e0b50da7": {
+"text": "Du atmest ein, mit ihm.",
+"heard": "Du atmest ein mit ihm.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.36
+},
+"8774158e": {
+"text": "Und ein Ausatmen lang.",
+"heard": "und ein Ausatmen lang.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.4
+},
+"1f366a7c": {
+"text": "Atme ein, ganz sanft.",
+"heard": "Atme ein, ganz sanft.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.49
+},
+"a2ac72b6": {
+"text": "Meine Füße sind warm.",
+"heard": "Meine Füße sind warm.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.4
+},
+"1aa56732": {
+"text": "Und der nächste. Du.",
+"heard": "Und der nächste, du.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.36
+},
+"b9be3732": {
+"text": "Und wo fängst du an?",
+"heard": "Und wo fängst du an?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.1
+},
+"fe7d839c": {
+"text": "Und noch langsamer.",
+"heard": "Und noch langsamer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.08
 }
 }

@@ -495,5 +495,61 @@
 "wrong": 0.0,
 "seed": 3,
 "sec": 4.0
+},
+"6400f973": {
+"text": "Est-ce que ta réponse va y aider ?",
+"heard": "Est-ce que ta réponse va y aider ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.02
+},
+"743cf5ac": {
+"text": "Quand tu le sens, ouvre les yeux.",
+"heard": "Quand tu le sens, ouvre les yeux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.33
+},
+"62aaf2c4": {
+"text": "C'est toujours la même personne.",
+"heard": "C'est toujours la même personne.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.04
+},
+"8367b8b9": {
+"text": "Inspire quelque chose de frais.",
+"heard": "Inspire quelque chose de frais.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.02
+},
+"6a2f0a88": {
+"text": "Le vaisseau connaît le chemin.",
+"heard": "Le vaisseau connaît le chemin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.09
+},
+"f2b11699": {
+"text": "Inspire. Tes mains sont vides.",
+"heard": "Inspire, tes mains sont vides.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 3.13
+},
+"eb587930": {
+"text": "J'en ai appris quelque chose.",
+"heard": "J'en ai appris quelque chose.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.04
+},
+"da054d5f": {
+"text": "Mes deux mains sont chaudes.",
+"heard": "Mes deux mains sont chaudes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.87
 }
 }

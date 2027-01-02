@@ -453,5 +453,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.73
+},
+"1aa56732": {
+"text": "Et le plus proche. Toi.",
+"heard": "et le plus proche,  toi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.53
+},
+"f2ee281d": {
+"text": "Encore une inspiration.",
+"heard": "Encore une inspiration.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.75
+},
+"92c9b4bc": {
+"text": "Un saladier d'oranges.",
+"heard": "Un saladier d'orange.",
+"wrong": 0.056,
+"seed": 1,
+"sec": 1.98
+},
+"3a950847": {
+"text": "Une cuillère en bois.",
+"heard": "Une cuillère en bois.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.73
 }
 }

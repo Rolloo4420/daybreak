@@ -264,5 +264,33 @@
 "wrong": 0.042,
 "seed": 1,
 "sec": 4.55
+},
+"c6bd2451": {
+"text": "Et laisse-le sortir. Complètement. Qu'il soit rond et doux.",
+"heard": "et laisse-le sortir complètement, qu'il soit rond et doux.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 6.35
+},
+"7852227e": {
+"text": "Tu n'as rien d'autre à faire cette nuit. Juste te reposer.",
+"heard": "Tu n'as rien d'autre à faire cette nuit, juste reposer.",
+"wrong": 0.045,
+"seed": 1,
+"sec": 5.22
+},
+"057c48e1": {
+"text": "Ta vue vient de s'élargir. Souvent, l'esprit fait pareil.",
+"heard": "Ta vue vient de s'élargir.  Souvent, l'esprit fait pareil.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.4
+},
+"379c3ea1": {
+"text": "Quand tu le sens, laisse le premier pied trouver le sol.",
+"heard": "Quand tu le sens, laisse le premier pied trouver le sol.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.73
 }
 }

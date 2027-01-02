@@ -306,5 +306,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.98
+},
+"6c9a18d2": {
+"text": "Quoi qui soit venu, serre un peu ta main. J'ai entendu.",
+"heard": "Quoi qu'il soit venu, serre un peu ta main.  J'ai entendu.",
+"wrong": 0.024,
+"seed": 1,
+"sec": 5.74
+},
+"c0516d98": {
+"text": "As-tu essayé quelque chose, même si ça n'a pas marché ?",
+"heard": "As-tu essayé quelque chose, même si ça n'a pas marché ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.13
+},
+"874510d7": {
+"text": "Encore. Les poings. Mets tout dedans, dans tes poings.",
+"heard": "Encore, les points, mets tout dedans, dans tes points.",
+"wrong": 0.048,
+"seed": 1,
+"sec": 6.32
 }
 }

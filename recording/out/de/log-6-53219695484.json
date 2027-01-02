@@ -26,5 +26,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.8
+},
+"59b0ebfa": {
+"text": "Ein Tipp. Achte darauf, wie oft du sagst, ich sollte. Versuch heute mal, ich könnte.",
+"heard": "Ein Tipp, achte darauf, wie oft du sagst, ich sollte, versuch heute mal, ich könnte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.27
+},
+"74a42cce": {
+"text": "Ein Tipp. Wenn keine Worte kommen, stell dir stattdessen den Gesichtsausdruck vor.",
+"heard": "Ein Tipp, wenn keine Worte kommen, stell dir stattdessen den Gesichtsausdruck vor.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.39
+},
+"f9178c6f": {
+"text": "Schüttel deine Hände aus. Roll die Schultern. Lass etwas davon in Bewegung kommen.",
+"heard": "Schüttel deine Hände aus, roll die Schultern, lass etwas davon in Bewegung kommen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.45
+},
+"30b679f3": {
+"text": "Sieh die Farbe. Ist es wirklich eine Farbe? Oder verstecken sich mehrere darin?",
+"heard": "Sieh die Farbe. Ist es wirklich eine Farbe oder verstecken sich mehrere darin?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.36
+},
+"b10674df": {
+"text": "Sag morgen zu einem Menschen hallo, und sei es nur über eine Ladentheke hinweg.",
+"heard": "Sag morgen zu einem Menschen Hallo und sei es nur über eine Ladentheke hinweg.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.16
+},
+"a669c665": {
+"text": "Öffne die Augen, und lass deine Aufmerksamkeit dort, wo du sie hingelegt hast.",
+"heard": "Öffne die Augen und lass deine Aufmerksamkeit dort, wo du sie hingelegt hast.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.06
 }
 }

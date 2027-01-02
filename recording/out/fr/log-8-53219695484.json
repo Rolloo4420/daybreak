@@ -376,5 +376,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.67
+},
+"75c4de43": {
+"text": "Lentement, tout le monde s'endort.",
+"heard": "Lentement, tout le monde s'endort.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.44
+},
+"7e0568d5": {
+"text": "Inspire, lentement, profondément.",
+"heard": "Inspire lentement, profondément.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.77
 }
 }

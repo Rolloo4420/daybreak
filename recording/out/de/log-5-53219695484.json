@@ -502,5 +502,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.4
+},
+"77856cf1": {
+"text": "Ein Schlüssel, an einem blauen Band.",
+"heard": "Ein Schlüssel an einem blauen Band.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.88
+},
+"3fb9912d": {
+"text": "Sag dir das. Ich muss nur anfangen.",
+"heard": "Sag dir das, ich muss nur anfangen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.95
+},
+"f7cb5eb8": {
+"text": "Ein letztes Mal. Deine drei Wörter.",
+"heard": "Ein letztes Mal. Deine drei Wörter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.01
+},
+"df61a1c4": {
+"text": "Und ein, am kleinen Finger hinauf.",
+"heard": "Und ein am kleinen Finger hinauf.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.88
 }
 }

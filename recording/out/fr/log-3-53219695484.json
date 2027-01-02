@@ -194,5 +194,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.75
+},
+"edccdce5": {
+"text": "Pose les deux pieds au sol, et laisse ton poids descendre dedans.",
+"heard": "Pose les deux pieds au sol et laisse ton poids descendre dedans.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.98
+},
+"b0674025": {
+"text": "La colline est sombre maintenant. Les moutons sont tous couchés.",
+"heard": "La colline est sombre maintenant.  Les moutons sont tous couchés.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.0
+},
+"703a2715": {
+"text": "Bien. Pour une journée comme celle-ci, c'est un plan suffisant.",
+"heard": "Bien, pour une journée comme celle-ci, c'est un plan suffisant.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.31
+},
+"d659a170": {
+"text": "Sens toute ta fatigue. Laisse-la être vraie. Je n'en peux plus.",
+"heard": "Sens toute ta fatigue.  Laisse-la être vrai.  Je n'en peux plus.",
+"wrong": 0.021,
+"seed": 1,
+"sec": 7.4
+},
+"3aaf2a9a": {
+"text": "Dis-toi ceci. Je peux ralentir chaque fois que j'en ai besoin.",
+"heard": "Dis-toi ceci, je peux ralentir chaque fois que j'en ai besoin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.01
+},
+"31183ed5": {
+"text": "Y a-t-il quelque chose que tu espères que quelqu'un te dise ?",
+"heard": "Y a-t-il quelque chose que tu espères que quelqu'un te dise ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.18
+},
+"cfb5b70c": {
+"text": "Tout ce qu'il te faut est déjà là, juste au bout de ton bras.",
+"heard": "Tout ce qu'il te faut est déjà là, juste au bout de ton bras.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.83
+},
+"52626e8e": {
+"text": "Glisse-la sur une étagère, tout en haut. Et recule d'un pas.",
+"heard": "Glisse-la sur une étagère, tout en haut, et recule d'un pas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.75
 }
 }

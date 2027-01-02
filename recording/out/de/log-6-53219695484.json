@@ -320,5 +320,75 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.59
+},
+"02d13b31": {
+"text": "Das macht es nicht richtig. Es macht es menschlich.",
+"heard": "Das macht es nicht richtig. Es macht es menschlich.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.69
+},
+"a7d23f13": {
+"text": "Jetzt ist das ganze Haus dunkel. Jedes Zimmer ruht.",
+"heard": "Jetzt ist das ganze Haus dunkel, jedes Zimmer ruht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.3
+},
+"15f801b1": {
+"text": "Atme ein, bis hinunter zu dieser unruhigen Stelle.",
+"heard": "Atme ein, bis hinunter zu dieser unruhigen Stelle.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.82
+},
+"89465af5": {
+"text": "Sich bei sich selbst zu entschuldigen, zählt auch.",
+"heard": "Sich bei sich selbst zu entschuldigen, zählt auch.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.66
+},
+"408df594": {
+"text": "Zuerst deine Hände. Als lägen sie auf dem Wasser.",
+"heard": "Zuerst deine Hände, als lägen sie auf dem Wasser.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.55
+},
+"bfda7450": {
+"text": "Bleib eine Weile dort. Niemand wird dich drängen.",
+"heard": "Bleib eine Weile dort, niemand wird dich drängen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.71
+},
+"9cc9c0e8": {
+"text": "Das Kinn zur Brust. Lass den Nacken lang werden.",
+"heard": "Das Kinn zur Brust, lass den Nacken lang werden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.69
+},
+"0af429d8": {
+"text": "Dein Herz klopft immer noch, und es trägt dich.",
+"heard": "Dein Herz klopft immer noch und es trägt dich.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.37
+},
+"6c08e65d": {
+"text": "Deine Hände sind warm. Deine Augen sind schwer.",
+"heard": "Deine Hände sind warm, deine Augen sind schwer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.01
+},
+"69344459": {
+"text": "Lass den Kopf locker. Lass den Kiefer wackeln.",
+"heard": "Lass den Kopf locker, lass den Kiefer wackeln.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.42
 }
 }

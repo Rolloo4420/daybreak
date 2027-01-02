@@ -250,5 +250,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.19
+},
+"f1a1c2a2": {
+"text": "Kleiner, wenn du kannst. So klein, dass es fast lustig ist.",
+"heard": "Kleiner, wenn du kannst.  So klein, dass es fast lustig ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.7
+},
+"b7f77a7b": {
+"text": "Als würde sie an einem kalten Abend eine Tasse Tee halten.",
+"heard": "als würde sie an einem kalten Abend eine Tasse Tee halten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.39
+},
+"0adfc830": {
+"text": "Öffne die Augen, und geh jemandem den Morgen verschönern.",
+"heard": "Öffne die Augen und geh jemandem den Morgen verschönern.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.19
+},
+"87192395": {
+"text": "Hol dir ein bisschen echtes Tageslicht, sobald du kannst.",
+"heard": "Heul dir ein bisschen echtes Tageslicht, sobald du kannst.",
+"wrong": 0.043,
+"seed": 1,
+"sec": 4.87
+},
+"3a5a2fd0": {
+"text": "Du bist gerade zwei Zentimeter gewachsen. Weiter geht's.",
+"heard": "Du bist gerade zwei Zentimeter gewachsen.  Weiter geht's.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.29
+},
+"13845bcc": {
+"text": "Du hast eine Antwort parat. Geben wir ihr zwei Minuten.",
+"heard": "Du hast eine Antwort parat.  Geben wir ihr zwei Minuten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.25
+},
+"a88c49a4": {
+"text": "Lass deine Augen zufallen. Das wollten sie schon lange.",
+"heard": "Lass deine Augen zufallen, das wollten sie schon lange.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.79
+},
+"67e7d27d": {
+"text": "Jetzt der mittlere Kreis. Der Raum. Ruh dich dort aus.",
+"heard": "Jetzt der mittlere Kreis, der Raum, ruh dich dort aus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.56
 }
 }

@@ -26,5 +26,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.33
+},
+"7a8e0625": {
+"text": "Leg eine Hand auf dein Herz, oder an deine Wange, so wie du ein Kind trösten würdest.",
+"heard": "Leg eine Hand auf dein Herz oder an deine Wange, so wie du ein Kind trösten würdest.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.76
+},
+"ca37192b": {
+"text": "Jetzt reicht es dir einen Brief. Er ist kurz. Er ist in deiner eigenen Handschrift.",
+"heard": "Jetzt reicht es dir einen Brief.  Er ist kurz.  Er ist in deiner eigenen Handschrift.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.54
+},
+"3a86b06e": {
+"text": "Sieh dich genau das tun. Deine Hand bewegt sich. Die Seite geht auf. Du fängst an.",
+"heard": "Sieh dich genau das tun. Deine Hand bewegt sich, die Seite geht auf, du fängst an.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.65
+},
+"4119ad3e": {
+"text": "Das Haus schläft. Die Straße schläft. Die Vögel haben den Kopf unter dem Flügel.",
+"heard": "Das Haus schläft, die Straße schläft, die Vögel haben den Kopf unter dem Flügel.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.21
+},
+"0be15f8a": {
+"text": "Atme einmal tief ein. Und lass die Luft hinaus, wie eine Tür, die leise zugeht.",
+"heard": "Atme einmal tief ein und lass die Luft hinaus wie eine Tür, die leise zugeht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.23
 }
 }

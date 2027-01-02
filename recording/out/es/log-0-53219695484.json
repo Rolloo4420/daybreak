@@ -439,5 +439,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.75
+},
+"4edd9d0e": {
+"text": "¿Puedes encontrar dos más? Sin prisa.",
+"heard": "Puedes encontrar dos más sin prisa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.94
+},
+"31973272": {
+"text": "Suelta el aire, y deja que se quede.",
+"heard": "¡Suelta el aire y deja que se quede!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.45
+},
+"a80b8597": {
+"text": "Mira dónde le da la luz. Y dónde no.",
+"heard": "Mira dónde le da la luz y dónde no.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.56
+},
+"0341c264": {
+"text": "El calor te llega hasta los huesos.",
+"heard": "El calor te llega hasta los huesos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.41
+},
+"55f25772": {
+"text": "Una manta, doblada sobre una silla.",
+"heard": "Una manta doblada sobre una silla.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.88
+},
+"976199d3": {
+"text": "Y si pudiera contestar, ¿qué diría?",
+"heard": "Y si pudiera contestar, ¿qué diría?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.56
+},
+"df61a1c4": {
+"text": "E inspira, subiendo por el meñique.",
+"heard": "E inspira subiendo por el meñique.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.63
 }
 }

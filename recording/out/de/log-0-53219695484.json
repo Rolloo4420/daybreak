@@ -1,0 +1,30 @@
+{
+"44356bb0": {
+"text": "Schau in einer Stunde noch einmal nach deinem Kiefer und deinen Händen. Dann lass sie los.",
+"heard": "Schau in einer Stunde noch einmal nach deinem Kiefer und deinen Händen, dann lass sie los.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.61
+},
+"98535ecf": {
+"text": "Und komm langsam zurück. Hier ist auch jemand, um den man sich kümmern muss. Das bist du.",
+"heard": "Und komm langsam zurück.  Hier ist auch jemand, um den man sich kümmern muss.  Das bist du.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.32
+},
+"22eb73ec": {
+"text": "Ein Tipp. Summ so leise, wie du magst. Auch ein Summen, das sonst niemand hört, wirkt.",
+"heard": "Ein Tipp, summen so leise wie du magst, auch ein Summen, das sonst niemand hört, wirkt.",
+"wrong": 0.031,
+"seed": 1,
+"sec": 9.51
+},
+"77979007": {
+"text": "Wer hat dir geholfen? Was hast du getan? Du hast einen Weg gefunden, Stunde um Stunde.",
+"heard": "Wer hat dir geholfen?  Was hast du getan?  Du hast einen Weg gefunden, Stunde um Stunde.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.71
+}
+}

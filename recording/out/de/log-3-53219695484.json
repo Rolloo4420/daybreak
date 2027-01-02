@@ -61,5 +61,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.23
+},
+"86e9d803": {
+"text": "Schick diesen Menschen in Gedanken etwas. Ich hoffe, es wird leichter für dich.",
+"heard": "Schick diesen Menschen in Gedanken etwas.  Ich hoffe, es wird leichter für dich.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.24
+},
+"a18a9558": {
+"text": "Du musst dir diese paar Minuten nicht verdienen. Du darfst sie einfach haben.",
+"heard": "Du musst dir diese paar Minuten nicht verdienen.  Du darfst sie einfach haben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.04
+},
+"3ec52e98": {
+"text": "Willkommen zu dieser geführten Meditation über die Sorge vor dem, was kommt.",
+"heard": "Willkommen zu dieser geführten Meditation über die Sorge vor dem, was kommt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.67
+},
+"9077e226": {
+"text": "Die Wärme gleitet nach oben, an den Handgelenken vorbei, in die Arme hinein.",
+"heard": "Die Wärme gleitet nach oben, an den Handgelenken vorbei, in die Arme hinein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.89
+},
+"7a7edb24": {
+"text": "Hallo. Du bist also wach. Das ist in Ordnung. Ich leiste dir Gesellschaft.",
+"heard": "Hallo. Du bist also wach. Das ist in Ordnung. Ich leiste dir Gesellschaft.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.76
+},
+"c244628a": {
+"text": "Wenn du einen Kloß im Hals hast, ist das in Ordnung. Halt deine Hand fest.",
+"heard": "Wenn du ein Kloß im Hals hast, ist das in Ordnung.  Halt deine Hand fest.",
+"wrong": 0.034,
+"seed": 1,
+"sec": 6.79
 }
 }

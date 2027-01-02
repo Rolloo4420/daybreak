@@ -425,5 +425,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.36
+},
+"3fb9912d": {
+"text": "Dis-toi ceci. J'ai seulement à commencer.",
+"heard": "Dis-toi ceci, j'ai seulement à commencer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.28
+},
+"d7e3c18f": {
+"text": "Garde ça. C'était dans la journée, aussi.",
+"heard": "Garde ça, c'était dans la journée aussi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.42
+},
+"662e656e": {
+"text": "Tu ne lis plus. Tu tiens juste le livre.",
+"heard": "Tu ne lis plus, tu tiens juste le livre.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 4.32
+},
+"12e881f7": {
+"text": "Encore une. Tes paupières sont lourdes.",
+"heard": "Encore une, tes paupières sont lourdes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.63
+},
+"c47b65f2": {
+"text": "Laisse ton souffle faire ce qu'il veut.",
+"heard": "Laisse ton souffle faire ce qu'il veut.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.38
 }
 }

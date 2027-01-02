@@ -194,5 +194,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.09
+},
+"40f31b7d": {
+"text": "Wut kommt oft, um etwas zu beschützen. Wir finden heraus, was.",
+"heard": "Wut kommt oft, um etwas zu beschützen.  Wir finden heraus, was.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.88
+},
+"8b96513d": {
+"text": "Für die nächsten Minuten hat die Schwerkraft heute Abend frei.",
+"heard": "Für die nächsten Minuten hat die Schwerkraft heute Abend frei.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.62
+},
+"fa7bc12a": {
+"text": "Das Summen macht das Ausatmen lang, ohne dass du zählen musst.",
+"heard": "Das Summen macht das Ausatmen lang, ohne dass du zählen musst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.46
 }
 }

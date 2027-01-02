@@ -425,5 +425,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.27
+},
+"cb06d64e": {
+"text": "Et redescends, en expirant.",
+"heard": "et redescends en expirant.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 3.63
+},
+"624860a5": {
+"text": "Et maintenant, le silence.",
+"heard": "Et maintenant, le silence.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.53
 }
 }

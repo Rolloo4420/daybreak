@@ -460,5 +460,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.03
+},
+"efe87fc1": {
+"text": "Encore une. Tes épaules sont lourdes.",
+"heard": "Encore une, tes épaules sont lourdes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.71
+},
+"a95441b0": {
+"text": "Ralentis maintenant. Plus lentement.",
+"heard": "Ralentis maintenant, plus lentement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.02
+},
+"7d31cd13": {
+"text": "Encore une inspiration, bien basse.",
+"heard": "Encore une inspiration bien basse.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 3.72
+},
+"4af88cf8": {
+"text": "Et laisse l'air revenir tout seul.",
+"heard": "et laisse l'air revenir tout seul.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 2.65
+},
+"dada7a23": {
+"text": "Trois bonnes choses. Toutes à toi.",
+"heard": "Trois bonnes choses, tout à toi.",
+"wrong": 0.074,
+"seed": 3,
+"sec": 3.46
 }
 }

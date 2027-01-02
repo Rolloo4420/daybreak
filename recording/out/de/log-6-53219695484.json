@@ -390,5 +390,75 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.42
+},
+"eafd9ac0": {
+"text": "Und das längste, weichste Summen, das du hast.",
+"heard": "und das längste, weichste Summen, das du hast.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.97
+},
+"b85687ae": {
+"text": "Vielleicht ja. Dann wird es das nächste Foto.",
+"heard": "Vielleicht ja. Dann wird es das nächste Foto.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.91
+},
+"24059063": {
+"text": "Willkommen zu dieser Pause von einer Minute.",
+"heard": "Willkommen zu dieser Pause von einer Minute.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.62
+},
+"1a431b80": {
+"text": "Bleib unter dem Schnee, so lange du kannst.",
+"heard": "Bleib unter dem Schnee, solange du kannst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.2
+},
+"72def6ef": {
+"text": "Der Schwan sinkt langsam, hinter den Hügel.",
+"heard": "Der Schwan sinkt langsam hinter den Hügel.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.13
+},
+"488711ab": {
+"text": "Nimm einen tiefen Atemzug von dieser Luft.",
+"heard": "Nimm einen tiefen Atemzug von dieser Luft.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.12
+},
+"d7e3c18f": {
+"text": "Halt das fest. Das war auch in diesem Tag.",
+"heard": "Halt das fest.  Das war auch in diesem Tag.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.75
+},
+"757ed45c": {
+"text": "Und ganz, ganz weit weg antwortet jemand.",
+"heard": "Und ganz, ganz weit weg antwortet jemand.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.53
+},
+"ef3e3744": {
+"text": "Öffne ihn. Was steht in der ersten Zeile?",
+"heard": "Öffne ihn.  Was steht in der ersten Zeile?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.55
+},
+"9d966cd3": {
+"text": "Du legst dich hinein. Es ist schon warm.",
+"heard": "Du legst dich hinein. Es ist schon warm.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.44
 }
 }

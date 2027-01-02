@@ -1,0 +1,30 @@
+{
+"25e67cb9": {
+"text": "Schau jetzt auf das, was vor dir liegt. Ist es wirklich schwerer als alles auf diesem Tisch?",
+"heard": "Schau jetzt auf das, was vor dir liegt.  Ist es wirklich schwerer als alles auf diesem Tisch?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.84
+},
+"b166560d": {
+"text": "Draußen wird der ganze Berg zugedeckt. Die Felsen. Die Brücken. Die kahlen kleinen Bäume.",
+"heard": "Draußen wird der ganze Berg zugedeckt, die Felsen, die Brücken, die kahlen kleinen Bäume.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.49
+},
+"6269c633": {
+"text": "Jetzt der Kiefer. Nicht anspannen. Lass nur die Zähne ein bisschen auseinandergehen. So.",
+"heard": "Jetzt der Kiefer.  Nicht anspannen.  Lass nur die Zähne ein bisschen auseinander gehen.  So.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.65
+},
+"d1343661": {
+"text": "Jetzt kannst du dir eigene ausdenken. Irgendetwas Kleines. Sieh es, und lass es gehen.",
+"heard": "Jetzt kannst du dir eigene ausdenken, irgendetwas Kleines, sieh es und lass es gehen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.33
+}
+}

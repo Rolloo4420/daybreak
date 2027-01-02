@@ -292,5 +292,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.73
+},
+"6f584703": {
+"text": "Ce toi de plus tard lève les yeux, et sourit de te voir.",
+"heard": "Ce toit de plus tard lève les yeux et souris de te voir.",
+"wrong": 0.048,
+"seed": 1,
+"sec": 5.68
+},
+"fa7bc12a": {
+"text": "Le son allonge l'expiration, sans que tu aies à compter.",
+"heard": "Le son allonge l'expiration, sans que tu aies à compter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.13
+},
+"82c910ac": {
+"text": "Laisse tomber tes épaules. Laisse ton visage s'adoucir.",
+"heard": "Laisse tomber tes épaules, laisse ton visage s'adoucir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.74
+},
+"253a6f0c": {
+"text": "Encore une respiration lente, juste parce que tu peux.",
+"heard": "Encore une respiration lente, juste parce que tu peux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.09
+},
+"aab30a7d": {
+"text": "Et relève la tête. Légèrement, comme si elle flottait.",
+"heard": "et relève la tête, légèrement comme si elle flottait.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.79
 }
 }

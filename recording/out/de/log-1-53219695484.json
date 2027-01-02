@@ -355,5 +355,75 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.85
+},
+"05deedd3": {
+"text": "Dieser Himmel war schon den ganzen Tag über dir.",
+"heard": "Dieser Himmel war schon den ganzen Tag über dir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.56
+},
+"a6e80a57": {
+"text": "Schreib das in Gedanken auf. Das ist ein Beweis.",
+"heard": "Schreib das in Gedanken auf.  Das ist ein Beweis.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.8
+},
+"1d3d6510": {
+"text": "Sag dir das. Ich tue mehr Gutes, als ich merke.",
+"heard": "Sag dir das. Ich tue mehr Gutes, als ich merke.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.71
+},
+"b98182fa": {
+"text": "Eine leere Schaukel, die sich ein wenig bewegt.",
+"heard": "Eine leere Schaukel, die sich ein wenig bewegt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.52
+},
+"7e8a923e": {
+"text": "Die Decken sind schwer. Dein Gesicht ist kühl.",
+"heard": "Die Decken sind schwer, dein Gesicht ist kühl.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.7
+},
+"494769e9": {
+"text": "Möchtest du noch etwas sagen, bevor du gehst?",
+"heard": "Möchtest du noch etwas sagen, bevor du gehst?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.36
+},
+"c4321821": {
+"text": "Atme ein, und sag das Wort leise in Gedanken.",
+"heard": "Atme ein und sag das Wort leise in Gedanken.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.03
+},
+"75b09b3f": {
+"text": "Atme ein, und spür, wie das Bett dich trägt.",
+"heard": "Atme ein und spür, wie das Bett dich trägt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.81
+},
+"4e6c68ba": {
+"text": "Atme ein, und richte dich ein bisschen auf.",
+"heard": "Atme ein und richte dich ein bisschen auf.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.55
+},
+"cd381b4d": {
+"text": "Gute Nacht. Überlass dem Meer die Bewegung.",
+"heard": "Gute Nacht. Überlass dem Meer die Bewegung.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.88
 }
 }

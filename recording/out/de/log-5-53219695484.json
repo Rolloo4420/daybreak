@@ -439,5 +439,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.53
+},
+"703a2715": {
+"text": "Gut. Das ist Plan genug für so einen Tag.",
+"heard": "Gut, das ist Plan genug für so einen Tag.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.69
+},
+"ea89c478": {
+"text": "Nimm einen großen Atemzug durch die Nase.",
+"heard": "Nimm einen großen Atemzug durch die Nase.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.47
+},
+"9833018c": {
+"text": "Jetzt erlaub dir, das von dir zu denken.",
+"heard": "Jetzt erlaub dir, das von dir zu denken.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.23
+},
+"5a520a20": {
+"text": "Du kennst deinen Satz. Geh und sag ihn.",
+"heard": "Du kennst deinen Satz, geh und sag ihn.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.73
 }
 }

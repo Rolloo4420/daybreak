@@ -593,5 +593,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.0
+},
+"d1b79005": {
+"text": "Encore. Bas, et large.",
+"heard": "Encore bas et large.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.7
+},
+"d42e3d78": {
+"text": "Une jambe. Secoue-la.",
+"heard": "Une jambe secoula.",
+"wrong": 0.062,
+"seed": 1,
+"sec": 3.38
 }
 }

@@ -383,5 +383,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.06
+},
+"13f00a7e": {
+"text": "Öffne die Augen, und geh weiter. Hier entlang.",
+"heard": "Öffne die Augen und geh weiter, hier entlang.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.32
+},
+"de94741b": {
+"text": "Der erste Stern kommt heraus, über den Palmen.",
+"heard": "Der erste Stern kommt heraus über den Palmen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.52
+},
+"a19f8f82": {
+"text": "Schwer, und locker, und er muss nirgendwohin.",
+"heard": "Schwer und locker und er muss nirgendwo hin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.13
+},
+"016c1c6c": {
+"text": "Komm jetzt näher. Was hörst du hier im Raum?",
+"heard": "Komm jetzt näher. Was hörst du hier im Raum?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.26
 }
 }

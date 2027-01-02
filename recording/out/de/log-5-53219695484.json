@@ -306,5 +306,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.99
+},
+"7852227e": {
+"text": "Du musst heute Nacht nichts weiter tun. Nur ausruhen.",
+"heard": "Du musst heute Nacht nichts weiter tun, nur ausruhen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.32
+},
+"5e02441d": {
+"text": "Komm zurück durch die Mitte, und hinüber nach links.",
+"heard": "Komm zurück durch die Mitte und hinüber nach links.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.61
+},
+"f8b7ca66": {
+"text": "Die grünen Funken gehen aus. Einer nach dem anderen.",
+"heard": "Die grünen Funken gehen aus, einer nach dem anderen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.69
 }
 }

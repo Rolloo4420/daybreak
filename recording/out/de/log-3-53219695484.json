@@ -425,5 +425,75 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.39
+},
+"22d5105c": {
+"text": "Sag dir das. Ich bin genug, auch unfertig.",
+"heard": "Sag dir das. Ich bin genug, auch unfertig.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.69
+},
+"8d693521": {
+"text": "Atme diesen Gedanken ein. Ein ganzer Baum.",
+"heard": "Atme diesen Gedanken ein.  Ein ganzer Baum.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.81
+},
+"529137c0": {
+"text": "Der Fluss fließt weiter, die ganze Nacht.",
+"heard": "Der Fluss fließt weiter die ganze Nacht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.21
+},
+"e6a597f1": {
+"text": "Und loslassen. Lass sie einfach plumpsen.",
+"heard": "Und loslassen. Lass sie einfach plumpsen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.0
+},
+"5ad199bc": {
+"text": "Atme ein paarmal ganz normal, und warte.",
+"heard": "Atme ein paar Mal ganz normal und warte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.75
+},
+"23c02edc": {
+"text": "Drei Atemzüge. Mehr ist das hier nicht.",
+"heard": "Drei Atemzüge, mehr ist das hier nicht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.85
+},
+"d5e9ad1b": {
+"text": "Gute Nacht. Der Fluss wird dich tragen.",
+"heard": "Gute Nacht, der Fluss wird dich tragen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.29
+},
+"3f795dd5": {
+"text": "Die Glut knistert, und sinkt zusammen.",
+"heard": "Die Glut knistert und sinkt zusammen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.27
+},
+"29c6fb83": {
+"text": "Mach eine kleine Weile allein weiter.",
+"heard": "Mach eine kleine Weile allein weiter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.5
+},
+"769463a7": {
+"text": "Gute Nacht. Das Schiff kennt den Weg.",
+"heard": "Gute Nacht, das Schiff kennt den Weg.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.28
 }
 }

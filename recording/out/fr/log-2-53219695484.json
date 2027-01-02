@@ -159,5 +159,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.69
+},
+"7a9c329b": {
+"text": "Dis-toi ceci. Je suis là, et je peux retrouver mon calme.",
+"heard": "Dis-toi ceci, je suis là et je peux retrouver mon calme.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.34
+},
+"58a28b5b": {
+"text": "Bienvenue dans cette méditation guidée, pour te relever.",
+"heard": "Bienvenue dans cette méditation guidée pour te relever.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.37
+},
+"8944bb0a": {
+"text": "Dis-toi ceci. C'est moi qui donne le rythme de ce matin.",
+"heard": "Dis-toi ceci, c'est moi qui donne le rythme de ce matin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.98
+},
+"4d369a8e": {
+"text": "Bienvenue dans cette petite pause, avec ta propre main.",
+"heard": "Bienvenue dans cette petite pause, avec ta propre main.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.78
+},
+"b41da1b6": {
+"text": "Dis-toi ceci. Je suis sur ma propre route, et j'avance.",
+"heard": "Dis-toi ceci, je suis sur ma propre route et j'avance.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.02
+},
+"48834b69": {
+"text": "Ça ne veut pas dire que quelque chose cloche chez toi.",
+"heard": "Ça ne veut pas dire que quelque chose cloche chez toi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.9
+},
+"22d5105c": {
+"text": "Dis-toi ceci. Je suffis, même si tout n'est pas fini.",
+"heard": "Dis-toi ceci, je suffis, même si tout n'est pas fini.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.63
 }
 }

@@ -180,5 +180,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.85
+},
+"a30ea3ee": {
+"text": "À qui te compares-tu ? Quelqu'un est venu à l'esprit tout de suite.",
+"heard": "À qui te compares-tu ?  Quelqu'un est venu à l'esprit tout de suite.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.4
+},
+"581987d7": {
+"text": "Bienvenue dans cette méditation guidée, pour le milieu de la nuit.",
+"heard": "Bienvenue dans cette méditation guidée pour le milieu de la nuit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.32
+},
+"a2afdbc4": {
+"text": "Tu peux arrêter quand tu veux. Mais rien ne t'oblige à te presser.",
+"heard": "Tu peux arrêter quand tu veux, mais rien ne t'oblige à te presser.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.97
 }
 }

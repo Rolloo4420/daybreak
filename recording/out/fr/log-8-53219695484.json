@@ -474,5 +474,82 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.3
+},
+"135e2a81": {
+"text": "Et un peu de l'autre.",
+"heard": "et un peu de l'autre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.47
+},
+"d5d52462": {
+"text": "Et tout est immobile.",
+"heard": "Et tout est immobile.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.8
+},
+"bbb5ec62": {
+"text": "Et toi, c'est quoi ?",
+"heard": "Et toi, c'est quoi ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.5
+},
+"d0ae65c2": {
+"text": "Un parapluie jaune.",
+"heard": "Un parapluie jaune.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.89
+},
+"3e91d661": {
+"text": "Et ouvre les yeux.",
+"heard": "et ouvre les yeux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.64
+},
+"009eaf7c": {
+"text": "Ouvre les yeux.",
+"heard": "Ouvre les yeux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.53
+},
+"bced5b74": {
+"text": "Et, descendre.",
+"heard": "Et descendre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.72
+},
+"958946a1": {
+"text": "Et un autre.",
+"heard": "et un autre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.31
+},
+"ef40bc2b": {
+"text": "Repose-toi.",
+"heard": "Repose-toi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.38
+},
+"abdba8dc": {
+"text": "Et ouvre.",
+"heard": "Et ouvre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.26
+},
+"66588c70": {
+"text": "Au sec.",
+"heard": "Au sec.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.19
 }
 }

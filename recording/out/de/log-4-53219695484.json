@@ -670,5 +670,103 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.24
+},
+"b0df52e7": {
+"text": "Atme ein. Ganz groß.",
+"heard": "Atme ein, ganz groß.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.81
+},
+"e86d22bd": {
+"text": "Mach den Deckel zu.",
+"heard": "Mach den Deckel zu.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.37
+},
+"3d7faa14": {
+"text": "Und aus, hinunter.",
+"heard": "Und aus, hinunter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.86
+},
+"0ed57e3d": {
+"text": "Der Garten atmet.",
+"heard": "Der Garten atmet.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.36
+},
+"ebae7492": {
+"text": "Noch einmal, ein.",
+"heard": "Noch einmal ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.08
+},
+"a31d14ef": {
+"text": "Steh ganz still.",
+"heard": "Steh ganz still.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.2
+},
+"72cf8930": {
+"text": "Ich bin ruhig.",
+"heard": "Ich bin ruhig.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.26
+},
+"f05335b2": {
+"text": "Und öffne sie.",
+"heard": "Und öffne sie.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.08
+},
+"e7b1734c": {
+"text": "Eine Flocke.",
+"heard": "Eine Flocke.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.87
+},
+"866480cc": {
+"text": "Und stopp.",
+"heard": "Und stopp.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.56
+},
+"3db40d42": {
+"text": "Langsam.",
+"heard": "Langsam.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.64
+},
+"da2582bd": {
+"text": "Pusten.",
+"heard": "Pusten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.64
+},
+"20861137": {
+"text": "Drei.",
+"heard": "3.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 1.39
+},
+"2bd01f56": {
+"text": "Du.",
+"heard": "Du.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.38
 }
 }

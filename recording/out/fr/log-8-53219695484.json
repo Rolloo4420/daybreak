@@ -47,5 +47,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.87
+},
+"6b732b72": {
+"text": "Encore un, s'il y en a un. Même les petits soucis idiots sont les bienvenus.",
+"heard": "Encore un, s'il y en a un.  Même les petits soucis idiots sont les bienvenus.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 7.79
+},
+"72356e01": {
+"text": "Les jambes. Appuie les talons dans le sol, et contracte les cuisses. Tiens.",
+"heard": "Les jambes.  Appuie les talons dans le sol et contracte les cuisses.  Tiens.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.16
+},
+"491b041a": {
+"text": "Alors, c'était un non. Ou c'était le silence, et ça peut être encore pire.",
+"heard": "Alors c'était un non, ou c'était le silence, et ça peut être encore pire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.43
 }
 }

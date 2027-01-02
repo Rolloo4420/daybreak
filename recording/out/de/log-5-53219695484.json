@@ -635,5 +635,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.28
+},
+"628a40b3": {
+"text": "Also, wie geht es dir?",
+"heard": "Also, wie geht es dir?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.36
+},
+"fac10011": {
+"text": "Er deckt die Liste zu.",
+"heard": "Er deckt die Liste zu.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.49
+},
+"9508ced4": {
+"text": "Tja. Das war ein Tag.",
+"heard": "Tja, das war ein Tag.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.45
+},
+"fdb934e8": {
+"text": "Ein, ganz von allein.",
+"heard": "Ein ganz von allein.",
+"wrong": 0.0,
+"seed": 3,
+"sec": 3.04
 }
 }

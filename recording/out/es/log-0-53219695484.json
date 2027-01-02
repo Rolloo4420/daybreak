@@ -537,5 +537,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.78
+},
+"0a81bd8f": {
+"text": "Inspira, y levanta la barbilla.",
+"heard": "Inspira y levanta la barbilla.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.43
+},
+"7d31cd13": {
+"text": "Una inspiración más, bien baja.",
+"heard": "Una inspiración más, bien baja.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.45
+},
+"51711949": {
+"text": "Gracias, piernas. A descansar.",
+"heard": "Gracias, piernas, a descansar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.61
+},
+"7d7d77a6": {
+"text": "Abre los ojos, cuando quieras.",
+"heard": "¡Abre los ojos cuando quieras!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.22
+},
+"4fda9d67": {
+"text": "Toma aire, un poco más hondo.",
+"heard": "Toma aire, un poco más hondo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.3
+},
+"5a520a20": {
+"text": "Ya sabes tu frase. Ve y dila.",
+"heard": "Ya sabes tu frase, ve y dila.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.56
+},
+"d57a7820": {
+"text": "Eso es todo. Ve con suavidad.",
+"heard": "Eso es todo. Ve con suavidad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.46
+},
+"e1b2d4e8": {
+"text": "Deja que velen las estrellas.",
+"heard": "Deja que velen las estrellas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.99
 }
 }

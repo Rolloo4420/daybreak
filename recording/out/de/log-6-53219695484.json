@@ -1,0 +1,30 @@
+{
+"2afc42db": {
+"text": "Es muss nicht ordentlich sein. Es kann sein, ich bin müde. Es kann sein, ich weiß es nicht.",
+"heard": "Es muss nicht ordentlich sein.  Es kann sein, ich bin müde.  Es kann sein, ich weiß es nicht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.23
+},
+"abc226cd": {
+"text": "Spür dein Gesicht. Spür deine Brust. Ist da irgendwo noch ein kleines, warmes Vibrieren?",
+"heard": "Spür dein Gesicht, spür deine Brust, ist da irgendwo noch ein kleines, warmes Vibrieren?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.59
+},
+"a93bbb4d": {
+"text": "Lass jetzt die Sorge sprechen. Was fürchtet sie, was passieren wird? Lass sie ausreden.",
+"heard": "Lass jetzt die Sorge sprechen.  Was fürchtet sie, was passieren wird?  Lass sie ausreden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.27
+},
+"c3039c13": {
+"text": "Setz dich hin, oder leg dich hin, und lass einen Atemzug los, den du angehalten hast.",
+"heard": "Setz dich hin oder leg dich hin und lass einen Atemzug los, den du angehalten hast.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.8
+}
+}

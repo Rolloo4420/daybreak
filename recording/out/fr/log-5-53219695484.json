@@ -145,5 +145,40 @@
 "wrong": 0.083,
 "seed": 2,
 "sec": 5.78
+},
+"6f37b7c5": {
+"text": "Rien ne presse pour dormir. Le sommeil sait où tu habites.",
+"heard": "Rien ne presse pour dormir.  Le sommeil sait où tu habites.",
+"wrong": 0.0,
+"seed": 3,
+"sec": 5.91
+},
+"f4e34565": {
+"text": "On peut faire presque n'importe quoi pendant cinq minutes.",
+"heard": "On peut faire presque n'importe quoi pendant 5 minutes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.49
+},
+"d473837a": {
+"text": "Et dis-le, à l'intérieur. Je regrette que ce soit arrivé.",
+"heard": "Et dis-le à l'intérieur.  Je regrette que ce soit arrivé.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.02
+},
+"672f616e": {
+"text": "Respire lentement, et garde ce petit projet en lieu sûr.",
+"heard": "Respire lentement et garde ce petit projet en lieu sûr.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.16
+},
+"c4568347": {
+"text": "Laisse ton front se lisser. Laisse ton ventre être doux.",
+"heard": "Laisse ton front se lisser.  Laisse ton ventre être doux.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 5.16
 }
 }

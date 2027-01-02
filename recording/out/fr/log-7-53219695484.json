@@ -369,5 +369,47 @@
 "wrong": 0.026,
 "seed": 1,
 "sec": 4.68
+},
+"de94741b": {
+"text": "La première étoile sort, au-dessus des palmiers.",
+"heard": "La première étoile sort au-dessus des palmiers.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.91
+},
+"83bb8593": {
+"text": "Les mots sont devenus tout flous sur les bords.",
+"heard": "Les mots sont devenus tout flous sur les bords.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.69
+},
+"2cf14cdf": {
+"text": "Dis-toi ceci. Je peux laisser passer celle-ci.",
+"heard": "Dis-toi ceci, je peux laisser passer celle-ci.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.51
+},
+"556e959c": {
+"text": "Et redescends tout du long, jusqu'au poignet.",
+"heard": "et redescends tout du long jusqu'au poignet.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.25
+},
+"9833018c": {
+"text": "Maintenant, autorise-toi à penser ça de toi.",
+"heard": "Maintenant, autorise-toi à penser ça de toi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.98
+},
+"41225eff": {
+"text": "Inspire, en montant le long de l'annulaire.",
+"heard": "Inspire en montant le long de l'annulaire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.11
 }
 }

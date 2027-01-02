@@ -467,5 +467,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.73
+},
+"e7cce9fc": {
+"text": "Immer noch hier. Immer noch am Schauen.",
+"heard": "Immer noch hier. Immer noch am Schauen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.88
+},
+"743cf5ac": {
+"text": "Wenn du so weit bist, öffne die Augen.",
+"heard": "Wenn du so weit bist, öffne die Augen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.87
+},
+"3c3bd226": {
+"text": "Schau einen Moment lang in die Ferne.",
+"heard": "Schau einen Moment lang in die Ferne.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.2
+},
+"7d31cd13": {
+"text": "Noch ein tiefer Atemzug in den Bauch.",
+"heard": "Noch ein tiefer Atemzug in den Bauch.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.17
+},
+"111fe1d8": {
+"text": "Und atme den letzten Rest davon aus.",
+"heard": "Und atme den letzten Rest davon aus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.4
 }
 }

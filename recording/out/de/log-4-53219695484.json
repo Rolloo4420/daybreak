@@ -1,0 +1,30 @@
+{
+"74e1b8cb": {
+"text": "Und jetzt, ist eine dabei, bei der du morgen etwas tun könntest? Nur einen kleinen Schritt?",
+"heard": "Und jetzt ist eine dabei, bei der du morgen etwas tun könntest, nur einen kleinen Schritt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.09
+},
+"0de0dc91": {
+"text": "Leg dich zurück, und lass deinen Körper sich ausbreiten, mit so viel Platz, wie er möchte.",
+"heard": "Leg dich zurück und lass deinen Körper sich ausbreiten mit so viel Platz, wie er möchte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.66
+},
+"450ea1b7": {
+"text": "Wende dich jetzt der nächsten Tür zu. Was ist die eine Sache, die dort auf dich wartet?",
+"heard": "Wende dich jetzt der nächsten Tür zu.  Was ist die eine Sache, die dort auf dich wartet?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.47
+},
+"e09bb500": {
+"text": "Ein Tipp. Fang mit etwas Kleinem an. Die großen Dinge können warten, bis du Übung hast.",
+"heard": "Ein Tipp, fang mit etwas Kleinem an.  Die großen Dinge können warten, bis du Übung hast.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.85
+}
+}

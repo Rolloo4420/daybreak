@@ -138,5 +138,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.88
+},
+"9a0275ba": {
+"text": "Nachts aufzuwachen ist ganz gewöhnlich. Es ist nichts schiefgegangen.",
+"heard": "Nachts aufzuwachen ist ganz gewöhnlich.  Es ist nichts schiefgegangen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.08
+},
+"4f443dd3": {
+"text": "Und die Füße. Krall die Zehen zusammen, als würdest du Sand greifen.",
+"heard": "und die Füße. Krall die Zehen zusammen, als würdest du Sand greifen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.0
+},
+"a30ea3ee": {
+"text": "Mit wem hast du dich verglichen? Jemand ist dir sofort eingefallen.",
+"heard": "Mit wem hast du dich verglichen?  Jemand ist dir sofort eingefallen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.42
+},
+"2f99e289": {
+"text": "Der Himmel wird rosa. Dann violett. Dann ein tiefes, weiches Blau.",
+"heard": "Der Himmel wird rosa, dann violett, dann ein tiefes, weiches Blau.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.61
+},
+"176caa9b": {
+"text": "Höher. Die Lichter fließen ineinander, wie eine Handvoll Glitzer.",
+"heard": "Höher. Die Lichter fließen ineinander wie eine Handvoll Glitzer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.0
+},
+"3003bbc3": {
+"text": "Sag dir das. Mein Körper ist wach, und ich bin auf seiner Seite.",
+"heard": "Sag dir das, mein Körper ist wach und ich bin auf seiner Seite.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.99
+},
+"74bfa903": {
+"text": "Lass die Wärme bleiben, und lass den Schlaf kommen, wann er mag.",
+"heard": "Lass die Wärme bleiben und lass den Schlaf kommen, wann er mag.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.21
 }
 }

@@ -698,5 +698,68 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.22
+},
+"378f95c3": {
+"text": "Wo fühlst du es?",
+"heard": "Wo fühlst du es?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.22
+},
+"3a950847": {
+"text": "Ein Holzlöffel.",
+"heard": "Ein Holzlöffel.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.96
+},
+"bbb5ec62": {
+"text": "Was ist deine?",
+"heard": "Was ist Deine?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.09
+},
+"cc3a9c2c": {
+"text": "Und hinunter.",
+"heard": "und hinunter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.77
+},
+"bced5b74": {
+"text": "Und, hinab.",
+"heard": "Und hinab.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.6
+},
+"f85321c7": {
+"text": "Und oben.",
+"heard": "Und oben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.63
+},
+"5a3fb938": {
+"text": "Sterne.",
+"heard": "Sterne.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.6
+},
+"4f72eee7": {
+"text": "Regen.",
+"heard": "Regen",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.5
+},
+"e6a39bdb": {
+"text": "Ruhe.",
+"heard": "Ruhe.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 1.46
 }
 }

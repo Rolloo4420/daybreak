@@ -117,5 +117,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.44
+},
+"fe62f93d": {
+"text": "Et expire, en l'envoyant devant toi, vers ce que tu t'apprêtes à faire.",
+"heard": "et expire en l'envoyant devant toi vers ce que tu t'apprêtes à faire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.63
+},
+"83e4d652": {
+"text": "Tu t'allonges. Tu sens la chaleur des braises, tout le long d'un côté.",
+"heard": "Tu t'allonges, tu sens la chaleur des braises tout le long d'un côté.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.96
+},
+"e9104a3c": {
+"text": "Un mètre. Le bruit est déjà plus doux. Laisse ton front devenir lisse.",
+"heard": "Un mètre, le bruit est déjà plus doux, laisse ton front devenir lisse.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 7.86
+},
+"4d3bfba8": {
+"text": "Trouve une position où rien ne force. Laisse ton dos se faire porter.",
+"heard": "Trouve une position où rien ne force.  Laisse ton dos se faire porter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.41
+},
+"fca3fdd2": {
+"text": "Bienvenue dans cette méditation guidée, pour retrouver ton équilibre.",
+"heard": "Bienvenue dans cette méditation guidée pour retrouver ton équilibre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.46
+},
+"88d83fa6": {
+"text": "Il pousse la rive d'un pied nu. Et voilà, la terre te laisse partir.",
+"heard": "Il pousse la rive d'un pied nu.  Et voilà, la terre te laisse partir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.05
 }
 }

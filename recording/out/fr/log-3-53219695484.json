@@ -523,5 +523,75 @@
 "wrong": 0.0,
 "seed": 4,
 "sec": 3.09
+},
+"1273b7c2": {
+"text": "Encore une ensemble. Inspire.",
+"heard": "Encore une ensemble.  Inspire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.95
+},
+"a31d14ef": {
+"text": "Reste complètement immobile.",
+"heard": "Reste complètement immobile.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.73
+},
+"64b4f7d0": {
+"text": "Laisse tes jambes se poser.",
+"heard": "Laisse tes jambes se poser.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.23
+},
+"33e62451": {
+"text": "Laisse tes mains s'ouvrir.",
+"heard": "Laisse tes mains s'ouvrir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.89
+},
+"0d9e05ff": {
+"text": "Et expire, en fredonnant.",
+"heard": "Expire en fredonnant.",
+"wrong": 0.1,
+"seed": 4,
+"sec": 1.97
+},
+"f54824a0": {
+"text": "Qu'est-ce que tu y vois ?",
+"heard": "Qu'est-ce que tu y vois ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.48
+},
+"4179582c": {
+"text": "Et la feuille suivante.",
+"heard": "Et la feuille suivante.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.96
+},
+"f946bf5c": {
+"text": "Garde son nom avec toi.",
+"heard": "Garde son nom avec toi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.79
+},
+"a223ce7f": {
+"text": "Trouve ton centimètre.",
+"heard": "Trouve ton centimètre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.99
+},
+"4a762d15": {
+"text": "Et expire longuement.",
+"heard": "et expire longuement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.25
 }
 }

@@ -397,5 +397,26 @@
 "wrong": 0.061,
 "seed": 1,
 "sec": 4.09
+},
+"77fc29c2": {
+"text": "Il fait noir, et chaud, et tout est vaste.",
+"heard": "Il fait noir et chaud et tout est vaste.",
+"wrong": 0.0,
+"seed": 4,
+"sec": 4.2
+},
+"32b0016b": {
+"text": "Le Chasseur monte, pour prendre sa place.",
+"heard": "Le chasseur monte pour prendre sa place.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.56
+},
+"d10ffe29": {
+"text": "Voilà l'envie. Et te voilà, toujours ici.",
+"heard": "Voilà l'envie et te voilà toujours ici.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.87
 }
 }

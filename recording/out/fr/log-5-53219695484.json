@@ -467,5 +467,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.56
+},
+"cb2c5293": {
+"text": "Expire. Jusqu'au bout.",
+"heard": "Expire jusqu'au bout.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.45
+},
+"a4c808ff": {
+"text": "Et expire, lentement.",
+"heard": "et expire lentement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.87
+},
+"911cab1e": {
+"text": "Expire, et arrondis.",
+"heard": "Expire et arrondit.",
+"wrong": 0.062,
+"seed": 3,
+"sec": 2.3
 }
 }

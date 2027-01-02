@@ -236,5 +236,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.74
+},
+"c3b7f07f": {
+"text": "Sens tes pieds. Sens le sol. Il est toujours là. Et toi aussi.",
+"heard": "Sense tes pieds, sense le sol, il est toujours là, et toi aussi.",
+"wrong": 0.043,
+"seed": 1,
+"sec": 8.24
+},
+"b2b3f2c2": {
+"text": "Quelle que soit la réponse, ça vaut la peine de la connaître.",
+"heard": "Quelle que soit la réponse, ça vaut la peine de la connaître.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.67
+},
+"3003bbc3": {
+"text": "Dis-toi ceci. Mon corps se réveille, et je suis de son côté.",
+"heard": "Dis-toi ceci, mon corps se réveille et je suis de son côté.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.59
 }
 }

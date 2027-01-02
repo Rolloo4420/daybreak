@@ -495,5 +495,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.08
+},
+"c28419b9": {
+"text": "Atme ein, und lass das ganz nah sein.",
+"heard": "Atme ein und lass das ganz nah sein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.04
+},
+"4edd9d0e": {
+"text": "Findest du noch zwei? Lass dir Zeit.",
+"heard": "Findest du noch zwei? Lass dir Zeit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.34
+},
+"cd27739a": {
+"text": "Wie stark ist er, von eins bis zehn?",
+"heard": "Wie stark ist er von 1 bis 10?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.8
+},
+"abc40cc1": {
+"text": "Behalt die Zahl im Blick. Atme ein.",
+"heard": "Behalt die Zahl im Blick. Atme ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.2
+},
+"77fc29c2": {
+"text": "Es ist dunkel, und warm, und weit.",
+"heard": "Es ist dunkel und warm und weit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.34
+},
+"62aaf2c4": {
+"text": "Es ist jedes Mal derselbe Mensch.",
+"heard": "Es ist jedes Mal derselbe Mensch.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.23
 }
 }

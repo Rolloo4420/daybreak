@@ -411,5 +411,19 @@
 "wrong": 0.0,
 "seed": 2,
 "sec": 4.58
+},
+"3d81af4e": {
+"text": "Bonne nuit. Ta page sera encore là demain.",
+"heard": "Bonne nuit. Ta page sera encore là demain.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 4.44
+},
+"c1e8f278": {
+"text": "Et expire, comme si tu posais les courses.",
+"heard": "et expire, comme si tu posais les courses.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.47
 }
 }

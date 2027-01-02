@@ -89,5 +89,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.39
+},
+"60e22dbb": {
+"text": "Puis il y a des pas, tout doux, sur l'escalier de travers. C'est le chat.",
+"heard": "Puis il y a des pas, tout doux, sur l'escalier de travers.  C'est le chat.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.22
+},
+"44356bb0": {
+"text": "Dans une heure, vérifie ta mâchoire et tes mains. Et relâche-les encore.",
+"heard": "Dans une heure, vérifie ta mâchoire et tes mains et relâche-les encore.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.67
+},
+"ed2b4413": {
+"text": "Bonjour. Avant d'attraper quoi que ce soit, restons ici un petit moment.",
+"heard": "« Bonjour. Avant d'attraper quoi que ce soit, restons ici un petit moment. »",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.26
+},
+"cf19d161": {
+"text": "Bienvenue dans cette méditation guidée, pour quand quelqu'un te manque.",
+"heard": "Bienvenue dans cette méditation guidée pour quand quelqu'un te manque.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.46
+},
+"58ec0b71": {
+"text": "Quand vas-tu le faire ? Pas un jour. Donne-lui une date, et une heure.",
+"heard": "Quand vas-tu le faire ?  Pas un jour.  Donne-lui une date et une heure.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.23
 }
 }

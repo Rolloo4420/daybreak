@@ -593,5 +593,75 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.25
+},
+"097115ba": {
+"text": "Un bateau en papier.",
+"heard": "Un bateau en papier",
+"wrong": 0.0,
+"seed": 4,
+"sec": 1.81
+},
+"1ca0ce2e": {
+"text": "Loin, et lentement.",
+"heard": "Loin et lentement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.24
+},
+"fdb934e8": {
+"text": "Inspire, tout seul.",
+"heard": "Inspire, tout seul.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.82
+},
+"a96fadca": {
+"text": "Dors, maintenant.",
+"heard": "Dors maintenant.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.59
+},
+"122a0db6": {
+"text": "Puis tes bras.",
+"heard": "puis tes bras.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.38
+},
+"4808501a": {
+"text": "Jusqu'en bas.",
+"heard": "Jusqu'en bas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.32
+},
+"0e193a23": {
+"text": "Et l'autre.",
+"heard": "et l'autre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.15
+},
+"c2d73b4a": {
+"text": "Un bouton.",
+"heard": "Un bouton.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.18
+},
+"866480cc": {
+"text": "Et stop.",
+"heard": "Et stopp.",
+"wrong": 0.167,
+"seed": 1,
+"sec": 1.3
+},
+"2391d88d": {
+"text": "Calme.",
+"heard": "Calme",
+"wrong": 0.0,
+"seed": 1,
+"sec": 0.98
 }
 }

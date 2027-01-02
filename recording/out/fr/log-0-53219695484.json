@@ -537,5 +537,26 @@
 "wrong": 0.095,
 "seed": 1,
 "sec": 4.66
+},
+"16884e23": {
+"text": "Encore. Inspire, et monte.",
+"heard": "Encore, inspire et monte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.45
+},
+"a1fa5fab": {
+"text": "Et expire, plus longtemps.",
+"heard": "Expire plus longtemps.",
+"wrong": 0.095,
+"seed": 3,
+"sec": 2.73
+},
+"bc139e99": {
+"text": "Et une longue expiration.",
+"heard": "et une longue expiration.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.4
 }
 }

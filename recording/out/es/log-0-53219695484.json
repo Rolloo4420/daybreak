@@ -397,5 +397,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.88
+},
+"769463a7": {
+"text": "Buenas noches. La nave conoce el camino.",
+"heard": "Buenas noches, la nave conoce el camino.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.89
+},
+"a6e80a57": {
+"text": "Apúntalo en tu mente. Esa es una prueba.",
+"heard": "Apúntalo en tu mente, esa es una prueba.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.2
+},
+"5fbdf9db": {
+"text": "Abre los ojos. Cinco minutos. Adelante.",
+"heard": "Abre los ojos, cinco minutos, adelante.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.36
+},
+"fce3ec4b": {
+"text": "Escríbela. Dobla el papel. Y a la caja.",
+"heard": "Escríbela, dobla el papel y a la caja.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.26
+},
+"6846480c": {
+"text": "Ella apaga una lámpara. Luego la otra.",
+"heard": "Ella apaga una lámpara, luego la otra.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.94
+},
+"0aa7e929": {
+"text": "Y al soltarlo, baja por el otro lado.",
+"heard": "Y al soltarlo, baja por el otro lado.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.75
 }
 }

@@ -355,5 +355,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.21
+},
+"b68ea179": {
+"text": "Dein Mund. All die Worte. Heute Abend keine mehr.",
+"heard": "Dein Mund, all die Worte, heute Abend keine mehr.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.65
+},
+"65331569": {
+"text": "Streck die Finger aus. Lös die Zunge vom Gaumen.",
+"heard": "Streck die Finger aus, löst die Zunge vom Gaumen.",
+"wrong": 0.026,
+"seed": 1,
+"sec": 4.93
+},
+"e5a03fcc": {
+"text": "Das hier ist eine Pause, auch wenn sie kurz ist.",
+"heard": "Das hier ist eine Pause, auch wenn sie kurz ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.85
+},
+"59d52307": {
+"text": "Sag dir das. Ich habe Zeit, und ich tauche ein.",
+"heard": "Sag dir das. Ich habe Zeit und ich tauche ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.06
 }
 }

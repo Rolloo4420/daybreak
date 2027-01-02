@@ -264,5 +264,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.72
+},
+"f3578d87": {
+"text": "Tu cuerpo gira, muy despacio, como algo que duerme.",
+"heard": "Tu cuerpo gira muy despacio como algo que duerme.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.82
+},
+"b0dbc2ac": {
+"text": "Tus ojos recorren el dibujo. Lo recorren otra vez.",
+"heard": "Tus ojos recorren el dibujo, lo recorren otra vez.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.65
+},
+"806b6d79": {
+"text": "Ahora recuéstate, y deja que se cierren los ojos.",
+"heard": "Ahora recuéstate y deja que se cierren los ojos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.21
+},
+"040c53c5": {
+"text": "No hay prisa. Despacio también es una velocidad.",
+"heard": "No hay prisa, despacio también es una velocidad.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.24
+},
+"703a2715": {
+"text": "Bien. Para un día como este, es plan suficiente.",
+"heard": "Bien, para un día como este es plan suficiente.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.42
+},
+"b5df5e7b": {
+"text": "Ve y haz algo bonito por ti. Y mañana, otra vez.",
+"heard": "Ve y haz algo bonito por ti y mañana otra vez.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.58
 }
 }

@@ -348,5 +348,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.73
+},
+"de94741b": {
+"text": "Sale la primera estrella, sobre las palmeras.",
+"heard": "Sale la primera estrella sobre las palmeras.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.83
+},
+"5f351197": {
+"text": "Deja que suba por los brazos. Brazos flojos.",
+"heard": "Deja que suba por los brazos, brazos flojos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.19
+},
+"bd2eb15a": {
+"text": "Pasas una página. Hace un ruido muy pequeño.",
+"heard": "Pasas una página, hace un ruido muy pequeño.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.1
+},
+"26cc9c3d": {
+"text": "Y otra vez hacia abajo. Despacio. Despacio.",
+"heard": "Y otra vez hacia abajo, despacio, despacio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.41
+},
+"81bdbdde": {
+"text": "¿Qué es lo único que quieres que recuerden?",
+"heard": "¿Qué es lo único que quieres que recuerden?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.55
+},
+"05deedd3": {
+"text": "Ese cielo ha estado sobre ti todo el día.",
+"heard": "Ese cielo ha estado sobre ti todo el día.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.94
+},
+"bcedb5dc": {
+"text": "Ahora una inspiración, tranquila y firme.",
+"heard": "Ahora una inspiración tranquila y firme.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.88
 }
 }

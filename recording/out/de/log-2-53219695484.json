@@ -376,5 +376,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.14
+},
+"27c708dc": {
+"text": "Sag dir das. Ich weiß, wie ich heute sein will.",
+"heard": "Sag dir das. Ich weiß, wie ich heute sein will.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.6
+},
+"de8c2b7f": {
+"text": "Bleib noch ein bisschen in diesem stillen Teil.",
+"heard": "Bleibt noch ein bisschen in diesem stillen Teil.",
+"wrong": 0.026,
+"seed": 1,
+"sec": 3.56
+},
+"8951bd7f": {
+"text": "Es gab einen Tag, an dem das unmöglich aussah.",
+"heard": "Es gab einen Tag, an dem das unmöglich aussah.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.14
+},
+"504da051": {
+"text": "Gut. Jetzt wählst du, statt nur zu reagieren.",
+"heard": "Gut, jetzt wählst du, statt nur zu reagieren.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.65
+},
+"d8ffc8b9": {
+"text": "Es eilt nicht, sagt sie. Es ist dann noch da.",
+"heard": "Es eilt nicht, sagt sie. Es ist dann noch da.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.99
 }
 }

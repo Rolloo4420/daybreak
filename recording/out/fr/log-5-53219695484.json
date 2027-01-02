@@ -488,5 +488,68 @@
 "wrong": 0.062,
 "seed": 3,
 "sec": 2.3
+},
+"1f366a7c": {
+"text": "Inspire, doucement.",
+"heard": "Inspire doucement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.8
+},
+"30193891": {
+"text": "Inspire, et ouvre.",
+"heard": "Inspire et ouvre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.99
+},
+"9cbc810e": {
+"text": "C'est pour qui ?",
+"heard": "C'est pour qui ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.24
+},
+"72cf8930": {
+"text": "Je suis calme.",
+"heard": "Je suis calme.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.41
+},
+"f85321c7": {
+"text": "Et au-dessus.",
+"heard": "et au-dessus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.48
+},
+"b5982eab": {
+"text": "Et relâche.",
+"heard": "Et relâche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.48
+},
+"2704992f": {
+"text": "La lampe.",
+"heard": "La lampe.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.28
+},
+"da2582bd": {
+"text": "Souffle.",
+"heard": "Souffle.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.24
+},
+"9536b18b": {
+"text": "Serre.",
+"heard": "Serre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.09
 }
 }

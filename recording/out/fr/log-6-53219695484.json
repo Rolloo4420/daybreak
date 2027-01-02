@@ -635,5 +635,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.14
+},
+"4f72eee7": {
+"text": "La pluie.",
+"heard": "La pluie.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.12
+},
+"ea18fff9": {
+"text": "Le bleu.",
+"heard": "Le bleu.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.07
+},
+"bf9e3ac2": {
+"text": "Chaud.",
+"heard": "Shou.",
+"wrong": 0.6,
+"seed": 3,
+"sec": 0.97
 }
 }

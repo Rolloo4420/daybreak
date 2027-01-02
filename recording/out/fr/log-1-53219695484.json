@@ -61,5 +61,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.04
+},
+"c83746e0": {
+"text": "Laisse sortir un souffle. Et un autre. Pas de technique. Laisse juste sortir.",
+"heard": "Laisse sortir un souffle et un autre, pas de technique, laisse juste sortir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.31
+},
+"a1d08f58": {
+"text": "Inspire, et sens cette tendresse comme si elle était déjà à toi. Elle l'est.",
+"heard": "Inspire, et sens cette tendresse, comme si elle était déjà à toi.  Elle l'est.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.56
 }
 }

@@ -152,5 +152,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.7
+},
+"c0b7838c": {
+"text": "Quand tu bougeras, bouge lentement. Emporte un peu de cette douceur.",
+"heard": "Quand tu bougeras, bouge lentement.  Emporte un peu de cette douceur.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.11
+},
+"65debc24": {
+"text": "Remarque ce que fait ton visage quand tu y penses. Laisse-le faire.",
+"heard": "Remarque ce que fait ton visage quand tu y penses.  Laisse le faire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.79
+},
+"17a18bd0": {
+"text": "Laisse la journée s'éloigner de la rive. Ce soir, on va lentement.",
+"heard": "Laisse la journée s'éloigner de la rive.  Ce soir, on va lentement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.27
+},
+"7d6661ae": {
+"text": "Dis-toi ceci. Je suis de mon propre côté, maintenant et plus tard.",
+"heard": "Dis-toi ceci, je suis de mon propre côté, maintenant et plus tard.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.71
 }
 }

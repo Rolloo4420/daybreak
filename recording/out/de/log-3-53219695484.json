@@ -236,5 +236,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.12
+},
+"2dd7bc79": {
+"text": "Ruh dich hier einen Moment aus, gleich neben deiner Arbeit.",
+"heard": "Ruh dich hier einen Moment aus, gleich neben deiner Arbeit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.11
+},
+"bd637326": {
+"text": "Sag dir das. Ich weiß es noch nicht, und das halte ich aus.",
+"heard": "Sag dir das. Ich weiß es noch nicht. Und das halte ich aus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.4
+},
+"b2b3f2c2": {
+"text": "Was auch immer die Antwort ist, es ist gut, sie zu kennen.",
+"heard": "Was auch immer die Antwort ist, es ist gut, sie zu kennen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.42
+},
+"0a8f03a0": {
+"text": "Es ist, als würdest du auf einem Hügel liegen, der atmet.",
+"heard": "Es ist, als würdest du auf einem Hügel liegen, der atmet.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.15
+},
+"61a15e9f": {
+"text": "Roll sie jetzt nach hinten, langsam. Große, faule Kreise.",
+"heard": "Roll sie jetzt nach hinten. Langsam, große, faule Kreise.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.96
+},
+"0db995ba": {
+"text": "Es war ein schlechter Tag. Es war kein schlechtes Leben.",
+"heard": "Es war ein schlechter Tag.  Es war kein schlechtes Leben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.8
 }
 }

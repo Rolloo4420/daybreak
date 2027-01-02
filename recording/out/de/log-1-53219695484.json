@@ -40,5 +40,61 @@
 "wrong": 0.016,
 "seed": 1,
 "sec": 7.53
+},
+"c77ebf35": {
+"text": "Ein Tag läuft besser, wenn er eine Richtung hat. Er braucht keinen perfekten Plan.",
+"heard": "Ein Tag läuft besser, wenn er eine Richtung hat.  Er braucht keinen perfekten Plan.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.11
+},
+"d331e973": {
+"text": "Du bleibst einen Moment stehen, und atmest es ein. Nasse Blätter. Zitrone. Erde.",
+"heard": "Du bleibst einen Moment stehen und atmest es ein.  Nasse Blätter, Zitrone, Erde.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.82
+},
+"3b46e70f": {
+"text": "Sag diesen Satz in Gedanken. Langsam. Langsamer, als es sich natürlich anfühlt.",
+"heard": "Sag diesen Satz in Gedanken. Langsam. Langsamer, als es sich natürlich anfühlt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.41
+},
+"c83746e0": {
+"text": "Lass einen Atemzug hinaus. Und noch einen. Keine Technik. Einfach hinauslassen.",
+"heard": "Lass einen Atemzug hinaus und noch einen, keine Technik, einfach hinauslassen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.87
+},
+"10a0afe5": {
+"text": "Stille ist kein Fehler. Das bist du, wie du ihnen Zeit gibst, dich zu hören.",
+"heard": "Stille ist kein Fehler, das bist du, wie du ihnen Zeit gibst, dich zu hören.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.65
+},
+"5d20aa7a": {
+"text": "Ist er klein genug? Wenn sich dir immer noch der Magen umdreht, halbier ihn.",
+"heard": "Ist er klein genug?  Wenn sich dir immer noch der Magen umdreht, halbier ihn.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.65
+},
+"58543846": {
+"text": "Mein Bauch ist weich und warm. Wie ein Stein, der in der Sonne gelegen hat.",
+"heard": "Mein Bauch ist weich und warm, wie ein Stein, der in der Sonne gelegen hat.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.08
+},
+"9c9fc21b": {
+"text": "Setz dich bequem hin, und lass deine Augen noch ein paar Minuten zufallen.",
+"heard": "Setz dich bequem hin und lass deine Augen noch ein paar Minuten zufallen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.37
 }
 }

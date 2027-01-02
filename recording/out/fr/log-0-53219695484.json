@@ -362,5 +362,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.62
+},
+"b68ea179": {
+"text": "Ta bouche. Tous ces mots. Plus un seul ce soir.",
+"heard": "Ta bouche, tous ces mots, plus un seul ce soir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.47
+},
+"7d9cd168": {
+"text": "Et soupire. Laisse tes épaules descendre avec.",
+"heard": "et soupire, laisse tes épaules descendre avec.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.89
+},
+"73407aee": {
+"text": "Tends le bras, et éteins la dernière lumière.",
+"heard": "Tends le bras et éteins la dernière lumière.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.51
+},
+"bbb8e1e1": {
+"text": "Un point immobile, et toute la pièce autour.",
+"heard": "Un point immobile et toute la pièce autour.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.57
+},
+"9733cae7": {
+"text": "Repose-toi ici aussi longtemps que tu veux.",
+"heard": "Repose-toi ici aussi longtemps que tu veux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.41
+},
+"3c3bd226": {
+"text": "Regarde quelque chose au loin, un instant.",
+"heard": "Regarde quelque chose au loin, un instant.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.45
 }
 }

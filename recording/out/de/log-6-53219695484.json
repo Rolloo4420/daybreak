@@ -110,5 +110,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.62
+},
+"8bbf9469": {
+"text": "Wünsch diesem Menschen dasselbe. Ich hoffe, dein Tag wird heute leicht.",
+"heard": "Wünsch diesen Menschen dasselbe.  Ich hoffe, dein Tag wird heute leicht.",
+"wrong": 0.017,
+"seed": 1,
+"sec": 5.49
+},
+"d74df11b": {
+"text": "Der Regen wird ein bisschen sanfter. Er hat es nicht eilig, aufzuhören.",
+"heard": "Der Regen wird ein bisschen sanfter, er hat es nicht eilig aufzuhören.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.97
+},
+"64e93d66": {
+"text": "Atme ein, und zieh die Schultern bis zu den Ohren hoch. Halt sie dort.",
+"heard": "Atme ein und zieh die Schultern bis zu den Ohren hoch.  Halt sie dort.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.11
+},
+"d2356b18": {
+"text": "Stell dir vor, wie du sie tust, langsam. Nicht gut. Einfach nur tust.",
+"heard": "Stell dir vor, wie du sie tust.  Langsam.  Nicht gut.  Einfach nur tust.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.15
+},
+"760c50a8": {
+"text": "Wie sieht er gerade aus? Ist er gepflegt? Sind alle darübergelaufen?",
+"heard": "Wie sieht er gerade aus? Ist er gepflegt? Sind alle darüber gelaufen?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.05
+},
+"4728fac9": {
+"text": "Geht sie hoch, oder runter? Du musst nichts schieben. Schau nur zu.",
+"heard": "Geht sie hoch oder runter.  Du musst nichts schieben.  Schau nur zu.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.6
 }
 }

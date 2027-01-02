@@ -327,5 +327,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.79
+},
+"928efd71": {
+"text": "Dis-toi ceci. Pas maintenant. J'ai un moment pour ça.",
+"heard": "Dis-toi ceci, pas maintenant, j'ai un moment pour ça.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.69
+},
+"23c02edc": {
+"text": "Trois respirations. C'est tout ce qu'il y a à faire.",
+"heard": "3 respirations, c'est tout ce qu'il y a à faire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.83
+},
+"de8c2b7f": {
+"text": "Reste dans cette partie calme un peu plus longtemps.",
+"heard": "Reste dans cette partie calme un peu plus longtemps.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.05
+},
+"1bbaaeff": {
+"text": "Inspire bas, pour que ton ventre bouge en premier.",
+"heard": "Inspire bas pour que ton ventre bouge en premier.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.13
+},
+"31f25384": {
+"text": "En inspirant, remonte lentement le long du pouce.",
+"heard": "En inspirant, remonte lentement le long du pouce.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.51
+},
+"5f351197": {
+"text": "Laisse monter dans tes bras. Des bras tout mous.",
+"heard": "Laisse monter dans tes bras, tes bras tout mous.",
+"wrong": 0.026,
+"seed": 1,
+"sec": 4.68
 }
 }

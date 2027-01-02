@@ -754,5 +754,75 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.14
+},
+"628a40b3": {
+"text": "Entonces, ¿cómo estás?",
+"heard": "Entonces, ¿cómo estás?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.98
+},
+"c77e5d62": {
+"text": "Un poco hacia un lado.",
+"heard": "Un poco hacia un lado.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.67
+},
+"c97f8b87": {
+"text": "Inspira, por la nariz.",
+"heard": "Inspira por la nariz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.75
+},
+"0d9e05ff": {
+"text": "Y suelta, tarareando.",
+"heard": "Y suelta, tarareando.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.13
+},
+"1aa56732": {
+"text": "Y el más cercano. Tú.",
+"heard": "Y el más cercano, tú.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.8
+},
+"816051be": {
+"text": "Los dos brazos pesan.",
+"heard": "Los dos brazos pesan.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.81
+},
+"c9ebed4b": {
+"text": "Descansa en ese peso.",
+"heard": "¡Descansa en ese peso!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.97
+},
+"f30456f7": {
+"text": "Nieve, en el sendero.",
+"heard": "¡Nieve en el sendero!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.5
+},
+"305168f7": {
+"text": "Cubre el calendario.",
+"heard": "¡Cubre el calendario!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.64
+},
+"d844079c": {
+"text": "Nieve, en el tejado.",
+"heard": "¡Nieve en el tejado!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.9
 }
 }

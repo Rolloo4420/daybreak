@@ -509,5 +509,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.81
+},
+"4e6c68ba": {
+"text": "Inspire, et redresse-toi un peu.",
+"heard": "Inspire et redresse-toi un peu.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.38
+},
+"1e58d42d": {
+"text": "L'eau chuchote le long du bois.",
+"heard": "L'eau chuchote le long du bois.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.84
+},
+"45a0c3af": {
+"text": "Tout le monde est en sécurité.",
+"heard": "Tout le monde est en sécurité.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.39
+},
+"c42637d8": {
+"text": "Et que dit la dernière ligne ?",
+"heard": "Et que dit la dernière ligne ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.61
+},
+"378f95c3": {
+"text": "Où est-ce que tu le ressens ?",
+"heard": "Où est-ce que tu le ressens ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.82
 }
 }

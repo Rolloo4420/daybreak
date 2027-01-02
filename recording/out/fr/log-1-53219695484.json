@@ -257,5 +257,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.59
+},
+"6d74d854": {
+"text": "Le doute réclame des preuves. Par chance, tu en as pas mal.",
+"heard": "Le doute réclame des preuves.  Par chance, tu en as pas mal.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 5.51
+},
+"ecc57510": {
+"text": "Installe-toi contre le dossier. Que tes mains soient vides.",
+"heard": "Installe-toi contre le dossier.  Que tes mains soient vides.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.25
+},
+"bc8902b5": {
+"text": "Bienvenue dans cette méditation guidée sur la distraction.",
+"heard": "Bienvenue dans cette méditation guidée sur la distraction.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.01
+},
+"6b285f47": {
+"text": "Reviens au siège, à tes pieds, et aux sons autour de toi.",
+"heard": "Reviens au siège, à tes pieds et au son autour de toi.",
+"wrong": 0.047,
+"seed": 1,
+"sec": 5.67
+},
+"472d0a3a": {
+"text": "La lumière dorée s'efface. Le bleu devient plus profond.",
+"heard": "La lumière dorée s'efface.  Le bleu devient plus profond.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.72
 }
 }

@@ -159,5 +159,68 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.36
+},
+"c06f130c": {
+"text": "Sie brauchen dich nicht perfekt. Sie wollen wissen, was du denkst.",
+"heard": "Sie brauchen dich nicht perfekt.  Sie wollen wissen, was du denkst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.45
+},
+"68f14037": {
+"text": "Willkommen zu dieser geführten Meditation über Wärme und Schwere.",
+"heard": "Willkommen zu dieser geführten Meditation über Wärme und Schwere.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.04
+},
+"6b732b72": {
+"text": "Noch eine, falls da eine ist. Auch die albernen sind willkommen.",
+"heard": "Noch eine, falls da eine ist.  Auch die Albernen sind willkommen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.44
+},
+"d3c641f4": {
+"text": "Du musst sie nicht auspacken. Wir ändern nur, wie du sie trägst.",
+"heard": "Du musst sie nicht auspacken.  Wir ändern nur, wie du sie trägst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.01
+},
+"52626e8e": {
+"text": "Schieb sie auf ein hohes Regal. Und tritt einen Schritt zurück.",
+"heard": "Schieb sie auf ein hohes Regal und tritt einen Schritt zurück.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.45
+},
+"55153cf6": {
+"text": "Und lass das Ausatmen fallen, wie das Ende eines langen Tages.",
+"heard": "und lass das Ausatmen fallen wie das Ende eines langen Tages.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.79
+},
+"c517ce9e": {
+"text": "Geh deinen einen Zentimeter heute, solange er noch frisch ist.",
+"heard": "Geh deinen einen Zentimeter heute, solange er noch frisch ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.17
+},
+"6d8498ec": {
+"text": "Steh auf, wenn du kannst. Das hier macht im Stehen mehr Spaß.",
+"heard": "Steh auf, wenn du kannst.  Das hier macht im Stehen mehr Spaß.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.44
+},
+"e4a1261e": {
+"text": "Setz den Zeigefinger der anderen Hand unten an deinen Daumen.",
+"heard": "Setz den Zeigefinger der anderen Hand unten an deinen Daumen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.96
 }
 }

@@ -565,5 +565,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.44
+},
+"13f001e3": {
+"text": "Et expire. C'est l'heure.",
+"heard": "Et expire.  C'est l'heure.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.2
+},
+"fe7d839c": {
+"text": "Et encore plus lentement.",
+"heard": "et encore plus lentement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.98
+},
+"4df93686": {
+"text": "Un grand-père, qui rit.",
+"heard": "Un grand-père qui rit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.87
 }
 }

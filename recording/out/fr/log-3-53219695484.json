@@ -96,5 +96,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.36
+},
+"795dd650": {
+"text": "Tu as été là pour beaucoup de monde. Ce soir, quelqu'un sera là pour toi.",
+"heard": "Tu as été là pour beaucoup de monde.  Ce soir, quelqu'un sera là pour toi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.17
+},
+"5d20aa7a": {
+"text": "Est-il assez petit ? Si ton ventre se retourne encore, coupe-le en deux.",
+"heard": "Est-il assez petit ?  Si ton ventre se retourne encore, coupe-le en deux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.24
+},
+"2fdbbc30": {
+"text": "Remonte un peu la couverture. Écoute. Il pleut, et toi, tu es à l'abri.",
+"heard": "Remonte un peu la couverture.  Écoute, il pleut et toi, tu es à l'abri.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.44
 }
 }

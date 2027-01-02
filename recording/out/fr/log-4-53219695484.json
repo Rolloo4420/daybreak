@@ -201,5 +201,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.97
+},
+"1dab4f3c": {
+"text": "Installe-toi bien, et que la couverture pèse juste ce qu'il faut.",
+"heard": "Installe-toi bien et que la couverture pèse juste ce qu'il faut.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.7
+},
+"ef20dee3": {
+"text": "Porte ton attention sur ton bras droit. Mon bras droit est lourd.",
+"heard": "Porte ton attention sur ton bras droit.  Mon bras droit est lourd.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.68
+},
+"daf8d244": {
+"text": "Bienvenue dans cette méditation guidée, pour choisir ta journée.",
+"heard": "Bienvenue dans cette méditation guidée pour choisir ta journée.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.51
 }
 }

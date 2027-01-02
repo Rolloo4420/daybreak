@@ -61,5 +61,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.47
+},
+"daf8d244": {
+"text": "Willkommen zu dieser geführten Meditation, in der du dir deinen Tag aussuchst.",
+"heard": "Willkommen zu dieser geführten Meditation, in der du dir deinen Tag aussuchst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.91
+},
+"496b8839": {
+"text": "Es ist grün, und warm, und ein wenig bitter. Es wärmt dich bis ganz hinunter.",
+"heard": "Es ist grün und warm und ein wenig bitter.  Es wärmt dich bis ganz hinunter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.71
+},
+"f8be606e": {
+"text": "Drinnen ist es warm. Es riecht nach Papier, und Holz, und einer Zimtschnecke.",
+"heard": "Drinnen ist es warm, es riecht nach Papier und Holz und einer Zimtschnecke.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.05
+},
+"8813249f": {
+"text": "Meine Stirn ist kühl. Wie ein bisschen Nachtluft durch ein offenes Fenster.",
+"heard": "Meine Stirn ist kühl, wie ein bisschen Nachtluft durch ein offenes Fenster.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.2
+},
+"3c71aca3": {
+"text": "Setz dich so hin, dass dein Rücken lang ist, und deine Füße am Boden sind.",
+"heard": "Setz dich so hin, dass dein Rücken lang ist und deine Füße am Boden sind.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.88
 }
 }

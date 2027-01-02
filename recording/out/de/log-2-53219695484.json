@@ -103,5 +103,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.24
+},
+"a4d35ea2": {
+"text": "Deine Sorgen müssen nicht verschwinden. Sie müssen nur eine Weile warten.",
+"heard": "Deine Sorgen müssen nicht verschwinden.  Sie müssen nur eine Weile warten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.29
+},
+"2807bc83": {
+"text": "Zieh die Schuhe aus, wenn du sie noch anhast. Setz dich hin, so richtig.",
+"heard": "Zieh die Schuhe aus, wenn du sie noch anhast.  Setz dich hin, so richtig.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.8
+},
+"883643d5": {
+"text": "Was ist das Entfernteste, das du siehst? Ein Dach? Ein Baum? Eine Wolke?",
+"heard": "Was ist das Entfernteste, das du siehst?  Ein Dach? Ein Baum? Eine Wolke?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.44
+},
+"fd3bc60a": {
+"text": "Du musst keine Lust haben. Du musst überhaupt nichts Bestimmtes fühlen.",
+"heard": "Du musst keine Lust haben.  Du musst überhaupt nichts Bestimmtes fühlen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.75
 }
 }

@@ -68,5 +68,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.4
+},
+"6653cfe2": {
+"text": "Pas besoin d'être malade pour te reposer. Pas besoin d'avoir fini, non plus.",
+"heard": "Pas besoin d'être malade pour te reposer.  Pas besoin d'avoir fini non plus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.91
+},
+"bafefc38": {
+"text": "Maintenant les épaules. Rebondis un peu sur les genoux, s'ils sont d'accord.",
+"heard": "Maintenant les épaules.  Rebondis un peu sur les genoux s'ils sont d'accord.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.96
+},
+"705082ef": {
+"text": "Bienvenue dans cette méditation guidée, pour les journées qui pèsent lourd.",
+"heard": "Bienvenue dans cette méditation guidée pour les journées qui pèsent lourd.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.65
 }
 }

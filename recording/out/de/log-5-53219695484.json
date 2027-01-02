@@ -236,5 +236,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.81
+},
+"379c3ea1": {
+"text": "Wenn du so weit bist, lass den ersten Fuß den Boden finden.",
+"heard": "Wenn du so weit bist, lass den ersten Fuß den Boden finden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.3
+},
+"0e30d3c0": {
+"text": "Öffne langsam die Augen. Es ist immer noch still. Fang an.",
+"heard": "Öffne langsam die Augen. Es ist immer noch still. Fang an.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.12
+},
+"c4568347": {
+"text": "Lass deine Stirn glatt sein. Lass deinen Bauch weich sein.",
+"heard": "lass deine Stirn glatt sein, lass deinen Bauch weich sein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.78
 }
 }

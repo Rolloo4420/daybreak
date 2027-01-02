@@ -187,5 +187,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.21
+},
+"f96e5ca3": {
+"text": "Leg dich hin, wenn du kannst. Wenn nicht, lehn dich irgendwo an.",
+"heard": "Leg dich hin, wenn du kannst.  Wenn nicht, lehn dich irgendwo an.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.78
+},
+"2702d9b2": {
+"text": "Fang klein an. Bist du aufgestanden, obwohl du nicht wolltest?",
+"heard": "Fang klein an, bist du aufgestanden, obwohl du nicht wolltest.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.31
+},
+"7a9c329b": {
+"text": "Sag dir das. Ich bin hier, und ich kann mir selbst Halt geben.",
+"heard": "Sag dir das, ich bin hier und ich kann mir selbst Halt geben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.32
+},
+"f097f318": {
+"text": "Sag dir das. Mein Nein kann freundlich sein, und mein Ja auch.",
+"heard": "Sag dir das, mein Nein kann freundlich sein und mein Ja auch.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.25
+},
+"9028fe62": {
+"text": "Gut. Es ist nichts Schlimmes passiert, als du es gesagt hast.",
+"heard": "Gut, es ist nichts Schlimmes passiert, als du es gesagt hast.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.88
+},
+"fb927ea5": {
+"text": "Willkommen zu dieser geführten Meditation zum Ende des Tages.",
+"heard": "Willkommen zu dieser geführten Meditation zum Ende des Tages.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.9
+},
+"913522d7": {
+"text": "Schwimm um sie herum. Wie sieht sie aus, wenn sie gut läuft?",
+"heard": "Schwimm um sie herum. Wie sieht sie aus, wenn sie gut läuft?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.12
 }
 }

@@ -348,5 +348,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.01
+},
+"a4b11753": {
+"text": "Maintenant, relis-la. Et puis décide.",
+"heard": "Maintenant, Olila, et puis décide.",
+"wrong": 0.103,
+"seed": 3,
+"sec": 3.83
+},
+"4ad69d53": {
+"text": "Et dis-le gentiment. Pas cette fois.",
+"heard": "Et dis-le gentiment, pas cette fois.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 3.72
 }
 }

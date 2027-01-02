@@ -404,5 +404,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.45
+},
+"c1d2b4aa": {
+"text": "Et tes mains. Cinq pour cent plus souples.",
+"heard": "Et tes mains 5% plus souples.",
+"wrong": 0.242,
+"seed": 1,
+"sec": 4.3
+},
+"488711ab": {
+"text": "Prends une grande inspiration de cet air.",
+"heard": "Prends une grande inspiration de cet air.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.07
+},
+"ea89c478": {
+"text": "Prends une grande inspiration par le nez.",
+"heard": "Prends une grande inspiration par le nez.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.07
+},
+"75829c09": {
+"text": "Et laisse-la partir avec une expiration.",
+"heard": "Et laisse-la partir avec une expiration.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.67
+},
+"58bd8123": {
+"text": "Tu sens ? Ça fait un peu plus de place.",
+"heard": "Tu sens, ça fait un peu plus de place.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.72
 }
 }

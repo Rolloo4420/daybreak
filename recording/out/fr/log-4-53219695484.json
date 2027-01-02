@@ -397,5 +397,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.7
+},
+"fdd3a3b7": {
+"text": "Et laisse-la partir, sans te presser du tout.",
+"heard": "et laisse-la partir sans te presser du tout.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.38
+},
+"0aa7e929": {
+"text": "Et en expirant, redescends de l'autre côté.",
+"heard": "Et en expirant, redescends de l'autre côté.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.38
+},
+"d3ec93db": {
+"text": "Merci, les pieds. Vous pouvez vous reposer.",
+"heard": "Merci les pieds, vous pouvez vous reposer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.76
 }
 }

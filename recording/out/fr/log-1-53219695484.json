@@ -614,5 +614,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.74
+},
+"eb085c58": {
+"text": "Même le robot dort.",
+"heard": "Même le robot dort.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.77
+},
+"3133440d": {
+"text": "Ça monte, un peu.",
+"heard": "Ça monte... un peu...",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.12
+},
+"aaad9b1e": {
+"text": "Gauche. Droite.",
+"heard": "Gauche.  Droite.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.86
+},
+"ecb1d9c3": {
+"text": "Et encore une.",
+"heard": "Et encore une.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.06
+},
+"c0dbbf40": {
+"text": "Et à droite.",
+"heard": "et à droite.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 1.39
+},
+"7b37ec11": {
+"text": "Tout doux.",
+"heard": "Tout tout",
+"wrong": 0.25,
+"seed": 1,
+"sec": 0.96
+},
+"30d189db": {
+"text": "Silence.",
+"heard": "Silence.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.41
+},
+"f26a0ebd": {
+"text": "Et ahh.",
+"heard": "Et à...",
+"wrong": 0.4,
+"seed": 1,
+"sec": 1.22
 }
 }

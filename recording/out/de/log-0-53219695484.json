@@ -467,5 +467,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.28
+},
+"88951dd8": {
+"text": "Atme aus, und lass sie sich ausbreiten.",
+"heard": "Atme aus und lass sie sich ausbreiten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.54
+},
+"efe87fc1": {
+"text": "Noch eine. Deine Schultern sind schwer.",
+"heard": "Noch eine. Deine Schultern sind schwer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.29
+},
+"b51f88ed": {
+"text": "Halt kurz an. Wo sind deine Schultern?",
+"heard": "Halt kurz an, wo sind deine Schultern?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.56
+},
+"55f25772": {
+"text": "Eine Decke, gefaltet auf einem Stuhl.",
+"heard": "Eine Decke gefaltet auf einem Stuhl.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.04
+},
+"96285384": {
+"text": "Autsch. Sagen wir das zuerst. Autsch.",
+"heard": "Autsch. Sagen wir das zuerst. Autsch.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.88
+},
+"30b8d0d3": {
+"text": "Sag dir das. Ich bin da. Ich bleibe.",
+"heard": "Sag dir das. Ich bin da. Ich bleibe.",
+"wrong": 0.0,
+"seed": 3,
+"sec": 5.19
+},
+"a1f647f8": {
+"text": "Genug, mit der ungewaschenen Wäsche.",
+"heard": "Genug mit der umgewaschenen Wäsche.",
+"wrong": 0.033,
+"seed": 1,
+"sec": 3.41
 }
 }

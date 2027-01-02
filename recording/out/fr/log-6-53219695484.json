@@ -418,5 +418,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.87
+},
+"42bbe1d2": {
+"text": "Maintenant, laisse revenir un peu d'air.",
+"heard": "Maintenant, laisse revenir un peu d'air.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.53
+},
+"e6a597f1": {
+"text": "Et relâche. Laisse-les tomber mollement.",
+"heard": "et relâche, laisse-les tomber mollement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.2
+},
+"c28419b9": {
+"text": "Inspire, et laisse ça être tout proche.",
+"heard": "Inspire et laisse ça être tout proche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.99
+},
+"0c496447": {
+"text": "Prends une inspiration bien complète.",
+"heard": "Prends une inspiration bien complète.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.59
+},
+"757ed45c": {
+"text": "Et très, très loin, quelqu'un répond.",
+"heard": "Et très, très loin, quelqu'un répond.",
+"wrong": 0.0,
+"seed": 3,
+"sec": 3.73
 }
 }

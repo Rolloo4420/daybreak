@@ -411,5 +411,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.99
+},
+"a80b8597": {
+"text": "Sieh, wo das Licht es berührt. Und wo nicht.",
+"heard": "Sieh, wo das Licht es berührt und wo nicht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.76
+},
+"50ecbe0d": {
+"text": "Du trinkst deinen Tee in kleinen Schlucken.",
+"heard": "Du trinkst deinen Tee in kleinen Schlucken.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.57
+},
+"d3ec93db": {
+"text": "Danke, Füße. Ihr dürft euch jetzt ausruhen.",
+"heard": "Danke Füße, ihr dürft euch jetzt ausruhen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.21
+},
+"7d9cd168": {
+"text": "Und seufzen. Lass die Schultern mitfallen.",
+"heard": "Und seufzen.  Lass die Schultern mitfallen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.04
+},
+"351aacd5": {
+"text": "Schweb weiter. Du musst nirgendwo landen.",
+"heard": "Schweb weiter. Du musst nirgendwo landen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.33
 }
 }

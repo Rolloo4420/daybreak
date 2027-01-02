@@ -61,5 +61,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.92
+},
+"e4026a6c": {
+"text": "Quand elle vient, pose-la doucement sur une feuille. Et regarde-la partir.",
+"heard": "Quand elle vient, pose-la doucement sur une feuille et regarde-la partir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.11
+},
+"a9f9583f": {
+"text": "Vérifie tes épaules dans une heure. Elles aiment bien remonter en douce.",
+"heard": "Vérifie tes épaules dans une heure.  Elles aiment bien remonter en douce.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.58
+},
+"02d13b31": {
+"text": "Ça ne veut pas dire que c'était bien. Ça veut dire que c'était humain.",
+"heard": "Ça ne veut pas dire que c'était bien.  Ça veut dire que c'était humain.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.47
+},
+"fcbb2129": {
+"text": "Plus lentement que tu ne crois. À peu près comme un cœur qui s'endort.",
+"heard": "plus lentement, que tu ne crois, à peu près comme un cœur qui s'endort.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.63
+},
+"1a29fc4d": {
+"text": "Bienvenue dans cette méditation guidée, pour écouter avec attention.",
+"heard": "Bienvenue dans cette méditation guidée, pour écouter avec attention.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.58
+},
+"29ab0515": {
+"text": "Bienvenue dans cette méditation guidée, pour parler avec assurance.",
+"heard": "Bienvenue dans cette méditation guidée pour parler avec assurance.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.54
+},
+"5a8b57a9": {
+"text": "Faisons-les redescendre. Inspire, et monte-les jusqu'aux oreilles.",
+"heard": "Faisons-les redescendre, inspire et monte-les jusqu'aux oreilles.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.44
 }
 }

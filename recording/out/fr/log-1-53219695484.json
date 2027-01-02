@@ -565,5 +565,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.16
+},
+"d6fef0d0": {
+"text": "Voilà. Tu l'as traversée.",
+"heard": "Voilà, tu l'as traversée.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.14
+},
+"f5654eab": {
+"text": "Tu attends. Tu respires.",
+"heard": "Tu attends, tu respires.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.46
 }
 }

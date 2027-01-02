@@ -313,5 +313,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.35
+},
+"2b880288": {
+"text": "Dis-toi ceci. Je suis encore là, et je n'ai pas fini.",
+"heard": "Dis-toi ceci, je suis encore là et je n'ai pas fini.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 5.53
+},
+"d8a0f7d0": {
+"text": "Si ça fait déjà mal, ralentis. Expire. On a le temps.",
+"heard": "Si ça fait déjà mal, ralentis, expire, on a le temps.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.24
 }
 }

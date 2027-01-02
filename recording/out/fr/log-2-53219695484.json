@@ -313,5 +313,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.41
+},
+"fce3ec4b": {
+"text": "Écris-le. Plie-le. Et hop, dans la boîte.",
+"heard": "Écris-le, plie-le, et hop, dans la boîte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.95
+},
+"9d966cd3": {
+"text": "Tu te glisses dedans. Il est déjà chaud.",
+"heard": "Tu te glisses dedans, il est déjà chaud.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.26
+},
+"745c446d": {
+"text": "Prends une dernière inspiration facile.",
+"heard": "Prends une dernière inspiration facile.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.75
+},
+"a31e679e": {
+"text": "Et laisse-les redescendre en flottant.",
+"heard": "et laisse-les redescendre en flottant.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.59
 }
 }

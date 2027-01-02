@@ -341,5 +341,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.59
+},
+"55f25772": {
+"text": "Une couverture, pliée sur une chaise.",
+"heard": "Une couverture pliée sur une chaise.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 3.76
+},
+"ef3e3744": {
+"text": "Ouvre-la. Que dit la première ligne ?",
+"heard": "Ouvre-la, que dit la première ligne ?",
+"wrong": 0.0,
+"seed": 2,
+"sec": 3.78
+},
+"8d693521": {
+"text": "Inspire cette idée. Un arbre entier.",
+"heard": "Inspire cette idée, un arbre entier.",
+"wrong": 0.0,
+"seed": 3,
+"sec": 4.05
+},
+"7acdcf5b": {
+"text": "Qu'est-ce que tu remarques, d'ici ?",
+"heard": "Qu'est-ce que tu remarques d'ici ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.55
+},
+"29c6fb83": {
+"text": "Continue sans moi un petit moment.",
+"heard": "Continue sans moi un petit moment.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.54
+},
+"c1ac008f": {
+"text": "Laisse la lampe allumée pour elle.",
+"heard": "Laisse la lampe allumée pour elle.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.65
 }
 }

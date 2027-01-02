@@ -376,5 +376,33 @@
 "wrong": 0.0,
 "seed": 2,
 "sec": 3.73
+},
+"f7cb5eb8": {
+"text": "Une dernière fois. Tes trois mots.",
+"heard": "Une dernière fois, tes trois mots.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 3.43
+},
+"50645d7b": {
+"text": "Une paire de chaussettes rouges.",
+"heard": "Une paire de chaussettes rouges.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.41
+},
+"3f239f99": {
+"text": "Tu respires avec elle. Inspire.",
+"heard": "Tu respires avec elle.  Inspire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.42
+},
+"45e75e79": {
+"text": "Installe-toi bien, et inspire.",
+"heard": "Installe-toi bien et inspire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.62
 }
 }

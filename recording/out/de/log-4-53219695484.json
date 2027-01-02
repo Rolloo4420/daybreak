@@ -68,5 +68,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.09
+},
+"72356e01": {
+"text": "Die Beine. Drück die Fersen nach unten, und spann die Oberschenkel an. Halten.",
+"heard": "die Beine, drück die Fersen nach unten und spann die Oberschenkel an, halten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.13
+},
+"28b33ae7": {
+"text": "Geben wir ihm also einen anderen Namen. Sag es in Gedanken. Ich bin gespannt.",
+"heard": "Geben wir ihm also einen anderen Namen, sag es in Gedanken.  Ich bin gespannt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.92
+},
+"9a67dc2f": {
+"text": "Gut. Das ist ein Versprechen, und es ist ein kleines. Die kleinen hältst du.",
+"heard": "Gut, das ist ein Versprechen und es ist ein kleines.  Die kleinen hältst du.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.32
+},
+"6c9a18d2": {
+"text": "Was auch immer gerade kam, drück deine Hand ein wenig. Das habe ich gehört.",
+"heard": "Was auch immer gerade kam, drück deine Hand ein wenig.  Das habe ich gehört.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.0
+},
+"10136b77": {
+"text": "Bleib noch ein bisschen darin. Und dann, in deinem Tempo, öffne die Augen.",
+"heard": "Bleib noch ein bisschen darin und dann in deinem Tempo öffne die Augen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.27
 }
 }

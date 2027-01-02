@@ -607,5 +607,19 @@
 "wrong": 0.062,
 "seed": 1,
 "sec": 3.38
+},
+"b7155b97": {
+"text": "Commençons. Inspire.",
+"heard": "Commençons.  Inspire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.48
+},
+"bdbcf787": {
+"text": "Inspire, lentement.",
+"heard": "Inspire, lentement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.25
 }
 }

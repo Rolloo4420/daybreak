@@ -215,5 +215,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.46
+},
+"c2271d45": {
+"text": "Willkommen zu dieser geführten Meditation für schwere Morgen.",
+"heard": "Willkommen zu dieser geführten Meditation für schwere Morgen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.7
+},
+"2b880288": {
+"text": "Sag dir das. Ich bin noch da, und ich bin noch nicht fertig.",
+"heard": "Sag dir das, ich bin noch da und ich bin noch nicht fertig.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.51
+},
+"aab30a7d": {
+"text": "Und heb den Kopf wieder. Ganz leicht, als würde er schweben.",
+"heard": "und heb den Kopf wieder, ganz leicht, als würde er schweben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.81
 }
 }

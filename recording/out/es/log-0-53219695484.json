@@ -1,0 +1,23 @@
+{
+"2fdbbc30": {
+"text": "Súbete un poco la manta. Escucha. Está lloviendo, y tú no te mojas.",
+"heard": "Súbete un poco la manta, escucha, está lloviendo y tú no te mojas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.03
+},
+"6eaf2d66": {
+"text": "¿Qué necesitas esta noche? ¿Comida, o silencio, o compañía, o cama?",
+"heard": "¿Qué necesitas esta noche? ¿Comida o silencio o compañía o cama?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.1
+},
+"3319e967": {
+"text": "Y lisa. Deja las mejillas colgando. Deja que la lengua se acueste.",
+"heard": "Y Lisa, deja las mejillas colgando, deja que la lengua se acueste.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.49
+}
+}

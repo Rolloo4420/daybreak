@@ -103,5 +103,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.27
+},
+"4dd714f2": {
+"text": "Lass die Hände übers Gesicht nach unten gleiten, und in den Schoß fallen.",
+"heard": "Lass die Hände übers Gesicht nach unten gleiten und in den Schoß fallen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.51
+},
+"e9104a3c": {
+"text": "Ein Meter tief. Der Lärm ist schon leiser. Lass deine Stirn glatt werden.",
+"heard": "Ein Meter tief, der Lärm ist schon leiser.  Lass deine Stirn glatt werden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.1
+},
+"4e38f4db": {
+"text": "Hier unten ist es langsam, und blau. Du musst mit nichts Schritt halten.",
+"heard": "Hier unten ist es langsam und blau.  Du musst mit nichts Schritt halten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.04
+},
+"b7a78468": {
+"text": "Noch einmal nach oben strecken. Und diesmal spreizt du die Finger weit.",
+"heard": "Noch einmal nach oben strecken und diesmal spreizt du die Finger weit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.92
+},
+"42c309ac": {
+"text": "Öffne die Augen, wenn du so weit bist. Du darfst heute glücklich sein.",
+"heard": "Öffne die Augen, wenn du soweit bist.  Du darfst heute glücklich sein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.11
+},
+"835330f8": {
+"text": "Lass deinen Körper zuerst schwer sein. Und dann, lass ihn leicht sein.",
+"heard": "Lass deinen Körper zuerst schwer sein und dann lass ihn leicht sein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.87
+},
+"50d50579": {
+"text": "Willkommen zu dieser geführten Meditation über sorgenvolle Gedanken.",
+"heard": "Willkommen zu dieser geführten Meditation über sorgenvolle Gedanken.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.83
 }
 }

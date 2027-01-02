@@ -5,5 +5,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.28
+},
+"4f7906e7": {
+"text": "Elle tourne une roue. Et lentement, dans un grondement grave et doux, le toit s'écarte.",
+"heard": "Elle tourne une roue, et lentement, dans un grondement grave et doux, le toit s'écarte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.71
+},
+"5de27d43": {
+"text": "Elle te dit peut-être, cette chose dont tu as si honte ? Je n'y pense presque jamais.",
+"heard": "Elle te dit peut-être, cette chose dont tu as si honte, je n'y pense presque jamais.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.05
+},
+"4de6314d": {
+"text": "Une ligne bleu sombre. Puis elle s'élargit. Puis les étoiles entrent, par poignées.",
+"heard": "Une ligne bleue sombre.  Puis, elle s'élargit.  Puis, les étoiles entrent par poignées.",
+"wrong": 0.015,
+"seed": 1,
+"sec": 11.07
+},
+"4205f35d": {
+"text": "Et après ça, encore une petite chose. Les rideaux. La bouilloire. Un haut propre.",
+"heard": "Et après ça, encore une petite chose.  Les rideaux, la bouilloire, un haut propre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.18
 }
 }

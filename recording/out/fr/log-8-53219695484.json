@@ -278,5 +278,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.35
+},
+"ad370000": {
+"text": "Et quand tu arrives au pouce, arrête-toi là.",
+"heard": "Et quand tu arrives au pouce, arrête-toi là.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.27
+},
+"6fd5594c": {
+"text": "Je suffis, avec cette chose que j'ai ratée.",
+"heard": "Je suffis avec cette chose que j'ai ratée.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.97
+},
+"26cc9c3d": {
+"text": "Et vous redescendez. Lentement. Lentement.",
+"heard": "et vous redescendez, lentement, lentement.",
+"wrong": 0.0,
+"seed": 3,
+"sec": 5.59
+},
+"abc40cc1": {
+"text": "Continue à surveiller ce chiffre. Inspire.",
+"heard": "Continue à surveiller ce chiffre.  Inspire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.62
 }
 }

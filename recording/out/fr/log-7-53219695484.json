@@ -467,5 +467,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.41
+},
+"75b09b3f": {
+"text": "Inspire, et sens le lit qui te porte.",
+"heard": "Inspire et sens le lit qui te porte.",
+"wrong": 0.0,
+"seed": 3,
+"sec": 3.83
+},
+"49e4e1e0": {
+"text": "Ramène cette sensation ici avec toi.",
+"heard": "Ramène cette sensation ici avec toi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.0
+},
+"e5a03fcc": {
+"text": "C'est du repos, même si c'est court.",
+"heard": "C'est du repos, même si c'est court.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 3.62
+},
+"d47837f1": {
+"text": "Une seule de ces choses. Laquelle ?",
+"heard": "Une seule de ces choses, laquelle ?",
+"wrong": 0.0,
+"seed": 3,
+"sec": 4.0
 }
 }

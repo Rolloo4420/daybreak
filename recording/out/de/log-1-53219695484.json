@@ -425,5 +425,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.88
+},
+"5fbdf9db": {
+"text": "Öffne die Augen. Fünf Minuten. Los geht's.",
+"heard": "Öffne die Augen.  Fünf Minuten.  Los geht's.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.67
+},
+"06537fcd": {
+"text": "Beweg jetzt deine Finger. Und deine Füße.",
+"heard": "Beweg jetzt deine Finger und deine Füße.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.71
+},
+"bb9f6cdc": {
+"text": "Hol ihn heraus. Schau ihn noch einmal an.",
+"heard": "Holl ihn heraus. Schau ihn noch einmal an.",
+"wrong": 0.031,
+"seed": 1,
+"sec": 4.94
+},
+"12e881f7": {
+"text": "Noch eine. Deine Augenlider sind schwer.",
+"heard": "Noch eine. Deine Augenlider sind schwer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.63
+},
+"b94fef60": {
+"text": "Atme aus, und lass die Schultern sinken.",
+"heard": "Atme aus und lass die Schultern sinken.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.52
+},
+"c1d2b4aa": {
+"text": "Und deine Hände. Fünf Prozent lockerer.",
+"heard": "Und deine Hände 5% lockerer.",
+"wrong": 0.219,
+"seed": 1,
+"sec": 4.46
+},
+"26cc9c3d": {
+"text": "Und wieder hinunter. Langsam. Langsam.",
+"heard": "Und wieder hinunter.  Langsam.  Langsam.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.6
+},
+"e1b2d4e8": {
+"text": "Lass die Sterne für dich wach bleiben.",
+"heard": "Lass die Sterne für dich wach bleiben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.08
 }
 }

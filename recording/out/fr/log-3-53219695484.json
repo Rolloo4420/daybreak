@@ -411,5 +411,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.55
+},
+"dbc2b9fa": {
+"text": "Dis-toi ceci. C'est parti. Et maintenant ?",
+"heard": "Dis-toi ceci, c'est parti, et maintenant ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.22
+},
+"713b51b5": {
+"text": "Le ronronnement continue. Grave, et lent.",
+"heard": "Le ronronnement continue, grave et lent.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 4.75
+},
+"24059063": {
+"text": "Bienvenue dans cette pause d'une minute.",
+"heard": "Bienvenue dans cette pause d'une minute.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.77
+},
+"b65b8c0b": {
+"text": "Je suffis, avec le message sans réponse.",
+"heard": "Je suffis avec le message sans réponse.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.24
+},
+"7e355a01": {
+"text": "De la neige, sur une boîte aux lettres.",
+"heard": "de la neige sur une boîte aux lettres.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.71
+},
+"b98182fa": {
+"text": "Une balançoire vide, qui bouge un peu.",
+"heard": "Une balançoire vide qui bouge un peu.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.02
+},
+"650b80f6": {
+"text": "Et la maison, immobile autour de toi.",
+"heard": "Et la maison, immobile autour de toi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.03
 }
 }

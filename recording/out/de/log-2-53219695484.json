@@ -635,5 +635,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.43
+},
+"f6f0e81d": {
+"text": "Seine Flosse hebt sich.",
+"heard": "Deine Flosse hebt sich.",
+"wrong": 0.053,
+"seed": 3,
+"sec": 2.3
+},
+"da054d5f": {
+"text": "Beide Hände sind warm.",
+"heard": "Beide Hände sind warm.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.33
+},
+"519dd29e": {
+"text": "Lass deine Stirn los.",
+"heard": "Lass deine Stirn los.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.58
 }
 }

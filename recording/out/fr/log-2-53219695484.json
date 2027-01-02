@@ -61,5 +61,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.18
+},
+"772966a0": {
+"text": "Ton souffle a commencé à suivre le moteur. Inspire, avec le ronronnement.",
+"heard": "Ton souffle a commencé à suivre le moteur.  Inspire avec le ronronnement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.07
+},
+"f9178c6f": {
+"text": "Secoue un peu les mains. Fais rouler tes épaules. Laisse bouger tout ça.",
+"heard": "Secoue un peu les mains, fais rouler tes épaules, laisse bouger tout ça.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.28
+},
+"699f76cd": {
+"text": "La ligne devient orange. Et là, tout petit, le premier bord du soleil.",
+"heard": "La ligne devient orange.  Et là, tout petit, le premier bord du soleil.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.07
+},
+"4863b8df": {
+"text": "Cligne des yeux plusieurs fois. Ferme-les le temps d'une respiration.",
+"heard": "Clingue des yeux plusieurs fois.  Ferme-les le temps d'une respiration.",
+"wrong": 0.036,
+"seed": 1,
+"sec": 6.44
+},
+"737cde40": {
+"text": "Imagine qu'à chaque expiration, ton corps devient un peu plus léger.",
+"heard": "Imagine qu'à chaque expiration, ton corps devient un peu plus léger.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.42
+},
+"835330f8": {
+"text": "Laisse d'abord ton corps être lourd. Et puis, laisse-le être léger.",
+"heard": "Laisse d'abord ton corps être lourd, et puis laisse-le être léger.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.24
+},
+"89c351ca": {
+"text": "Dis-toi ceci. J'ai quelque chose à dire, et je prendrai mon temps.",
+"heard": "Dis-toi ceci, j'ai quelque chose à dire et je prendrai mon temps.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.03
 }
 }

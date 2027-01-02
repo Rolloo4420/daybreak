@@ -495,5 +495,75 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.28
+},
+"c47b65f2": {
+"text": "Lass deinen Atem machen, was er will.",
+"heard": "Lass deinen Atem machen, was er will.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.11
+},
+"5322d42d": {
+"text": "Der Bauch. Zieh ihn ein, und halten.",
+"heard": "Der Bauch. Zieh ihn ein und halten.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.98
+},
+"09aa9207": {
+"text": "Ein Stein, noch warm von der Sonne.",
+"heard": "Ein Stein, noch warm von der Sonne.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.89
+},
+"b4bdefc7": {
+"text": "Spür den Boden unter dir. Atme ein.",
+"heard": "Spür den Boden unter dir.  Atme ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.78
+},
+"a61fe95e": {
+"text": "Ich darf es jetzt gut sein lassen.",
+"heard": "Ich darf es jetzt gut sein lassen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.88
+},
+"92484525": {
+"text": "Noch zweimal so, in deinem Tempo.",
+"heard": "Noch zweimal so in deinem Tempo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.01
+},
+"197c89a6": {
+"text": "Welcher Teil ist der wichtigste?",
+"heard": "Welcher Teil ist der wichtigste?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.79
+},
+"f2bc147e": {
+"text": "Ein Zentimeter. Öffne die Augen.",
+"heard": "Ein Zentimeter, öffne die Augen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.92
+},
+"103d5150": {
+"text": "Leg eine Hand auf deine Brust.",
+"heard": "Leg eine Hand auf deine Brust.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.82
+},
+"dada7a23": {
+"text": "Drei gute Dinge. Alle von dir.",
+"heard": "Drei gute Dinge, alle von Dir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.18
 }
 }

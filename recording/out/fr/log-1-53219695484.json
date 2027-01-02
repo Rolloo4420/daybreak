@@ -530,5 +530,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.81
+},
+"0a81bd8f": {
+"text": "Inspire, et relève le menton.",
+"heard": "Inspire et relève le menton.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.61
+},
+"31973272": {
+"text": "Expire, et laisse-le rester.",
+"heard": "Expire et laisse-le rester.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.93
+},
+"1c5eba05": {
+"text": "Tu peux dormir, maintenant.",
+"heard": "Tu peux dormir maintenant.",
+"wrong": 0.0,
+"seed": 3,
+"sec": 2.08
 }
 }

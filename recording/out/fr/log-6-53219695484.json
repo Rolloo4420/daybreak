@@ -40,5 +40,33 @@
 "wrong": 0.016,
 "seed": 1,
 "sec": 8.55
+},
+"5b44f605": {
+"text": "Mets les mains derrière le dos, ou sur les hanches, et ouvre la poitrine. Inspire.",
+"heard": "Mets les mains derrière le dos ou sur les hanches et ouvre la poitrine.  Inspire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.32
+},
+"b96af710": {
+"text": "Les bras maintenant. Plie les coudes, et contracte tout, jusqu'à l'épaule. Tiens.",
+"heard": "Les bras maintenant.  Plie les coudes et contracte tout jusqu'à l'épaule.  Tiens.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.76
+},
+"ca37192b": {
+"text": "Maintenant, elle te tend une lettre. Elle est courte. C'est ta propre écriture.",
+"heard": "Maintenant, elle te tend une lettre.  Elle est courte.  C'est ta propre écriture.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.7
+},
+"53f5cec4": {
+"text": "Tu n'as pas à laisser partir cette personne. On va juste lui faire une place.",
+"heard": "Tu n'as pas à laisser partir cette personne.  On va juste lui faire une place.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.43
 }
 }

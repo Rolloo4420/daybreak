@@ -320,5 +320,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.08
+},
+"c6373d63": {
+"text": "Bras lourds. Mains chaudes. Front frais.",
+"heard": "Bras lourds, mains chaudes, front frais.",
+"wrong": 0.0,
+"seed": 4,
+"sec": 5.09
+},
+"958a0957": {
+"text": "Un chat, endormi sur une voiture tiède.",
+"heard": "Un chat endormi sur une voiture tiède.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.21
+},
+"e1b2d4e8": {
+"text": "Laisse les étoiles veiller à ta place.",
+"heard": "Laisse les étoiles veiller à ta place.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 2.97
+},
+"6c4f0bab": {
+"text": "Un train lent, aux fenêtres allumées.",
+"heard": "Un train lent aux fenêtres allumées.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.33
 }
 }

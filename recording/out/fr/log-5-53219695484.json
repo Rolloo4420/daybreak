@@ -439,5 +439,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.53
+},
+"3d7faa14": {
+"text": "Et expire, en descendant.",
+"heard": "et expire en descendant.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.0
+},
+"2b80b6bb": {
+"text": "Et expire, vers l'avant.",
+"heard": "Expire vers l'avant.",
+"wrong": 0.111,
+"seed": 3,
+"sec": 2.23
+},
+"519dd29e": {
+"text": "Laisse aller ton front.",
+"heard": "Laisse aller ton front.",
+"wrong": 0.0,
+"seed": 3,
+"sec": 1.97
+},
+"fb0d4bee": {
+"text": "Et souffle, longuement.",
+"heard": "et souffle longuement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.56
 }
 }

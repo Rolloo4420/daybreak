@@ -544,5 +544,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.82
+},
+"b9be3732": {
+"text": "Et par où vas-tu commencer ?",
+"heard": "Et par où vas-tu commencer ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.14
+},
+"77856cf1": {
+"text": "Une clé, sur un ruban bleu.",
+"heard": "Une clé sur un ruban bleu.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.36
+},
+"3ba7ef63": {
+"text": "Qu'est-ce que tu entends ?",
+"heard": "Qu'est-ce que tu entends ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.44
 }
 }

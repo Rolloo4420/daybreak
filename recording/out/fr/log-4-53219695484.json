@@ -635,5 +635,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.6
+},
+"1fe0e150": {
+"text": "Et ton visage.",
+"heard": "et ton visage.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.47
+},
+"f05335b2": {
+"text": "Et ouvre-les.",
+"heard": "et ouvre-les.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.66
+},
+"35c14a59": {
+"text": "Plus grand.",
+"heard": "plus grand.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.21
+},
+"e7b1734c": {
+"text": "Un flocon.",
+"heard": "Un flocon.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.28
+},
+"8d46ac69": {
+"text": "Inspire.",
+"heard": "Inspire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.12
+},
+"590b994a": {
+"text": "Lourd.",
+"heard": "Lourd.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 0.95
 }
 }

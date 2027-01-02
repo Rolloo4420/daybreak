@@ -68,5 +68,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.43
+},
+"42c309ac": {
+"text": "Ouvre les yeux quand tu le sens. Tu as le droit d'être bien aujourd'hui.",
+"heard": "Ouvre les yeux quand tu le sens.  Tu as le droit d'être bien aujourd'hui.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.6
+},
+"a26ac875": {
+"text": "Referme tes doigts, doucement, comme si tu avais attrapé quelque chose.",
+"heard": "Réferme tes doigts doucement, comme si tu avais attrapé quelque chose.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.45
+},
+"b10674df": {
+"text": "Demain, dis bonjour à une personne, même si c'est juste à un comptoir.",
+"heard": "Demain, dises bonjour à une personne, même si c'est juste à un comptoir.",
+"wrong": 0.037,
+"seed": 1,
+"sec": 7.43
+},
+"ca20a63c": {
+"text": "Une autre maintenant. Une fois où quelqu'un t'a confié quelque chose.",
+"heard": "une autre maintenant, une fois où quelqu'un t'a confié quelque chose.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.33
+},
+"bfa537e5": {
+"text": "Fais un pas dans cette direction. Sens la route qui porte ton poids.",
+"heard": "Fais un pas dans cette direction, sens la route qui porte ton poids.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.96
 }
 }

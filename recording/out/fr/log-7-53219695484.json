@@ -187,5 +187,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.94
+},
+"6910e977": {
+"text": "Poses-y quelque chose qui lui appartenait. Quelque chose de petit.",
+"heard": "Posez-y quelque chose qui lui appartenait, quelque chose de petit.",
+"wrong": 0.019,
+"seed": 1,
+"sec": 6.95
+},
+"c799acf8": {
+"text": "Fais ta petite gentillesse tôt, avant que la journée se remplisse.",
+"heard": "Fais ta petite gentillesse tôt, avant que la journée se remplisse.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.59
+},
+"4f443dd3": {
+"text": "Et les pieds. Recourbe les orteils, comme pour attraper du sable.",
+"heard": "et les pieds recourbent les orteils comme pour attraper du sable.",
+"wrong": 0.038,
+"seed": 1,
+"sec": 6.0
+},
+"265171f2": {
+"text": "On ne va pas grimper la montagne. On va avancer d'un centimètre.",
+"heard": "On ne va pas grimper la montagne, on va avancer d'un centimètre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.03
+},
+"2b8b72b5": {
+"text": "Laisse tes mains devenir lourdes. Laisse le fauteuil te porter.",
+"heard": "Laisse tes mains devenir lourdes.  Laisse le fauteuil te porter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.06
+},
+"a3105e7e": {
+"text": "Les gens qui t'aiment veulent que tu aies un jardin, toi aussi.",
+"heard": "Les gens qui t'aiment veulent que tu aies un jardin, toi aussi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.84
 }
 }

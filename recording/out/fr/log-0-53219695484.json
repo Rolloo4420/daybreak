@@ -257,5 +257,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.18
+},
+"913522d7": {
+"text": "Nage autour. À quoi ça ressemble, quand ça se passe bien ?",
+"heard": "Nage autour, à quoi ça ressemble, quand ça se passe bien.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.15
+},
+"67e7d27d": {
+"text": "Maintenant, le cercle du milieu. La pièce. Repose-toi là.",
+"heard": "Maintenant, le cercle du milieu, la pièce, repose-toi là.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.75
+},
+"408df594": {
+"text": "D'abord, tes mains. Comme si elles reposaient sur l'eau.",
+"heard": "D'abord tes mains, comme si elles reposaient sur l'eau.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.73
 }
 }

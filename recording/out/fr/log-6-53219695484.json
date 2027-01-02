@@ -467,5 +467,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.7
+},
+"d31d7142": {
+"text": "Un piano, avec une touche enfoncée.",
+"heard": "Un piano avec une touche enfoncée.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 3.55
+},
+"5efcc20d": {
+"text": "Inspire par le nez. Encore un peu.",
+"heard": "Inspire par le nez, encore un peu.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.92
 }
 }

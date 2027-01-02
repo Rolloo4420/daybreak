@@ -390,5 +390,12 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.35
+},
+"090e61a7": {
+"text": "Et fredonne. Un peu plus grave cette fois.",
+"heard": "et Fredon, un peu plus grave cette fois.",
+"wrong": 0.061,
+"seed": 1,
+"sec": 4.09
 }
 }

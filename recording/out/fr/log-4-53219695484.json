@@ -75,5 +75,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.44
+},
+"b0e81d23": {
+"text": "Laisse le téléphone où il est. Ouvre les yeux, et reste avec ta seule chose.",
+"heard": "Laisse le téléphone où il est, ouvre les yeux et reste avec ta seule chose.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.77
+},
+"3a86b06e": {
+"text": "Vois-toi faire exactement ça. Ta main bouge. La page s'ouvre. Tu commences.",
+"heard": "Vois-toi faire exactement ça.  Ta main bouge.  La page s'ouvre.  Tu commences.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.84
 }
 }

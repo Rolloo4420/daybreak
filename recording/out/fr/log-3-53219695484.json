@@ -341,5 +341,33 @@
 "wrong": 0.051,
 "seed": 1,
 "sec": 5.49
+},
+"e0fe910b": {
+"text": "En voilà une autre. Pose-la aussi sur une feuille.",
+"heard": "En voilà une autre.  Pose-la aussi sur une feuille.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.91
+},
+"f1d65ea9": {
+"text": "Garde l'expiration plus longue que l'inspiration.",
+"heard": "Garde l'expiration plus longue que l'inspiration.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.51
+},
+"87e8b7b0": {
+"text": "Et expire, en lui laissant un peu plus de place.",
+"heard": "et expire en lui laissant un peu plus de place.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.51
+},
+"504da051": {
+"text": "Bien. Maintenant tu choisis, au lieu de réagir.",
+"heard": "Bien, maintenant tu choisis au lieu de réagir.",
+"wrong": 0.0,
+"seed": 4,
+"sec": 5.23
 }
 }

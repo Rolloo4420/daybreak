@@ -222,5 +222,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.51
+},
+"76136b29": {
+"text": "Viens te mettre à l'abri de la pluie. Les lampes sont allumées.",
+"heard": "Viens te mettre à l'abri de la pluie.  Les lampes sont allumées.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.81
+},
+"d74df11b": {
+"text": "La pluie s'adoucit un peu. Elle n'est pas pressée de s'arrêter.",
+"heard": "La pluie s'adoucit un peu.  Elle n'est pas pressée de s'arrêter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.42
+},
+"496b8839": {
+"text": "C'est vert, et chaud, et un peu amer. Ça descend jusqu'en bas.",
+"heard": "C'est vert et chaud et un peu amer.  Ça descend jusqu'en bas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.43
 }
 }

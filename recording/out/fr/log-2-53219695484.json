@@ -1,0 +1,23 @@
+{
+"b166560d": {
+"text": "Dehors, toute la montagne se fait border. Les rochers. Les ponts. Les petits arbres nus.",
+"heard": "Dehors, toute la montagne se fait border, les rochers, les ponts, les petits arbres nus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.42
+},
+"b598de9f": {
+"text": "Tu viens de finir quelque chose. Tu as le droit d'arriver avant de commencer la suite.",
+"heard": "Tu viens de finir quelque chose.  Tu as le droit d'arriver avant de commencer la suite.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.95
+},
+"c7358d80": {
+"text": "Certains matins sont lourds. Tu n'as pas à faire semblant que celui-ci ne l'est pas.",
+"heard": "Certains matins sont lourds, tu n'as pas à faire semblant que celui-ci ne l'est pas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.79
+}
+}

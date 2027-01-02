@@ -138,5 +138,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.33
+},
+"9c6a063b": {
+"text": "Quand tu prendras ton téléphone, que ce soit parce que tu l'as choisi.",
+"heard": "Quand tu prendras ton téléphone, que ce soit parce que tu l'as choisi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.83
+},
+"ea3e84d6": {
+"text": "Bienvenue dans cette méditation guidée, pour poser des limites saines.",
+"heard": "Bienvenue dans cette méditation guidée pour poser des limites saines.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.96
+},
+"92bc71fb": {
+"text": "Tu n'as rien à faire pour que ça arrive. Le matin sait comment venir.",
+"heard": "Tu n'as rien à faire pour que ça arrive.  Le matin sait comment venir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.69
 }
 }

@@ -460,5 +460,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.32
+},
+"be5a9cb7": {
+"text": "Expire, un peu de peur.",
+"heard": "Expire, un peu de peur.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.53
+},
+"247d47d3": {
+"text": "Inspire, et rassemble.",
+"heard": "Inspire et rassemble.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.3
 }
 }

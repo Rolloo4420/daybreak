@@ -404,5 +404,12 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.35
+},
+"5fbdf9db": {
+"text": "Ouvre les yeux. Cinq minutes. C'est parti.",
+"heard": "Ouvre les yeux.  Cinq minutes.  C'est parti.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.55
 }
 }

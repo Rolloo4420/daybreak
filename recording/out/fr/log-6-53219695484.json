@@ -236,5 +236,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.51
+},
+"b29c8699": {
+"text": "Replie-la, et mets-la dans une poche, tout près de ton cœur.",
+"heard": "Uplie-la et mets-la dans une poche, tout près de ton cœur.",
+"wrong": 0.043,
+"seed": 1,
+"sec": 5.72
+},
+"ba48bbd7": {
+"text": "Demain a sa propre lumière. Il n'a pas besoin de la tienne.",
+"heard": "Demain a sa propre lumière.  Il n'a pas besoin de la tienne.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.47
+},
+"739ebf39": {
+"text": "Laisse-toi chouchouter, le temps de quelques respirations.",
+"heard": "Laisse-toi chouchouter le temps de quelques respirations.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.55
 }
 }

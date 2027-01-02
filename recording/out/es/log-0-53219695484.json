@@ -705,5 +705,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.62
+},
+"2b80b6bb": {
+"text": "Y suelta, hacia delante.",
+"heard": "¡Y suelta! ¡Hacia adelante!",
+"wrong": 0.053,
+"seed": 1,
+"sec": 2.13
+},
+"92484525": {
+"text": "Dos más así, a tu ritmo.",
+"heard": "Dos más así, a tu ritmo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.29
+},
+"efe87fc1": {
+"text": "Otro. Los hombros pesan.",
+"heard": "Otro, los hombros pesan.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.32
+},
+"1b7d7e01": {
+"text": "Y suspira, por la boca.",
+"heard": "Y suspira por la boca.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.13
+},
+"7e0568d5": {
+"text": "Inspira, lento y hondo.",
+"heard": "Inspira lento y hondo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.06
+},
+"e158ca9e": {
+"text": "Y suelta, sin esfuerzo.",
+"heard": "¡Y suelta sin esfuerzo!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.25
+},
+"62348e47": {
+"text": "La luna, en un charco.",
+"heard": "La luna en un charco.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.14
 }
 }

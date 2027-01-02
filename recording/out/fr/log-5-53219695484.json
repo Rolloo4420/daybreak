@@ -19,5 +19,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.21
+},
+"3f1b2d25": {
+"text": "Imagine la neige qui tombe dehors. De gros flocons lents. Tout devient plus calme.",
+"heard": "Imagine la neige qui tombe dehors, de gros flocons lents, tout devient plus calme.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.6
+},
+"b0e3504e": {
+"text": "Allonge-toi, le plus confortablement possible. Retourne l'oreiller du côté frais.",
+"heard": "Allonge-toi le plus confortablement possible.  Retourne l'oreiller du côté frais.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.22
+},
+"b9d61d63": {
+"text": "Nous atteindrons la planète bleue au printemps. D'ici là, tu n'as rien à faire.",
+"heard": "Nous atteindrons la planète bleue au printemps.  D'ici là, tu n'as rien à faire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.12
+},
+"39b1ba70": {
+"text": "Assieds-toi à l'avant de ta chaise, ou au bord du lit, les deux pieds au sol.",
+"heard": "Assieds-toi à l'avant de ta chaise, ou au bord du lit, les deux pieds au sol.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.72
+},
+"b3b4e082": {
+"text": "Bienvenue dans cette méditation guidée, pour te voir avec plus de tendresse.",
+"heard": "Bienvenue dans cette méditation guidée pour te voir avec plus de tendresse.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.25
+},
+"8813249f": {
+"text": "Mon front est frais. Comme un peu d'air de la nuit par une fenêtre ouverte.",
+"heard": "Mon front est frais, comme un peu d'air de la nuit par une fenêtre ouverte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.92
 }
 }

@@ -572,5 +572,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.4
+},
+"9508ced4": {
+"text": "Eh bien. Quelle journée.",
+"heard": "Eh bien, quelle journée ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.97
+},
+"7f8c3b89": {
+"text": "Encore une fois. Serre.",
+"heard": "Encore une fois,  Serre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.33
+},
+"197b4082": {
+"text": "La pluie sur la vitre.",
+"heard": "La pluie sur la vitre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.0
 }
 }

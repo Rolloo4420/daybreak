@@ -418,5 +418,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.97
+},
+"111fe1d8": {
+"text": "Et expire ce qu'il en reste.",
+"heard": "et expire ce qu'il en reste.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.27
+},
+"f30456f7": {
+"text": "De la neige, sur le sentier.",
+"heard": "de la neige sur le sentier.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.9
+},
+"1603d21f": {
+"text": "Personne ne va nulle part.",
+"heard": "Personne ne va nulle part.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.11
+},
+"816051be": {
+"text": "Mes deux bras sont lourds.",
+"heard": "Mes deux bras sont lourds.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.69
+},
+"a61fe95e": {
+"text": "Je me libère de ce poids.",
+"heard": "Je me libère de ce poids.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.09
+},
+"b3a01450": {
+"text": "Inspire. Sens tes pieds.",
+"heard": "Inspire, sens tes pieds.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.32
 }
 }

@@ -166,5 +166,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.96
+},
+"60be3c3c": {
+"text": "Continue à tapoter, et laisse cet endroit devenir un peu plus net.",
+"heard": "Continue à tapoter et laisse cet endroit devenir un peu plus net.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.79
+},
+"c0e2c0c3": {
+"text": "Tu le tiens par le bord, parce qu'il est chaud. Tu sens la menthe.",
+"heard": "Tu le tiens par le bord, parce qu'il est chaud, tu sens la menthe.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.95
+},
+"424c2f3e": {
+"text": "Encore. Inspire, comme si une bonne odeur arrivait de la cuisine.",
+"heard": "Encore, inspire, comme si une bonne odeur arrivait de la cuisine.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 6.87
+},
+"fb927ea5": {
+"text": "Bienvenue dans cette méditation guidée, pour terminer la journée.",
+"heard": "Bienvenue dans cette méditation guidée pour terminer la journée.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.63
 }
 }

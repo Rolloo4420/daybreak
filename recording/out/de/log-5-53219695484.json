@@ -47,5 +47,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.2
+},
+"9f4c1ce3": {
+"text": "Bleib noch eine Minute hier. In diesem Sessel kommt der Tag nicht an dich heran.",
+"heard": "Bleib noch eine Minute hier.  In diesem Sessel kommt der Tag nicht an dich heran.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.12
+},
+"2b5a320e": {
+"text": "Willkommen zu dieser geführten Meditation für einen langsamen Start in den Tag.",
+"heard": "Willkommen zu dieser geführten Meditation für einen langsamen Start in den Tag.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.76
 }
 }

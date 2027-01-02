@@ -453,5 +453,19 @@
 "wrong": 0.0,
 "seed": 3,
 "sec": 3.73
+},
+"39199473": {
+"text": "La dernière. Inspire, jusqu'en haut.",
+"heard": "La dernière, inspire jusqu'en haut.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.62
+},
+"cc8d7dcc": {
+"text": "Une marche. Tes jambes sont lourdes.",
+"heard": "Une marche, tes jambes sont lourdes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.7
 }
 }

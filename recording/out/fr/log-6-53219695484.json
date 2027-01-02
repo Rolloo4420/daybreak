@@ -257,5 +257,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.55
+},
+"fa4d1233": {
+"text": "Tu ne dirais pas, abandonne. Alors ne te le dis pas à toi.",
+"heard": "Tu ne dirais pas « Abandonne », alors ne te le dis pas à toi.",
+"wrong": 0.0,
+"seed": 4,
+"sec": 5.87
+},
+"f097f318": {
+"text": "Dis-toi ceci. Mon non peut être gentil, et mon oui aussi.",
+"heard": "Dis-toi ceci, mon nom peut être gentil et mon oui aussi.",
+"wrong": 0.023,
+"seed": 3,
+"sec": 6.47
 }
 }

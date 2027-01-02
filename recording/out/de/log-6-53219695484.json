@@ -68,5 +68,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.06
+},
+"5924c2c1": {
+"text": "Mach jetzt nur das erste kleine Ding. Der Rest kann warten, bis er dran ist.",
+"heard": "Mach jetzt nur das erste kleine Ding.  Der Rest kann warten, bis er dran ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.35
+},
+"d29d2b20": {
+"text": "Wenn der heutige Tag eine Tasche wäre, wie schwer wäre sie? Was ist da drin?",
+"heard": "Wenn der heutige Tag eine Tasche wäre, wie schwer wäre sie?  Was ist da drin?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.75
+},
+"83e4d652": {
+"text": "Du legst dich hin. Du spürst die Wärme der Glut, an der ganzen einen Seite.",
+"heard": "Du legst dich hin, du spürst die Wärme der Glut an der ganzen einen Seite.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.15
+},
+"eb86cb0a": {
+"text": "Der Bildschirm kann zwei Minuten warten. Da draußen ist ein ganzer Himmel.",
+"heard": "Der Bildschirm kann zwei Minuten warten.  Da draußen ist ein ganzer Himmel.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.45
+},
+"75ea7acb": {
+"text": "Sieh jetzt das Ende. Du hast es gesagt. Du setzt dich hin. Was fühlst du?",
+"heard": "Sieh jetzt das Ende.  Du hast es gesagt.  Du setzt dich hin.  Was fühlst du?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.92
+},
+"0ac3e313": {
+"text": "Steh auf, wenn du lieber stehst. Drück die Füße in den Boden, ganz fest.",
+"heard": "Steh auf, wenn du lieber stehst. Drück die Füße in den Boden ganz fest.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.62
 }
 }

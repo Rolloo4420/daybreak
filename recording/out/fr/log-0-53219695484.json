@@ -1,0 +1,16 @@
+{
+"810cd642": {
+"text": "Tu montes lentement, comme un ballon lâché dans une pièce calme. Le plafond s'ouvre pour toi.",
+"heard": "Tu montes lentement, comme un ballon lâché dans une pièce calme.  Le plafond s'ouvre pour toi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.3
+},
+"8886bb5f": {
+"text": "Il y a des coussins de chaque côté, rouges et passés. Tu choisis ta place, et tu t'allonges.",
+"heard": "Il y a des coussins de chaque côté, rouges et passés.  Tu choisis ta place et tu t'allonges.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.84
+}
+}

@@ -54,5 +54,26 @@
 "wrong": 0.033,
 "seed": 1,
 "sec": 8.94
+},
+"920bcae6": {
+"text": "Tu l'auras peut-être perdu à midi. Ce n'est pas grave. Tu sais où tu l'as mis.",
+"heard": "Tu l'auras peut-être perdu à midi.  Ce n'est pas grave.  Tu sais où tu l'as mis.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.34
+},
+"2b5a320e": {
+"text": "Bienvenue dans cette méditation guidée, pour commencer la journée en douceur.",
+"heard": "Bienvenue dans cette méditation guidée pour commencer la journée en douceur.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.4
+},
+"4960545f": {
+"text": "On peut aimer les gens, et avoir quand même une limite. Les deux sont vrais.",
+"heard": "On peut aimer les gens et avoir quand même une limite.  Les deux sont vrais.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.44
 }
 }

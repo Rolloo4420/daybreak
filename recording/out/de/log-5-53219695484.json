@@ -61,5 +61,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.76
+},
+"3491da06": {
+"text": "Du bist nicht ruhig. Du bist besser als ruhig. Du bist wach. Öffne die Augen.",
+"heard": "Du bist nicht ruhig.  Du bist besser als ruhig.  Du bist wach.  Öffne die Augen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.15
+},
+"d9ea8558": {
+"text": "Und aus dem Dunkel kommt ein kleiner Schimmer. Wie ein Hauch auf kaltem Glas.",
+"heard": "Und aus dem Dunkel kommt ein kleiner Schimmer, wie ein Hauch auf kaltem Glas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.93
+},
+"58ec0b71": {
+"text": "Wann wirst du es tun? Nicht irgendwann. Gib ihm einen Tag, und eine Uhrzeit.",
+"heard": "Wann wirst du es tun?  Nicht irgendwann.  Gib ihm einen Tag und eine Uhrzeit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.01
 }
 }

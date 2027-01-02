@@ -586,5 +586,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.16
+},
+"33e62451": {
+"text": "Lass deine Hände aufgehen.",
+"heard": "Lass deine Hände aufgehen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.26
+},
+"a1fa5fab": {
+"text": "Und atme aus, noch länger.",
+"heard": "Und atme aus, noch länger.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.56
+},
+"16b18a55": {
+"text": "Deine Seite ist markiert.",
+"heard": "Deine Seite ist markiert.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.61
+},
+"757d3b27": {
+"text": "Und aus, mit dem Brummen.",
+"heard": "Und aus mit dem Brummen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.08
+},
+"45a0c3af": {
+"text": "Alle sind in Sicherheit.",
+"heard": "Alle sind in Sicherheit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.44
 }
 }

@@ -12,5 +12,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.04
+},
+"61dc1211": {
+"text": "Cette sensation, ce n'est pas de l'égoïsme. C'est le jardin, qui te dit qu'il a soif.",
+"heard": "Cette sensation, ce n'est pas de l'égoïsme, c'est le jardin qui te dit qu'il a soif.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.72
+},
+"5fec3509": {
+"text": "D'accord. Cette émotion a le droit d'être là. Elle n'a juste pas le droit d'écrire.",
+"heard": "D'accord, cette émotion a le droit d'être là, elle n'a juste pas le droit d'écrire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.53
+},
+"4c0484e1": {
+"text": "Et laisse tes mains s'arrêter. Reste dans ce câlin pendant quelques respirations.",
+"heard": "et laisse tes mains s'arrêter.  Reste dans ce câlin pendant quelques respirations.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.61
+},
+"0a3b7cd8": {
+"text": "Sens que tes mains sont chaudes. Sens que quelqu'un te tient, et que c'est toi.",
+"heard": "sens que tes mains sont chaudes, sens que quelqu'un te tient et que c'est toi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.12
+},
+"d48d64cb": {
+"text": "Ton corps se préparait à quelque chose. Montrons-lui comment baisser la garde.",
+"heard": "Ton corps se préparait à quelque chose.  Montrons-lui comment baisser la garde.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.87
 }
 }

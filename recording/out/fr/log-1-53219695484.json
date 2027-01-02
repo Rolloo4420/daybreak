@@ -474,5 +474,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.66
+},
+"6bcd59c1": {
+"text": "Inspire, sans avoir à bien le faire.",
+"heard": "Inspire, sans avoir à bien le faire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.8
+},
+"76341aab": {
+"text": "Inspire, et sens tes propres pieds.",
+"heard": "Inspire et sens tes propres pieds.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 3.61
+},
+"0c9485ed": {
+"text": "Alors la soirée est faite pour ça.",
+"heard": "Alors la soirée est faite pour ça.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.42
+},
+"a1f647f8": {
+"text": "Je suffis, avec le linge pas fait.",
+"heard": "Je suffis avec le linge pas fait.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.49
 }
 }

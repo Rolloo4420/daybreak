@@ -271,5 +271,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.49
+},
+"81bdbdde": {
+"text": "Quelle est la seule chose que tu veux qu'ils retiennent ?",
+"heard": "Quelle est la seule chose que tu veux qu'ils retiennent ?",
+"wrong": 0.0,
+"seed": 3,
+"sec": 3.15
+},
+"5ba18a6c": {
+"text": "Pour l'instant, reste au chaud. Je te laisse la musique.",
+"heard": "Pour l'instant, reste au chaud, je te laisse la musique.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.79
+},
+"976199d3": {
+"text": "Et si cette personne pouvait répondre, que dirait-elle ?",
+"heard": "Et si cette personne pouvait répondre, que dirait-elle ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.43
+},
+"56446c19": {
+"text": "Garde la poignée de ton côté. Et reviens, à ton rythme.",
+"heard": "Garde la poignée de ton côté et reviens à ton rythme.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.11
+},
+"b72e46cb": {
+"text": "Pose tes mains à plat sur tes cuisses. Sens leur poids.",
+"heard": "Pose tes mains à plat sur tes cuisses, sans leur poids.",
+"wrong": 0.023,
+"seed": 1,
+"sec": 4.81
+},
+"7e8a923e": {
+"text": "Les couvertures sont lourdes. Ton visage est au frais.",
+"heard": "Les couvertures sont lourdes, ton visage est au frais.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.35
 }
 }

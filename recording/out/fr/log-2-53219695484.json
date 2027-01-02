@@ -33,5 +33,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.03
+},
+"75035f95": {
+"text": "Maintenant, rassemble-les. Dis-toi tes trois mots, lentement. Un. Deux. Trois.",
+"heard": "Maintenant, rassemble-les.  Dis-toi tes trois mots lentement.  Un, deux, trois.",
+"wrong": 0.0,
+"seed": 4,
+"sec": 10.48
+},
+"fa2d6a83": {
+"text": "Tes oreilles. Elles peuvent rester un peu ouvertes, juste pour les sons doux.",
+"heard": "Tes oreilles, elles peuvent rester un peu ouvertes juste pour les sons doux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.75
+},
+"eda3fbb7": {
+"text": "S'il y a quelque chose à réparer, fais-en une petite partie. Et puis laisse.",
+"heard": "S'il y a quelque chose à réparer, fais-en une petite partie, et puis laisse.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.17
+},
+"1954b308": {
+"text": "Il pose sur toi une couverture de laine. Elle sent la fumée, et le soleil.",
+"heard": "Il pose sur toi une couverture de laine.  Elle sent la fumée et le soleil.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.18
 }
 }

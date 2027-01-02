@@ -285,5 +285,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.95
+},
+"806b6d79": {
+"text": "Maintenant, installe-toi, et laisse tes yeux se fermer.",
+"heard": "Maintenant, installe-toi et laisse tes yeux se fermer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.5
+},
+"0c5c469f": {
+"text": "La bouilloire chante encore, tout bas. Une seule note.",
+"heard": "La bouilloire chante encore, tout bas, une seule note.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.02
+},
+"a21594f4": {
+"text": "As-tu gardé pour toi quelque chose qui aurait blessé ?",
+"heard": "As-tu gardé pour toi quelque chose qui aurait blessé ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.94
+},
+"8fdf91c0": {
+"text": "Dis-toi ceci. Le calme est toujours à portée de main.",
+"heard": "Dis-toi ceci, le calme est toujours à portée de main.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.15
+},
+"1cd9a8e0": {
+"text": "Sens tout ce qui fourmille. C'est la vie, là-dedans.",
+"heard": "Sans tout ce qui fourmille, c'est la vie là-dedans.",
+"wrong": 0.026,
+"seed": 1,
+"sec": 5.41
+},
+"d1786cf9": {
+"text": "Tu avances avec très peu de forces depuis longtemps.",
+"heard": "Tu avances avec très peu de force depuis longtemps.",
+"wrong": 0.023,
+"seed": 1,
+"sec": 4.68
 }
 }

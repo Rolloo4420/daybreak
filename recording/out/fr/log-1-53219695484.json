@@ -397,5 +397,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.19
+},
+"d8ffc8b9": {
+"text": "Rien ne presse, dit-elle. Il sera encore là.",
+"heard": "Rien de presse, dit-elle, il sera encore là.",
+"wrong": 0.03,
+"seed": 3,
+"sec": 4.5
+},
+"a743752a": {
+"text": "Et quand tu le sens, lâche, tout doucement.",
+"heard": "Et quand tu le sens, lâche tout doucement.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 4.58
 }
 }

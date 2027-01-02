@@ -327,5 +327,26 @@
 "wrong": 0.048,
 "seed": 1,
 "sec": 6.32
+},
+"3764f960": {
+"text": "Bienvenue dans cette petite pause, avant de répondre.",
+"heard": "Bienvenue dans cette petite pause, avant de répondre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.18
+},
+"eb71695b": {
+"text": "Expire. Il t'a porté toute la nuit, sans se fatiguer.",
+"heard": "Expire, il t'a porté toute la nuit, sans se fatiguer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.39
+},
+"b85687ae": {
+"text": "Peut-être que oui. Alors ce sera la prochaine photo.",
+"heard": "Peut-être que oui.  Alors ce sera la prochaine photo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.26
 }
 }

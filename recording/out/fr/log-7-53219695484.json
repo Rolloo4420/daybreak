@@ -89,5 +89,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.65
+},
+"92586c3f": {
+"text": "Cinq mètres. La lumière est bleue, et stable. Laisse tes mains se détendre.",
+"heard": "Cinq mètres.  La lumière est bleue et stable.  Laisse tes mains se détendre.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 9.13
+},
+"47392219": {
+"text": "Tu n'as pas à nager. Tu n'as pas à t'accrocher. L'eau vous porte ensemble.",
+"heard": "Tu n'as pas à nager, tu n'as pas à t'accrocher, l'eau vous porte ensemble.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.35
 }
 }

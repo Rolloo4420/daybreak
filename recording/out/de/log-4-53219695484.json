@@ -488,5 +488,89 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.21
+},
+"3823813d": {
+"text": "Er summt. Es ist kaum noch ein Klang.",
+"heard": "Er summt. Es ist kaum noch ein Klang.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.13
+},
+"7b1d33b7": {
+"text": "Lass deinen Stern auf dich aufpassen.",
+"heard": "Lass Deinen Stern auf Dich aufpassen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.14
+},
+"ef5c51ef": {
+"text": "Und deine Schultern. Und deine Beine.",
+"heard": "und deine Schultern, und deine Beine.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.47
+},
+"650b80f6": {
+"text": "Und das Haus, das dich still umgibt.",
+"heard": "Und das Haus, das dich still umgibt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.83
+},
+"1b7d7e01": {
+"text": "Und seufz es durch den Mund hinaus.",
+"heard": "und seufzt es durch den Mund hinaus.",
+"wrong": 0.036,
+"seed": 1,
+"sec": 3.15
+},
+"c42637d8": {
+"text": "Und was steht in der letzten Zeile?",
+"heard": "Und was steht in der letzten Zeile?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.88
+},
+"d1786cf9": {
+"text": "Du läufst schon lange auf Reserve.",
+"heard": "Du läufst schon lange auf Reserve.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.85
+},
+"c8007c3f": {
+"text": "Atme ein, als wäre da mehr Platz.",
+"heard": "Atme ein, als wäre da mehr Platz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.22
+},
+"6ed941a4": {
+"text": "Atme ein, am Zeigefinger hinauf.",
+"heard": "Atme ein, am Zeigefinger hinauf.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.95
+},
+"1273b7c2": {
+"text": "Noch einmal zusammen. Atme ein.",
+"heard": "Noch einmal zusammen. Atme ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.48
+},
+"31973272": {
+"text": "Atme aus, und lass es bleiben.",
+"heard": "Atme aus und lass es bleiben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.04
+},
+"ea997c6f": {
+"text": "Blinzle, wann immer du willst.",
+"heard": "Blinzle, wann immer du willst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.54
 }
 }

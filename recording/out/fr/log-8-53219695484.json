@@ -173,5 +173,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.06
+},
+"76900be1": {
+"text": "Quand un mot vient, garde-le le temps d'une inspiration.",
+"heard": "Quand un mot vient, garde-le le temps d'une inspiration.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.07
+},
+"0adfc830": {
+"text": "Ouvre les yeux, et va embellir la matinée de quelqu'un.",
+"heard": "Ouvre les yeux et va embellir la matinée de quelqu'un.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.39
+},
+"8801dacb": {
+"text": "Tu n'iras pas plus loin ce soir, dit-il. La route dort.",
+"heard": "Tu n'iras pas plus loin ce soir, dit-il.  La route dort.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.02
+},
+"2dd7bc79": {
+"text": "Repose-toi ici un moment, juste à côté de ton travail.",
+"heard": "Repose-toi ici un moment, juste à côté de ton travail.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.92
+},
+"b0dbc2ac": {
+"text": "Tes yeux parcourent l'image. Ils la parcourent encore.",
+"heard": "Tes yeux parcourent l'image, ils la parcourent encore.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.15
 }
 }

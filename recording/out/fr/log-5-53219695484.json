@@ -404,5 +404,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.62
+},
+"da4c387c": {
+"text": "Laisse l'air entrer tout seul.",
+"heard": "Laisse l'air entrer tout seul.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.62
+},
+"b8b6d31d": {
+"text": "Inspire, et laisse-le entrer.",
+"heard": "Inspire et laisse-le entrer.",
+"wrong": 0.0,
+"seed": 4,
+"sec": 3.24
+},
+"d57a7820": {
+"text": "C'est tout. Vas-y doucement.",
+"heard": "C'est tout.  Vas-y doucement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.27
 }
 }

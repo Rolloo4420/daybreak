@@ -1,0 +1,44 @@
+{
+"ab994be2": {
+"text": "Jeder erste Tag. Jede schlimme Nacht. Du warst bei allem dabei, und du bist immer noch hier.",
+"heard": "Jeder erste Tag, jede schlimme Nacht,  du warst bei allem dabei und du bist immer noch hier.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.45
+},
+"491b041a": {
+"text": "Also, es war ein Nein. Oder es war Schweigen, und das kann sich noch schlimmer anfühlen.",
+"heard": "Also, es war ein Nein.  Oder es war Schweigen.  Und das kann sich noch schlimmer anfühlen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.63
+},
+"d1438474": {
+"text": "Es ist alles noch da, und dreht sich. Und du bist hier, und schwebst. Beides ist gut so.",
+"heard": "Es ist alles noch da und dreht sich und du bist hier und schwebst.  Beides ist gut so.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.47
+},
+"4205f35d": {
+"text": "Und danach noch eine kleine Sache. Die Vorhänge. Der Wasserkocher. Ein sauberes Hemd.",
+"heard": "Und danach noch eine kleine Sache, die Vorhänge, der Wasserkocher, ein sauberes Hemd.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.55
+},
+"ddf1da44": {
+"text": "Und leg ihn neben den Weg. Du weißt, wo er liegt. Du musst ihn nur nicht mehr tragen.",
+"heard": "Und leg ihn neben den Weg.  Du weißt, wo er liegt.  Du musst ihn nur nicht mehr tragen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.5
+},
+"2fdbbc30": {
+"text": "Zieh die Decke ein bisschen höher. Hör hin. Es regnet, und du liegst im Trockenen.",
+"heard": "Zieh die Decke ein bisschen höher, hör hin, es regnet und du liegst im Trocknen.",
+"wrong": 0.016,
+"seed": 1,
+"sec": 7.53
+}
+}

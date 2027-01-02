@@ -75,5 +75,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.56
+},
+"e245e8ee": {
+"text": "Dix mètres. C'est très silencieux. Tu n'entends plus que ton propre souffle.",
+"heard": "Dimètre, c'est très silencieux, tu n'entends plus que ton propre souffle.",
+"wrong": 0.033,
+"seed": 4,
+"sec": 7.27
+},
+"7ca12c28": {
+"text": "Qu'est-ce que tu veux vraiment qu'il se passe, une fois le message envoyé ?",
+"heard": "« Qu'est-ce que tu veux vraiment qu'il se passe ? »  Une fois le message envoyé.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.25
+},
+"ff02ea6b": {
+"text": "C'est peut-être plus discret que tu ne pensais. C'est peut-être plus grand.",
+"heard": "C'est peut-être plus discret que tu ne pensais.  C'est peut-être plus grand.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.86
 }
 }

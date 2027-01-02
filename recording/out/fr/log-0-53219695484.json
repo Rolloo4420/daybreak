@@ -558,5 +558,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.4
+},
+"d6998ba1": {
+"text": "Ouvre les yeux. Bonjour.",
+"heard": "Ouvre les yeux.  Bonjour.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.65
+},
+"e0b50da7": {
+"text": "Tu inspires, avec elle.",
+"heard": "Tu inspires avec elle.",
+"wrong": 0.0,
+"seed": 3,
+"sec": 2.24
+},
+"4d297752": {
+"text": "Et sa queue redescend.",
+"heard": "Et sa queue redescend.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.11
+},
+"151a82b6": {
+"text": "Et laisse-les tomber.",
+"heard": "et laisse-les tomber.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.63
 }
 }

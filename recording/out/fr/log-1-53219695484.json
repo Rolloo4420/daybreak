@@ -292,5 +292,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.72
+},
+"8769cef0": {
+"text": "Il est très lourd, et très chaud. Il se met à ronronner.",
+"heard": "Il est très lourd et très chaud.  Il se met à ronronner.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 6.02
+},
+"27c708dc": {
+"text": "Dis-toi ceci. Je sais comment je veux être aujourd'hui.",
+"heard": "Dis-toi ceci, je sais comment je veux être aujourd'hui.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.83
+},
+"8a131792": {
+"text": "Laisse tes yeux se fermer. Laisse tes mains se reposer.",
+"heard": "Laisse tes yeux se fermer, laisse tes mains se reposer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.62
+},
+"45425870": {
+"text": "Tu regardes longtemps. Tu oublies que tu as des pieds.",
+"heard": "Tu regardes longtemps, tu oublies que tu as des pieds.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.71
 }
 }

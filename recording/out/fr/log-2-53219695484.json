@@ -110,5 +110,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.03
+},
+"d36aa516": {
+"text": "Bienvenue dans cette méditation guidée, pour un repos sans poids.",
+"heard": "Bienvenue dans cette méditation guidée pour un repos sans poids.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.54
+},
+"4e38f4db": {
+"text": "Tout est lent ici, et tout est bleu. Il n'y a rien à rattraper.",
+"heard": "Tout est lent ici, et tout est bleu, il n'y a rien à rattraper.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.39
+},
+"28b33ae7": {
+"text": "Alors changeons le nom dessus. Dis-le dans ta tête. J'ai hâte.",
+"heard": "Alors changeons le nom dessus.  Dis-le dans ta tête.  J'ai hâte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.22
+},
+"c517ce9e": {
+"text": "Fais ton centimètre aujourd'hui, tant que c'est encore frais.",
+"heard": "Fais ton centimètre aujourd'hui, tant que c'est encore frais.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.19
+},
+"94649d82": {
+"text": "Maintenant tout. En même temps. Aussi bêtement que tu veux.",
+"heard": "Maintenant tout, en même temps, aussi bêtement que tu veux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.47
+},
+"3d847903": {
+"text": "Dis-toi ceci. Je peux rester calme, même quand tout bouge.",
+"heard": "Dis-toi ceci, je peux rester calme même quand tout bouge.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.4
+},
+"c4016f09": {
+"text": "Bienvenue dans cette petite pause, pour les yeux fatigués.",
+"heard": "Bienvenue dans cette petite pause pour les yeux fatigués.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.69
 }
 }

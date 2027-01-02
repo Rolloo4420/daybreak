@@ -369,5 +369,40 @@
 "wrong": 0.0,
 "seed": 4,
 "sec": 5.23
+},
+"fd0f3213": {
+"text": "Sens ta main droite. Ma main droite est chaude.",
+"heard": "Sens ta main droite, ma main droite est chaude.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.56
+},
+"da897b60": {
+"text": "Tout en toi a le droit de ralentir maintenant.",
+"heard": "Tout en toi a le droit de ralentir maintenant.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.94
+},
+"cd381b4d": {
+"text": "Bonne nuit. Laisse la mer faire le mouvement.",
+"heard": "Bonne nuit.  Laisse la mer faire le mouvement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.37
+},
+"f22dad76": {
+"text": "Ferme les poings. Fort. Laisse-les trembler.",
+"heard": "ferme les poings, fort, laisse-les trembler.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.71
+},
+"c3773d12": {
+"text": "Il n'y a plus que la pluie, et ton souffle.",
+"heard": "Il n'y a plus que la pluie et ton souffle.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.35
 }
 }

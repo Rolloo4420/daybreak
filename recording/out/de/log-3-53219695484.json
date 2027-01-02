@@ -103,5 +103,40 @@
 "wrong": 0.034,
 "seed": 1,
 "sec": 6.79
+},
+"4960545f": {
+"text": "Du kannst Menschen lieben, und trotzdem eine Grenze haben. Beides stimmt.",
+"heard": "Du kannst Menschen lieben und trotzdem eine Grenze haben.  Beides stimmt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.45
+},
+"c3082eb4": {
+"text": "Und was nicht? Ihr Budget. Ihre Laune. Ihr Zeitplan. Leg diesen Teil ab.",
+"heard": "Und was nicht? Ihr Budget, ihre Laune, ihr Zeitplan, legt diesen Teil ab.",
+"wrong": 0.018,
+"seed": 1,
+"sec": 9.44
+},
+"40505db0": {
+"text": "Und sie geht wieder hinunter. Eine Stufe. Und noch eine. Und noch eine.",
+"heard": "Und sie geht wieder hinunter.  Eine Stufe.  Und noch eine.  Und noch eine.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.49
+},
+"b66f9f2d": {
+"text": "Dein Bett ist warm, da, wo du gelegen hast. Sink in diese warme Stelle.",
+"heard": "Dein Bett ist warm, da wo du gelegen hast.  Sink in diese warme Stelle.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.77
+},
+"bfa537e5": {
+"text": "Mach einen Schritt darauf zu. Spür, wie die Straße dein Gewicht trägt.",
+"heard": "Mach einen Schritt darauf zu, spür, wie die Straße dein Gewicht trägt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.88
 }
 }

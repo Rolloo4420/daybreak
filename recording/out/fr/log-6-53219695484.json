@@ -516,5 +516,33 @@
 "wrong": 0.0,
 "seed": 3,
 "sec": 3.67
+},
+"d5378774": {
+"text": "Voilà. C'est la bonne taille.",
+"heard": "Voilà, c'est la bonne taille.",
+"wrong": 0.0,
+"seed": 3,
+"sec": 3.06
+},
+"d7a2c0de": {
+"text": "Inspire aussi avec celui-là.",
+"heard": "Inspire aussi avec celui-là.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.21
+},
+"e6ffb25b": {
+"text": "Elle te montre où regarder.",
+"heard": "Elle te montre où regarder.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.38
+},
+"6a502a3e": {
+"text": "Ma main gauche est chaude.",
+"heard": "Ma main gauche est chaude.",
+"wrong": 0.0,
+"seed": 3,
+"sec": 2.13
 }
 }

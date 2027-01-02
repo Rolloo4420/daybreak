@@ -481,5 +481,103 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.08
+},
+"745c446d": {
+"text": "Nimm einen letzten, leichten Atemzug.",
+"heard": "Nimm einen letzten leichten Atemzug.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.0
+},
+"9733cae7": {
+"text": "Ruh dich hier aus, so lange du magst.",
+"heard": "Ruh dich hier aus, solange du magst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.0
+},
+"42bbe1d2": {
+"text": "Lass jetzt wieder etwas Luft herein.",
+"heard": "Lass jetzt wieder etwas Luft herein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.15
+},
+"cc8d7dcc": {
+"text": "Eine Stufe. Deine Beine sind schwer.",
+"heard": "Eine Stufe. Deine Beine sind schwer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.38
+},
+"a31e679e": {
+"text": "Und lass sie wieder heruntersinken.",
+"heard": "und lass sie wieder heruntersinken.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.7
+},
+"0c9485ed": {
+"text": "Dann ist der Abend genau dafür da.",
+"heard": "Dann ist der Abend genau dafür da.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.19
+},
+"45e75e79": {
+"text": "Mach es dir bequem, und atme ein.",
+"heard": "Mach es dir bequem und atme ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.15
+},
+"059b496d": {
+"text": "Noch einmal drücken. Ich bin da.",
+"heard": "Noch einmal drücken.  Ich bin da.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.29
+},
+"da4c387c": {
+"text": "Lass den Atem von allein kommen.",
+"heard": "Lass den Atem von allein kommen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.94
+},
+"c9ebed4b": {
+"text": "Ruh dich in dieser Schwere aus.",
+"heard": "Ruh dich in dieser Schwere aus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.88
+},
+"bae96bb2": {
+"text": "Dann ein wenig Rosa, darunter.",
+"heard": "Dann ein wenig rosa darunter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.89
+},
+"65f6aa2f": {
+"text": "Und mach das Küchenlicht aus.",
+"heard": "und mach das Küchenlicht aus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.73
+},
+"4d297752": {
+"text": "Und seine Flosse senkt sich.",
+"heard": "und seine Flosse senkt sich.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.56
+},
+"fec63b32": {
+"text": "Und lass danach eine Stille.",
+"heard": "und lass danach eine Stille.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.39
 }
 }

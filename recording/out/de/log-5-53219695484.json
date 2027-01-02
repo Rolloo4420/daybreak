@@ -621,5 +621,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.44
+},
+"d47837f1": {
+"text": "Nur eins davon. Welches?",
+"heard": "Nur eins davon. Welches?",
+"wrong": 0.0,
+"seed": 2,
+"sec": 3.7
+},
+"d0ae65c2": {
+"text": "Ein gelber Regenschirm.",
+"heard": "Ein gelber Regenschirm.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.28
 }
 }

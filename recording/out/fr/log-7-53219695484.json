@@ -551,5 +551,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.87
+},
+"fec63b32": {
+"text": "Et laisse un silence après.",
+"heard": "et laisse un silence après.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.93
+},
+"7092474e": {
+"text": "Offre-lui une inspiration.",
+"heard": "Offre-lui une inspiration.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.38
+},
+"9437d7fa": {
+"text": "Et redescends, lentement.",
+"heard": "et redescends, lentement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.4
 }
 }

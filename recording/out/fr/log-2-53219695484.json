@@ -236,5 +236,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.9
+},
+"eafd9ac0": {
+"text": "Et le son le plus long, le plus doux que tu aies.",
+"heard": "et le son le plus long, le plus doux que tu es.",
+"wrong": 0.056,
+"seed": 2,
+"sec": 3.95
+},
+"7a7be245": {
+"text": "Dis-toi ceci. Je peux sentir l'envie, et rester.",
+"heard": "Dis-toi ceci, je peux sentir l'envie et rester.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.55
+},
+"3a5a2fd0": {
+"text": "Tu viens de prendre deux centimètres. Continue.",
+"heard": "Tu viens de prendre deux centimètres.  Continue.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.84
 }
 }

@@ -117,5 +117,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.86
+},
+"65debc24": {
+"text": "Fíjate en lo que hace tu cara al pensar en ese ser. Déjala.",
+"heard": "Fíjate en lo que hace tu cara al pensar en ese ser, déjala.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.85
+},
+"e4446eba": {
+"text": "Buenas noches a todo tu cuerpo. Ya no queda nada por hacer.",
+"heard": "Buenas noches a todo tu cuerpo, ya no queda nada por hacer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.85
+},
+"7b639439": {
+"text": "En algún punto entre las dos está lo que hace falta decir.",
+"heard": "En algún punto entre las dos está lo que hace falta decir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.86
+},
+"c3b7f07f": {
+"text": "Siente los pies. Siente el suelo. Sigue ahí. Y tú también.",
+"heard": "Siente los pies, siente el suelo, sigue ahí y tú también.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.37
+},
+"0e30d3c0": {
+"text": "Abre los ojos despacio. Sigue habiendo silencio. Empieza.",
+"heard": "Abre los ojos despacio, sigue habiendo silencio, empiece.",
+"wrong": 0.043,
+"seed": 1,
+"sec": 3.75
 }
 }

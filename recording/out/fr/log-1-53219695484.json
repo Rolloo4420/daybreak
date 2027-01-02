@@ -180,5 +180,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.0
+},
+"2f99e289": {
+"text": "Le ciel devient rose. Puis violet. Puis d'un bleu profond et doux.",
+"heard": "Le ciel devient rose, puis violet, puis d'un bleu profond et doux.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 8.19
+},
+"80e2f795": {
+"text": "Tu n'as pas à tenir la barre. Tu n'as pas à savoir où est la rive.",
+"heard": "Tu n'as pas à tenir la barre.  Tu n'as pas à savoir où est la rive.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.43
+},
+"e1f8f602": {
+"text": "Laisse les lumières éteintes, et laisse la nuit s'occuper de tout.",
+"heard": "Laisse les lumières éteintes et laisse la nuit s'occuper de tout.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.46
+},
+"8bfdc686": {
+"text": "Bienvenue dans cette méditation guidée, pour réussir à commencer.",
+"heard": "Bienvenue dans cette méditation guidée pour réussir à commencer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.52
+},
+"8bbf9469": {
+"text": "Souhaite-lui la même chose. J'espère que ta journée sera facile.",
+"heard": "Souhaite-lui la même chose.  J'espère que ta journée sera facile.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.8
 }
 }

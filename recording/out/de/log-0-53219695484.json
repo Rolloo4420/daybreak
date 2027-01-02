@@ -236,5 +236,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.69
+},
+"e8e09bf6": {
+"text": "Wo in deinem Körper spürst du jetzt ein bisschen mehr Platz?",
+"heard": "Wo in deinem Körper spürst du jetzt ein bisschen mehr Platz?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.32
+},
+"55caae79": {
+"text": "Willkommen zu dieser kurzen Pause für Nacken und Schultern.",
+"heard": "Willkommen zu dieser kurzen Pause für Nacken und Schultern.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.24
+},
+"976199d3": {
+"text": "Und wenn eine Antwort kommen könnte, wie würde sie lauten?",
+"heard": "Und wenn eine Antwort kommen könnte, wie würde sie lauten?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.9
+},
+"cf19d161": {
+"text": "Willkommen zu dieser geführten Meditation übers Vermissen.",
+"heard": "Willkommen zu dieser geführten Meditation übers Vermissen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.74
+},
+"4863b8df": {
+"text": "Blinzle ein paarmal. Schließ die Augen für einen Atemzug.",
+"heard": "Blinzle ein paar Mal, schließ die Augen für einen Atemzug.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.35
+},
+"c06c493d": {
+"text": "Schick sie noch nicht ab. Nimm die Daumen vom Bildschirm.",
+"heard": "Schick sie noch nicht ab.  Nimm die Daumen vom Bildschirm.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.97
+},
+"7ae6fa98": {
+"text": "Schließ die Augen. Lass deinen Atem so sein, wie er ist.",
+"heard": "Schließ die Augen. Lass deinen Atem so sein, wie er ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.12
+},
+"37e07a7c": {
+"text": "Es gibt keine Reihenfolge. Es muss nirgendwohin führen.",
+"heard": "Es gibt keine Reihenfolge, es muss nirgendwo hinführen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.03
 }
 }

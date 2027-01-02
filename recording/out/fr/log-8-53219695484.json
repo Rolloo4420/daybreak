@@ -208,5 +208,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.15
+},
+"a33957a8": {
+"text": "Le dôme dort aussi, avec son œil unique grand ouvert.",
+"heard": "Le dôme d'or aussi, avec son œil unique grand ouvert.",
+"wrong": 0.023,
+"seed": 1,
+"sec": 5.61
+},
+"2b915e67": {
+"text": "Tiens une main ouverte devant toi, comme une étoile.",
+"heard": "Tiens une main ouverte devant toi, comme une étoile.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.55
+},
+"e4a1261e": {
+"text": "Pose l'index de l'autre main à la base de ton pouce.",
+"heard": "Pose l'index de l'autre main à la base de ton pouce.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.9
+},
+"4edd9d0e": {
+"text": "Peux-tu en trouver deux autres ? Prends ton temps.",
+"heard": "Peux-tu en trouver deux autres ?  Prends ton temps.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.67
+},
+"bd2eb15a": {
+"text": "Tu tournes une page. Ça fait un tout petit bruit.",
+"heard": "Tu tournes une page, ça fait un tout petit bruit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.42
+},
+"68238702": {
+"text": "Et si tu attendais demain, que dirais-tu alors ?",
+"heard": "Et si tu attendais demain, que dirais-tu alors ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.27
 }
 }

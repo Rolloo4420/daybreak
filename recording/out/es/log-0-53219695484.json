@@ -229,5 +229,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.53
+},
+"8222f823": {
+"text": "Tu cuerpo solo se prepara así para lo que te importa.",
+"heard": "Tu cuerpo solo se prepara así para lo que te importa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.54
+},
+"f1a1c2a2": {
+"text": "Más pequeña, si puedes. Tan pequeña que casi da risa.",
+"heard": "Más pequeña si puedes, tan pequeña que casi da risa.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.9
+},
+"5ad199bc": {
+"text": "Respira con normalidad unas cuantas veces, y espera.",
+"heard": "Respira con normalidad unas cuantas veces y espera.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.39
+},
+"42c309ac": {
+"text": "Abre los ojos cuando quieras. Hoy puedes ser feliz.",
+"heard": "Abre los ojos cuando quieras, hoy puedes ser feliz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.43
+},
+"a33957a8": {
+"text": "La cúpula también duerme, con su único ojo abierto.",
+"heard": "La cúpula también duerme con su único ojo abierto.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.72
 }
 }

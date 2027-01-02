@@ -593,5 +593,68 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.99
+},
+"16884e23": {
+"text": "Otra vez. Inspira, y arriba.",
+"heard": "Otra vez, inspira y arriba.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.63
+},
+"33e62451": {
+"text": "Deja que se abran las manos.",
+"heard": "Deja que se abran las manos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.94
+},
+"96285384": {
+"text": "Ay. Digamos eso primero. Ay.",
+"heard": "¡Ay! Digamos eso primero. ¡Ay!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.63
+},
+"a1fa5fab": {
+"text": "Y suelta el aire, más largo.",
+"heard": "Y suelta el aire más largo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.29
+},
+"059b496d": {
+"text": "Un apretón más. Estoy aquí.",
+"heard": "¡Un apretón más! ¡Estoy aquí!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.47
+},
+"30e3d0c9": {
+"text": "Ya no hay nada que sujetar.",
+"heard": "Ya no hay nada que sujetar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.09
+},
+"b9be3732": {
+"text": "¿Y por dónde vas a empezar?",
+"heard": "¿Y por dónde vas a empezar?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.97
+},
+"bb9f6cdc": {
+"text": "Sácala. Mírala una vez más.",
+"heard": "Sácala, mírala una vez más.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.39
+},
+"0c9485ed": {
+"text": "Pues para eso es la noche.",
+"heard": "Pues para eso es la noche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.98
 }
 }

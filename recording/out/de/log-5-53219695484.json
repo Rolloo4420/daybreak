@@ -26,5 +26,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.75
+},
+"72af7cb9": {
+"text": "Was wusstest du vor drei Jahren? Was kannst du jetzt, das du damals nicht konntest?",
+"heard": "Was wusstest du vor drei Jahren?  Was kannst du jetzt, das du damals nicht konntest?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.85
+},
+"eec2a217": {
+"text": "Gleich nimmst du den Tag wieder auf. Schau, ob du den Maßstab liegen lassen kannst.",
+"heard": "Gleich nimmst du den Tag wieder auf. Schau, ob du den Maßstab liegen lassen kannst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.4
+},
+"cf97aaf6": {
+"text": "Wünsch ihm in Gedanken einen guten Morgen. Ich hoffe, dein Tag wird heute leicht.",
+"heard": "Wünsch ihm in Gedanken einen guten Morgen.  Ich hoffe, dein Tag wird heute leicht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.2
 }
 }

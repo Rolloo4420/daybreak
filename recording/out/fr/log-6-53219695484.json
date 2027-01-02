@@ -68,5 +68,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.43
+},
+"b5927e7b": {
+"text": "L'étoile couleur de miel glisse, très lentement, vers le bord de la fenêtre.",
+"heard": "L'étoile couleur de miel glisse très lentement vers le bord de la fenêtre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.59
+},
+"8fa72983": {
+"text": "Attendons-en encore une. Reste là, sans bouger, et vois si l'envie revient.",
+"heard": "Attendons-en encore une.  Reste là, sans bouger, et vois si l'envie revient.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.74
+},
+"0d4737cf": {
+"text": "Avant de répondre à qui que ce soit, souffle encore une fois, longuement.",
+"heard": "avant de répondre à qui que ce soit.  Souffle encore une fois, longuement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.87
+},
+"ee046f43": {
+"text": "Ma respiration est calme. Elle respire toute seule. Je n'ai rien à faire.",
+"heard": "Ma respiration est calme.  Elle respire toute seule.  Je n'ai rien à faire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.96
 }
 }

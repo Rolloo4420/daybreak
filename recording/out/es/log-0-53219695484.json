@@ -894,5 +894,89 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.83
+},
+"1c5eba05": {
+"text": "Ya puedes dormir.",
+"heard": "¡Ya puedes dormir!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.49
+},
+"bbb5ec62": {
+"text": "¿Cuál es la tuya?",
+"heard": "¿Cuál es la tuya?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.44
+},
+"fa4669a6": {
+"text": "Otra vez. Arriba.",
+"heard": "¡Otra vez! ¡Arriba!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.99
+},
+"ee2b5b3b": {
+"text": "Oscuridad suave.",
+"heard": "¡Oscuridad suave!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.77
+},
+"fb0d4bee": {
+"text": "Y suelta, largo.",
+"heard": "¡Y suelta! ¡Largo!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.93
+},
+"9cbc810e": {
+"text": "¿Para quién es?",
+"heard": "¿Para quién es?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.35
+},
+"a05d9cb8": {
+"text": "Suelta el aire.",
+"heard": "¡Suelta el aire!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.33
+},
+"009eaf7c": {
+"text": "Abre los ojos.",
+"heard": "¡Abre los ojos!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.35
+},
+"cf38c362": {
+"text": "Sigue nevando.",
+"heard": "¡Sigue nevando!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.23
+},
+"9a5c38ab": {
+"text": "Y suéltalos.",
+"heard": "Y suéltalos.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.26
+},
+"de544586": {
+"text": "Una tostada.",
+"heard": "¡Una tostada!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.35
+},
+"3ba7ef63": {
+"text": "¿Qué oyes?",
+"heard": "¿Qué oyes?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 0.99
 }
 }

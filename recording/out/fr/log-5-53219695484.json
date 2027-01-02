@@ -229,5 +229,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.71
+},
+"138296e8": {
+"text": "Tu te verses une tasse. Tu la tiens à deux mains.",
+"heard": "Tu te verses une tasse, tu la tiens à deux mains.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.53
+},
+"1a431b80": {
+"text": "Reste sous la neige aussi longtemps que tu peux.",
+"heard": "Reste sous la neige aussi longtemps que tu peux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.53
+},
+"a88c49a4": {
+"text": "Laisse tes yeux se fermer. Ils en avaient envie.",
+"heard": "Laisse tes yeux se fermer, ils en avaient envie.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.31
+},
+"65331569": {
+"text": "Déplie les doigts. Décolle ta langue du palais.",
+"heard": "Déplie les doigts, décolle ta langue du palais.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.45
+},
+"040c53c5": {
+"text": "Rien ne presse. Lent, c'est aussi une vitesse.",
+"heard": "Rien ne presse, lent, c'est aussi une vitesse.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.72
 }
 }

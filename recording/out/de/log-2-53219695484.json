@@ -537,5 +537,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.23
+},
+"16884e23": {
+"text": "Noch einmal. Einatmen, und hoch.",
+"heard": "Noch einmal einatmen und hoch.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.98
+},
+"f2b11699": {
+"text": "Atme ein. Deine Hände sind leer.",
+"heard": "Atme ein. Deine Hände sind leer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.04
+},
+"d5378774": {
+"text": "So. Das ist die richtige Größe.",
+"heard": "So, das ist die richtige Größe.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.07
+},
+"bcedb5dc": {
+"text": "Jetzt ein ruhiger Atemzug ein.",
+"heard": "Jetzt ein ruhiger Atemzug ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.03
+},
+"8ed2f74e": {
+"text": "Ja. Das klingt wirklich hart.",
+"heard": "Ja, das klingt wirklich hart.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.03
+},
+"4fda9d67": {
+"text": "Nimm einen tieferen Atemzug.",
+"heard": "Nimm einen tieferen Atemzug.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.99
 }
 }

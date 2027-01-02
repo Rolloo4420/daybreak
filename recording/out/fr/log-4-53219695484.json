@@ -89,5 +89,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.84
+},
+"830f945d": {
+"text": "Tu faisais ce que tu pouvais, avec ce que tu avais, ce jour-là précisément.",
+"heard": "Tu faisais ce que tu pouvais, avec ce que tu avais, ce jour-là, précisément.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.13
+},
+"22e3af8b": {
+"text": "Bienvenue dans cette méditation guidée, pour passer d'une tâche à l'autre.",
+"heard": "Bienvenue dans cette méditation guidée pour passer d'une tâche à l'autre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.86
+},
+"a832879a": {
+"text": "Où est-ce que la bretelle te scie ? Dans le cou ? La poitrine ? Le front ?",
+"heard": "Où est-ce que la bretelle te scie ?  Dans le cou ?  La poitrine ?  Le front ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.5
 }
 }

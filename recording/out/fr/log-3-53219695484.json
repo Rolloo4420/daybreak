@@ -54,5 +54,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.13
+},
+"57df771e": {
+"text": "Elle recouvre la route. Personne ne peut aller nulle part. Personne ne t'attend.",
+"heard": "Elle recouvre la route.  Personne ne peut aller nulle part.  Personne ne t'attend.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.46
+},
+"7690bbf8": {
+"text": "Tu connais les mots. Tu les connais mieux que personne. Essaie de te les dire.",
+"heard": "Tu connais les mots.  Tu les connais mieux que personne.  Essaye de te les dire.",
+"wrong": 0.016,
+"seed": 1,
+"sec": 7.43
+},
+"2dbae479": {
+"text": "Un œil sombre te regarde. Il est vieux, et calme. Il a vu beaucoup de lunes.",
+"heard": "Un œil sombre te regarde.  Il est vieux et calme.  Il a vu beaucoup de lunes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.99
+},
+"f6568e3c": {
+"text": "Un signe de tête. Cette personne a du temps pour toi. Elle en aura toujours.",
+"heard": "Un signe de tête.  Cette personne a du temps pour toi.  Elle en aura toujours.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.03
+},
+"21b8e19d": {
+"text": "Tu fais glisser la porte en bois. Un peu de neige entre avec toi, et fond.",
+"heard": "Tu fais glisser la porte en bois.  Un peu de neige entre avec toi et fond.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.79
+},
+"94c689cb": {
+"text": "Laisse-toi te poser. Les pieds au sol, les mains au repos, le visage doux.",
+"heard": "Laisse-toi te poser, les pieds au sol, les mains au repos, le visage doux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.36
 }
 }

@@ -117,5 +117,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.75
+},
+"6f5ae602": {
+"text": "Dein Gesicht. Zieh es zusammen. Nase, Augen, Stirn. Niemand schaut hin.",
+"heard": "Dein Gesicht, zieh es zusammen.  Nase, Augen, Stirn.  Niemand schaut hin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 10.13
+},
+"83e9f630": {
+"text": "Sieh die Ränder. Wo hört es auf, und wo fängt der Raum darum herum an?",
+"heard": "Sieh die Ränder. Wo hört es auf und wo fängt der Raum darum herum an?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.33
 }
 }

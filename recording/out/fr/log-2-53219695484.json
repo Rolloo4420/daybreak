@@ -257,5 +257,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.84
+},
+"f8b7ca66": {
+"text": "Les étincelles vertes s'éteignent. Une par une.",
+"heard": "Les étincelles vertes s'éteignent, une par une.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.29
+},
+"c4321821": {
+"text": "Inspire, et dis ce mot doucement dans ta tête.",
+"heard": "Inspire et dis ce mot doucement dans ta tête.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.59
+},
+"bfd58f46": {
+"text": "Que faisiez-vous ? Qu'est-ce que ça sentait ?",
+"heard": "Que faisiez-vous ? Qu'est-ce que ça sentait ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.79
+},
+"e3e99a0e": {
+"text": "Laisse tes bras se poser. Vraiment se poser.",
+"heard": "Laisse tes bras se poser, vraiment se poser.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.95
+},
+"abc193f6": {
+"text": "Bonne nuit. La neige gardera tout au calme.",
+"heard": "Bonne nuit. La neige gardera tout au calme.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.67
+},
+"41474688": {
+"text": "Bonne nuit. Le ciel sera encore là demain.",
+"heard": "Bonne nuit.  Le ciel sera encore là demain.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.56
+},
+"c8007c3f": {
+"text": "Inspire, comme s'il y avait plus de place.",
+"heard": "Inspire comme s'il y avait plus de place.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.95
+},
+"5e02441d": {
+"text": "Reviens par le milieu, et passe à gauche.",
+"heard": "Reviens par le milieu et passe à gauche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.41
 }
 }

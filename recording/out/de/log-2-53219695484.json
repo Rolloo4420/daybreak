@@ -47,5 +47,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.24
+},
+"916c1923": {
+"text": "Und wann? Stell dir den Moment vor. Sieh dich dabei, und sieh das andere Gesicht.",
+"heard": "Und wann? Stell dir den Moment vor, sieh dich dabei und sieh das andere Gesicht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.88
+},
+"fa2d6a83": {
+"text": "Deine Ohren. Sie dürfen ein bisschen offen bleiben, nur für die leisen Geräusche.",
+"heard": "Deine Ohren, sie dürfen ein bisschen offen bleiben, nur für die leisen Geräusche.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.77
+},
+"4c2ccbdf": {
+"text": "Willkommen zu dieser geführten Meditation, in der du dich weniger vergleichst.",
+"heard": "Willkommen zu dieser geführten Meditation, in der du dich weniger vergleichst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.4
+},
+"1785e8d5": {
+"text": "Es muss sich niemand bei dir bedanken. Es zu tun, ist schon das Schöne daran.",
+"heard": "Es muss sich niemand bei dir bedanken, es zu tun ist schon das Schöne daran.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.55
 }
 }

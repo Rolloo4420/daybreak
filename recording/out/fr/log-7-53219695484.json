@@ -411,5 +411,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.11
+},
+"15f801b1": {
+"text": "Inspire, jusqu'à cet endroit mal à l'aise.",
+"heard": "Inspire jusqu'à cet endroit mal à l'aise.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 4.09
+},
+"a19f8f82": {
+"text": "Lourd, et détendu, et il ne va nulle part.",
+"heard": "lourd et détendu et il ne va nulle part.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.36
 }
 }

@@ -222,5 +222,68 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.96
+},
+"5fec3509": {
+"text": "Gut. Dieses Gefühl darf hier sein. Es darf nur nicht tippen.",
+"heard": "Gut. Dieses Gefühl darf hier sein. Es darf nur nicht tippen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.76
+},
+"07fa050d": {
+"text": "Stell das neben die Tür. Am Donnerstag ist es auch noch da.",
+"heard": "Stell das neben die Tür. Am Donnerstag ist es auch noch da.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.4
+},
+"601b3dce": {
+"text": "Gibt es einen Menschen, dem du morgen etwas sagen könntest?",
+"heard": "Gibt es einen Menschen, dem du morgen etwas sagen könntest?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.39
+},
+"9f076788": {
+"text": "Öffne die Augen, und lass deine Aufmerksamkeit dort ruhen.",
+"heard": "Öffne die Augen und lass deine Aufmerksamkeit dort ruhen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.19
+},
+"d10ffe29": {
+"text": "Da ist der Sog. Und hier bist du, und sitzt immer noch da.",
+"heard": "Da ist der Sog und hier bist du und sitzt immer noch da.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.61
+},
+"5832f051": {
+"text": "Morgen weiß nichts von heute. Es hat nichts davon gehört.",
+"heard": "Morgen weiß nichts von heute. Es hat nichts davon gehört.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.15
+},
+"e29c0a0f": {
+"text": "Ihr könnt euch nicht sehen. Aber ihr seid zusammen darin.",
+"heard": "Ihr könnt euch nicht sehen, aber ihr seid zusammen darin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.97
+},
+"c0516d98": {
+"text": "Hast du etwas versucht, auch wenn es nicht geklappt hat?",
+"heard": "Hast du etwas versucht, auch wenn es nicht geklappt hat?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.43
+},
+"7fe9f5a0": {
+"text": "Sag dir das. Die Welt ist größer als dieser Bildschirm.",
+"heard": "Sag dir das. Die Welt ist größer als dieser Bildschirm.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.22
 }
 }

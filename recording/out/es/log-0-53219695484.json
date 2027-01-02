@@ -306,5 +306,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.58
+},
+"24059063": {
+"text": "Te doy la bienvenida a esta pausa de un minuto.",
+"heard": "Te doy la bienvenida a esta pausa de un minuto.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.89
+},
+"c6373d63": {
+"text": "Brazos pesados. Manos calientes. Frente fresca.",
+"heard": "Brazos pesados, manos calientes, frente fresca.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.86
+},
+"56446c19": {
+"text": "Deja el pomo de tu lado. Y vuelve, a tu ritmo.",
+"heard": "Deja el pomo de tu lado y vuelve a tu ritmo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.57
+},
+"7d9cd168": {
+"text": "Y suspira. Deja que los hombros caigan con él.",
+"heard": "Y suspira, deja que los hombros caigan con él.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.09
+},
+"3d81af4e": {
+"text": "Buenas noches. Tu página seguirá aquí mañana.",
+"heard": "Buenas noches, tu página seguirá aquí mañana.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.27
+},
+"928efd71": {
+"text": "Dite esto. Ahora no. Tengo un rato para esto.",
+"heard": "Dite esto, ahora no, tengo un rato para esto.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.73
 }
 }

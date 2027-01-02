@@ -96,5 +96,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.18
+},
+"dc720c39": {
+"text": "Willkommen zu dieser geführten Meditation, in der du dir selbst verzeihst.",
+"heard": "Willkommen zu dieser geführten Meditation, in der du dir selbst verzeihst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.38
+},
+"51953c53": {
+"text": "Kannst du dir erlauben, es nicht zu wissen, nur einen Atemzug lang? Ein.",
+"heard": "Kannst du dir erlauben, es nicht zu wissen, nur einen Atemzug lang?  Ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.49
+},
+"d899357c": {
+"text": "Willkommen zu dieser geführten Meditation über Freundlichkeit am Morgen.",
+"heard": "Willkommen zu dieser geführten Meditation über Freundlichkeit am Morgen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.75
 }
 }

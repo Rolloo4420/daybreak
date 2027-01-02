@@ -495,5 +495,33 @@
 "wrong": 0.074,
 "seed": 3,
 "sec": 3.46
+},
+"f774fd78": {
+"text": "Et laisse l'air sortir lentement.",
+"heard": "et laisse l'air sortir lentement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.43
+},
+"f5c8167b": {
+"text": "Et laisse-le repartir tout seul.",
+"heard": "et laisse-le repartir tout seul.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.43
+},
+"103d5150": {
+"text": "Pose une main sur ta poitrine.",
+"heard": "Pose une main sur ta poitrine.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.38
+},
+"b70875fb": {
+"text": "Ton rythme est un vrai rythme.",
+"heard": "Ton rythme est un vrai rythme.",
+"wrong": 0.0,
+"seed": 4,
+"sec": 3.09
 }
 }

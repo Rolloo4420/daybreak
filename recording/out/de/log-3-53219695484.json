@@ -376,5 +376,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.76
+},
+"2b915e67": {
+"text": "Halt eine Hand offen vor dich, wie einen Stern.",
+"heard": "Halt eine Hand offen vor dich, wie einen Stern.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.93
+},
+"f1d65ea9": {
+"text": "Lass das Ausatmen länger sein als das Einatmen.",
+"heard": "Lass das Ausatmen länger sein als das Einatmen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.75
+},
+"940dcdcf": {
+"text": "Das Boot schaukelt. Ein wenig zur einen Seite.",
+"heard": "Das Boot schaukelt, ein wenig zur einen Seite.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 4.74
+},
+"6c4f0bab": {
+"text": "Ein langsamer Zug, mit Licht in den Fenstern.",
+"heard": "Ein langsamer Zug mit Licht in den Fenstern.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.72
+},
+"ecc57510": {
+"text": "Lehn dich zurück. Lass deine Hände leer sein.",
+"heard": "lehn dich zurück, lass deine Hände leer sein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.6
+},
+"bdb5a4f3": {
+"text": "Jetzt der linke. Mein linker Arm ist schwer.",
+"heard": "Jetzt der linke. Mein linker Arm ist schwer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.65
+},
+"582503cb": {
+"text": "Ist da etwas drin, das nicht für heute ist?",
+"heard": "Ist da etwas drin, das nicht für heute ist?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.39
 }
 }

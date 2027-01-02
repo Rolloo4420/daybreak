@@ -586,5 +586,82 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.63
+},
+"d92794e9": {
+"text": "Inspire, tout autour.",
+"heard": "Inspire tout autour.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.99
+},
+"c97f8b87": {
+"text": "Inspire, par le nez.",
+"heard": "Inspire par le nez.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.88
+},
+"e86d22bd": {
+"text": "Ferme le couvercle.",
+"heard": "Ferme le couvercle.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.71
+},
+"b0df52e7": {
+"text": "Inspire. En grand.",
+"heard": "Inspire en grand.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.31
+},
+"0550f9ee": {
+"text": "Éteins l'écran.",
+"heard": "Éteins l'écran.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.46
+},
+"cc3a9c2c": {
+"text": "Et on descend.",
+"heard": "Et on descend.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.31
+},
+"b86df5eb": {
+"text": "L'eau lente.",
+"heard": "L'eau lente",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.45
+},
+"38591a81": {
+"text": "Descendre.",
+"heard": "Descendre",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.21
+},
+"ad03c757": {
+"text": "Le sable.",
+"heard": "Le sable.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.21
+},
+"a05d9cb8": {
+"text": "Expire.",
+"heard": "Expire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.34
+},
+"3db40d42": {
+"text": "Lent.",
+"heard": "Lent.",
+"wrong": 0.0,
+"seed": 3,
+"sec": 1.01
 }
 }

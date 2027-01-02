@@ -502,5 +502,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.49
+},
+"b3fc791c": {
+"text": "Et expire, encore plus lentement.",
+"heard": "Expire encore plus lentement.",
+"wrong": 0.074,
+"seed": 3,
+"sec": 3.36
+},
+"94943d6b": {
+"text": "C'est tout ce qu'il y a à faire.",
+"heard": "C'est tout ce qu'il y a à faire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.05
 }
 }

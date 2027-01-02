@@ -320,5 +320,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.34
+},
+"c1e8f278": {
+"text": "Und atme aus, als würdest du die Einkäufe abstellen.",
+"heard": "Und atme aus, als würdest du die Einkäufe abstellen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.97
+},
+"6f05ae30": {
+"text": "Was machst du mit der Stunde, die du behalten hast?",
+"heard": "Was machst du mit der Stunde, die du behalten hast?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.42
+},
+"d2d6fe5f": {
+"text": "Halt alle drei zusammen, einen langen Atemzug lang.",
+"heard": "Halt alle drei zusammen, einen langen Atemzug lang.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.16
+},
+"7a7be245": {
+"text": "Sag dir das. Ich kann den Sog spüren, und bleiben.",
+"heard": "Sag dir das, ich kann den Sog spüren und bleiben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.92
+},
+"0aa7e929": {
+"text": "Und beim Ausatmen auf der anderen Seite hinunter.",
+"heard": "Und beim Ausatmen auf der anderen Seite hinunter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.84
+},
+"874510d7": {
+"text": "Noch einmal. Fäuste. Alles hinein, in die Fäuste.",
+"heard": "Noch einmal Fäuste, alles hinein in die Fäuste.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.73
+},
+"57123731": {
+"text": "Du kommst gerade richtig, sagt sie. Es geht auf.",
+"heard": "Du kommst gerade richtig, sagt sie.  Es geht auf.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.04
+},
+"b5045783": {
+"text": "Lass das rechte Ohr zur rechten Schulter sinken.",
+"heard": "Lass das rechte Ohr zur rechten Schulter sinken.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.76
 }
 }

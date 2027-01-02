@@ -194,5 +194,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.02
+},
+"c83746e0": {
+"text": "Suelta el aire. Y otra vez. Sin técnica. Solo suéltalo.",
+"heard": "Suelta el aire y otra vez, sin técnica, solo suéltalo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.3
+},
+"2dd7bc79": {
+"text": "Descansa aquí un momento, justo al lado de tu trabajo.",
+"heard": "Descansa aquí un momento, justo al lado de tu trabajo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.56
+},
+"601b3dce": {
+"text": "¿Hay una persona a la que podrías decirle algo mañana?",
+"heard": "Hay una persona a la que podrías decirle algo mañana.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.4
+},
+"aab30a7d": {
+"text": "Y levanta otra vez la cabeza. Ligera, como si flotara.",
+"heard": "Y levanta otra vez la cabeza, ligera como si flotara.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.67
+},
+"fd0f3213": {
+"text": "Siente la mano derecha. Mi mano derecha está caliente.",
+"heard": "Siente la mano derecha, mi mano derecha está caliente.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.53
 }
 }

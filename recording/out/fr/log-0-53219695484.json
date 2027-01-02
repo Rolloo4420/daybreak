@@ -180,5 +180,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.71
+},
+"d2356b18": {
+"text": "Imagine que tu la fais, lentement. Pas bien. Juste que tu la fais.",
+"heard": "Imagine que tu l'as fait, lentement.  Pas bien, juste que tu l'as fait.",
+"wrong": 0.08,
+"seed": 1,
+"sec": 7.08
+},
+"6e54864f": {
+"text": "Bienvenue dans cette méditation guidée, pour poser ton attention.",
+"heard": "Bienvenue dans cette méditation guidée pour poser ton attention.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.1
+},
+"6937eaf4": {
+"text": "Bienvenue dans cette méditation guidée, pour te faire confiance.",
+"heard": "Bienvenue dans cette méditation guidée pour te faire confiance.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.23
+},
+"3c25cb12": {
+"text": "Reste ici aussi longtemps que tu veux. La boîte ne bougera pas.",
+"heard": "Reste ici aussi longtemps que tu veux.  La boîte ne bougera pas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.22
+},
+"a61dc349": {
+"text": "Tu as deux mains, et un souffle. C'est tout ce qu'il nous faut.",
+"heard": "Tu as deux mains et un souffle.  C'est tout ce qu'il nous faut.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.15
 }
 }

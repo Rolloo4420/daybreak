@@ -33,5 +33,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.86
+},
+"a3339026": {
+"text": "Quelque chose approche, et ton esprit court déjà devant. Ramenons-le d'abord ici.",
+"heard": "Quelque chose approche et ton esprit court déjà devant.  Amenons-le d'abord ici.",
+"wrong": 0.015,
+"seed": 1,
+"sec": 7.61
+},
+"58543846": {
+"text": "Mon ventre est doux et chaud. Comme une pierre qui a passé la journée au soleil.",
+"heard": "Mon ventre est doux et chaud, comme une pierre qui a passé la journée au soleil.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.63
+},
+"9543bbae": {
+"text": "Dis-le avec moi, à l'intérieur. Je peux avoir peur, et avancer d'un centimètre.",
+"heard": "Disse-le avec moi, à l'intérieur.  Je peux avoir peur et avancer d'un centimètre.",
+"wrong": 0.033,
+"seed": 1,
+"sec": 8.94
 }
 }

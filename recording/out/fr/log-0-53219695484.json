@@ -215,5 +215,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.15
+},
+"10136b77": {
+"text": "Restes-y encore un peu. Et puis, à ton rythme, ouvre les yeux.",
+"heard": "Reste-y encore un peu.  Et puis, à ton rythme, ouvre les yeux.",
+"wrong": 0.022,
+"seed": 1,
+"sec": 7.53
+},
+"bd637326": {
+"text": "Dis-toi ceci. Je ne sais pas encore, et je peux vivre avec ça.",
+"heard": "Dis-toi ceci, je ne sais pas encore et je peux vivre avec ça.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.53
+},
+"a80b8597": {
+"text": "Regarde où la lumière la touche. Et où elle ne la touche pas.",
+"heard": "Regarde où la lumière la touche et où elle ne la touche pas.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.32
+},
+"21b55d84": {
+"text": "Tu es là, et ça me fait plaisir. Restons ensemble un moment.",
+"heard": "Tu es là et ça me fait plaisir.  Restons ensemble un moment.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.79
+},
+"f1a1c2a2": {
+"text": "Plus petit, si tu peux. Si petit que c'en est presque drôle.",
+"heard": "Plus petit, si tu peux.  Si petit que c'en est presque drôle.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.27
+},
+"e8e09bf6": {
+"text": "Où dans ton corps sens-tu un peu plus de place maintenant ?",
+"heard": "Ou dans ton corps, sens-tu un peu plus de place maintenant ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.18
 }
 }

@@ -383,5 +383,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.65
+},
+"eef4b6d1": {
+"text": "C'est la seule comparaison juste.",
+"heard": "C'est la seule comparaison juste.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.67
+},
+"cb911c39": {
+"text": "Voilà. Le monde tourne toujours.",
+"heard": "Voilà, le monde tourne toujours.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.54
+},
+"e6e7a8ad": {
+"text": "Quel passage tourne en boucle ?",
+"heard": "Quel passage tourne en boucle ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.59
 }
 }

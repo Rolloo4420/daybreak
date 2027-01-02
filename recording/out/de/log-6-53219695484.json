@@ -152,5 +152,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.6
+},
+"9a4778c3": {
+"text": "Schließ kurz die Augen. Schau, ob du die Form noch vor dir siehst.",
+"heard": "Schließ kurz die Augen. Schau, ob du die Form noch vor dir siehst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.31
+},
+"672f616e": {
+"text": "Atme langsam ein und aus, und bewahr diesen kleinen Plan gut auf.",
+"heard": "Atme langsam ein und aus und bewahr diesen kleinen Plan gut auf.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.83
+},
+"a832879a": {
+"text": "Wo schneidet der Riemen ein? Am Hals? An der Brust? An der Stirn?",
+"heard": "Wo schneidet der Riemen ein? Am Hals? An der Brust? An der Stirn?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.99
+},
+"a26ac875": {
+"text": "Schließ deine Finger, ganz sanft, als hättest du etwas gefangen.",
+"heard": "Schließ deine Finger, ganz sanft, als hättest du etwas gefangen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.66
+},
+"09483cf5": {
+"text": "Nimm einen Atemzug, der ein bisschen länger ist als der letzte.",
+"heard": "Nimm einen Atemzug, der ein bisschen länger ist als der letzte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.26
+},
+"b6c43dd5": {
+"text": "Gibt es etwas, das du gern sagen würdest? Nur zu. Sag es jetzt.",
+"heard": "Gibt es etwas, das du gern sagen würdest?  Nur zu. Sag es jetzt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.96
 }
 }

@@ -348,5 +348,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.23
+},
+"e0fe910b": {
+"text": "Da kommt noch einer. Auch der kommt auf ein Blatt.",
+"heard": "Da kommt noch einer, auch der kommt auf ein Blatt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.85
+},
+"7996cfad": {
+"text": "Setz dich bequem auf. Leg die Hände auf die Knie.",
+"heard": "Setz dich bequem auf, leg die Hände auf die Knie.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.36
+},
+"2dd40367": {
+"text": "Sie spricht nicht mehr. Ich glaube, sie schläft.",
+"heard": "Sie spricht nicht mehr. Ich glaube, sie schläft.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.24
+},
+"a95441b0": {
+"text": "Werd jetzt langsamer mit dem Klopfen. Langsamer.",
+"heard": "Werd jetzt langsamer mit dem Klopfen.  Langsamer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.14
 }
 }

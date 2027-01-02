@@ -460,5 +460,82 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.44
+},
+"6bcd59c1": {
+"text": "Atme ein, ohne es gut machen zu müssen.",
+"heard": "Atme ein, ohne es gut machen zu müssen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.39
+},
+"e966265e": {
+"text": "Lass die Stimmen leiser werden. Leiser.",
+"heard": "Lass die Stimmen leiser werden.  Leiser.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.11
+},
+"76341aab": {
+"text": "Atme ein, und spür deine eigenen Füße.",
+"heard": "Atme ein und spür deine eigenen Füße.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.71
+},
+"4ad69d53": {
+"text": "Und sag es freundlich. Diesmal nicht.",
+"heard": "Und sag es freundlich, diesmal nicht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.32
+},
+"7d7d77a6": {
+"text": "Öffne die Augen, wann immer du magst.",
+"heard": "Öffne die Augen, wann immer du magst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.85
+},
+"1e58d42d": {
+"text": "Das Wasser flüstert am Holz entlang.",
+"heard": "Das Wasser flüstert am Holz entlang.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.33
+},
+"9156f784": {
+"text": "Der Weg ist lang. Es ist genug Zeit.",
+"heard": "Der Weg ist lang, es ist genug Zeit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.28
+},
+"4a0b0e69": {
+"text": "Gut. Sag sie dir einmal, ganz klar.",
+"heard": "Gut, sag sie dir einmal, ganz klar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.68
+},
+"fdd3a3b7": {
+"text": "Und lass ihn gehen, ganz ohne Eile.",
+"heard": "und lass ihn gehen, ganz ohne Eile.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.98
+},
+"fadf03c4": {
+"text": "Atme aus, und lass es sich setzen.",
+"heard": "Atme aus und lass es sich setzen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.2
+},
+"f774fd78": {
+"text": "Und lass den Atem langsam hinaus.",
+"heard": "und lass den Atem langsam hinaus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.14
 }
 }

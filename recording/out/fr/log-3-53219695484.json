@@ -250,5 +250,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.75
+},
+"9c3f569c": {
+"text": "Retournes-y maintenant. Mais garde un peu de ciel avec toi.",
+"heard": "Retourne-y maintenant, mais garde un peu de ciel avec toi.",
+"wrong": 0.021,
+"seed": 1,
+"sec": 5.71
+},
+"40505db0": {
+"text": "Et elle redescend. Une marche. Et une autre. Et une autre.",
+"heard": "et elle redescend.  Une marche,  et une autre,  et une autre.",
+"wrong": 0.0,
+"seed": 4,
+"sec": 6.64
+},
+"dc720c39": {
+"text": "Bienvenue dans cette méditation guidée, pour te pardonner.",
+"heard": "Bienvenue dans cette méditation guidée pour te pardonner.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.49
 }
 }

@@ -495,5 +495,26 @@
 "wrong": 0.0,
 "seed": 3,
 "sec": 3.41
+},
+"5322d42d": {
+"text": "Le ventre. Rentre-le, et tiens.",
+"heard": "Le ventre, rentre-le et tient.",
+"wrong": 0.043,
+"seed": 2,
+"sec": 4.74
+},
+"47e9a4fd": {
+"text": "Est-ce qu'il y en a un autre ?",
+"heard": "Est-ce qu'il y en a un autre?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.73
+},
+"ef5c51ef": {
+"text": "Et tes épaules. Et tes jambes.",
+"heard": "et tes épaules, et tes jambes.",
+"wrong": 0.0,
+"seed": 3,
+"sec": 3.67
 }
 }

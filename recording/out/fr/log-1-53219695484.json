@@ -579,5 +579,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.46
+},
+"e158ca9e": {
+"text": "Et expire, sans effort.",
+"heard": "et expire sans effort.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.07
+},
+"6e5a14e4": {
+"text": "Encore une expiration.",
+"heard": "Encore une expiration.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.75
+},
+"23ceecbe": {
+"text": "Et tu pars avec elle.",
+"heard": "et tu pars avec elle.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 1.7
+},
+"f1b400cc": {
+"text": "Desserre la mâchoire.",
+"heard": "Dessert la mâchoire",
+"wrong": 0.111,
+"seed": 1,
+"sec": 1.69
+},
+"16b18a55": {
+"text": "Ta page est gardée.",
+"heard": "Ta page est gardée",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.74
 }
 }

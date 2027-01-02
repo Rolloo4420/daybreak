@@ -565,5 +565,110 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.18
+},
+"b3fc791c": {
+"text": "Und atme aus, noch langsamer.",
+"heard": "Und atme aus, noch langsamer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.63
+},
+"51711949": {
+"text": "Danke, Beine. Ruht euch aus.",
+"heard": "Danke, Beine. Ruht euch aus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.73
+},
+"4b688312": {
+"text": "Atme ein, ein bisschen Mut.",
+"heard": "Atme ein, ein bisschen Mut.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.63
+},
+"135e2a81": {
+"text": "Und ein wenig zur anderen.",
+"heard": "und ein wenig zu anderen.",
+"wrong": 0.048,
+"seed": 1,
+"sec": 2.4
+},
+"75c4de43": {
+"text": "Langsam schlafen alle ein.",
+"heard": "Langsam schlafen alle ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.76
+},
+"eb085c58": {
+"text": "Sogar der Roboter schläft.",
+"heard": "Sogar der Roboter schläft.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.55
+},
+"4df93686": {
+"text": "Ein Großvater, der lacht.",
+"heard": "Ein Großvater, der lacht.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.56
+},
+"111b831f": {
+"text": "Und hinunter, ein wenig.",
+"heard": "Und hinunter ein wenig.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.36
+},
+"b7155b97": {
+"text": "Fangen wir an. Atme ein.",
+"heard": "Fangen wir an. Atme ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.63
+},
+"957641d0": {
+"text": "Ist es warm, oder kühl?",
+"heard": "Ist es warm oder kühl?",
+"wrong": 0.0,
+"seed": 2,
+"sec": 3.44
+},
+"4179582c": {
+"text": "Und das nächste Blatt.",
+"heard": "Und das nächste Blatt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.07
+},
+"f5654eab": {
+"text": "Du wartest. Du atmest.",
+"heard": "Du wartest. Du atmest.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.4
+},
+"6e5a14e4": {
+"text": "Noch einmal ausatmen.",
+"heard": "Noch einmal ausatmen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.7
+},
+"f2ee281d": {
+"text": "Noch ein Atemzug ein.",
+"heard": "Noch ein Atemzug ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.19
+},
+"6e31b3a6": {
+"text": "Der alte Mann summt.",
+"heard": "Der alte Mann summt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.45
 }
 }

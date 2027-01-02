@@ -124,5 +124,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.23
+},
+"b33740ab": {
+"text": "Il n'y a rien à résoudre dans cette minute. Il n'y a que cette minute.",
+"heard": "Il n'y a rien à résoudre dans sept minutes.  Il n'y a que sept minutes.",
+"wrong": 0.154,
+"seed": 1,
+"sec": 6.78
+},
+"31f797b0": {
+"text": "Remarque ce que ça te fait. Tu rétrécis un peu. Ta poitrine se serre.",
+"heard": "Remarque ce que ça te fait.  Tu rétrécis un peu.  Ta poitrine se serre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.6
+},
+"cc683c6f": {
+"text": "Tu n'as pas à te concentrer. Tu peux partir, et revenir. Je serai là.",
+"heard": "Tu n'as pas à te concentrer.  Tu peux partir et revenir.  Je serai là.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 7.53
+},
+"601b3dce": {
+"text": "Y a-t-il une personne à qui tu pourrais dire quelque chose, demain ?",
+"heard": "Y a-t-il une personne à qui tu pourrais dire quelque chose demain ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.7
 }
 }

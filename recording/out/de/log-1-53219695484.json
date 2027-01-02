@@ -96,5 +96,68 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.37
+},
+"17a18bd0": {
+"text": "Lass den Tag vom Ufer wegtreiben. Heute Abend sind wir langsam unterwegs.",
+"heard": "Lass den Tag vom Ufer wegtreiben.  Heute Abend sind wir langsam unterwegs.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.19
+},
+"90e3f581": {
+"text": "Hören wir eine andere. Was, wenn es gut geht? Nicht perfekt. Einfach gut.",
+"heard": "Hören wir eine andere, was, wenn es gut geht, nicht perfekt, einfach gut.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.72
+},
+"2f007077": {
+"text": "Willkommen zu dieser geführten Meditation über kleine, mutige Schritte.",
+"heard": "Willkommen zu dieser geführten Meditation über kleine, mutige Schritte.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.65
+},
+"a3105e7e": {
+"text": "Die Menschen, die dich lieben, möchten, dass auch du einen Garten hast.",
+"heard": "Die Menschen, die dich lieben, möchten, dass auch du einen Garten hast.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.72
+},
+"fcbb2129": {
+"text": "Langsamer, als du denkst. Ungefähr so schnell wie ein müder Herzschlag.",
+"heard": "Langsamer, als du denkst.  Ungefähr so schnell wie ein müder Herzschlag.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.31
+},
+"6e54864f": {
+"text": "Willkommen zu dieser geführten Meditation über ruhige Aufmerksamkeit.",
+"heard": "Willkommen zu dieser geführten Meditation über ruhige Aufmerksamkeit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.65
+},
+"057c48e1": {
+"text": "Dein Blick ist gerade weiter geworden. Oft macht dein Kopf dasselbe.",
+"heard": "Dein Blick ist gerade weiter geworden.  Oft macht dein Kopf dasselbe.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.65
+},
+"b5927e7b": {
+"text": "Der honigfarbene Stern gleitet, sehr langsam, zum Rand des Fensters.",
+"heard": "Der honigfarbene Stern gleitet, sehr langsam, zum Rand des Fensters.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.76
+},
+"014ff1db": {
+"text": "Du bewegst deine Hand, und deine Finger lassen Sterne hinter sich.",
+"heard": "Du bewegst deine Hand und deine Finger lassen Sterne hinter sich.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.36
 }
 }

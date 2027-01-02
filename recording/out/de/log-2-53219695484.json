@@ -19,5 +19,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.24
+},
+"34dfcb7e": {
+"text": "Willkommen zur Einschlafgeschichte von heute Abend, hoch oben in der Stille der Berge.",
+"heard": "Willkommen zur Einschlafgeschichte von heute Abend, hoch oben in der Stille der Berge.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.0
+},
+"71a3013e": {
+"text": "Willkommen zu dieser geführten Meditation, in der du deine Sorgen für jetzt ablegst.",
+"heard": "Willkommen zu dieser geführten Meditation, in der du deine Sorgen für jetzt ablegst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.04
+},
+"2dbae479": {
+"text": "Ein dunkles Auge schaut dich an. Es ist alt, und ruhig. Es hat viele Monde gesehen.",
+"heard": "Ein dunkles Auge schaut dich an.  Es ist alt und ruhig.  Es hat viele Monde gesehen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.56
+},
+"22e3af8b": {
+"text": "Willkommen zu dieser geführten Meditation für den Wechsel zwischen zwei Aufgaben.",
+"heard": "Willkommen zu dieser geführten Meditation für den Wechsel zwischen zwei Aufgaben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.24
 }
 }

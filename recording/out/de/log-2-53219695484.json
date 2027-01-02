@@ -215,5 +215,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.34
+},
+"89c351ca": {
+"text": "Sag dir das. Ich habe etwas zu sagen, und ich lasse mir Zeit.",
+"heard": "Sag dir das, ich habe etwas zu sagen und ich lasse mir Zeit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.19
+},
+"f3578d87": {
+"text": "Dein Körper dreht sich, ganz langsam, wie etwas, das schläft.",
+"heard": "Dein Körper dreht sich ganz langsam, wie etwas, das schläft.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.65
+},
+"82c910ac": {
+"text": "Lass deine Schultern fallen. Lass dein Gesicht weich werden.",
+"heard": "Lass deine Schultern fallen, lass dein Gesicht weich werden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.98
+},
+"0afbe6f6": {
+"text": "Leg eine Hand auf die Brust, und spür, wie der Motor läuft.",
+"heard": "Leg eine Hand auf die Brust und spür, wie der Motor läuft.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.96
 }
 }

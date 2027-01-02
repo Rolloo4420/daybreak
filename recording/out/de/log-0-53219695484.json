@@ -663,5 +663,103 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.67
+},
+"1cdb1d37": {
+"text": "Und öffne die Hände.",
+"heard": "Und öffne die Hände.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.34
+},
+"c97f8b87": {
+"text": "Ein, durch die Nase.",
+"heard": "Ein durch die Nase.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.8
+},
+"151a82b6": {
+"text": "Und fallen lassen.",
+"heard": "und fallen lassen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.08
+},
+"9a5c38ab": {
+"text": "Und fallen lassen.",
+"heard": "und fallen lassen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.08
+},
+"6c5aa702": {
+"text": "Atme mit ihm ein.",
+"heard": "Atme mit ihm ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.2
+},
+"13f001e3": {
+"text": "Und aus. Bereit.",
+"heard": "Und aus.  Bereit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.68
+},
+"0e193a23": {
+"text": "Und das andere.",
+"heard": "Und das andere.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.06
+},
+"aaad9b1e": {
+"text": "Links. Rechts.",
+"heard": "Links, rechts.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.24
+},
+"3ba7ef63": {
+"text": "Was hörst du?",
+"heard": "Was hörst du?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.07
+},
+"abdba8dc": {
+"text": "Und öffnen.",
+"heard": "Und öffnen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.91
+},
+"8d46ac69": {
+"text": "Atme ein.",
+"heard": "Atme ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.91
+},
+"35c14a59": {
+"text": "Größer.",
+"heard": "Größer.",
+"wrong": 0.0,
+"seed": 3,
+"sec": 1.6
+},
+"30d189db": {
+"text": "Still.",
+"heard": "Still.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.6
+},
+"bf9e3ac2": {
+"text": "Warm.",
+"heard": "Vam.",
+"wrong": 0.5,
+"seed": 1,
+"sec": 1.45
 }
 }

@@ -19,5 +19,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.49
+},
+"8801dacb": {
+"text": "Esta noche no vas a ir más lejos, dice él. El camino está dormido.",
+"heard": "Esta noche no vas a ir más lejos, dice él.  El camino está dormido.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.96
+},
+"dbc3197d": {
+"text": "Escribe ese paso por fuera de la caja. Bien. Esa ya tiene un plan.",
+"heard": "Escribe ese paso por fuera de la caja.  Bien, esa ya tiene un plan.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.7
+},
+"6937eaf4": {
+"text": "Te doy la bienvenida a esta meditación guiada para confiar en ti.",
+"heard": "Te doy la bienvenida a esta meditación guiada para confiar en ti.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.85
+},
+"d331e973": {
+"text": "Te paras un momento, y lo respiras. Hojas mojadas. Limón. Tierra.",
+"heard": "Te paras un momento y lo respiras, hojas mojadas, limón, tierra.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.0
+},
+"14d230b1": {
+"text": "Te llevas uno de esos. Es pequeño, y azul, y te cabe en la mano.",
+"heard": "Te llevas uno de esos, es pequeño y azul y te cabe en la mano.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.49
 }
 }

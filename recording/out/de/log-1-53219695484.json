@@ -579,5 +579,103 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 2.39
+},
+"0c496447": {
+"text": "Nimm einen vollen Atemzug.",
+"heard": "Nimm einen vollen Atemzug.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.92
+},
+"6400f973": {
+"text": "Hilft deine Antwort dabei?",
+"heard": "Hilf Deine Antwort dabei.",
+"wrong": 0.045,
+"seed": 1,
+"sec": 2.47
+},
+"c77e5d62": {
+"text": "Ein wenig zur einen Seite.",
+"heard": "Ein wenig zur einen Seite.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.77
+},
+"305168f7": {
+"text": "Er deckt den Kalender zu.",
+"heard": "Er deckt den Kalender zu.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.89
+},
+"f946bf5c": {
+"text": "Behalt den Namen bei dir.",
+"heard": "Behalt den Namen bei dir.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.61
+},
+"92c9b4bc": {
+"text": "Eine Schale mit Orangen.",
+"heard": "Eine Schale mit Orangen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.63
+},
+"6b01a5ea": {
+"text": "Was genau wirst du tun?",
+"heard": "Was genau wirst du tun?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.72
+},
+"f1b400cc": {
+"text": "Lass den Kiefer locker.",
+"heard": "Lass den Kiefer locker.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.44
+},
+"d92794e9": {
+"text": "Atme ein, darum herum.",
+"heard": "Atme ein, darum herum.",
+"wrong": 0.0,
+"seed": 4,
+"sec": 3.63
+},
+"50645d7b": {
+"text": "Ein Paar rote Socken.",
+"heard": "Ein paar rote Socken.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.35
+},
+"d844079c": {
+"text": "Schnee, auf dem Dach.",
+"heard": "Schnee auf dem Dach.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.11
+},
+"3e91d661": {
+"text": "Und öffne die Augen.",
+"heard": "und öffne die Augen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.33
+},
+"2b80b6bb": {
+"text": "Und aus, nach vorn.",
+"heard": "Und aus nach vorn.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.69
+},
+"197b4082": {
+"text": "Der Regen am Glas.",
+"heard": "Der Regen am Glas",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.29
 }
 }

@@ -180,5 +180,54 @@
 "wrong": 0.0,
 "seed": 2,
 "sec": 5.16
+},
+"6e643015": {
+"text": "Pense à cette chose que tu repousses. Tu sais laquelle.",
+"heard": "Pense à cette chose que tu repousses, tu sais laquelle.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.99
+},
+"ef7a2439": {
+"text": "Tu as la permission de t'arrêter. Tu l'as toujours eue.",
+"heard": "Tu as la permission de t'arrêter.  Tu l'as toujours eu.",
+"wrong": 0.024,
+"seed": 1,
+"sec": 4.56
+},
+"9028fe62": {
+"text": "Bien. Rien de terrible n'est arrivé quand tu l'as dit.",
+"heard": "Bien, rien de terrible n'est arrivé quand tu l'as dit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.69
+},
+"4259dc18": {
+"text": "Ça n'a pas de date de fin. Personne ne te l'a repris.",
+"heard": "Ça n'a pas de date de fin.  Personne ne te l'a repris.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.73
+},
+"fc5e9eea": {
+"text": "On peut aimer quelqu'un, et lui rendre ça quand même.",
+"heard": "On peut aimer quelqu'un et lui rendre ça quand même.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.82
+},
+"c3ea35e4": {
+"text": "Maintenant, souffle par la bouche, comme sur un feu.",
+"heard": "Maintenant souffle par la bouche, comme sur un feu.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.23
+},
+"c1d1f44e": {
+"text": "Appuie-toi en arrière. Laisse la chaise travailler.",
+"heard": "Appuie-toi en arrière.  Laisse la chaise travailler.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.71
 }
 }

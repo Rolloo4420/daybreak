@@ -348,5 +348,47 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.96
+},
+"bdb5a4f3": {
+"text": "Maintenant le gauche. Mon bras gauche est lourd.",
+"heard": "Maintenant le gauche.  Mon bras gauche est lourd.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.75
+},
+"8016df68": {
+"text": "Tes jambes sont au chaud. Tes mains sont vides.",
+"heard": "Tes jambes sont au chaud, tes mains sont vides.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.35
+},
+"07752a70": {
+"text": "Et souffle dans un grand soupir, à voix haute.",
+"heard": "et souffle dans un grand soupir, à voix haute.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.61
+},
+"0a8f03a0": {
+"text": "C'est comme être sur une colline qui respire.",
+"heard": "C'est comme être sur une colline qui respire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.85
+},
+"8951bd7f": {
+"text": "Il y a eu un jour où ça semblait impossible.",
+"heard": "Il y a eu un jour où ça semblait impossible.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.69
+},
+"33db6883": {
+"text": "Prends une inspiration, un peu plus légère.",
+"heard": "Prends une inspiration un peu plus légère.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.35
 }
 }

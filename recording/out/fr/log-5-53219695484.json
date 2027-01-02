@@ -264,5 +264,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.72
+},
+"05deedd3": {
+"text": "Ce ciel est au-dessus de toi depuis ce matin.",
+"heard": "Ce ciel est au-dessus de toi depuis ce matin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.94
+},
+"034f5304": {
+"text": "Et laisse sortir l'air sur un son doux. Ahh.",
+"heard": "et laisse sortir l'air sur un son doux.  Ah !",
+"wrong": 0.03,
+"seed": 1,
+"sec": 4.68
+},
+"1d169080": {
+"text": "Laisse la pièce s'effacer. Garde la lettre.",
+"heard": "Laisse la pièce s'effacer.  Garde la lettre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.98
+},
+"06537fcd": {
+"text": "Bouge les doigts maintenant. Et les pieds.",
+"heard": "Bouge les doigts maintenant et les pieds.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.03
+},
+"769463a7": {
+"text": "Bonne nuit. Le vaisseau connaît le chemin.",
+"heard": "Bonne nuit, le vaisseau connaît le chemin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.98
+},
+"197c89a6": {
+"text": "Quelle est la partie qui compte le plus ?",
+"heard": "Quelle est la partie qui compte le plus ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.71
+},
+"9f076788": {
+"text": "Ouvre les yeux, et pose ton attention là.",
+"heard": "Ouvre les yeux et pose ton attention là.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.46
+},
+"2dd40367": {
+"text": "Elle ne parle plus. Elle dort, je crois.",
+"heard": "Elle ne parle plus.  Elle dort, je crois.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.08
 }
 }

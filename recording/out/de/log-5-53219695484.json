@@ -327,5 +327,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.69
+},
+"928efd71": {
+"text": "Sag dir das. Jetzt nicht. Dafür habe ich eine Zeit.",
+"heard": "Sag dir das jetzt nicht.  Dafür habe ich eine Zeit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.06
+},
+"fd0f3213": {
+"text": "Spür deine rechte Hand. Meine rechte Hand ist warm.",
+"heard": "Spür deine rechte Hand. Meine rechte Hand ist warm.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.84
+},
+"87e8b7b0": {
+"text": "Und atme aus, und gib ihr ein bisschen mehr Platz.",
+"heard": "Und atme aus und gib ihr ein bisschen mehr Platz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.65
+},
+"32b0016b": {
+"text": "Der Jäger steigt auf, und nimmt seinen Platz ein.",
+"heard": "Der Jäger steigt auf und nimmt seinen Platz ein.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.21
 }
 }

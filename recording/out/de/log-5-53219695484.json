@@ -131,5 +131,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.33
+},
+"0c5c469f": {
+"text": "Der Kessel singt immer noch, ganz leise. Es ist nur ein einziger Ton.",
+"heard": "Der Kessel singt immer noch ganz leise.  Es ist nur ein einziger Ton.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.81
+},
+"ca20a63c": {
+"text": "Jetzt noch einer. Ein Moment, in dem dir jemand etwas anvertraut hat.",
+"heard": "Jetzt noch eine. Ein Moment, in dem dir jemand etwas anvertraut hat.",
+"wrong": 0.018,
+"seed": 1,
+"sec": 5.68
+},
+"7ca12c28": {
+"text": "Was soll eigentlich passieren, nachdem du auf Senden gedrückt hast?",
+"heard": "Was soll eigentlich passieren, nachdem du auf Senden gedrückt hast?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.41
 }
 }

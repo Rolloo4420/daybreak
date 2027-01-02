@@ -313,5 +313,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.82
+},
+"0b3c5972": {
+"text": "Zwei Minuten. Deine Schultern haben darauf gewartet.",
+"heard": "Zwei Minuten. Deine Schultern haben darauf gewartet.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.04
+},
+"b03bd5af": {
+"text": "Ohne die Augen zu bewegen, nimm wahr, was links ist.",
+"heard": "Ohne die Augen zu bewegen, nimm wahr, was links ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.57
+},
+"48834b69": {
+"text": "Er bedeutet nicht, dass mit dir etwas nicht stimmt.",
+"heard": "Er bedeutet nicht, dass mit dir etwas nicht stimmt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.61
+},
+"ce9e8458": {
+"text": "Willkommen zu dieser geführten Meditation über Wut.",
+"heard": "Willkommen zu dieser geführten Meditation über Wut.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.48
+},
+"73407aee": {
+"text": "Streck den Arm aus, und mach das letzte Licht aus.",
+"heard": "Streck den Arm aus und mach das letzte Licht aus.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.23
 }
 }

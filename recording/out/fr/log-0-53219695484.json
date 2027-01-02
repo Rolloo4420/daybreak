@@ -12,5 +12,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 9.84
+},
+"cfddb969": {
+"text": "Commence par les mains. Ferme les deux poings. Serre. Sens tout le travail que ça demande.",
+"heard": "Commence par les mains, ferme les deux poings, serre, sens tout le travail que ça demande.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.73
+},
+"f8be606e": {
+"text": "Il fait chaud à l'intérieur. Ça sent le papier, et le bois, et une brioche à la cannelle.",
+"heard": "Il fait chaud à l'intérieur.  Ça sent le papier et le bois et une brioche à la cannelle.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.2
+},
+"7e1436bd": {
+"text": "Continue comme ça. Si une pensée te réveille un peu, recommence, c'est tout. Descendre.",
+"heard": "Continue comme ça.  Si une pensée te réveille un peu, recommence.  C'est tout.  Descendre.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 11.1
+},
+"6bc4d554": {
+"text": "Va maintenant faire quelque chose d'ordinaire et de chaleureux. La journée est finie.",
+"heard": "Va maintenant faire quelque chose d'ordinaire et de chaleureux.  La journée est finie.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.8
+},
+"61a15e9f": {
+"text": "Maintenant, fais-les rouler vers l'arrière, lentement. De grands cercles paresseux.",
+"heard": "Maintenant, fais-les rouler vers l'arrière, lentement, de grands cercles paresseux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.04
 }
 }

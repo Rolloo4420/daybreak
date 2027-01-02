@@ -131,5 +131,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.75
+},
+"705082ef": {
+"text": "Willkommen zu dieser geführten Meditation für Tage, die schwer wiegen.",
+"heard": "Willkommen zu dieser geführten Meditation für Tage, die schwer wiegen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.22
+},
+"b29c8699": {
+"text": "Falt ihn zusammen, und steck ihn in eine Tasche, nah an deinem Herzen.",
+"heard": "Falt ihn zusammen und steck ihn in eine Tasche nah an deinem Herzen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.22
+},
+"b5ccb461": {
+"text": "Fang mit nur einer Sache an, und gib ihr deine ganze Aufmerksamkeit.",
+"heard": "Fang mit nur einer Sache an und gib ihr deine ganze Aufmerksamkeit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.9
+},
+"66ec1721": {
+"text": "Du bist drinnen. Dir ist warm. Es gibt nichts, was du tun müsstest.",
+"heard": "Du bist drinnen, dir ist warm, es gibt nichts, was du tun müsstest.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.77
 }
 }

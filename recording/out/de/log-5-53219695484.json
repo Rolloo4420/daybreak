@@ -257,5 +257,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.78
+},
+"1bbaaeff": {
+"text": "Atme tief unten ein, sodass sich zuerst der Bauch bewegt.",
+"heard": "Atme tief unten ein, sodass sich zuerst der Bauch bewegt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.48
+},
+"8bfdc686": {
+"text": "Willkommen zu dieser geführten Meditation übers Anfangen.",
+"heard": "Willkommen zu dieser geführten Meditation übers Anfang.",
+"wrong": 0.04,
+"seed": 1,
+"sec": 4.8
+},
+"63b9158a": {
+"text": "Spür ihr Gewicht. Spür, wie warm sie ist, oder wie kalt.",
+"heard": "Spür ihr Gewicht. Spür, wie warm sie ist oder wie kalt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.83
 }
 }

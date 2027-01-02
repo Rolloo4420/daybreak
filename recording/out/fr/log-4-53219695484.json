@@ -264,5 +264,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.24
+},
+"a669c665": {
+"text": "Ouvre les yeux, et garde ton attention là où tu l'as posée.",
+"heard": "Ouvre les yeux et garde ton attention là où tu l'as posé.",
+"wrong": 0.022,
+"seed": 1,
+"sec": 5.5
+},
+"69344459": {
+"text": "Laisse ta tête se détendre. Laisse trembloter ta mâchoire.",
+"heard": "Laisse ta tête se détendre.  Laisse trembloter ta mâchoire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.94
+},
+"e29c0a0f": {
+"text": "Vous ne pouvez pas vous voir. Mais vous vivez ça ensemble.",
+"heard": "Vous ne pouvez pas vous voir, mais vous vivez ça ensemble.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.95
 }
 }

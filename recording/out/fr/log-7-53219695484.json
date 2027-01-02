@@ -152,5 +152,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.95
+},
+"b66f9f2d": {
+"text": "Ton lit est chaud là où tu étais. Enfonce-toi dans cet endroit chaud.",
+"heard": "Ton lit est chaud, là où tu étais.  Enfonce-toi dans cet endroit chaud.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.55
+},
+"52268406": {
+"text": "Bienvenue dans cette méditation guidée, pour les jours d'épuisement.",
+"heard": "Bienvenue dans cette méditation guidée pour les jours d'épuisement.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.46
+},
+"bc13d6f5": {
+"text": "Cette personne a vu quelque chose en toi. À ton avis, c'était quoi ?",
+"heard": "Cette personne a vu quelque chose en toi.  A ton avis, c'était quoi ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.48
+},
+"50d50579": {
+"text": "Bienvenue dans cette méditation guidée, pour les pensées inquiètes.",
+"heard": "Bienvenue dans cette méditation guidée pour les pensées inquiètes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.3
+},
+"d899357c": {
+"text": "Bienvenue dans cette méditation guidée sur la gentillesse du matin.",
+"heard": "Bienvenue dans cette méditation guidée sur la gentillesse du matin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.94
 }
 }

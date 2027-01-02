@@ -327,5 +327,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.06
+},
+"11f4b54d": {
+"text": "Tes épaules. Vous pouvez descendre toutes les deux.",
+"heard": "des épaules, vous pouvez descendre toutes les deux.",
+"wrong": 0.024,
+"seed": 1,
+"sec": 4.57
+},
+"6f05ae30": {
+"text": "Que vas-tu faire de cette heure que tu as gardée ?",
+"heard": "Que vas-tu faire de cette heure que tu as gardée ?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.07
+},
+"c5f00417": {
+"text": "Sens la petite piqûre que ça fait. Oui, celle-là.",
+"heard": "Sens la petite piqûre que ça fait.  Oui, celle-là.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.41
+},
+"72def6ef": {
+"text": "Le Cygne descend lentement, derrière la colline.",
+"heard": "Le cygne descend lentement derrière la colline.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.74
+},
+"13845bcc": {
+"text": "Ta réponse est prête. Donnons-lui deux minutes.",
+"heard": "Ta réponse est prête.  Donnons-lui deux minutes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.62
 }
 }

@@ -159,5 +159,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 6.77
+},
+"94c689cb": {
+"text": "Komm erst mal an. Füße am Boden, Hände abgelegt, das Gesicht weich.",
+"heard": "Komm erst mal an, Füße am Boden, Hände abgelegt, das Gesicht weich.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.33
+},
+"6910e977": {
+"text": "Leg etwas dorthin, das diesem Menschen gehört hat. Etwas Kleines.",
+"heard": "Leg etwas dorthin, das diesem Menschen gehört hat.  Etwas Kleines.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.05
+},
+"b41da1b6": {
+"text": "Sag dir das. Ich bin auf meinem eigenen Weg, und ich komme voran.",
+"heard": "Sag dir das, ich bin auf meinem eigenen Weg und ich komme voran.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.43
+},
+"29ab0515": {
+"text": "Willkommen zu dieser geführten Meditation für sicheres Sprechen.",
+"heard": "Willkommen zu dieser geführten Meditation für sicheres Sprechen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.12
+},
+"7b639439": {
+"text": "Irgendwo zwischen den beiden liegt das, was gesagt werden muss.",
+"heard": "Irgendwo zwischen den beiden liegt das, was gesagt werden muss.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.63
 }
 }

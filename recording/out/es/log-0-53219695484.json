@@ -824,5 +824,75 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 1.9
+},
+"ef40bc2b": {
+"text": "Ya puedes descansar.",
+"heard": "Ya puedes descansar.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.79
+},
+"0c496447": {
+"text": "Toma aire del todo.",
+"heard": "Toma aire del todo.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.63
+},
+"247d47d3": {
+"text": "Inspira, y reúnela.",
+"heard": "¡Inspira y reúnela!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.98
+},
+"aaad9b1e": {
+"text": "Izquierda. Derecha.",
+"heard": "Izquierda, derecha.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.97
+},
+"b7155b97": {
+"text": "Empecemos. Inspira.",
+"heard": "¡Empecemos! ¡Inspira!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.13
+},
+"13f001e3": {
+"text": "Y suelta. Ya está.",
+"heard": "¡Y suelta! ¡Ya está!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.97
+},
+"1ca0ce2e": {
+"text": "Lejos, y despacio.",
+"heard": "¡Lejos y despacio!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.93
+},
+"b3e297ba": {
+"text": "Y deja que caigan.",
+"heard": "Y deja que caigan.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.64
+},
+"bdbcf787": {
+"text": "Inspira, despacio.",
+"heard": "Inspira, despacio.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.94
+},
+"1273b7c2": {
+"text": "Una más. Inspira.",
+"heard": "¡Una más! ¡Inspira!",
+"wrong": 0.0,
+"seed": 1,
+"sec": 1.83
 }
 }

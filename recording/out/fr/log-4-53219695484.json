@@ -110,5 +110,12 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.5
+},
+"972327d7": {
+"text": "Il n'y a pas le feu. Ce qui attend peut attendre encore quelques minutes.",
+"heard": "Il n'y a pas le feu.  Ce qui attend peut attendre encore quelques minutes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.67
 }
 }

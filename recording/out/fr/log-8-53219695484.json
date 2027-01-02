@@ -138,5 +138,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 7.76
+},
+"0db995ba": {
+"text": "C'était une mauvaise journée. Ce n'est pas une mauvaise vie.",
+"heard": "C'était une mauvaise journée, ce n'est pas une mauvaise vie.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.09
+},
+"d18e09c6": {
+"text": "Et quand tu le sens, laisse tes yeux s'ouvrir à la lumière.",
+"heard": "Et quand tu le sens, laisse tes yeux s'ouvrir à la lumière.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.38
+},
+"7ae6fa98": {
+"text": "Ferme les yeux. Laisse ta respiration être comme elle est.",
+"heard": "Ferme les yeux. Laisse ta respiration être comme elle est.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.69
+},
+"1d3d6510": {
+"text": "Dis-toi ceci. Je fais plus de bien que je ne le remarque.",
+"heard": "Dis-toi ceci, je fais plus de bien que je ne le remarque.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.23
+},
+"390185ab": {
+"text": "Appuie les pieds dans le sol. Sens tes jambes s'allumer.",
+"heard": "Appuie les pieds dans le sol, sens tes jambes s'allumer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.06
 }
 }

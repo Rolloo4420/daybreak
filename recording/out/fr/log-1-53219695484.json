@@ -124,5 +124,40 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.38
+},
+"d3c641f4": {
+"text": "Tu n'as pas à le vider. On va juste changer la façon dont tu le portes.",
+"heard": "Tu n'as pas à le vider.  On va juste changer la façon dont tu le portes.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.42
+},
+"68f14037": {
+"text": "Bienvenue dans cette méditation guidée, sur la chaleur et la lourdeur.",
+"heard": "Bienvenue dans cette méditation guidée sur la chaleur et la lourdeur.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.62
+},
+"c06f130c": {
+"text": "On n'attend pas de toi la perfection. On veut savoir ce que tu penses.",
+"heard": "On n'attend pas de toi la perfection.  On veut savoir ce que tu penses.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.22
+},
+"4324f957": {
+"text": "Bienvenue dans cette méditation guidée, pour les moments de solitude.",
+"heard": "Bienvenue dans cette méditation guidée pour les moments de solitude.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.62
+},
+"d4401f2b": {
+"text": "Quand les yeux cessent de sauter, l'esprit ralentit souvent avec eux.",
+"heard": "Quand les yeux cessent de sauter, l'esprit ralentit souvent avec eux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.75
 }
 }

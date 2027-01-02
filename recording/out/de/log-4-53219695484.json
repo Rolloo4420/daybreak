@@ -362,5 +362,61 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.96
+},
+"94649d82": {
+"text": "Jetzt alles. Auf einmal. So albern, wie du magst.",
+"heard": "Jetzt alles auf einmal so albern, wie du magst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 7.67
+},
+"5efcc20d": {
+"text": "Atme durch die Nase ein. Noch ein bisschen mehr.",
+"heard": "Atme durch die Nase ein.  Noch ein bisschen mehr.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.72
+},
+"e3e99a0e": {
+"text": "Lass deine Arme abgelegt sein. Richtig abgelegt.",
+"heard": "Lass deine Arme abgelegt sein, richtig abgelegt.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.32
+},
+"58bd8123": {
+"text": "Spürst du das? Das ist ein bisschen mehr Platz.",
+"heard": "Spürst du das? Das ist ein bisschen mehr Platz.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.95
+},
+"f788d5cd": {
+"text": "Und lass los, was von der Nacht noch übrig ist.",
+"heard": "Und lass los, was von der Nacht noch übrig ist.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.81
+},
+"958a0957": {
+"text": "Eine Katze, die auf einem warmen Auto schläft.",
+"heard": "Eine Katze, die auf einem warmen Auto schläft.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.74
+},
+"8016df68": {
+"text": "Deine Beine sind warm. Deine Hände sind leer.",
+"heard": "Deine Beine sind warm, deine Hände sind leer.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.85
+},
+"f4e34565": {
+"text": "Fünf Minuten lang kann man fast alles machen.",
+"heard": "Fünf Minuten lang kann man fast alles machen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.63
 }
 }

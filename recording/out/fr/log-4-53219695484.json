@@ -19,5 +19,19 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 11.55
+},
+"03e652b2": {
+"text": "Vois si cet endroit peut se relâcher de cinq pour cent. Pas entièrement. Juste cinq.",
+"heard": "Voice, si cet endroit peut se relâcher de 5%, pas entièrement, juste 5.",
+"wrong": 0.149,
+"seed": 4,
+"sec": 9.2
+},
+"18bc89cf": {
+"text": "Ton corps a beaucoup travaillé cette nuit pendant ton sommeil. Disons-lui bonjour.",
+"heard": "Ton corps a beaucoup travaillé cette nuit pendant ton sommeil.  Disons-lui bonjour.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 6.86
 }
 }

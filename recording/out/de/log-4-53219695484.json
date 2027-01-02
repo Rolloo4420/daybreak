@@ -572,5 +572,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.54
+},
+"be5a9cb7": {
+"text": "Atme aus, ein bisschen Angst.",
+"heard": "Atme aus, ein bisschen Angst.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.63
+},
+"cb06d64e": {
+"text": "Und hinunter, beim Ausatmen.",
+"heard": "Und hinunter beim Ausatmen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.1
+},
+"7e0568d5": {
+"text": "Atme ein, langsam und tief.",
+"heard": "Atme ein, langsam und tief.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 3.79
+},
+"147fd8a1": {
+"text": "Und summen, lang und tief.",
+"heard": "und summen lang und tief.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.81
+},
+"94943d6b": {
+"text": "Mehr gibt es nicht zu tun.",
+"heard": "Mehr gibt es nicht zu tun.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.73
+},
+"1603d21f": {
+"text": "Niemand geht irgendwohin.",
+"heard": "Niemand geht irgendwo hin.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.59
+},
+"6a2f0a88": {
+"text": "Das Schiff kennt den Weg.",
+"heard": "Das Schiff kennt den Weg.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 2.53
 }
 }

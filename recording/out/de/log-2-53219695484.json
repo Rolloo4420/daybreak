@@ -446,5 +446,54 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 4.33
+},
+"da897b60": {
+"text": "Alles in dir darf jetzt langsamer werden.",
+"heard": "Alles in dir darf jetzt langsamer werden.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.52
+},
+"433538a4": {
+"text": "Und aus, auf der anderen Seite hinunter.",
+"heard": "Und aus, auf der anderen Seite hinunter.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.88
+},
+"d31d7142": {
+"text": "Ein Klavier, mit einer gedrückten Taste.",
+"heard": "Ein Klavier mit einer gedrückten Taste.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.04
+},
+"c6373d63": {
+"text": "Schwere Arme. Warme Hände. Kühle Stirn.",
+"heard": "Schwere Arme, warme Hände, kühle Stirn.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.45
+},
+"3ae7689f": {
+"text": "Frag nach. Was wolltest du eigentlich?",
+"heard": "Frag nach. Was wolltest du eigentlich?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.29
+},
+"202e3783": {
+"text": "Was weiß es, das du noch nicht weißt?",
+"heard": "Was weiß es, das du noch nicht weißt?",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.3
+},
+"75829c09": {
+"text": "Und lass es mit einem Ausatmen gehen.",
+"heard": "Und lass es mit einem Ausatmen gehen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.08
 }
 }

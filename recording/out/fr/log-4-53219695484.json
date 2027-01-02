@@ -348,5 +348,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 5.26
+},
+"6afd27af": {
+"text": "La plupart ont envie que ça se passe bien pour toi.",
+"heard": "La plupart ont envie que ça se passe bien pour toi.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 3.54
+},
+"ef69f071": {
+"text": "Inspire, et laisse l'énergie monter par tes pieds.",
+"heard": "Inspire et laisse l'énergie monter par tes pieds.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 5.71
+},
+"1680bbf8": {
+"text": "Encore une respiration. Tu n'as rien à en faire.",
+"heard": "Encore une respiration, tu n'as rien à en faire.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.22
 }
 }

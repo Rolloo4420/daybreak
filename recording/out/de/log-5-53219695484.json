@@ -530,5 +530,26 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 3.88
+},
+"d6998ba1": {
+"text": "Mach die Augen auf. Guten Morgen.",
+"heard": "Mach die Augen auf.  Guten Morgen.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.31
+},
+"7f8c3b89": {
+"text": "Noch ein letztes Mal. Zudrücken.",
+"heard": "noch ein letztes Mal zu drücken.",
+"wrong": 0.0,
+"seed": 2,
+"sec": 3.86
+},
+"39199473": {
+"text": "Der letzte. Ein, bis ganz oben.",
+"heard": "Der Letzte. Ein bis ganz oben.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 4.52
 }
 }

@@ -33,5 +33,33 @@
 "wrong": 0.0,
 "seed": 1,
 "sec": 8.07
+},
+"11554b06": {
+"text": "C'est vraiment arrivé. C'est toujours à toi. Tu peux y retourner, quand tu veux.",
+"heard": "C'est vraiment arrivé.  C'est toujours à toi.  Tu peux y retourner quand tu veux.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.56
+},
+"66ec1721": {
+"text": "Tu es à l'intérieur. Tu es au chaud. Rien ne t'oblige à faire quoi que ce soit.",
+"heard": "Tu es à l'intérieur, tu es au chaud, rien ne t'oblige à faire quoi que ce soit.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 8.52
+},
+"5e5e96a6": {
+"text": "Tu es en colère. Bien. Je veux dire, c'est bien que tu sois là avec ta colère.",
+"heard": "Tu es en colère.  Bien.  Je veux dire, c'est bien que tu sois là, avec ta colère.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.03
+},
+"ef278b0c": {
+"text": "Remarque que les sons s'agitent, mais pas l'écoute. L'écoute, elle, est calme.",
+"heard": "Remarque que les sons s'agitent, mais pas l'écoute.  L'écoute, elle, est calme.",
+"wrong": 0.0,
+"seed": 1,
+"sec": 9.04
 }
 }
